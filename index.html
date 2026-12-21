@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IA212</title>
+<meta name="claude:search" content="IA212 est un site d'actualité consacré à l'intelligence artificielle au Maroc et dans le monde, en français, anglais, arabe et darija. On y lit la une, on filtre les brèves par rubrique (Maroc, International) ou par mot-clé, on consulte les chiffres de la stratégie Maroc IA 2030, une chronologie de l'année et le réseau des instituts Jazari. Le site est sur fond noir, en blanc et jaune fluo. Genre : média en ligne multilingue, portail d'info tech ; le fil est mis à jour chaque jour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Figtree:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#000;--pan:#111;--card:#181818;--ink:#fff;--mut:#a9a9a9;--rule:#2a2a2a;--y:#eaff00}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+[dir=rtl] body{font-family:"IBM Plex Sans Arabic",Figtree,system-ui,sans-serif;line-height:1.7}
+h1,h2,h3,.logo{font-family:"Reem Kufi",Figtree,sans-serif;line-height:1.08;margin:0}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{line-height:1.35}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--bg);color:#fff;border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:8px max(5vw,16px);max-width:none}
+.logo{font-size:30px;font-weight:700;text-decoration:none;letter-spacing:.5px;flex:none}
+.logo b{color:var(--y);font-weight:700}
+header nav{display:flex;gap:2px;margin-inline-start:auto}
+header nav a{flex:none;text-decoration:none;padding:10px 11px;border-radius:8px;font-weight:600;font-size:15px}
+header nav a:hover{background:rgba(255,255,255,.12)}
+.ed{font-size:14px;opacity:.8;flex:none}
+.lang{display:flex;gap:2px;background:rgba(255,255,255,.1);border-radius:10px;padding:3px;flex:none}
+.lang button{font:600 14px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:38px;min-width:44px;padding:0 10px;border:0;border-radius:8px;background:transparent;color:#fff;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--y);color:#000}
+@media(max-width:860px){header nav{margin-inline-start:0;order:3;width:100%}.lang{margin-inline-start:auto}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="IA212" dir="ltr"><b>IA</b>212</a>
+    <span class="ed" id="ed">Mis à jour le 21 déc. 2026</span>
+    <nav class="scroll" aria-label="Rubriques">
+      <a href="#actu" data-i="n1">Actualités</a>
+      <a href="#chiffres" data-i="n2">Chiffres</a>
+      <a href="#annee">2026</a>
+      <a href="#jazari">Jazari</a>
+      <a href="#newsletter" data-i="n5">Newsletter</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Langue / Language / اللغة">
+      <button type="button" data-l="fr" aria-pressed="true" lang="fr">FR</button>
+      <button type="button" data-l="en" aria-pressed="false" lang="en">EN</button>
+      <button type="button" data-l="ar" aria-pressed="false" lang="ar">عربي</button>
+      <button type="button" data-l="da" aria-pressed="false" lang="ary-Latn">Darija</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.tick{background:var(--y);color:#000;display:flex;align-items:center;overflow:hidden;font-size:15px}
+.tick strong{flex:none;padding-block:9px;padding-inline:max(5vw,16px) 14px;background:#000;color:var(--y);font-weight:700}
+.tick .rail{overflow:hidden;flex:1}
+.tick .run{display:flex;gap:40px;white-space:nowrap;width:max-content;padding:9px 0;animation:run 70s linear infinite}
+[dir=rtl] .tick .run{animation-name:runr}
+.tick .run span::before{content:"◆";margin-inline-end:10px;opacity:.6;font-size:10px;vertical-align:2px}
+@keyframes run{to{transform:translateX(-50%)}}
+@keyframes runr{to{transform:translateX(50%)}}
+.tick:hover .run{animation-play-state:paused}
+</style>
+<div class="tick" id="top"><strong data-i="tick">En bref</strong><div class="rail"><div class="run" id="tk"></div></div></div>
+
+<style>
+.hero{background:var(--bg);color:#fff}
+.hero .wrap{display:grid;gap:clamp(20px,4vw,56px);align-items:center}
+.hero .lab{display:inline-block;background:var(--y);color:#000;font-weight:700;font-size:14px;padding:4px 10px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5vw,58px);font-weight:700;max-width:22ch}
+.hero .deck{font-size:18px;line-height:1.5;margin:18px 0 0;max-width:60ch;opacity:.95}
+[dir=rtl] .hero .deck{line-height:1.75}
+.hero .fig{display:flex;gap:16px;align-items:center;margin:24px 0;padding:16px 0;border-block:1px solid rgba(255,255,255,.25)}
+.hero .fig b{font:700 clamp(44px,6vw,64px)/1 "Reem Kufi",sans-serif;color:var(--y);flex:none}
+.hero .fig span{font-size:15px;max-width:34ch}
+.hero .who{font-size:15px;opacity:.85;margin:0}
+.hero .srcs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.hero .srcs a{font-size:14px;font-weight:600;padding:9px 14px;border-radius:8px;background:var(--card);border:1px solid var(--rule);text-decoration:none}
+.hero .srcs a:hover{border-color:var(--y);color:var(--y)}
+</style>
+<section class="hero band" aria-labelledby="une">
+  <div class="wrap">
+    <div>
+      <span class="lab" id="une-lab">À la une · Maroc · 16 déc. 2026</span>
+      <h1 id="une">AI:Casablanca : le Maroc veut faire de l'IA une filière industrielle</h1>
+      <p class="deck" id="une-s">Pour sa deuxième édition, le 16 décembre, la conférence a réuni trois ministres et le patron de la CDG autour d'une question : comment passer de l'usage de l'IA importée à une production marocaine, des services publics aux startups. Ahmed Rahhou, ministre de l'Intelligence artificielle, a insisté sur une capacité nationale de calcul et de stockage pour protéger les données du pays.</p>
+      <div class="fig" id="une-fig"><b id="une-fv" dir="ltr">49 %</b><span id="une-fl">de gains de compétitivité possibles dans les usines équipées d'IA, selon le ministre de l'Industrie Ryad Mezzour.</span></div>
+      <p class="who" id="une-w">Avec aussi Jalal Charaf (Tourisme) et Khalid Safir (CDG). Dix startups marocaines ont pitché devant le fonds Mighty Capital.</p>
+      <div class="srcs" id="une-u">
+        <a href="https://fr.le360.ma/economie/aicasablanca-le-maroc-face-aux-defis-de-lintelligence-artificielle-et-de-lavenir-du-travail_ZBLN3J4LQ5EPNER7WBTJAPCS7E/" target="_blank" rel="noopener">Le360</a>
+        <a href="https://lematin.ma/economie/aicasablanca-met-le-cap-sur-les-usages-et-le-financement-de-lia-au-maroc/381673/amp" target="_blank" rel="noopener">Le Matin</a>
+        <a href="https://www.moroccoworldnews.com/2026/12/351609/morocco-pushes-to-strengthen-local-ai-industry-ahead-of-2030/" target="_blank" rel="noopener">Morocco World News</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#actu .top{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;margin-bottom:22px}
+#actu h2{font-size:clamp(30px,3.6vw,42px)}
+#actu .sub{margin:6px 0 0;color:var(--mut)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{font:600 15px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:#000}
+#q{font:16px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--rule);background:var(--pan);color:var(--ink);width:min(280px,100%)}
+#cnt{color:var(--mut);font-size:14px;margin:0 0 6px}
+#grid{display:grid;gap:0 32px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.card{padding:20px 0 22px;border-top:2px solid var(--ink)}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mut);margin-bottom:10px}
+.tag{font-weight:700;padding:2px 9px;border-radius:999px;color:#fff;font-size:13px}
+.tag.maroc{background:var(--y);color:#000}.tag.monde{background:transparent;box-shadow:inset 0 0 0 1.5px #fff}
+.card h3{font-size:22px;font-weight:700;margin-bottom:8px}
+.card p{margin:0 0 12px;font-size:16px}
+.card .src{display:flex;flex-wrap:wrap;gap:4px 14px}
+.card .src a{font-size:14px;font-weight:600;color:var(--y);text-underline-offset:3px;padding:6px 0}
+.card .src a::after{content:" ↗"}
+.empty{color:var(--mut);padding:24px 0}
+</style>
+<section class="band" id="actu" aria-labelledby="h-actu">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h2 id="h-actu" data-i="h-actu">Le fil de l'IA</h2>
+        <p class="sub" data-i="sub-actu">Maroc et international, du plus récent au plus ancien.</p>
+      </div>
+      <div class="ctl">
+        <div class="tabs" role="group" aria-label="Rubrique">
+          <button type="button" data-c="all" data-i="all" aria-pressed="true">Tout</button>
+          <button type="button" data-c="maroc" data-i="maroc" aria-pressed="false">Maroc</button>
+          <button type="button" data-c="monde" data-i="monde" aria-pressed="false">International</button>
+        </div>
+        <input id="q" type="search" data-ip="q" placeholder="Rechercher (Mistral, darija, puces…)" aria-label="Rechercher">
+      </div>
+    </div>
+    <p id="cnt"></p>
+    <div id="grid"></div>
+  </div>
+</section>
+
+<style>
+#chiffres{background:var(--pan);color:#fff}
+#chiffres h2{font-size:clamp(30px,3.8vw,44px);max-width:24ch}
+#chiffres .sub{margin:10px 0 28px;max-width:62ch;opacity:.92}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 36px}
+.kpi{padding:18px 0;border-top:1px solid var(--rule)}
+.kpi b{display:block;color:var(--y);font:700 clamp(40px,5vw,58px)/1.1 "Reem Kufi",sans-serif}
+.kpi span{display:block;margin-top:8px;font-size:16px}
+.kpi a{display:inline-block;margin-top:6px;font-size:13px;opacity:.85;padding:4px 0}
+</style>
+<section class="band" id="chiffres" aria-labelledby="h-ch">
+  <div class="wrap">
+    <h2 id="h-ch" data-i="h-ch">Maroc IA 2030 vise 100 milliards de dirhams de PIB en plus</h2>
+    <p class="sub" data-i="sub-ch">Les objectifs de la feuille de route nationale et les moyens annoncés pour 2027. Le budget 2027 figure dans le projet de loi de finances, que le Parlement doit encore voter.</p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</section>
+
+<style>
+#annee h2{font-size:clamp(30px,3.6vw,42px);max-width:26ch}
+#annee .sub{color:var(--mut);margin:10px 0 26px;max-width:62ch}
+.yr{position:relative;height:64px;margin:0 8px 8px}
+.yr .ln{position:absolute;inset-inline:0;top:30px;height:4px;background:var(--rule);border-radius:2px}
+.yr .h2s{position:absolute;inset-inline:50% 0;top:30px;height:4px;background:var(--y);border-radius:2px}
+.yr i{position:absolute;top:22px;width:20px;height:20px;margin-inline-start:-10px;border-radius:50%;background:#fff;border:3px solid var(--bg)}
+.yr .m{position:absolute;top:46px;font-size:13px;color:var(--mut);transform:translateX(-50%)}
+[dir=rtl] .yr .m{transform:translateX(50%)}
+.yr .m:first-of-type{transform:none!important}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:0 32px}
+.steps li{padding:14px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px}
+.steps time{font-weight:700;color:var(--y);font-size:15px}
+.steps span{font-size:16px}
+</style>
+<section class="band" id="annee" aria-labelledby="h-an">
+  <div class="wrap">
+    <h2 id="h-an" data-i="h-an">2026, l'année où la stratégie IA est passée aux actes</h2>
+    <p class="sub" data-i="sub-an">Les grandes étapes marocaines de l'année. La plupart se concentrent au second semestre (en rouge sur la frise).</p>
+    <div class="yr" id="yr" aria-hidden="true"></div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<style>
+#jazari{background:var(--pan);color:#fff}
+#jazari h2{font-size:clamp(30px,3.6vw,42px);max-width:26ch}
+#jazari .sub{margin:10px 0 26px;max-width:64ch;opacity:.9}
+.jz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.jz div{background:var(--card);border-radius:14px;padding:18px}
+.jz h3{font-size:21px;margin-bottom:4px}
+.jz .city{font-weight:700;color:var(--y);font-size:15px;margin:0 0 8px}
+.jz p{margin:0;font-size:15px;opacity:.92}
+.jz .st{display:inline-block;margin-top:12px;font-size:13px;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.14)}
+#jazari .note{font-size:14px;opacity:.8;margin:18px 0 0}
+#jazari .note a{padding:4px 0;display:inline-block}
+</style>
+<section class="band" id="jazari" aria-labelledby="h-jz">
+  <div class="wrap">
+    <h2 id="h-jz" data-i="h-jz">Le réseau Jazari, colonne vertébrale de l'IA marocaine</h2>
+    <p class="sub" data-i="sub-jz">Des centres d'excellence qui associent universités, laboratoires, entreprises, startups et institutions publiques, coordonnés depuis Rabat.</p>
+    <div class="jz" id="jz"></div>
+    <p class="note"><span data-i="jz-note">D'après TelQuel et Morocco World News ; certains instituts sont encore en cours de structuration.</span> <a href="https://telquel.ma/2026/10/12/jazari-des-laboratoires-aux-besoins-du-terrain_2012679" target="_blank" rel="noopener">TelQuel ↗</a> · <a href="https://www.moroccoworldnews.com/2026/08/334868/morocco-establishes-four-institutes-to-drive-ai-industry-and-smart-cities/" target="_blank" rel="noopener">MWN ↗</a></p>
+  </div>
+</section>
+
+<style>
+#newsletter .wrap{display:grid;gap:24px;align-items:center}
+@media(min-width:880px){#newsletter .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+#newsletter h2{font-size:clamp(30px,3.6vw,42px)}
+#newsletter p{color:var(--mut);margin:10px 0 0;max-width:56ch}
+.nlb{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:10px;background:var(--y);color:#000;font:700 17px Figtree,"IBM Plex Sans Arabic",sans-serif;text-decoration:none}
+.nlb:hover{filter:brightness(.92)}
+#newsletter .nln{font-size:14px;margin-top:12px}
+</style>
+<section class="band" id="newsletter" aria-labelledby="h-nl">
+  <div class="wrap">
+    <div>
+      <h2 id="h-nl" data-i="h-nl">L'essentiel de l'IA, chaque lundi</h2>
+      <p data-i="p-nl">Cinq infos marocaines, cinq infos internationales, et ce qu'elles changent pour les entreprises et les talents du Royaume.</p>
+    </div>
+    <div id="nl">
+      <a class="nlb" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener" data-i="nl-btn">S'abonner gratuitement</a>
+      <p class="nln" data-i="nl-note">Inscription via Beehiiv, notre outil d'envoi. Désinscription en un clic.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--bg);color:#bdbdbd;font-size:14px;border-top:1px solid var(--rule)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+footer .logo{font-size:26px;color:#fff}
+footer p{margin:0;max-width:70ch}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <span class="logo" dir="ltr"><b style="color:var(--y)">IA</b>212</span>
+    <p data-i="foot">L'actualité de l'intelligence artificielle au Maroc et dans le monde. Résumés rédigés par IA212 à partir des articles liés. Le fil est mis à jour automatiquement chaque matin.</p>
+  </div>
+</footer>
+
+<script>
+{
+const LG=["fr","en","ar","da"];
+const I={
+"n1":["Actualités","News","الأخبار","L'akhbar"],
+"n2":["Chiffres","Figures","أرقام","L'ar9am"],
+"n5":["Newsletter","Newsletter","النشرة","Newsletter"],
+"tick":["En bref","In brief","باختصار","Bikhtisar"],
+"une":["À la une","Top story","الحدث","Lkhbar lkbir"],
+"maj":["Mis à jour le ","Updated ","آخر تحديث: ","Tjaddad nhar "],
+"h-actu":["Le fil de l'IA","The AI feed","آخر أخبار الذكاء الاصطناعي","Akhir l'akhbar dyal l'IA"],
+"sub-actu":["Maroc et international, du plus récent au plus ancien.","Morocco and the world, newest first.","المغرب والعالم، من الأحدث إلى الأقدم.","Lmaghrib w l3alam, mn ljdid l l9dim."],
+"all":["Tout","All","الكل","Kolchi"],
+"maroc":["Maroc","Morocco","المغرب","Lmaghrib"],
+"monde":["International","International","دولي","L3alam"],
+"q":["Rechercher (Mistral, darija, puces…)","Search (Mistral, Darija, chips…)","ابحث (ميسترال، الدارجة، الرقائق…)","9elleb (Mistral, darija, puces…)"],
+"empty":["Aucun article ne correspond à cette recherche.","No article matches this search.","لا يوجد مقال يطابق هذا البحث.","Ma kayn hta khbar b had lbahth."],
+"load":["Chargement des actualités…","Loading news…","جارٍ تحميل الأخبار…","Kan7ammlo l'akhbar…"],
+"err":["Les actualités n'ont pas pu être chargées. Réessaie dans un instant.","News could not be loaded. Please try again shortly.","تعذّر تحميل الأخبار. حاول مرة أخرى بعد قليل.","Ma9dernach n7ammlo l'akhbar. 3awed jerreb mn ba3d chwiya."],
+"src":["Source : ","Source: ","المصدر: ","Lmasdar: "],
+"h-ch":["Maroc IA 2030 vise 100 milliards de dirhams de PIB en plus","Morocco AI 2030 targets an extra MAD 100 billion of GDP","«المغرب الذكاء الاصطناعي 2030» يستهدف 100 مليار درهم إضافية من الناتج الداخلي الخام","Maroc IA 2030 bghat tzid 100 milyar dirham f l'PIB"],
+"sub-ch":["Les objectifs de la feuille de route nationale et les moyens annoncés pour 2027. Le budget 2027 figure dans le projet de loi de finances, que le Parlement doit encore voter.","The national roadmap's targets and the resources announced for 2027. The 2027 budget is part of the draft finance bill, which Parliament has yet to vote on.","أهداف خارطة الطريق الوطنية والموارد المعلنة لسنة 2027. ميزانية 2027 واردة في مشروع قانون المالية الذي لم يصوّت عليه البرلمان بعد.","L'ahdaf dyal lkharita lwataniya w lflous li t3elno l 2027. Mizaniyat 2027 kayna f machrou3 9anoun lmaliya, w lparlman mazal ma swwet 3lih."],
+"h-an":["2026, l'année où la stratégie IA est passée aux actes","2026, the year Morocco's AI strategy turned into action","2026، السنة التي انتقلت فيها استراتيجية الذكاء الاصطناعي إلى التنفيذ","2026, l3am li stratijiyat l'IA wllat fih khdma f lmidan"],
+"sub-an":["Les grandes étapes marocaines de l'année. La plupart se concentrent au second semestre (en rouge sur la frise).","Morocco's key milestones of the year. Most fall in the second half (in red on the timeline).","أبرز المحطات المغربية خلال السنة. معظمها في النصف الثاني (بالأحمر على الخط الزمني).","Ahamm lmara7il f lMaghrib had l3am. Ktar mnhom f nnoss tani (b l7mer f lfrise)."],
+"h-jz":["Le réseau Jazari, colonne vertébrale de l'IA marocaine","The Jazari network, the backbone of Moroccan AI","شبكة الجزري، العمود الفقري للذكاء الاصطناعي المغربي","Chabakat Jazari, l3mod lfi9ri dyal l'IA lmaghribiya"],
+"sub-jz":["Des centres d'excellence qui associent universités, laboratoires, entreprises, startups et institutions publiques, coordonnés depuis Rabat.","Centres of excellence bringing together universities, labs, companies, startups and public institutions, coordinated from Rabat.","مراكز تميّز تجمع الجامعات والمختبرات والشركات والمقاولات الناشئة والمؤسسات العمومية، بتنسيق من الرباط.","Marakiz tamayyuz kayjm3o ljami3at, lmokhtabarat, charikat, startups w lmo2assasat l3omoumiya, w ttansi9 kaykoun mn Rbat."],
+"jz-note":["D'après TelQuel et Morocco World News ; certains instituts sont encore en cours de structuration.","Based on TelQuel and Morocco World News; some institutes are still being set up.","حسب «تيل كيل» و«موروكو وورلد نيوز»؛ بعض المعاهد ما تزال في طور الهيكلة.","3la 7sab TelQuel w Morocco World News; chi ma3ahid mazal kaytwjjdo."],
+"h-nl":["L'essentiel de l'IA, chaque lundi","The AI essentials, every Monday","خلاصة الذكاء الاصطناعي، كل يوم اثنين","Lmohim f l'IA, kol nhar tnin"],
+"p-nl":["Cinq infos marocaines, cinq infos internationales, et ce qu'elles changent pour les entreprises et les talents du Royaume.","Five Moroccan stories, five international ones, and what they mean for the Kingdom's businesses and talent.","خمسة أخبار مغربية وخمسة دولية، وما تغيّره بالنسبة للمقاولات والكفاءات في المملكة.","Khamsa d l'akhbar mn lMaghrib, khamsa mn l3alam, w chnou kaybeddlo l charikat w lkafa2at f lMaghrib."],
+"nl-btn":["S'abonner gratuitement","Subscribe for free","اشترك مجاناً","Tsjjel b fabor"],
+"nl-note":["Inscription via Beehiiv, notre outil d'envoi. Désinscription en un clic.","Sign-up is handled by Beehiiv, our sending tool. The newsletter is in French for now; unsubscribe in one click.","يتم التسجيل عبر Beehiiv، أداة الإرسال لدينا. النشرة بالفرنسية حالياً، ويمكن إلغاء الاشتراك بنقرة واحدة.","Ttasjil kaydouz 3la Beehiiv. Newsletter daba b lfransawiya, w t9der tlghi b click wa7d."],
+"nl-ok":["Merci ! L'envoi de la newsletter n'est pas encore branché : ton adresse n'a pas été enregistrée.","Thanks! The newsletter isn't connected yet: your address was not saved.","شكراً! النشرة غير مفعّلة بعد: لم يتم حفظ عنوانك.","Choukran! Newsletter mazal ma khddama: l'adresse dyalek ma tsjjlatch."],
+"nl-bad":["Saisis une adresse e-mail valide.","Enter a valid email address.","أدخل عنوان بريد إلكتروني صالحاً.","Kteb chi adresse email s7i7a."],
+"foot":["L'actualité de l'intelligence artificielle au Maroc et dans le monde. Résumés rédigés par IA212 à partir des articles liés. Le fil est mis à jour automatiquement chaque matin.","Artificial intelligence news from Morocco and the world. Summaries written by IA212 from the linked articles. The feed updates automatically every morning.","أخبار الذكاء الاصطناعي في المغرب والعالم. ملخصات تحرّرها IA212 انطلاقاً من المقالات المرفقة. يتم تحديث الأخبار تلقائياً كل صباح.","L'akhbar dyal l'IA f lMaghrib w f l3alam. IA212 kat3awed tkteb lmolakhkhasat mn lma9alat li m7ttin. L'akhbar kaytjaddo w7dhom kol sba7."]
+};
+const MO={fr:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],ar:["يناير","فبراير","مارس","أبريل","ماي","يونيو","يوليوز","غشت","شتنبر","أكتوبر","نونبر","دجنبر"],da:["yennayer","fbrayer","mars","abril","may","yunyu","yulyuz","ghucht","chutanbir","ktobr","nuwanbir","dujanbir"]};
+const K=[
+[["100 Md DH","MAD 100bn","100 مليار درهم","100 milyar DH"],["de valeur ajoutée au PIB visée d'ici 2030","added to GDP, targeted by 2030","قيمة مضافة للناتج الداخلي الخام في أفق 2030","zyada f l'PIB l 2030"],"TelQuel","https://telquel.ma/instant-t/2026/09/09/maroc-ia-2030-100-milliards-de-dh-50-000-emplois-et-200-000-talents-au-programme_2006438/"],
+[["50 000","50,000","50.000","50 000"],["emplois directs et indirects à créer","direct and indirect jobs to create","منصب شغل مباشر وغير مباشر","khedma directe w indirecte"],"TelQuel","https://telquel.ma/instant-t/2026/09/09/maroc-ia-2030-100-milliards-de-dh-50-000-emplois-et-200-000-talents-au-programme_2006438/"],
+[["200 000","200,000","200.000","200 000"],["talents formés et certifiés en IA d'ici 2030","people trained and certified in AI by 2030","كفاءة مكوَّنة ومعتمدة في الذكاء الاصطناعي في أفق 2030","talents mkwwnin w 3ndhom chahada f l'IA f 2030"],"MWN","https://www.moroccoworldnews.com/2026/12/351609/morocco-pushes-to-strengthen-local-ai-industry-ahead-of-2030/"],
+[["1,34 Md DH","MAD 1.34bn","1,34 مليار درهم","1,34 milyar DH"],["budget 2027 du ministère de l'IA, dont 1,08 Md d'investissement (projet de loi)","2027 budget of the AI ministry, incl. MAD 1.08bn of investment (draft bill)","ميزانية وزارة الذكاء الاصطناعي لسنة 2027، منها 1,08 مليار للاستثمار (مشروع قانون)","mizaniyat wizarat l'IA f 2027, fiha 1,08 milyar l l'istithmar (machrou3 9anoun)"],"TelQuel","https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"],
+[["2,5 Md DH","MAD 2.5bn","2,5 مليار درهم","2,5 milyar DH"],["à mobiliser pour les startups","to be raised for startups","لتعبئتها لفائدة المقاولات الناشئة","bach ytjm3o l startups"],"Osiris","https://osiris.sn/de-l-hebergement-des-donnees-a-la-conception-le-maroc-vise-toute-la-chaine-de-l.html"],
+[["50 MW","50 MW","50 ميغاواط","50 MW"],["pour le data center souverain Jazari Root, prévu 2027-2029","for the sovereign Jazari Root data centre, planned for 2027-2029","لمركز البيانات السيادي «جزري روت»، المرتقب بين 2027 و2029","l data center siyadi Jazari Root, mbrmej bin 2027 w 2029"],"TelQuel","https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"]
+];
+const T=[
+["2026-01-12",["Lancement de Maroc IA 2030 et ouverture de Jazari Root à Rabat","Launch of Morocco AI 2030 and opening of Jazari Root in Rabat","إطلاق «المغرب الذكاء الاصطناعي 2030» وافتتاح «جزري روت» بالرباط","Tla9 Maroc IA 2030 w t7al Jazari Root f Rbat"]],
+["2026-03-10",["Convention Jazari Industrie X.0 signée à l'Université euro-méditerranéenne de Fès","Jazari Industry X.0 agreement signed at the Euro-Mediterranean University of Fez","توقيع اتفاقية «جزري للصناعة X.0» بالجامعة الأورومتوسطية بفاس","Tsinyat l'ittifa9iya dyal Jazari Industrie X.0 f ljami3a l'euro-méditerranéenne f Fes"]],
+["2026-08-16",["Quatre instituts Jazari officiellement constitués","Four Jazari institutes formally established","التأسيس الرسمي لأربعة معاهد جزري","Rb3a d ma3ahid Jazari tkwwno b chkel rasmi"]],
+["2026-09-08",["Première version de la plateforme nationale de solutions d'IA","First version of the national AI solutions platform","النسخة الأولى من المنصة الوطنية لحلول الذكاء الاصطناعي","Lversion lwla dyal lmanassa lwataniya dyal 7lol l'IA"]],
+["2026-09-29",["Premiers outils open source en darija avec Mistral AI","First open-source Darija tools with Mistral AI","أولى الأدوات مفتوحة المصدر بالدارجة مع ميسترال","Awwal adawat open source b darija m3a Mistral AI"]],
+["2026-11-05",["Le PLF 2027 réserve 1,34 Md DH au ministère de l'IA","The 2027 draft budget sets aside MAD 1.34bn for the AI ministry","مشروع قانون مالية 2027 يخصّص 1,34 مليار درهم لوزارة الذكاء الاصطناعي","Machrou3 lmaliya 2027 khella 1,34 milyar DH l wizarat l'IA"]],
+["2026-12-03",["Le Maroc à Adopt AI, à Paris","Morocco at Adopt AI in Paris","المغرب في قمة Adopt AI بباريس","Lmaghrib f Adopt AI f Paris"]],
+["2026-12-10",["Guide de sécurité IA de la DGSSI","DGSSI AI security guide","دليل المديرية العامة لأمن نظم المعلومات حول أمن الذكاء الاصطناعي","Guide dyal DGSSI 3la l'aman f l'IA"]],
+["2026-12-16",["2e édition d'AI:Casablanca","Second AI:Casablanca conference","الدورة الثانية من AI:Casablanca","Ttab3a tanya dyal AI:Casablanca"]]
+];
+const J=[
+[["Jazari Root","Jazari Root","جزري روت","Jazari Root"],["Rabat","Rabat","الرباط","Rbat"],["Noyau du réseau : coordination stratégique et technologique, data factory nationale, e-administration, zones rurales et de montagne, grands événements sportifs.","Network hub: strategic and technology coordination, national data factory, e-government, rural and mountain areas, major sporting events.","نواة الشبكة: التنسيق الاستراتيجي والتكنولوجي، مصنع وطني للبيانات، الإدارة الإلكترونية، المناطق القروية والجبلية، والتظاهرات الرياضية الكبرى.","Lqalb dyal chabaka: ttansi9 strateji w tiknoloji, data factory wataniya, l'idara l'iliktroniya, l3roubiya w ljbal, w tadahorat riyadiya lkbira."],["Ouvert en janvier 2026","Opened January 2026","افتُتح في يناير 2026","T7al f yennayer 2026"]],
+[["Jazari Industrie X.0","Jazari Industry X.0","جزري للصناعة X.0","Jazari Industrie X.0"],["Fès","Fez","فاس","Fes"],["Mettre la recherche universitaire au service des industriels et former des compétences spécialisées.","Putting university research to work for industry and training specialised skills.","وضع البحث الجامعي في خدمة الصناعيين وتكوين كفاءات متخصصة.","Ykhdem lbahth jami3i l sina3iyin w ykwwen kafa2at mtkhassisa."],["Convention du 10 mars 2026","Agreement of 10 March 2026","اتفاقية 10 مارس 2026","Ittifa9iya dyal 10 mars 2026"]],
+[["Jazari Smart City","Jazari Smart City","جزري للمدينة الذكية","Jazari Smart City"],["Marrakech","Marrakesh","مراكش","Mrrakech"],["IA appliquée à la ville intelligente.","AI applied to the smart city.","الذكاء الاصطناعي في خدمة المدينة الذكية.","L'IA f lkhdma dyal lmdina dkiya."],["Constitué en août 2026","Established August 2026","تأسّس في غشت 2026","Tkwwen f ghucht 2026"]],
+[["Jazari Éducation et innovation technologique","Jazari Education and Technological Innovation","جزري للتربية والابتكار التكنولوجي","Jazari Éducation w l'ibtikar tiknoloji"],["Lieu non précisé","Location not specified","المكان غير محدد","Lblasa ma m3rofach"],["IA pour l'éducation et l'innovation technologique.","AI for education and technological innovation.","الذكاء الاصطناعي للتربية والابتكار التكنولوجي.","L'IA l tta3lim w l'ibtikar tiknoloji."],["Constitué en août 2026","Established August 2026","تأسّس في غشت 2026","Tkwwen f ghucht 2026"]],
+[["Jazari Énergies renouvelables","Jazari Renewable Energy","جزري للطاقات المتجددة","Jazari Énergies renouvelables"],["Dakhla","Dakhla","الداخلة","Dakhla"],["IA et transition énergétique.","AI and the energy transition.","الذكاء الاصطناعي والانتقال الطاقي.","L'IA w l'inti9al ta9i."],["Annoncé","Announced","معلن عنه","Mt3len"]]
+];
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let lg="fr";
+try{const s=localStorage.getItem("iamine-lang");if(LG.includes(s))lg=s}catch(e){}
+const li=()=>LG.indexOf(lg);
+const u=k=>I[k][li()];
+const tx=x=>x==null?"":typeof x==="string"?x:(x[lg]||x.fr||"");
+const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const fd=s=>{const x=pd(s);return x.getDate()+" "+MO[lg][x.getMonth()]+" "+x.getFullYear()};
+const sd=s=>{const x=pd(s);return x.getDate()+" "+MO[lg][x.getMonth()]};
+const cntTxt=n=>lg==="fr"?n+" article"+(n>1?"s":""):lg==="en"?n+" article"+(n===1?"":"s"):lg==="ar"?"عدد المقالات: "+n:(n===1?"khbar wa7d":n+" d l'akhbar");
+const links=a=>(a||[]).map(([n,h])=>`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("");
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+
+let D=null,S=[],cat="all",q="",st="load";
+const card=n=>`<article class="card"><div class="meta"><span class="tag ${n.c}">${u(n.c==="maroc"?"maroc":"monde")}</span><span>${esc(tx(n.r))}</span><time datetime="${esc(n.d)}">${fd(n.d)}</time></div><h3>${esc(tx(n.t))}</h3><p>${esc(tx(n.s))}</p><div class="src">${links(n.u)}</div></article>`;
+const draw=()=>{
+  if(!D){$("grid").innerHTML=`<p class="empty">${u(st)}</p>`;$("cnt").textContent="";return}
+  const k=norm(q.trim());
+  const L=S.filter(n=>(cat==="all"||n.c===cat)&&(!k||norm([tx(n.t),tx(n.s),tx(n.r),n.t?.fr||"",n.s?.fr||""].join(" ")).includes(k)));
+  $("grid").innerHTML=L.map(card).join("")||`<p class="empty">${u("empty")}</p>`;
+  $("cnt").textContent=cntTxt(L.length);
+};
+const hero=()=>{
+  if(!D)return;
+  if(D.maj)$("ed").textContent=u("maj")+fd(D.maj);
+  const tk=S.slice(0,9).map(n=>`<span>${esc(tx(n.t))}</span>`).join("");
+  $("tk").innerHTML=tk+tk;
+  const U=D.une;
+  if(!U)return;
+  $("une-lab").textContent=u("une")+" · "+u(U.c==="maroc"?"maroc":"monde")+(U.d?" · "+fd(U.d):"");
+  $("une").textContent=tx(U.t);
+  $("une-s").textContent=tx(U.s);
+  $("une-fig").hidden=!U.fig;
+  $("une-fv").textContent=tx(U.fig);
+  $("une-fl").textContent=tx(U.figl);
+  $("une-w").hidden=!tx(U.who);
+  $("une-w").textContent=tx(U.who);
+  $("une-u").innerHTML=links(U.u);
+};
+const statics=()=>{
+  const i=li(),doc=document.documentElement;
+  doc.lang=lg==="da"?"ary-Latn":lg;doc.dir=lg==="ar"?"rtl":"ltr";
+  document.querySelectorAll("[data-i]").forEach(e=>{if(I[e.dataset.i])e.textContent=I[e.dataset.i][i]});
+  document.querySelectorAll("[data-ip]").forEach(e=>e.placeholder=I[e.dataset.ip][i]);
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lg?"true":"false"));
+  $("kpis").innerHTML=K.map(([v,l,s,h])=>`<div class="kpi"><b>${esc(v[i])}</b><span>${esc(l[i])}</span><a href="${esc(h)}" target="_blank" rel="noopener">${u("src")}${esc(s)} ↗</a></div>`).join("");
+  const doy=s=>{const x=pd(s);return (x-new Date(x.getFullYear(),0,1))/864e5};
+  $("yr").innerHTML='<div class="ln"></div><div class="h2s"></div>'+T.map(([d])=>`<i style="inset-inline-start:${(doy(d)/365*100).toFixed(1)}%"></i>`).join("")+
+    [[0,0],[6,49.6],[11,91.5]].map(([m,p])=>`<span class="m" style="inset-inline-start:${p}%">${MO[lg][m]}</span>`).join("");
+  $("steps").innerHTML=T.map(([d,t])=>`<li><time datetime="${d}">${sd(d)}</time><span>${esc(t[i])}</span></li>`).join("");
+  $("jz").innerHTML=J.map(([n,c,p,s])=>`<div><h3>${esc(n[i])}</h3><p class="city">${esc(c[i])}</p><p>${esc(p[i])}</p><span class="st">${esc(s[i])}</span></div>`).join("");
+};
+const render=()=>{statics();hero();draw()};
+
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{
+  lg=b.dataset.l;
+  try{localStorage.setItem("iamine-lang",lg)}catch(e){}
+  render();
+}));
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{
+  cat=b.dataset.c;
+  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+  draw();
+}));
+$("q").addEventListener("input",e=>{q=e.target.value;draw()});
+
+render();
+fetch("news.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+  .then(d=>{D=d;S=[...(d.items||[])].sort((a,b)=>b.d.localeCompare(a.d));hero();draw()})
+  .catch(()=>{st="err";draw()});
+
+addEventListener("claude:export",e=>e.detail.setRows("#grid",S.map(n=>({Date:fd(n.d),Rubrique:u(n.c==="maroc"?"maroc":"monde"),Lieu:tx(n.r),Titre:tx(n.t),Résumé:tx(n.s),Sources:(n.u||[]).map(([a,b])=>a+" : "+b).join(" ; ")}))));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
