@@ -3,7 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IA212</title>
+<title>IA212 · L'actualité de l'IA au Maroc et dans le monde</title>
+<meta name="description" content="L'actualité de l'intelligence artificielle au Maroc et dans le monde, chaque matin, en français, anglais, arabe et darija.">
+<link rel="canonical" href="https://ia212.news/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IA212">
+<meta property="og:url" content="https://ia212.news/">
+<meta property="og:title" content="IA212 · L'actualité de l'IA au Maroc et dans le monde">
+<meta property="og:description" content="L'actualité de l'intelligence artificielle au Maroc et dans le monde, chaque matin, en français, anglais, arabe et darija.">
+<meta property="og:image" content="https://ia212.news/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ia212.news/og.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
 <meta name="claude:search" content="IA212 est un site d'actualité consacré à l'intelligence artificielle au Maroc et dans le monde, en français, anglais, arabe et darija. On y lit la une, on filtre les brèves par rubrique (Maroc, International) ou par mot-clé, on consulte les chiffres de la stratégie Maroc IA 2030, une chronologie de l'année et le réseau des instituts Jazari. Le site est sur fond noir, en blanc et jaune fluo. Genre : média en ligne multilingue, portail d'info tech ; le fil est mis à jour chaque jour.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,6 +68,7 @@ header nav a:hover{background:rgba(255,255,255,.12)}
       <a href="#annee">2026</a>
       <a href="#jazari">Jazari</a>
       <a href="#newsletter" data-i="n5">Newsletter</a>
+      <a href="#apropos" data-i="n6">À propos</a>
     </nav>
     <div class="lang" role="group" aria-label="Langue / Language / اللغة">
       <button type="button" data-l="fr" aria-pressed="true" lang="fr">FR</button>
@@ -126,6 +144,9 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 .card .src{display:flex;flex-wrap:wrap;gap:4px 14px}
 .card .src a{font-size:14px;font-weight:600;color:var(--y);text-underline-offset:3px;padding:6px 0}
 .card .src a::after{content:" ↗"}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:10px;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;color:var(--mut)}
+.share a{color:var(--ink);font-weight:600;text-decoration:none;padding:6px 2px}
+.share a:hover{color:var(--y)}
 .empty{color:var(--mut);padding:24px 0}
 </style>
 <section class="band" id="actu" aria-labelledby="h-actu">
@@ -241,6 +262,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 footer .logo{font-size:26px;color:#fff}
 footer p{margin:0;max-width:70ch}
 </style>
+<section class="band" id="apropos" aria-labelledby="h-ab" style="border-top:1px solid var(--rule)">
+  <div class="wrap">
+    <h2 id="h-ab" data-i="h-ab" style="font-size:clamp(24px,3vw,34px);margin-bottom:14px">À propos d'IA212</h2>
+    <p data-i="p-ab" style="margin:0;max-width:70ch;color:#d6d6d6;font-size:17px">IA212 suit l'actualité de l'intelligence artificielle au Maroc et dans le monde.</p>
+  </div>
+</section>
+
 <footer class="band">
   <div class="wrap">
     <span class="logo" dir="ltr"><b style="color:var(--y)">IA</b>212</span>
@@ -267,6 +295,10 @@ const I={
 "empty":["Aucun article ne correspond à cette recherche.","No article matches this search.","لا يوجد مقال يطابق هذا البحث.","Ma kayn hta khbar b had lbahth."],
 "load":["Chargement des actualités…","Loading news…","جارٍ تحميل الأخبار…","Kan7ammlo l'akhbar…"],
 "err":["Les actualités n'ont pas pu être chargées. Réessaie dans un instant.","News could not be loaded. Please try again shortly.","تعذّر تحميل الأخبار. حاول مرة أخرى بعد قليل.","Ma9dernach n7ammlo l'akhbar. 3awed jerreb mn ba3d chwiya."],
+"share":["Partager :","Share:","شارك:","Partagi:"],
+"n6":["À propos","About","من نحن","3lina"],
+"h-ab":["À propos d'IA212","About IA212","عن IA212","3la IA212"],
+"p-ab":["IA212 suit l'actualité de l'intelligence artificielle au Maroc et dans le monde. Chaque matin, nous sélectionnons les annonces qui comptent et les résumons en quatre langues : français, anglais, arabe et darija. Chaque résumé renvoie vers les articles d'origine. 212, c'est l'indicatif téléphonique du Maroc.","IA212 follows artificial intelligence news in Morocco and around the world. Every morning, we pick the announcements that matter and summarise them in four languages: French, English, Arabic and Darija. Every summary links to the original articles. 212 is Morocco's dialling code.","يتابع IA212 أخبار الذكاء الاصطناعي في المغرب والعالم. كل صباح، نختار الإعلانات المهمة ونلخّصها بأربع لغات: الفرنسية والإنجليزية والعربية والدارجة. ويحيل كل ملخص إلى المقالات الأصلية. و212 هو رمز الاتصال الدولي للمغرب.","IA212 kaytba3 l'akhbar dyal l'intelligence artificielle f Lmaghrib w f l3alam. Kol sbah, kankhtaro l'i3lanat lli mohimma w kanlkhsoha b rb3a d lloghat: français, anglais, l3arbiya w darija. Kol molakhas fih liens l l'articles l'asliyin. W 212 howa l'indicatif dyal Lmaghrib."],
 "src":["Source : ","Source: ","المصدر: ","Lmasdar: "],
 "h-ch":["Maroc IA 2030 vise 100 milliards de dirhams de PIB en plus","Morocco AI 2030 targets an extra MAD 100 billion of GDP","«المغرب الذكاء الاصطناعي 2030» يستهدف 100 مليار درهم إضافية من الناتج الداخلي الخام","Maroc IA 2030 bghat tzid 100 milyar dirham f l'PIB"],
 "sub-ch":["Les objectifs de la feuille de route nationale et les moyens annoncés pour 2027. Le budget 2027 figure dans le projet de loi de finances, que le Parlement doit encore voter.","The national roadmap's targets and the resources announced for 2027. The 2027 budget is part of the draft finance bill, which Parliament has yet to vote on.","أهداف خارطة الطريق الوطنية والموارد المعلنة لسنة 2027. ميزانية 2027 واردة في مشروع قانون المالية الذي لم يصوّت عليه البرلمان بعد.","L'ahdaf dyal lkharita lwataniya w lflous li t3elno l 2027. Mizaniyat 2027 kayna f machrou3 9anoun lmaliya, w lparlman mazal ma swwet 3lih."],
@@ -323,10 +355,12 @@ const fd=s=>{const x=pd(s);return x.getDate()+" "+MO[lg][x.getMonth()]+" "+x.get
 const sd=s=>{const x=pd(s);return x.getDate()+" "+MO[lg][x.getMonth()]};
 const cntTxt=n=>lg==="fr"?n+" article"+(n>1?"s":""):lg==="en"?n+" article"+(n===1?"":"s"):lg==="ar"?"عدد المقالات: "+n:(n===1?"khbar wa7d":n+" d l'akhbar");
 const links=a=>(a||[]).map(([n,h])=>`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("");
+const SITE="https://ia212.news/";
+const share=t=>{const m=encodeURIComponent(t+" · IA212"),url=encodeURIComponent(SITE);return `<div class="share"><span>${u("share")}</span><a href="https://wa.me/?text=${m}%20${url}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=${url}" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/intent/post?text=${m}&url=${url}" target="_blank" rel="noopener">X</a></div>`};
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 
 let D=null,S=[],cat="all",q="",st="load";
-const card=n=>`<article class="card"><div class="meta"><span class="tag ${n.c}">${u(n.c==="maroc"?"maroc":"monde")}</span><span>${esc(tx(n.r))}</span><time datetime="${esc(n.d)}">${fd(n.d)}</time></div><h3>${esc(tx(n.t))}</h3><p>${esc(tx(n.s))}</p><div class="src">${links(n.u)}</div></article>`;
+const card=n=>`<article class="card"><div class="meta"><span class="tag ${n.c}">${u(n.c==="maroc"?"maroc":"monde")}</span><span>${esc(tx(n.r))}</span><time datetime="${esc(n.d)}">${fd(n.d)}</time></div><h3>${esc(tx(n.t))}</h3><p>${esc(tx(n.s))}</p><div class="src">${links(n.u)}</div>${share(tx(n.t))}</article>`;
 const draw=()=>{
   if(!D){$("grid").innerHTML=`<p class="empty">${u(st)}</p>`;$("cnt").textContent="";return}
   const k=norm(q.trim());
