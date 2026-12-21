@@ -81,14 +81,20 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 <style>
 .tick{background:var(--y);color:#000;display:flex;align-items:center;overflow:hidden;font-size:15px}
 .tick strong{flex:none;padding-block:9px;padding-inline:max(5vw,16px) 14px;background:#000;color:var(--y);font-weight:700}
-.tick .rail{overflow:hidden;flex:1}
-.tick .run{display:flex;gap:40px;white-space:nowrap;width:max-content;padding:9px 0;animation:run 70s linear infinite}
-[dir=rtl] .tick .run{animation-name:runr}
+.tick .rail{overflow:hidden;flex:1;position:relative;height:42px}
+.tick .run{position:absolute;inset:0;display:flex;align-items:center;padding-inline:16px}
+.tick .run span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
 .tick .run span::before{content:"◆";margin-inline-end:10px;opacity:.6;font-size:10px;vertical-align:2px}
+.tick .run span.in{animation:tkin .55s cubic-bezier(.2,.8,.2,1) both}
+.tick .run span.out{animation:tkout .45s ease-in both}
+@keyframes tkin{from{transform:translateY(-110%);opacity:0}to{transform:none;opacity:1}}
+@keyframes tkout{from{transform:none;opacity:1}to{transform:translateY(-110%);opacity:0}}
 @keyframes run{to{transform:translateX(-50%)}}
 @keyframes runr{to{transform:translateX(50%)}}
-.tick:hover .run{animation-play-state:paused}
+
 </style>
+<div class="tick" id="top"><strong data-i="tick">En bref</strong><div class="rail"><div class="run" id="tk"></div></div></div>
+
 <style>
 .cta{background:var(--bg);text-align:center;border-bottom:1px solid var(--rule)}
 .cta .wrap{display:flex;flex-direction:column;align-items:center;gap:18px}
@@ -103,9 +109,11 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 .cta .bh iframe{max-width:100%;color-scheme:light;background:transparent}
 .cta .note{font-size:14px;color:var(--mut);margin:0}
 .cta .srcs{margin-top:14px;padding-top:20px;border-top:1px solid var(--rule);width:100%;display:flex;flex-direction:column;align-items:center;gap:10px}
-.cta .srcs span{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
-[dir=rtl] .cta .srcs span{letter-spacing:0}
-.cta .srcs ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px}
+.cta .srcs>span{font-size:15px;color:#cfcfcf;font-weight:600}
+.cta .mq{width:100%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.cta .srcs ul{list-style:none;margin:0;padding:0;display:flex;width:max-content;animation:run 40s linear infinite}
+.cta .srcs li{padding-inline:22px}
+.cta .mq:hover ul{animation-play-state:paused}
 .cta .srcs li{font:600 17px/1.4 "Reem Kufi",Figtree,sans-serif;color:#cfcfcf}
 </style>
 <section class="cta band" id="abonnement" aria-labelledby="h-cta">
@@ -117,14 +125,14 @@ header nav a:hover{background:rgba(255,255,255,.12)}
     <p class="note" data-i="cta-n">Gratuit. Désinscription en un clic.</p>
     <div class="srcs">
       <span data-i="cta-src">Nos sources</span>
-      <ul dir="ltr">
+      <div class="mq" dir="ltr"><ul>
         <li>Reuters</li><li>TechCrunch</li><li>The Rundown AI</li><li>ActuIA</li><li>Le360</li><li>TelQuel</li><li>Hespress</li><li>Le Matin</li><li>Médias24</li><li>MAP</li>
-      </ul>
+        <li aria-hidden="true">Reuters</li><li aria-hidden="true">TechCrunch</li><li aria-hidden="true">The Rundown AI</li><li aria-hidden="true">ActuIA</li><li aria-hidden="true">Le360</li><li aria-hidden="true">TelQuel</li><li aria-hidden="true">Hespress</li><li aria-hidden="true">Le Matin</li><li aria-hidden="true">Médias24</li><li aria-hidden="true">MAP</li>
+      </ul></div>
     </div>
   </div>
 </section>
 
-<div class="tick" id="top"><strong data-i="tick">En bref</strong><div class="rail"><div class="run" id="tk"></div></div></div>
 
 <style>
 .hero{background:var(--bg);color:#fff}
@@ -424,7 +432,7 @@ const hero=()=>{
   if(!D)return;
   if(D.maj)$("ed").textContent=u("maj")+fd(D.maj);
   const tk=S.slice(0,9).map(n=>`<span>${esc(tx(n.t))}</span>`).join("");
-  $("tk").innerHTML=tk+tk;
+  window.__tk=S.slice(0,9).map(n=>tx(n.t));window.__tkStart&&window.__tkStart();
   const U=D.une;
   if(!U)return;
   $("une-lab").textContent=u("une")+" · "+u(U.c==="maroc"?"maroc":"monde")+(U.d?" · "+fd(U.d):"");
@@ -450,6 +458,12 @@ const statics=()=>{
   $("steps").innerHTML=T.map(([d,t])=>`<li><time datetime="${d}">${sd(d)}</time><span>${esc(t[i])}</span></li>`).join("");
   $("jz").innerHTML=J.map(([n,c,p,s])=>`<div><h3>${esc(n[i])}</h3><p class="city">${esc(c[i])}</p><p>${esc(p[i])}</p><span class="st">${esc(s[i])}</span></div>`).join("");
 };
+let tkI=0,tkT=null;
+const tkShow=()=>{const el=$("tk"),L=window.__tk||[];if(!L.length)return;const old=el.querySelector("span");
+  const txt=L[tkI%L.length];const put=()=>{el.replaceChildren();const sp=document.createElement("span");sp.textContent=txt;sp.className="in";el.append(sp)};
+  if(old&&!matchMedia("(prefers-reduced-motion: reduce)").matches){old.className="out";setTimeout(put,430)}else put();
+  tkI++};
+window.__tkStart=()=>{clearInterval(tkT);tkI=0;tkShow();tkT=setInterval(tkShow,4500)};
 const render=()=>{statics();hero();draw()};
 
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{
