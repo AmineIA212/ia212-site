@@ -167,6 +167,33 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 </section>
 
 <style>
+#trio .wrap{display:grid;gap:18px}
+#trio h2{font-size:clamp(26px,3vw,36px)}
+#trio .tg{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+#trio .tc{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+#trio .tl{font-size:13px;font-weight:700;color:#000;background:var(--y);align-self:flex-start;padding:3px 10px;border-radius:999px}
+#trio .big{font:700 clamp(40px,5vw,56px)/1 "Reem Kufi",Figtree,sans-serif;color:var(--y)}
+#trio .word{font:700 clamp(28px,3vw,36px)/1.1 "Reem Kufi",Figtree,sans-serif;color:var(--y)}
+#trio p{margin:0;color:#d6d6d6}
+#trio .ts a{font-size:14px;font-weight:600;color:var(--y)}
+#trio .ts a::after{content:" ↗"}
+#trio h3{font-size:18px;font-family:Figtree,"IBM Plex Sans Arabic",sans-serif}
+#trio pre{margin:0;white-space:pre-wrap;font:15px/1.5 Figtree,"IBM Plex Sans Arabic",sans-serif;background:#0b0b0b;border:1px dashed #3a3a3a;border-radius:10px;padding:14px;color:#eee}
+#trio .cp{align-self:flex-start;font:700 14px Figtree,"IBM Plex Sans Arabic",sans-serif;background:transparent;color:var(--y);border:1px solid var(--y);border-radius:8px;padding:8px 14px;cursor:pointer}
+#trio .cp:hover{background:var(--y);color:#000}
+</style>
+<section class="band" id="trio" aria-labelledby="h-trio" hidden>
+  <div class="wrap">
+    <h2 id="h-trio" data-i="h-trio">Le trio du jour</h2>
+    <div class="tg">
+      <article class="tc"><span class="tl" data-i="t-ch">Le chiffre du jour</span><b class="big" id="tr-v" dir="auto"></b><p id="tr-l"></p><div class="ts" id="tr-u"></div></article>
+      <article class="tc"><span class="tl" data-i="t-mo">Le mot du jour</span><b class="word" id="tr-w"></b><p id="tr-d"></p></article>
+      <article class="tc"><span class="tl" data-i="t-pr">Le prompt du jour</span><h3 id="tr-t"></h3><pre id="tr-p"></pre><button type="button" class="cp" id="tr-c" data-i="copy">Copier le prompt</button></article>
+    </div>
+  </div>
+</section>
+
+<style>
 #actu .top{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;margin-bottom:22px}
 #actu h2{font-size:clamp(30px,3.6vw,42px)}
 #actu .sub{margin:6px 0 0;color:var(--mut)}
@@ -354,6 +381,12 @@ const I={
 "cta-s":["L'essentiel de l'intelligence artificielle au Maroc et dans le monde, résumé en 5 minutes et livré dans votre boîte mail.","The essentials of artificial intelligence in Morocco and around the world, summed up in 5 minutes and delivered to your inbox.","خلاصة أخبار الذكاء الاصطناعي في المغرب والعالم، تُقرأ في 5 دقائق وتصلك إلى بريدك الإلكتروني."],
 "cta-n":["Gratuit. Désinscription en un clic.","Free. Unsubscribe in one click.","مجانية. يمكنك إلغاء الاشتراك بنقرة واحدة."],
 "cta-src":["Nos sources","Our sources","مصادرنا"],
+"h-trio":["Le trio du jour","Today's trio","ثلاثية اليوم"],
+"t-ch":["Le chiffre du jour","Figure of the day","رقم اليوم"],
+"t-mo":["Le mot du jour","Word of the day","مصطلح اليوم"],
+"t-pr":["Le prompt du jour","Prompt of the day","أمر اليوم (Prompt)"],
+"copy":["Copier le prompt","Copy the prompt","انسخ الأمر"],
+"copied":["Copié !","Copied!","تم النسخ!"],
 "contact":["Contact :","Contact:","للتواصل:","Twasel:"],
 "share":["Partager :","Share:","شارك:","Partagi:"],
 "n6":["À propos","About","من نحن","3lina"],
@@ -432,6 +465,14 @@ const hero=()=>{
   if(!D)return;
   if(D.maj)$("ed").textContent=u("maj")+fd(D.maj);
   const tk=S.slice(0,9).map(n=>`<span>${esc(tx(n.t))}</span>`).join("");
+  const J=D.jour;
+  if(J&&J.chiffre&&J.mot&&J.prompt){
+    $("trio").hidden=false;
+    $("tr-v").textContent=tx(J.chiffre.v);$("tr-l").textContent=tx(J.chiffre.l);
+    $("tr-u").innerHTML=J.chiffre.u?`<a href="${esc(J.chiffre.u[1])}" target="_blank" rel="noopener">${u("src")}${esc(J.chiffre.u[0])}</a>`:"";
+    $("tr-w").textContent=tx(J.mot.w);$("tr-d").textContent=tx(J.mot.def);
+    $("tr-t").textContent=tx(J.prompt.titre);$("tr-p").textContent=tx(J.prompt.p);
+  }
   window.__tk=S.slice(0,9).map(n=>tx(n.t));window.__tkStart&&window.__tkStart();
   const U=D.une;
   if(!U)return;
@@ -477,6 +518,9 @@ document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",
   draw();
 }));
 $("q").addEventListener("input",e=>{q=e.target.value;draw()});
+$("tr-c").addEventListener("click",()=>{const b=$("tr-c"),t=$("tr-p").textContent;
+  const done=()=>{b.textContent=u("copied");setTimeout(()=>{b.textContent=u("copy")},1800)};
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(done).catch(()=>{const r=document.createRange();r.selectNodeContents($("tr-p"));const sl=getSelection();sl.removeAllRanges();sl.addRange(r)});});
 
 render();
 fetch("news.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})

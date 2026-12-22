@@ -1,26 +1,704 @@
 {
-"maj":"2026-12-21",
-"une":{"c":"maroc","d":"2026-12-16","r":{"fr":"Casablanca","en":"Casablanca","ar":"الدار البيضاء","da":"Kaza"},"t":{"fr":"AI:Casablanca : le Maroc veut faire de l'IA une filière industrielle","en":"AI:Casablanca: Morocco wants to turn AI into a real industry","ar":"AI:Casablanca: المغرب يريد جعل الذكاء الاصطناعي صناعة قائمة الذات","da":"AI:Casablanca: lMaghrib bgha ydir mn l'IA sina3a 7a9i9iya"},"s":{"fr":"Pour sa deuxième édition, le 16 décembre, la conférence a réuni trois ministres et le patron de la CDG autour d'une question : comment passer de l'usage de l'IA importée à une production marocaine, des services publics aux startups. Ahmed Rahhou, ministre de l'Intelligence artificielle, a insisté sur une capacité nationale de calcul et de stockage pour protéger les données du pays.","en":"At its second edition on 16 December, the conference brought together three ministers and the head of the CDG around one question: how to move from using imported AI to producing it in Morocco, from public services to startups. AI Minister Ahmed Rahhou stressed national computing and storage capacity to protect the country's data.","ar":"جمعت الدورة الثانية من المؤتمر، يوم 16 دجنبر، ثلاثة وزراء والمدير العام لصندوق الإيداع والتدبير حول سؤال واحد: كيف ننتقل من استعمال ذكاء اصطناعي مستورد إلى إنتاج مغربي، من الخدمات العمومية إلى المقاولات الناشئة. وشدّد وزير الذكاء الاصطناعي أحمد رحو على قدرات وطنية للحوسبة والتخزين لحماية معطيات البلاد.","da":"F ttab3a tanya, nhar 16 dujanbir, lmo2tamar jm3 tlata d lwozara w lmodir dyal CDG 3la so2al wa7d: kifach ndouzo mn nst3mlo IA jaya mn barra l IA msnou3a f lMaghrib, mn lkhadamat l3omoumiya 7tta l startups. Lwazir dyal l'IA Ahmed Rahhou 7ded 3la l9odra lwataniya dyal l7isab w ttakhzin bach n7miw ldata dyal lblad."},"fig":"49 %","figl":{"fr":"de gains de compétitivité possibles dans les usines équipées d'IA, selon le ministre de l'Industrie Ryad Mezzour.","en":"potential competitiveness gains in factories equipped with AI, according to Industry Minister Ryad Mezzour.","ar":"مكاسب تنافسية ممكنة في المصانع المجهّزة بالذكاء الاصطناعي، حسب وزير الصناعة رياض مزور.","da":"zyada momkina f lcompétitivité dyal lm3amel li fihom l'IA, 3la 7sab wazir sina3a Ryad Mezzour."},"who":{"fr":"Avec aussi Jalal Charaf (Tourisme) et Khalid Safir (CDG). Dix startups marocaines ont pitché devant le fonds Mighty Capital.","en":"Also attending: Jalal Charaf (Tourism) and Khalid Safir (CDG). Ten Moroccan startups pitched to the Mighty Capital fund.","ar":"بحضور جلال شرف (السياحة) وخالد سفير (صندوق الإيداع والتدبير). وقدّمت عشر مقاولات ناشئة مغربية مشاريعها أمام صندوق Mighty Capital.","da":"Kano tta Jalal Charaf (Siya7a) w Khalid Safir (CDG). 3achra d startups maghribiya 9eddmo projets dyalhom 9eddam fond Mighty Capital."},"u":[["Le360","https://fr.le360.ma/economie/aicasablanca-le-maroc-face-aux-defis-de-lintelligence-artificielle-et-de-lavenir-du-travail_ZBLN3J4LQ5EPNER7WBTJAPCS7E/"],["Le Matin","https://lematin.ma/economie/aicasablanca-met-le-cap-sur-les-usages-et-le-financement-de-lia-au-maroc/381673/amp"],["Morocco World News","https://www.moroccoworldnews.com/2026/12/351609/morocco-pushes-to-strengthen-local-ai-industry-ahead-of-2030/"]]},
-"items":[
-{"c":"maroc","d":"2026-12-16","r":{"fr":"Casablanca","en":"Casablanca","ar":"الدار البيضاء","da":"Kaza"},"t":{"fr":"AI:Casablanca : trois ministres et la CDG misent sur une filière IA marocaine","en":"AI:Casablanca: three ministers and the CDG back a Moroccan AI industry","ar":"AI:Casablanca: ثلاثة وزراء وصندوق الإيداع والتدبير يراهنون على صناعة مغربية للذكاء الاصطناعي","da":"AI:Casablanca: tlata d lwozara w CDG m9amrin 3la sina3a maghribiya f l'IA"},"s":{"fr":"Organisée par Morocco Business Catalysts avec Ekinox Group, la 2e édition a porté sur le travail à l'ère de l'IA, l'adoption par les entreprises et le financement des startups locales.","en":"Organised by Morocco Business Catalysts with Ekinox Group, the second edition focused on work in the AI era, business adoption and funding for local startups.","ar":"نظّمتها Morocco Business Catalysts بشراكة مع Ekinox Group، وركّزت الدورة الثانية على العمل في عصر الذكاء الاصطناعي، واعتماده من طرف المقاولات، وتمويل المقاولات الناشئة المحلية.","da":"Nddmatha Morocco Business Catalysts m3a Ekinox Group. Ttab3a tanya hdrat 3la lkhdma f zman l'IA, kifach charikat kayst3mlouh, w tamwil startups lmaghribiya."},"u":[["Le360","https://fr.le360.ma/economie/aicasablanca-le-maroc-face-aux-defis-de-lintelligence-artificielle-et-de-lavenir-du-travail_ZBLN3J4LQ5EPNER7WBTJAPCS7E/"],["Le Matin","https://lematin.ma/economie/aicasablanca-met-le-cap-sur-les-usages-et-le-financement-de-lia-au-maroc/381673/amp"]]},
-{"c":"maroc","d":"2026-12-10","r":{"fr":"Rabat","en":"Rabat","ar":"الرباط","da":"Rbat"},"t":{"fr":"La DGSSI publie un guide pour encadrer l'IA dans les administrations","en":"DGSSI issues a guide to govern AI use in public administrations","ar":"المديرية العامة لأمن نظم المعلومات تصدر دليلاً لتأطير استعمال الذكاء الاصطناعي في الإدارات","da":"DGSSI kharrjat guide bach tnddem l'IA f l'idarat"},"s":{"fr":"L'autorité de cybersécurité cible les administrations et les infrastructures d'importance vitale : six risques majeurs, dont le « Shadow AI », des données sensibles à garder sur des environnements hébergés au Maroc et une auto-évaluation en 71 questions.","en":"The cybersecurity authority targets administrations and critical infrastructure: six major risks including 'shadow AI', sensitive data kept in environments hosted in Morocco, and a 71-question self-assessment.","ar":"يستهدف الدليل الإدارات والبنيات التحتية ذات الأهمية الحيوية: ستة مخاطر كبرى منها «الذكاء الاصطناعي الخفي»، والإبقاء على المعطيات الحساسة في بيئات مستضافة بالمغرب، واستبيان للتقييم الذاتي من 71 سؤالاً.","da":"Lguide kayhdar m3a l'idarat w lbinyat li 3ndha ahammiya 7ayawiya: setta d lmakhatir kbar, mnhom « Shadow AI », ldata l7assasa khassha tb9a mhostiya f lMaghrib, w test dyal 71 so2al."},"u":[["Finances News","https://fnh.ma/articles/intelligence-artificielle-la-dgssi-trace-les-contours-d-un-usage-maitrise"],["EcoActu","https://ecoactu.ma/ia-dans-le-secteur-public-la-dgssi-appelle-prudence/"]]},
-{"c":"maroc","d":"2026-12-04","r":{"fr":"Paris","en":"Paris","ar":"باريس","da":"Paris"},"t":{"fr":"Au sommet Adopt AI, Rabat se présente comme une destination pour toute la chaîne de l'IA","en":"At Adopt AI, Rabat pitches itself as a destination for the whole AI value chain","ar":"في قمة Adopt AI، الرباط تقدّم نفسها وجهة لكامل سلسلة قيمة الذكاء الاصطناعي","da":"F Adopt AI, Rbat kat9eddem rasha blasa l ga3 sensla dyal l'IA"},"s":{"fr":"Le ministre Ahmed Rahhou veut attirer data centers, cloud, cybersécurité et capacités de calcul, de l'hébergement des données à la conception de solutions. Pour les startups, l'objectif est de mobiliser 2,5 milliards de dirhams.","en":"Minister Ahmed Rahhou wants to attract data centres, cloud, cybersecurity and computing capacity, from data hosting to solution design. For startups, the goal is to raise MAD 2.5 billion.","ar":"يسعى الوزير أحمد رحو إلى جذب مراكز البيانات والحوسبة السحابية والأمن السيبراني وقدرات الحوسبة، من استضافة المعطيات إلى تصميم الحلول. وبالنسبة للمقاولات الناشئة، الهدف هو تعبئة 2,5 مليار درهم.","da":"Lwazir Ahmed Rahhou bgha yjib data centers, cloud, cybersécurité w l9odra dyal l7isab, mn hosting dyal ldata 7tta l tasmim dyal l7lol. L startups, lhadaf howa njm3o 2,5 milyar DH."},"u":[["WeAreTechAfrica via Osiris","https://osiris.sn/de-l-hebergement-des-donnees-a-la-conception-le-maroc-vise-toute-la-chaine-de-l.html"]]},
-{"c":"maroc","d":"2026-11-05","r":{"fr":"Rabat","en":"Rabat","ar":"الرباط","da":"Rbat"},"t":{"fr":"PLF 2027 : 1,34 milliard de dirhams pour le ministère de l'IA","en":"2027 draft budget: MAD 1.34 billion for the AI ministry","ar":"مشروع قانون مالية 2027: 1,34 مليار درهم لوزارة الذكاء الاصطناعي","da":"Machrou3 lmaliya 2027: 1,34 milyar DH l wizarat l'IA"},"s":{"fr":"Dont 1,08 milliard d'investissement. Au programme : un data center souverain Jazari Root de 50 MW (2027-2029), une circulaire « Cloud First », et des modèles nationaux en darija, amazigh et arabe (GemMaroc, IsMa) développés avec Mistral AI. Le texte doit encore être voté.","en":"Including MAD 1.08bn of investment. Planned: a 50 MW sovereign Jazari Root data centre (2027-2029), a 'Cloud First' circular, and national models in Darija, Amazigh and Arabic (GemMaroc, IsMa) built with Mistral AI. Parliament has yet to vote.","ar":"منها 1,08 مليار للاستثمار. ومن المرتقب: مركز بيانات سيادي «جزري روت» بقدرة 50 ميغاواط (2027-2029)، ودورية «Cloud First»، ونماذج وطنية بالدارجة والأمازيغية والعربية (GemMaroc وIsMa) تُطوَّر مع ميسترال. ولم يصوّت البرلمان على النص بعد.","da":"Fiha 1,08 milyar l l'istithmar. F lbarnamaj: data center siyadi Jazari Root dyal 50 MW (2027-2029), circulaire « Cloud First », w models wataniyin b darija, tamazight w l3arbiya (GemMaroc, IsMa) m3a Mistral AI. Lparlman mazal ma swwet."},"u":[["TelQuel","https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"]]},
-{"c":"maroc","d":"2026-09-29","r":{"fr":"Agadir","en":"Agadir","ar":"أكادير","da":"Agadir"},"t":{"fr":"Avec Mistral AI, le Maroc sort ses premiers outils open source en darija","en":"With Mistral AI, Morocco releases its first open-source Darija tools","ar":"بشراكة مع ميسترال، المغرب يطلق أولى أدواته مفتوحة المصدر بالدارجة","da":"M3a Mistral AI, lMaghrib khrrej awwal adawat open source b darija"},"s":{"fr":"Un classifieur qui reconnaît les dialectes arabes, dont la darija, et un modèle de reconnaissance vocale basé sur Voxtral qui transcrit une darija mêlée de français et d'anglais. Ils visent administrations, startups, chercheurs et entreprises.","en":"A classifier that recognises Arabic dialects, including Darija, and a Voxtral-based speech recognition model that transcribes Darija mixed with French and English. They are aimed at administrations, startups, researchers and businesses.","ar":"مصنِّف يتعرّف على اللهجات العربية ومنها الدارجة، ونموذج للتعرّف على الكلام مبني على Voxtral يحوّل إلى نص دارجةً ممزوجة بالفرنسية والإنجليزية. وهي موجّهة للإدارات والمقاولات الناشئة والباحثين والشركات.","da":"Classifieur kay3ref llahajat l3arbiya, mnhom darija, w model dyal speech-to-text mbni 3la Voxtral kaykteb darija mkhlouta b lfransawiya w ngliziya. Mwjjhin l l'idarat, startups, lba7itin w charikat."},"u":[["Morocco World News","https://www.moroccoworldnews.com/2026/09/340193/morocco-mistral-ai-release-first-open-source-darija-ai-tools/"]]},
-{"c":"maroc","d":"2026-09-08","r":{"fr":"Rabat","en":"Rabat","ar":"الرباط","da":"Rbat"},"t":{"fr":"Première version de la plateforme nationale de solutions d'IA","en":"First version of the national AI solutions platform","ar":"النسخة الأولى من المنصة الوطنية لحلول الذكاء الاصطناعي","da":"Lversion lwla dyal lmanassa lwataniya dyal 7lol l'IA"},"s":{"fr":"Présentée à Rabat, elle fait partie des premiers livrables concrets de la feuille de route pour une IA marocaine et souveraine, un chantier qui reste largement ouvert.","en":"Unveiled in Rabat, it is among the first concrete deliverables of the roadmap for a sovereign Moroccan AI, a project that remains largely open.","ar":"قُدّمت بالرباط، وهي من أولى المخرجات الملموسة لخارطة الطريق نحو ذكاء اصطناعي مغربي وسيادي، وهو ورش ما يزال مفتوحاً إلى حد كبير.","da":"T9eddmat f Rbat, w hiya mn awwal natayij mlmousa dyal lkharita dyal IA maghribiya w siyadiya, w lkhdma mazal twila."},"u":[["TelQuel","https://telquel.ma/2026/10/12/ai-made-in-morocco-produire-lintelligence-artificielle-pas-seulement-lutiliser_2012677"],["Le Matin","https://lematin.ma/economie/le-maroc-pose-les-premieres-briques-de-son-infrastructure-nationale-dia/364164/amp"]]},
-{"c":"maroc","d":"2026-08-16","r":{"fr":"Maroc","en":"Morocco","ar":"المغرب","da":"Lmaghrib"},"t":{"fr":"Quatre instituts Jazari officiellement constitués","en":"Four Jazari institutes formally established","ar":"التأسيس الرسمي لأربعة معاهد جزري","da":"Rb3a d ma3ahid Jazari tkwwno b chkel rasmi"},"s":{"fr":"Jazari Root, Éducation et innovation technologique, Industrie X.0 et Smart City forment désormais le socle du réseau national de centres d'excellence en IA.","en":"Jazari Root, Education and Technological Innovation, Industry X.0 and Smart City now form the core of the national network of AI centres of excellence.","ar":"أصبحت معاهد جزري روت، والتربية والابتكار التكنولوجي، والصناعة X.0، والمدينة الذكية تشكّل نواة الشبكة الوطنية لمراكز التميّز في الذكاء الاصطناعي.","da":"Jazari Root, Éducation w l'ibtikar, Industrie X.0 w Smart City wllaw homa l'asas dyal chabaka wataniya dyal marakiz tamayyuz f l'IA."},"u":[["Morocco World News","https://www.moroccoworldnews.com/2026/08/334868/morocco-establishes-four-institutes-to-drive-ai-industry-and-smart-cities/"]]},
-{"c":"maroc","d":"2026-01-12","r":{"fr":"Rabat","en":"Rabat","ar":"الرباط","da":"Rbat"},"t":{"fr":"Lancement de « Maroc IA 2030 » et de Jazari Root","en":"Launch of 'Morocco AI 2030' and Jazari Root","ar":"إطلاق «المغرب الذكاء الاصطناعي 2030» و«جزري روت»","da":"Tla9 « Maroc IA 2030 » w Jazari Root"},"s":{"fr":"La feuille de route « AI Made in Morocco » est lancée avec huit conventions et l'ouverture du premier centre d'excellence à Rabat. Objectif : faire du Royaume un pôle régional de l'IA et de la data.","en":"The 'AI Made in Morocco' roadmap launches with eight agreements and the opening of the first centre of excellence in Rabat. Goal: make the Kingdom a regional hub for AI and data.","ar":"انطلقت خارطة الطريق «AI Made in Morocco» بتوقيع ثماني اتفاقيات وافتتاح أول مركز للتميّز بالرباط. الهدف: جعل المملكة قطباً إقليمياً للذكاء الاصطناعي والبيانات.","da":"Lkharita « AI Made in Morocco » bdat b tmenya d l'ittifa9iyat w t7al awwal markaz tamayyuz f Rbat. Lhadaf: ndiro lMaghrib qotb jihawi f l'IA w ldata."},"u":[["Hespress","https://fr.hespress.com/457928-ia-le-maroc-lance-sa-feuille-de-route-ai-made-in-morocco-pour-structurer-lecosysteme-national.html"],["SNRT News","https://snrtnews.com/fr/article/le-maroc-mise-sur-lintelligence-artificielle-pour-creer-50000-emplois-144591"]]},
-{"c":"monde","d":"2026-12-16","r":{"fr":"États-Unis","en":"United States","ar":"الولايات المتحدة","da":"Mirikan"},"t":{"fr":"Physical Intelligence lève 1,5 milliard de dollars pour l'IA robotique","en":"Physical Intelligence raises $1.5 billion for robotics AI","ar":"Physical Intelligence تجمع 1,5 مليار دولار للذكاء الاصطناعي الخاص بالروبوتات","da":"Physical Intelligence jm3at 1,5 milyar dollar l l'IA dyal robots"},"s":{"fr":"La startup américaine, qui conçoit des modèles pour piloter des robots, atteint une valorisation de 20,6 milliards de dollars, selon Forbes.","en":"The US startup, which builds models to control robots, reaches a $20.6 billion valuation, according to Forbes.","ar":"بلغت قيمة الشركة الناشئة الأمريكية، التي تطوّر نماذج لقيادة الروبوتات، 20,6 مليار دولار حسب مجلة فوربس.","da":"Startup mirikaniya katsayeb models bach tsayer robots, w 9imtha wslat 20,6 milyar dollar 3la 7sab Forbes."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-17/"]]},
-{"c":"monde","d":"2026-12-16","r":{"fr":"Corée du Sud · Texas","en":"South Korea · Texas","ar":"كوريا الجنوبية · تكساس","da":"Corée · Texas"},"t":{"fr":"Samsung porte à 133 milliards de dollars son investissement dans les puces au Texas","en":"Samsung raises its Texas chip investment to $133 billion","ar":"سامسونغ ترفع استثمارها في الرقائق بتكساس إلى 133 مليار دولار","da":"Samsung tal3at l'istithmar dyalha f puces f Texas l 133 milyar dollar"},"s":{"fr":"Le groupe ajoute trois usines à son site de Taylor.","en":"The group is adding three plants to its Taylor site.","ar":"تضيف المجموعة ثلاثة مصانع إلى موقعها في تايلور.","da":"Lgroupe ghadi yzid tlata d lm3amel f Taylor."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-17/"]]},
-{"c":"monde","d":"2026-12-16","r":{"fr":"États-Unis","en":"United States","ar":"الولايات المتحدة","da":"Mirikan"},"t":{"fr":"Google lance deux modèles de dialogue vocal en temps réel","en":"Google launches two real-time voice dialogue models","ar":"غوغل تطلق نموذجين للحوار الصوتي في الزمن الحقيقي","da":"Google khrrjat jouj models dyal lhadra b sswt f lwe9t l7a9i9i"},"s":{"fr":"Gemini Live Duplex 1 et Gemini Live 1 sont proposés aux développeurs pour bâtir des assistants qui conversent à l'oral en direct.","en":"Gemini Live Duplex 1 and Gemini Live 1 are offered to developers building assistants that hold live spoken conversations.","ar":"يُتاح Gemini Live Duplex 1 وGemini Live 1 للمطوّرين لبناء مساعدين قادرين على المحادثة الشفهية المباشرة.","da":"Gemini Live Duplex 1 w Gemini Live 1 mwjjhin l développeurs bach ysaybo assistants kayhdro m3ak direct."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-17/"]]},
-{"c":"monde","d":"2026-12-11","r":{"fr":"États-Unis","en":"United States","ar":"الولايات المتحدة","da":"Mirikan"},"t":{"fr":"OpenAI déploie GPT-6.3 Astra dans ChatGPT et Codex","en":"OpenAI rolls out GPT-6.3 Astra in ChatGPT and Codex","ar":"OpenAI تطلق GPT-6.3 Astra في ChatGPT وCodex","da":"OpenAI khrrjat GPT-6.3 Astra f ChatGPT w Codex"},"s":{"fr":"Disponible pour les abonnés Plus, Pro, Business, Edu et Enterprise, et dans l'API sous le nom gpt-6.3-astra.","en":"Available to Plus, Pro, Business, Edu and Enterprise subscribers, and in the API as gpt-6.3-astra.","ar":"متاح لمشتركي Plus وPro وBusiness وEdu وEnterprise، وفي واجهة البرمجة باسم gpt-6.3-astra.","da":"Mwjjoud l abonnés Plus, Pro, Business, Edu w Enterprise, w f l'API b smiya gpt-6.3-astra."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-12/"]]},
-{"c":"monde","d":"2026-12-11","r":{"fr":"États-Unis","en":"United States","ar":"الولايات المتحدة","da":"Mirikan"},"t":{"fr":"Washington lance un audit des systèmes fédéraux face aux attaques assistées par l'IA","en":"Washington orders an audit of federal systems against AI-assisted attacks","ar":"واشنطن تأمر بتدقيق الأنظمة الفيدرالية في مواجهة الهجمات المدعومة بالذكاء الاصطناعي","da":"Washington talbat audit dyal systèmes fédéraux didd lhajamat b l'IA"},"s":{"fr":"Le mémorandum NSPM-19 donne 90 jours aux agences pour évaluer leurs systèmes exposés à Internet. Le même jour, la Californie a signé un décret sur l'IA avancée.","en":"The NSPM-19 memorandum gives agencies 90 days to assess their internet-facing systems. The same day, California signed an executive order on advanced AI.","ar":"تمنح المذكرة NSPM-19 الوكالات 90 يوماً لتقييم أنظمتها المعرّضة للإنترنت. وفي اليوم نفسه، وقّعت كاليفورنيا مرسوماً حول الذكاء الاصطناعي المتقدّم.","da":"Lmémorandum NSPM-19 3ta l lwikalat 90 yom bach ychoufo systèmes dyalhom li m7lolin 3la internet. F nfs nhar, California sinyat décret 3la l'IA lmt9addima."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-12/"]]},
-{"c":"monde","d":"2026-12-10","r":{"fr":"Monde","en":"World","ar":"العالم","da":"L3alam"},"t":{"fr":"Google Search Live affiche désormais des réponses visuelles","en":"Google Search Live now shows visual answers","ar":"Google Search Live يعرض الآن أجوبة مرئية","da":"Google Search Live wlla kayban fih jwab b tswira"},"s":{"fr":"Propulsé par Gemini 4 Live, le mode vocal de recherche montre à l'écran liens, étapes, comparatifs ou commerces pendant la conversation.","en":"Powered by Gemini 4 Live, voice search displays links, steps, comparisons or local shops on screen during the conversation.","ar":"بفضل Gemini 4 Live، يعرض البحث الصوتي على الشاشة روابط وخطوات ومقارنات أو محلات تجارية أثناء المحادثة.","da":"B Gemini 4 Live, lbahth b sswt kayban 3la lécran liens, lmara7il, comparaisons wla 7wanet w nta kathdar."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-11/"]]},
-{"c":"monde","d":"2026-12-09","r":{"fr":"États-Unis","en":"United States","ar":"الولايات المتحدة","da":"Mirikan"},"t":{"fr":"Broadcom : 22,3 milliards de dollars de puces IA en un trimestre","en":"Broadcom: $22.3 billion of AI chips in a single quarter","ar":"برودكوم: 22,3 مليار دولار من رقائق الذكاء الاصطناعي في فصل واحد","da":"Broadcom: 22,3 milyar dollar d puces IA f trimestre wa7d"},"s":{"fr":"Sur 35,4 milliards de chiffre d'affaires trimestriel, les semi-conducteurs pour l'IA pèsent près des deux tiers.","en":"Out of $35.4 billion in quarterly revenue, AI semiconductors now account for almost two-thirds.","ar":"من أصل رقم معاملات فصلي يبلغ 35,4 مليار دولار، تمثّل رقائق الذكاء الاصطناعي الآن ما يقارب الثلثين.","da":"Mn 35,4 milyar dollar d chiffre d'affaires f trimestre, puces dyal l'IA wllaw 9rib tultayn."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-10/"]]},
-{"c":"monde","d":"2026-12-09","r":{"fr":"États-Unis","en":"United States","ar":"الولايات المتحدة","da":"Mirikan"},"t":{"fr":"OpenAI chiffre une requête médiane ChatGPT à 0,33 Wh","en":"OpenAI puts a median ChatGPT request at 0.33 Wh","ar":"OpenAI تقدّر استهلاك الطلب الوسيط في ChatGPT بـ0,33 واط ساعة","da":"OpenAI 7sbat requête médiane f ChatGPT b 0,33 Wh"},"s":{"fr":"L'entreprise a publié des estimations de consommation d'électricité et d'eau de ChatGPT et de Codex, établies à partir de requêtes réelles de juillet 2026.","en":"The company published estimates of ChatGPT and Codex electricity and water use, based on real requests from July 2026.","ar":"نشرت الشركة تقديرات لاستهلاك ChatGPT وCodex من الكهرباء والماء، اعتماداً على طلبات حقيقية من يوليوز 2026.","da":"Charika nchrat ta9dirat 3la chhal kaykoulo ChatGPT w Codex mn trisinti w lma, mn requêtes 7a9i9iya dyal yulyuz 2026."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-10/"]]},
-{"c":"monde","d":"2026-12-07","r":{"fr":"Europe","en":"Europe","ar":"أوروبا","da":"Oroppa"},"t":{"fr":"Meta ouvre son agent personnel Muse dans toute l'Union européenne","en":"Meta opens its Muse personal agent across the European Union","ar":"ميتا تتيح وكيلها الشخصي Muse في كامل الاتحاد الأوروبي","da":"Meta 7llat l'agent chakhsi dyalha Muse f ga3 l'Union européenne"},"s":{"fr":"Accessible dès 18 ans sur iOS, Android et le web.","en":"Available from age 18 on iOS, Android and the web.","ar":"متاح ابتداءً من 18 سنة على iOS وAndroid والويب.","da":"Mwjjoud mn 18 3am w lfo9, 3la iOS, Android w lweb."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-07/"]]},
-{"c":"monde","d":"2026-12-04","r":{"fr":"Afrique de l'Est et australe","en":"Eastern and Southern Africa","ar":"شرق وجنوب أفريقيا","da":"Charq w jnoub Ifri9ya"},"t":{"fr":"Le COMESA valide une stratégie IA commune pour 21 pays","en":"COMESA approves a joint AI strategy for 21 countries","ar":"الكوميسا تصادق على استراتيجية مشتركة للذكاء الاصطناعي لفائدة 21 دولة","da":"COMESA sadqat 3la stratijiya mouchtaraka f l'IA l 21 dawla"},"s":{"fr":"Réunis à Nairobi du 2 au 4 décembre, les membres du marché commun ont validé une stratégie régionale, des lignes directrices et un cadre réglementaire.","en":"Meeting in Nairobi from 2 to 4 December, members of the common market approved a regional strategy, guidelines and a regulatory framework.","ar":"صادق أعضاء السوق المشتركة، المجتمعون في نيروبي من 2 إلى 4 دجنبر، على استراتيجية إقليمية ومبادئ توجيهية وإطار تنظيمي.","da":"Tjm3o f Nairobi mn 2 l 4 dujanbir, w l'a3da2 sadqo 3la stratijiya jihawiya, tawjihat w itar tandimi."},"u":[["af.net","https://af.net/fr/realtime/page/581/?news_page=7"]]},
-{"c":"monde","d":"2026-12-02","r":{"fr":"États-Unis","en":"United States","ar":"الولايات المتحدة","da":"Mirikan"},"t":{"fr":"Discovery Loop, la startup de Jeff Dean, lève 1,2 milliard en amorçage","en":"Discovery Loop, Jeff Dean's startup, raises $1.2 billion in seed funding","ar":"Discovery Loop، شركة جيف دين الناشئة، تجمع 1,2 مليار دولار في جولة التمويل الأولي","da":"Discovery Loop, startup dyal Jeff Dean, jm3at 1,2 milyar dollar f seed"},"s":{"fr":"Le tour de table a été révélé par TechCrunch.","en":"The round was reported by TechCrunch.","ar":"كشف موقع TechCrunch عن جولة التمويل هذه.","da":"TechCrunch howa li jab had lkhbar."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-03/"]]},
-{"c":"monde","d":"2026-12-02","r":{"fr":"États-Unis","en":"United States","ar":"الولايات المتحدة","da":"Mirikan"},"t":{"fr":"Salesforce s'installe dans ChatGPT avec « ChatGPTforce »","en":"Salesforce moves into ChatGPT with 'ChatGPTforce'","ar":"سيلزفورس تدخل ChatGPT عبر «ChatGPTforce»","da":"Salesforce dkhlat l ChatGPT b « ChatGPTforce »"},"s":{"fr":"Salesforce et OpenAI étendent leur partenariat pour intégrer le CRM directement dans ChatGPT.","en":"Salesforce and OpenAI extend their partnership to integrate the CRM directly into ChatGPT.","ar":"وسّعت سيلزفورس وOpenAI شراكتهما لدمج نظام إدارة علاقات الزبناء مباشرة في ChatGPT.","da":"Salesforce w OpenAI wss3o charaka dyalhom bach ydkhlo CRM direct f ChatGPT."},"u":[["ActuIA","https://www.actuia.com/veille/2026-12-03/"]]},
-{"c":"monde","d":"2026-11-30","r":{"fr":"Chine","en":"China","ar":"الصين","da":"Ssin"},"t":{"fr":"La Chine fixe un cadre de compétences IA pour les élèves","en":"China sets an AI skills framework for school pupils","ar":"الصين تضع إطاراً لكفاءات الذكاء الاصطناعي لدى التلاميذ","da":"Ssin dart itar dyal kafa2at l'IA l tlamed"},"s":{"fr":"Le ministère de l'Éducation a publié son référentiel 2026 pour le primaire et le secondaire.","en":"The Ministry of Education published its 2026 framework for primary and secondary schools.","ar":"نشرت وزارة التربية إطارها لسنة 2026 الخاص بالتعليم الابتدائي والثانوي.","da":"Wizarat tta3lim nchrat l'itar dyal 2026 l l'ibtida2i w ttanawi."},"u":[["af.net","https://af.net/fr/realtime/page/580/?news_page=20"]]}
-]}
+ "maj": "2026-12-21",
+ "une": {
+  "c": "maroc",
+  "d": "2026-12-16",
+  "r": {
+   "fr": "Casablanca",
+   "en": "Casablanca",
+   "ar": "الدار البيضاء",
+   "da": "Kaza"
+  },
+  "t": {
+   "fr": "AI:Casablanca : le Maroc veut faire de l'IA une filière industrielle",
+   "en": "AI:Casablanca: Morocco wants to turn AI into a real industry",
+   "ar": "AI:Casablanca: المغرب يريد جعل الذكاء الاصطناعي صناعة قائمة الذات",
+   "da": "AI:Casablanca: lMaghrib bgha ydir mn l'IA sina3a 7a9i9iya"
+  },
+  "s": {
+   "fr": "Pour sa deuxième édition, le 16 décembre, la conférence a réuni trois ministres et le patron de la CDG autour d'une question : comment passer de l'usage de l'IA importée à une production marocaine, des services publics aux startups. Ahmed Rahhou, ministre de l'Intelligence artificielle, a insisté sur une capacité nationale de calcul et de stockage pour protéger les données du pays.",
+   "en": "At its second edition on 16 December, the conference brought together three ministers and the head of the CDG around one question: how to move from using imported AI to producing it in Morocco, from public services to startups. AI Minister Ahmed Rahhou stressed national computing and storage capacity to protect the country's data.",
+   "ar": "جمعت الدورة الثانية من المؤتمر، يوم 16 دجنبر، ثلاثة وزراء والمدير العام لصندوق الإيداع والتدبير حول سؤال واحد: كيف ننتقل من استعمال ذكاء اصطناعي مستورد إلى إنتاج مغربي، من الخدمات العمومية إلى المقاولات الناشئة. وشدّد وزير الذكاء الاصطناعي أحمد رحو على قدرات وطنية للحوسبة والتخزين لحماية معطيات البلاد.",
+   "da": "F ttab3a tanya, nhar 16 dujanbir, lmo2tamar jm3 tlata d lwozara w lmodir dyal CDG 3la so2al wa7d: kifach ndouzo mn nst3mlo IA jaya mn barra l IA msnou3a f lMaghrib, mn lkhadamat l3omoumiya 7tta l startups. Lwazir dyal l'IA Ahmed Rahhou 7ded 3la l9odra lwataniya dyal l7isab w ttakhzin bach n7miw ldata dyal lblad."
+  },
+  "fig": "49 %",
+  "figl": {
+   "fr": "de gains de compétitivité possibles dans les usines équipées d'IA, selon le ministre de l'Industrie Ryad Mezzour.",
+   "en": "potential competitiveness gains in factories equipped with AI, according to Industry Minister Ryad Mezzour.",
+   "ar": "مكاسب تنافسية ممكنة في المصانع المجهّزة بالذكاء الاصطناعي، حسب وزير الصناعة رياض مزور.",
+   "da": "zyada momkina f lcompétitivité dyal lm3amel li fihom l'IA, 3la 7sab wazir sina3a Ryad Mezzour."
+  },
+  "who": {
+   "fr": "Avec aussi Jalal Charaf (Tourisme) et Khalid Safir (CDG). Dix startups marocaines ont pitché devant le fonds Mighty Capital.",
+   "en": "Also attending: Jalal Charaf (Tourism) and Khalid Safir (CDG). Ten Moroccan startups pitched to the Mighty Capital fund.",
+   "ar": "بحضور جلال شرف (السياحة) وخالد سفير (صندوق الإيداع والتدبير). وقدّمت عشر مقاولات ناشئة مغربية مشاريعها أمام صندوق Mighty Capital.",
+   "da": "Kano tta Jalal Charaf (Siya7a) w Khalid Safir (CDG). 3achra d startups maghribiya 9eddmo projets dyalhom 9eddam fond Mighty Capital."
+  },
+  "u": [
+   [
+    "Le360",
+    "https://fr.le360.ma/economie/aicasablanca-le-maroc-face-aux-defis-de-lintelligence-artificielle-et-de-lavenir-du-travail_ZBLN3J4LQ5EPNER7WBTJAPCS7E/"
+   ],
+   [
+    "Le Matin",
+    "https://lematin.ma/economie/aicasablanca-met-le-cap-sur-les-usages-et-le-financement-de-lia-au-maroc/381673/amp"
+   ],
+   [
+    "Morocco World News",
+    "https://www.moroccoworldnews.com/2026/12/351609/morocco-pushes-to-strengthen-local-ai-industry-ahead-of-2030/"
+   ]
+  ]
+ },
+ "items": [
+  {
+   "c": "maroc",
+   "d": "2026-12-16",
+   "r": {
+    "fr": "Casablanca",
+    "en": "Casablanca",
+    "ar": "الدار البيضاء",
+    "da": "Kaza"
+   },
+   "t": {
+    "fr": "AI:Casablanca : trois ministres et la CDG misent sur une filière IA marocaine",
+    "en": "AI:Casablanca: three ministers and the CDG back a Moroccan AI industry",
+    "ar": "AI:Casablanca: ثلاثة وزراء وصندوق الإيداع والتدبير يراهنون على صناعة مغربية للذكاء الاصطناعي",
+    "da": "AI:Casablanca: tlata d lwozara w CDG m9amrin 3la sina3a maghribiya f l'IA"
+   },
+   "s": {
+    "fr": "Organisée par Morocco Business Catalysts avec Ekinox Group, la 2e édition a porté sur le travail à l'ère de l'IA, l'adoption par les entreprises et le financement des startups locales.",
+    "en": "Organised by Morocco Business Catalysts with Ekinox Group, the second edition focused on work in the AI era, business adoption and funding for local startups.",
+    "ar": "نظّمتها Morocco Business Catalysts بشراكة مع Ekinox Group، وركّزت الدورة الثانية على العمل في عصر الذكاء الاصطناعي، واعتماده من طرف المقاولات، وتمويل المقاولات الناشئة المحلية.",
+    "da": "Nddmatha Morocco Business Catalysts m3a Ekinox Group. Ttab3a tanya hdrat 3la lkhdma f zman l'IA, kifach charikat kayst3mlouh, w tamwil startups lmaghribiya."
+   },
+   "u": [
+    [
+     "Le360",
+     "https://fr.le360.ma/economie/aicasablanca-le-maroc-face-aux-defis-de-lintelligence-artificielle-et-de-lavenir-du-travail_ZBLN3J4LQ5EPNER7WBTJAPCS7E/"
+    ],
+    [
+     "Le Matin",
+     "https://lematin.ma/economie/aicasablanca-met-le-cap-sur-les-usages-et-le-financement-de-lia-au-maroc/381673/amp"
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-12-10",
+   "r": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط",
+    "da": "Rbat"
+   },
+   "t": {
+    "fr": "La DGSSI publie un guide pour encadrer l'IA dans les administrations",
+    "en": "DGSSI issues a guide to govern AI use in public administrations",
+    "ar": "المديرية العامة لأمن نظم المعلومات تصدر دليلاً لتأطير استعمال الذكاء الاصطناعي في الإدارات",
+    "da": "DGSSI kharrjat guide bach tnddem l'IA f l'idarat"
+   },
+   "s": {
+    "fr": "L'autorité de cybersécurité cible les administrations et les infrastructures d'importance vitale : six risques majeurs, dont le « Shadow AI », des données sensibles à garder sur des environnements hébergés au Maroc et une auto-évaluation en 71 questions.",
+    "en": "The cybersecurity authority targets administrations and critical infrastructure: six major risks including 'shadow AI', sensitive data kept in environments hosted in Morocco, and a 71-question self-assessment.",
+    "ar": "يستهدف الدليل الإدارات والبنيات التحتية ذات الأهمية الحيوية: ستة مخاطر كبرى منها «الذكاء الاصطناعي الخفي»، والإبقاء على المعطيات الحساسة في بيئات مستضافة بالمغرب، واستبيان للتقييم الذاتي من 71 سؤالاً.",
+    "da": "Lguide kayhdar m3a l'idarat w lbinyat li 3ndha ahammiya 7ayawiya: setta d lmakhatir kbar, mnhom « Shadow AI », ldata l7assasa khassha tb9a mhostiya f lMaghrib, w test dyal 71 so2al."
+   },
+   "u": [
+    [
+     "Finances News",
+     "https://fnh.ma/articles/intelligence-artificielle-la-dgssi-trace-les-contours-d-un-usage-maitrise"
+    ],
+    [
+     "EcoActu",
+     "https://ecoactu.ma/ia-dans-le-secteur-public-la-dgssi-appelle-prudence/"
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-12-04",
+   "r": {
+    "fr": "Paris",
+    "en": "Paris",
+    "ar": "باريس",
+    "da": "Paris"
+   },
+   "t": {
+    "fr": "Au sommet Adopt AI, Rabat se présente comme une destination pour toute la chaîne de l'IA",
+    "en": "At Adopt AI, Rabat pitches itself as a destination for the whole AI value chain",
+    "ar": "في قمة Adopt AI، الرباط تقدّم نفسها وجهة لكامل سلسلة قيمة الذكاء الاصطناعي",
+    "da": "F Adopt AI, Rbat kat9eddem rasha blasa l ga3 sensla dyal l'IA"
+   },
+   "s": {
+    "fr": "Le ministre Ahmed Rahhou veut attirer data centers, cloud, cybersécurité et capacités de calcul, de l'hébergement des données à la conception de solutions. Pour les startups, l'objectif est de mobiliser 2,5 milliards de dirhams.",
+    "en": "Minister Ahmed Rahhou wants to attract data centres, cloud, cybersecurity and computing capacity, from data hosting to solution design. For startups, the goal is to raise MAD 2.5 billion.",
+    "ar": "يسعى الوزير أحمد رحو إلى جذب مراكز البيانات والحوسبة السحابية والأمن السيبراني وقدرات الحوسبة، من استضافة المعطيات إلى تصميم الحلول. وبالنسبة للمقاولات الناشئة، الهدف هو تعبئة 2,5 مليار درهم.",
+    "da": "Lwazir Ahmed Rahhou bgha yjib data centers, cloud, cybersécurité w l9odra dyal l7isab, mn hosting dyal ldata 7tta l tasmim dyal l7lol. L startups, lhadaf howa njm3o 2,5 milyar DH."
+   },
+   "u": [
+    [
+     "WeAreTechAfrica via Osiris",
+     "https://osiris.sn/de-l-hebergement-des-donnees-a-la-conception-le-maroc-vise-toute-la-chaine-de-l.html"
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-11-05",
+   "r": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط",
+    "da": "Rbat"
+   },
+   "t": {
+    "fr": "PLF 2027 : 1,34 milliard de dirhams pour le ministère de l'IA",
+    "en": "2027 draft budget: MAD 1.34 billion for the AI ministry",
+    "ar": "مشروع قانون مالية 2027: 1,34 مليار درهم لوزارة الذكاء الاصطناعي",
+    "da": "Machrou3 lmaliya 2027: 1,34 milyar DH l wizarat l'IA"
+   },
+   "s": {
+    "fr": "Dont 1,08 milliard d'investissement. Au programme : un data center souverain Jazari Root de 50 MW (2027-2029), une circulaire « Cloud First », et des modèles nationaux en darija, amazigh et arabe (GemMaroc, IsMa) développés avec Mistral AI. Le texte doit encore être voté.",
+    "en": "Including MAD 1.08bn of investment. Planned: a 50 MW sovereign Jazari Root data centre (2027-2029), a 'Cloud First' circular, and national models in Darija, Amazigh and Arabic (GemMaroc, IsMa) built with Mistral AI. Parliament has yet to vote.",
+    "ar": "منها 1,08 مليار للاستثمار. ومن المرتقب: مركز بيانات سيادي «جزري روت» بقدرة 50 ميغاواط (2027-2029)، ودورية «Cloud First»، ونماذج وطنية بالدارجة والأمازيغية والعربية (GemMaroc وIsMa) تُطوَّر مع ميسترال. ولم يصوّت البرلمان على النص بعد.",
+    "da": "Fiha 1,08 milyar l l'istithmar. F lbarnamaj: data center siyadi Jazari Root dyal 50 MW (2027-2029), circulaire « Cloud First », w models wataniyin b darija, tamazight w l3arbiya (GemMaroc, IsMa) m3a Mistral AI. Lparlman mazal ma swwet."
+   },
+   "u": [
+    [
+     "TelQuel",
+     "https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-09-29",
+   "r": {
+    "fr": "Agadir",
+    "en": "Agadir",
+    "ar": "أكادير",
+    "da": "Agadir"
+   },
+   "t": {
+    "fr": "Avec Mistral AI, le Maroc sort ses premiers outils open source en darija",
+    "en": "With Mistral AI, Morocco releases its first open-source Darija tools",
+    "ar": "بشراكة مع ميسترال، المغرب يطلق أولى أدواته مفتوحة المصدر بالدارجة",
+    "da": "M3a Mistral AI, lMaghrib khrrej awwal adawat open source b darija"
+   },
+   "s": {
+    "fr": "Un classifieur qui reconnaît les dialectes arabes, dont la darija, et un modèle de reconnaissance vocale basé sur Voxtral qui transcrit une darija mêlée de français et d'anglais. Ils visent administrations, startups, chercheurs et entreprises.",
+    "en": "A classifier that recognises Arabic dialects, including Darija, and a Voxtral-based speech recognition model that transcribes Darija mixed with French and English. They are aimed at administrations, startups, researchers and businesses.",
+    "ar": "مصنِّف يتعرّف على اللهجات العربية ومنها الدارجة، ونموذج للتعرّف على الكلام مبني على Voxtral يحوّل إلى نص دارجةً ممزوجة بالفرنسية والإنجليزية. وهي موجّهة للإدارات والمقاولات الناشئة والباحثين والشركات.",
+    "da": "Classifieur kay3ref llahajat l3arbiya, mnhom darija, w model dyal speech-to-text mbni 3la Voxtral kaykteb darija mkhlouta b lfransawiya w ngliziya. Mwjjhin l l'idarat, startups, lba7itin w charikat."
+   },
+   "u": [
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/09/340193/morocco-mistral-ai-release-first-open-source-darija-ai-tools/"
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-09-08",
+   "r": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط",
+    "da": "Rbat"
+   },
+   "t": {
+    "fr": "Première version de la plateforme nationale de solutions d'IA",
+    "en": "First version of the national AI solutions platform",
+    "ar": "النسخة الأولى من المنصة الوطنية لحلول الذكاء الاصطناعي",
+    "da": "Lversion lwla dyal lmanassa lwataniya dyal 7lol l'IA"
+   },
+   "s": {
+    "fr": "Présentée à Rabat, elle fait partie des premiers livrables concrets de la feuille de route pour une IA marocaine et souveraine, un chantier qui reste largement ouvert.",
+    "en": "Unveiled in Rabat, it is among the first concrete deliverables of the roadmap for a sovereign Moroccan AI, a project that remains largely open.",
+    "ar": "قُدّمت بالرباط، وهي من أولى المخرجات الملموسة لخارطة الطريق نحو ذكاء اصطناعي مغربي وسيادي، وهو ورش ما يزال مفتوحاً إلى حد كبير.",
+    "da": "T9eddmat f Rbat, w hiya mn awwal natayij mlmousa dyal lkharita dyal IA maghribiya w siyadiya, w lkhdma mazal twila."
+   },
+   "u": [
+    [
+     "TelQuel",
+     "https://telquel.ma/2026/10/12/ai-made-in-morocco-produire-lintelligence-artificielle-pas-seulement-lutiliser_2012677"
+    ],
+    [
+     "Le Matin",
+     "https://lematin.ma/economie/le-maroc-pose-les-premieres-briques-de-son-infrastructure-nationale-dia/364164/amp"
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-08-16",
+   "r": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب",
+    "da": "Lmaghrib"
+   },
+   "t": {
+    "fr": "Quatre instituts Jazari officiellement constitués",
+    "en": "Four Jazari institutes formally established",
+    "ar": "التأسيس الرسمي لأربعة معاهد جزري",
+    "da": "Rb3a d ma3ahid Jazari tkwwno b chkel rasmi"
+   },
+   "s": {
+    "fr": "Jazari Root, Éducation et innovation technologique, Industrie X.0 et Smart City forment désormais le socle du réseau national de centres d'excellence en IA.",
+    "en": "Jazari Root, Education and Technological Innovation, Industry X.0 and Smart City now form the core of the national network of AI centres of excellence.",
+    "ar": "أصبحت معاهد جزري روت، والتربية والابتكار التكنولوجي، والصناعة X.0، والمدينة الذكية تشكّل نواة الشبكة الوطنية لمراكز التميّز في الذكاء الاصطناعي.",
+    "da": "Jazari Root, Éducation w l'ibtikar, Industrie X.0 w Smart City wllaw homa l'asas dyal chabaka wataniya dyal marakiz tamayyuz f l'IA."
+   },
+   "u": [
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/08/334868/morocco-establishes-four-institutes-to-drive-ai-industry-and-smart-cities/"
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-01-12",
+   "r": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط",
+    "da": "Rbat"
+   },
+   "t": {
+    "fr": "Lancement de « Maroc IA 2030 » et de Jazari Root",
+    "en": "Launch of 'Morocco AI 2030' and Jazari Root",
+    "ar": "إطلاق «المغرب الذكاء الاصطناعي 2030» و«جزري روت»",
+    "da": "Tla9 « Maroc IA 2030 » w Jazari Root"
+   },
+   "s": {
+    "fr": "La feuille de route « AI Made in Morocco » est lancée avec huit conventions et l'ouverture du premier centre d'excellence à Rabat. Objectif : faire du Royaume un pôle régional de l'IA et de la data.",
+    "en": "The 'AI Made in Morocco' roadmap launches with eight agreements and the opening of the first centre of excellence in Rabat. Goal: make the Kingdom a regional hub for AI and data.",
+    "ar": "انطلقت خارطة الطريق «AI Made in Morocco» بتوقيع ثماني اتفاقيات وافتتاح أول مركز للتميّز بالرباط. الهدف: جعل المملكة قطباً إقليمياً للذكاء الاصطناعي والبيانات.",
+    "da": "Lkharita « AI Made in Morocco » bdat b tmenya d l'ittifa9iyat w t7al awwal markaz tamayyuz f Rbat. Lhadaf: ndiro lMaghrib qotb jihawi f l'IA w ldata."
+   },
+   "u": [
+    [
+     "Hespress",
+     "https://fr.hespress.com/457928-ia-le-maroc-lance-sa-feuille-de-route-ai-made-in-morocco-pour-structurer-lecosysteme-national.html"
+    ],
+    [
+     "SNRT News",
+     "https://snrtnews.com/fr/article/le-maroc-mise-sur-lintelligence-artificielle-pour-creer-50000-emplois-144591"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-16",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة",
+    "da": "Mirikan"
+   },
+   "t": {
+    "fr": "Physical Intelligence lève 1,5 milliard de dollars pour l'IA robotique",
+    "en": "Physical Intelligence raises $1.5 billion for robotics AI",
+    "ar": "Physical Intelligence تجمع 1,5 مليار دولار للذكاء الاصطناعي الخاص بالروبوتات",
+    "da": "Physical Intelligence jm3at 1,5 milyar dollar l l'IA dyal robots"
+   },
+   "s": {
+    "fr": "La startup américaine, qui conçoit des modèles pour piloter des robots, atteint une valorisation de 20,6 milliards de dollars, selon Forbes.",
+    "en": "The US startup, which builds models to control robots, reaches a $20.6 billion valuation, according to Forbes.",
+    "ar": "بلغت قيمة الشركة الناشئة الأمريكية، التي تطوّر نماذج لقيادة الروبوتات، 20,6 مليار دولار حسب مجلة فوربس.",
+    "da": "Startup mirikaniya katsayeb models bach tsayer robots, w 9imtha wslat 20,6 milyar dollar 3la 7sab Forbes."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-17/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-16",
+   "r": {
+    "fr": "Corée du Sud · Texas",
+    "en": "South Korea · Texas",
+    "ar": "كوريا الجنوبية · تكساس",
+    "da": "Corée · Texas"
+   },
+   "t": {
+    "fr": "Samsung porte à 133 milliards de dollars son investissement dans les puces au Texas",
+    "en": "Samsung raises its Texas chip investment to $133 billion",
+    "ar": "سامسونغ ترفع استثمارها في الرقائق بتكساس إلى 133 مليار دولار",
+    "da": "Samsung tal3at l'istithmar dyalha f puces f Texas l 133 milyar dollar"
+   },
+   "s": {
+    "fr": "Le groupe ajoute trois usines à son site de Taylor.",
+    "en": "The group is adding three plants to its Taylor site.",
+    "ar": "تضيف المجموعة ثلاثة مصانع إلى موقعها في تايلور.",
+    "da": "Lgroupe ghadi yzid tlata d lm3amel f Taylor."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-17/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-16",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة",
+    "da": "Mirikan"
+   },
+   "t": {
+    "fr": "Google lance deux modèles de dialogue vocal en temps réel",
+    "en": "Google launches two real-time voice dialogue models",
+    "ar": "غوغل تطلق نموذجين للحوار الصوتي في الزمن الحقيقي",
+    "da": "Google khrrjat jouj models dyal lhadra b sswt f lwe9t l7a9i9i"
+   },
+   "s": {
+    "fr": "Gemini Live Duplex 1 et Gemini Live 1 sont proposés aux développeurs pour bâtir des assistants qui conversent à l'oral en direct.",
+    "en": "Gemini Live Duplex 1 and Gemini Live 1 are offered to developers building assistants that hold live spoken conversations.",
+    "ar": "يُتاح Gemini Live Duplex 1 وGemini Live 1 للمطوّرين لبناء مساعدين قادرين على المحادثة الشفهية المباشرة.",
+    "da": "Gemini Live Duplex 1 w Gemini Live 1 mwjjhin l développeurs bach ysaybo assistants kayhdro m3ak direct."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-17/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-11",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة",
+    "da": "Mirikan"
+   },
+   "t": {
+    "fr": "OpenAI déploie GPT-6.3 Astra dans ChatGPT et Codex",
+    "en": "OpenAI rolls out GPT-6.3 Astra in ChatGPT and Codex",
+    "ar": "OpenAI تطلق GPT-6.3 Astra في ChatGPT وCodex",
+    "da": "OpenAI khrrjat GPT-6.3 Astra f ChatGPT w Codex"
+   },
+   "s": {
+    "fr": "Disponible pour les abonnés Plus, Pro, Business, Edu et Enterprise, et dans l'API sous le nom gpt-6.3-astra.",
+    "en": "Available to Plus, Pro, Business, Edu and Enterprise subscribers, and in the API as gpt-6.3-astra.",
+    "ar": "متاح لمشتركي Plus وPro وBusiness وEdu وEnterprise، وفي واجهة البرمجة باسم gpt-6.3-astra.",
+    "da": "Mwjjoud l abonnés Plus, Pro, Business, Edu w Enterprise, w f l'API b smiya gpt-6.3-astra."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-12/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-11",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة",
+    "da": "Mirikan"
+   },
+   "t": {
+    "fr": "Washington lance un audit des systèmes fédéraux face aux attaques assistées par l'IA",
+    "en": "Washington orders an audit of federal systems against AI-assisted attacks",
+    "ar": "واشنطن تأمر بتدقيق الأنظمة الفيدرالية في مواجهة الهجمات المدعومة بالذكاء الاصطناعي",
+    "da": "Washington talbat audit dyal systèmes fédéraux didd lhajamat b l'IA"
+   },
+   "s": {
+    "fr": "Le mémorandum NSPM-19 donne 90 jours aux agences pour évaluer leurs systèmes exposés à Internet. Le même jour, la Californie a signé un décret sur l'IA avancée.",
+    "en": "The NSPM-19 memorandum gives agencies 90 days to assess their internet-facing systems. The same day, California signed an executive order on advanced AI.",
+    "ar": "تمنح المذكرة NSPM-19 الوكالات 90 يوماً لتقييم أنظمتها المعرّضة للإنترنت. وفي اليوم نفسه، وقّعت كاليفورنيا مرسوماً حول الذكاء الاصطناعي المتقدّم.",
+    "da": "Lmémorandum NSPM-19 3ta l lwikalat 90 yom bach ychoufo systèmes dyalhom li m7lolin 3la internet. F nfs nhar, California sinyat décret 3la l'IA lmt9addima."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-12/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-10",
+   "r": {
+    "fr": "Monde",
+    "en": "World",
+    "ar": "العالم",
+    "da": "L3alam"
+   },
+   "t": {
+    "fr": "Google Search Live affiche désormais des réponses visuelles",
+    "en": "Google Search Live now shows visual answers",
+    "ar": "Google Search Live يعرض الآن أجوبة مرئية",
+    "da": "Google Search Live wlla kayban fih jwab b tswira"
+   },
+   "s": {
+    "fr": "Propulsé par Gemini 4 Live, le mode vocal de recherche montre à l'écran liens, étapes, comparatifs ou commerces pendant la conversation.",
+    "en": "Powered by Gemini 4 Live, voice search displays links, steps, comparisons or local shops on screen during the conversation.",
+    "ar": "بفضل Gemini 4 Live، يعرض البحث الصوتي على الشاشة روابط وخطوات ومقارنات أو محلات تجارية أثناء المحادثة.",
+    "da": "B Gemini 4 Live, lbahth b sswt kayban 3la lécran liens, lmara7il, comparaisons wla 7wanet w nta kathdar."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-11/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-09",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة",
+    "da": "Mirikan"
+   },
+   "t": {
+    "fr": "Broadcom : 22,3 milliards de dollars de puces IA en un trimestre",
+    "en": "Broadcom: $22.3 billion of AI chips in a single quarter",
+    "ar": "برودكوم: 22,3 مليار دولار من رقائق الذكاء الاصطناعي في فصل واحد",
+    "da": "Broadcom: 22,3 milyar dollar d puces IA f trimestre wa7d"
+   },
+   "s": {
+    "fr": "Sur 35,4 milliards de chiffre d'affaires trimestriel, les semi-conducteurs pour l'IA pèsent près des deux tiers.",
+    "en": "Out of $35.4 billion in quarterly revenue, AI semiconductors now account for almost two-thirds.",
+    "ar": "من أصل رقم معاملات فصلي يبلغ 35,4 مليار دولار، تمثّل رقائق الذكاء الاصطناعي الآن ما يقارب الثلثين.",
+    "da": "Mn 35,4 milyar dollar d chiffre d'affaires f trimestre, puces dyal l'IA wllaw 9rib tultayn."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-10/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-09",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة",
+    "da": "Mirikan"
+   },
+   "t": {
+    "fr": "OpenAI chiffre une requête médiane ChatGPT à 0,33 Wh",
+    "en": "OpenAI puts a median ChatGPT request at 0.33 Wh",
+    "ar": "OpenAI تقدّر استهلاك الطلب الوسيط في ChatGPT بـ0,33 واط ساعة",
+    "da": "OpenAI 7sbat requête médiane f ChatGPT b 0,33 Wh"
+   },
+   "s": {
+    "fr": "L'entreprise a publié des estimations de consommation d'électricité et d'eau de ChatGPT et de Codex, établies à partir de requêtes réelles de juillet 2026.",
+    "en": "The company published estimates of ChatGPT and Codex electricity and water use, based on real requests from July 2026.",
+    "ar": "نشرت الشركة تقديرات لاستهلاك ChatGPT وCodex من الكهرباء والماء، اعتماداً على طلبات حقيقية من يوليوز 2026.",
+    "da": "Charika nchrat ta9dirat 3la chhal kaykoulo ChatGPT w Codex mn trisinti w lma, mn requêtes 7a9i9iya dyal yulyuz 2026."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-10/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-07",
+   "r": {
+    "fr": "Europe",
+    "en": "Europe",
+    "ar": "أوروبا",
+    "da": "Oroppa"
+   },
+   "t": {
+    "fr": "Meta ouvre son agent personnel Muse dans toute l'Union européenne",
+    "en": "Meta opens its Muse personal agent across the European Union",
+    "ar": "ميتا تتيح وكيلها الشخصي Muse في كامل الاتحاد الأوروبي",
+    "da": "Meta 7llat l'agent chakhsi dyalha Muse f ga3 l'Union européenne"
+   },
+   "s": {
+    "fr": "Accessible dès 18 ans sur iOS, Android et le web.",
+    "en": "Available from age 18 on iOS, Android and the web.",
+    "ar": "متاح ابتداءً من 18 سنة على iOS وAndroid والويب.",
+    "da": "Mwjjoud mn 18 3am w lfo9, 3la iOS, Android w lweb."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-07/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-04",
+   "r": {
+    "fr": "Afrique de l'Est et australe",
+    "en": "Eastern and Southern Africa",
+    "ar": "شرق وجنوب أفريقيا",
+    "da": "Charq w jnoub Ifri9ya"
+   },
+   "t": {
+    "fr": "Le COMESA valide une stratégie IA commune pour 21 pays",
+    "en": "COMESA approves a joint AI strategy for 21 countries",
+    "ar": "الكوميسا تصادق على استراتيجية مشتركة للذكاء الاصطناعي لفائدة 21 دولة",
+    "da": "COMESA sadqat 3la stratijiya mouchtaraka f l'IA l 21 dawla"
+   },
+   "s": {
+    "fr": "Réunis à Nairobi du 2 au 4 décembre, les membres du marché commun ont validé une stratégie régionale, des lignes directrices et un cadre réglementaire.",
+    "en": "Meeting in Nairobi from 2 to 4 December, members of the common market approved a regional strategy, guidelines and a regulatory framework.",
+    "ar": "صادق أعضاء السوق المشتركة، المجتمعون في نيروبي من 2 إلى 4 دجنبر، على استراتيجية إقليمية ومبادئ توجيهية وإطار تنظيمي.",
+    "da": "Tjm3o f Nairobi mn 2 l 4 dujanbir, w l'a3da2 sadqo 3la stratijiya jihawiya, tawjihat w itar tandimi."
+   },
+   "u": [
+    [
+     "af.net",
+     "https://af.net/fr/realtime/page/581/?news_page=7"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-02",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة",
+    "da": "Mirikan"
+   },
+   "t": {
+    "fr": "Discovery Loop, la startup de Jeff Dean, lève 1,2 milliard en amorçage",
+    "en": "Discovery Loop, Jeff Dean's startup, raises $1.2 billion in seed funding",
+    "ar": "Discovery Loop، شركة جيف دين الناشئة، تجمع 1,2 مليار دولار في جولة التمويل الأولي",
+    "da": "Discovery Loop, startup dyal Jeff Dean, jm3at 1,2 milyar dollar f seed"
+   },
+   "s": {
+    "fr": "Le tour de table a été révélé par TechCrunch.",
+    "en": "The round was reported by TechCrunch.",
+    "ar": "كشف موقع TechCrunch عن جولة التمويل هذه.",
+    "da": "TechCrunch howa li jab had lkhbar."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-03/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-02",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة",
+    "da": "Mirikan"
+   },
+   "t": {
+    "fr": "Salesforce s'installe dans ChatGPT avec « ChatGPTforce »",
+    "en": "Salesforce moves into ChatGPT with 'ChatGPTforce'",
+    "ar": "سيلزفورس تدخل ChatGPT عبر «ChatGPTforce»",
+    "da": "Salesforce dkhlat l ChatGPT b « ChatGPTforce »"
+   },
+   "s": {
+    "fr": "Salesforce et OpenAI étendent leur partenariat pour intégrer le CRM directement dans ChatGPT.",
+    "en": "Salesforce and OpenAI extend their partnership to integrate the CRM directly into ChatGPT.",
+    "ar": "وسّعت سيلزفورس وOpenAI شراكتهما لدمج نظام إدارة علاقات الزبناء مباشرة في ChatGPT.",
+    "da": "Salesforce w OpenAI wss3o charaka dyalhom bach ydkhlo CRM direct f ChatGPT."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-03/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-11-30",
+   "r": {
+    "fr": "Chine",
+    "en": "China",
+    "ar": "الصين",
+    "da": "Ssin"
+   },
+   "t": {
+    "fr": "La Chine fixe un cadre de compétences IA pour les élèves",
+    "en": "China sets an AI skills framework for school pupils",
+    "ar": "الصين تضع إطاراً لكفاءات الذكاء الاصطناعي لدى التلاميذ",
+    "da": "Ssin dart itar dyal kafa2at l'IA l tlamed"
+   },
+   "s": {
+    "fr": "Le ministère de l'Éducation a publié son référentiel 2026 pour le primaire et le secondaire.",
+    "en": "The Ministry of Education published its 2026 framework for primary and secondary schools.",
+    "ar": "نشرت وزارة التربية إطارها لسنة 2026 الخاص بالتعليم الابتدائي والثانوي.",
+    "da": "Wizarat tta3lim nchrat l'itar dyal 2026 l l'ibtida2i w ttanawi."
+   },
+   "u": [
+    [
+     "af.net",
+     "https://af.net/fr/realtime/page/580/?news_page=20"
+    ]
+   ]
+  }
+ ],
+ "jour": {
+  "d": "2026-12-22",
+  "chiffre": {
+   "v": {
+    "fr": "50 MW",
+    "en": "50 MW",
+    "ar": "50 ميغاواط"
+   },
+   "l": {
+    "fr": "La puissance prévue pour Jazari Root, le data center souverain que le Maroc veut construire entre 2027 et 2029.",
+    "en": "The planned capacity of Jazari Root, the sovereign data centre Morocco wants to build between 2027 and 2029.",
+    "ar": "القدرة المرتقبة لمركز «جزري روت»، مركز البيانات السيادي الذي يعتزم المغرب إنشاءه بين 2027 و2029."
+   },
+   "u": [
+    "TelQuel",
+    "https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"
+   ]
+  },
+  "mot": {
+   "w": {
+    "fr": "Token",
+    "en": "Token",
+    "ar": "الرمز (Token)"
+   },
+   "def": {
+    "fr": "Le petit morceau de texte (un mot, une partie de mot ou un signe) que lit et écrit une IA comme ChatGPT. Les limites et les prix de ces outils se comptent en tokens : en français, 100 mots font environ 130 tokens.",
+    "en": "The small chunk of text (a word, part of a word or a symbol) that an AI like ChatGPT reads and writes. These tools' limits and prices are counted in tokens: in English, 100 words are roughly 130 tokens.",
+    "ar": "قطعة صغيرة من النص (كلمة أو جزء من كلمة أو رمز) يقرؤها ويكتبها نموذج ذكاء اصطناعي مثل ChatGPT. وتُحسب حدود هذه الأدوات وأسعارها بعدد الرموز: 100 كلمة تعادل تقريباً 130 رمزاً."
+   }
+  },
+  "prompt": {
+   "titre": {
+    "fr": "Répondre vite à un long e-mail",
+    "en": "Reply fast to a long email",
+    "ar": "الرد بسرعة على بريد إلكتروني طويل"
+   },
+   "p": {
+    "fr": "Voici un e-mail que j'ai reçu. Résume-le en 3 points clés, dis-moi ce qu'on attend de moi, puis propose une réponse courte et polie que je peux envoyer telle quelle.\n\n[colle l'e-mail ici]",
+    "en": "Here is an email I received. Summarise it in 3 key points, tell me what is expected of me, then suggest a short, polite reply I can send as is.\n\n[paste the email here]",
+    "ar": "هذه رسالة بريد إلكتروني وصلتني. لخّصها في 3 نقاط أساسية، وقل لي ما المطلوب مني، ثم اقترح رداً قصيراً ومهذباً يمكنني إرساله كما هو.\n\n[الصق الرسالة هنا]"
+   }
+  },
+  "mots": [
+   "token"
+  ]
+ }
+}
