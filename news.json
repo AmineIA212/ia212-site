@@ -1386,5 +1386,102 @@
    "agent",
    "hallucination"
   ]
- }
+ },
+ "analyses": [
+  {
+   "d": "2026-12-22",
+   "tag": {
+    "fr": "Bilan",
+    "en": "Review",
+    "ar": "حصيلة"
+   },
+   "t": {
+    "fr": "IA au Maroc : ce qu'il faut retenir de 2026",
+    "en": "AI in Morocco: what to remember from 2026",
+    "ar": "الذكاء الاصطناعي في المغرب: أبرز ما ميّز سنة 2026"
+   },
+   "chapo": {
+    "fr": "Feuille de route, instituts Jazari, outils en darija, budget, projet de loi et data centers : l'année où l'IA marocaine est passée des annonces aux premiers chantiers.",
+    "en": "Roadmap, Jazari institutes, Darija tools, budget, draft law and data centres: the year Moroccan AI moved from announcements to the first building sites.",
+    "ar": "خارطة طريق ومعاهد الجزري وأدوات بالدارجة وميزانية ومشروع قانون ومراكز بيانات: السنة التي انتقل فيها الذكاء الاصطناعي المغربي من الإعلانات إلى أولى الأوراش."
+   },
+   "body": {
+    "fr": "De la feuille de route « Maroc IA 2030 » au projet de data centers verts de Dakhla, l'année 2026 a fait passer l'intelligence artificielle du discours aux premiers chantiers. Retour sur douze mois qui ont posé les bases d'une IA « made in Morocco », et sur ce qu'il reste à construire.\n\n## Janvier : une feuille de route et un premier centre d'excellence\n\nTout commence le 12 janvier avec le lancement de « Maroc IA 2030 ». La feuille de route, résumée par le slogan « AI Made in Morocco », s'accompagne de huit conventions et de l'ouverture à Rabat du premier centre d'excellence, Jazari Root. L'ambition affichée : faire du Royaume un pôle régional de l'IA et de la donnée.\n\n## L'été : le réseau Jazari prend forme\n\nEn août, quatre instituts sont officiellement constitués : Jazari Root, Éducation et innovation technologique, Industrie X.0 et Smart City. Ils forment le socle du réseau national de centres d'excellence en IA.\n\n## Septembre : premiers livrables, et la darija entre dans l'IA\n\nEn septembre, une première version de la plateforme nationale de solutions d'IA est présentée à Rabat. Quelques semaines plus tard, le Maroc publie avec la société française Mistral AI ses premiers outils open source en darija : un classifieur capable de reconnaître les dialectes arabes et un modèle de reconnaissance vocale qui transcrit une darija mêlée de français et d'anglais. Un symbole fort : l'IA commence à parler la langue de tous les jours des Marocains.\n\n## Automne : un budget et un cadre juridique en préparation\n\nLe projet de loi de finances 2027 prévoit 1,34 milliard de dirhams pour le ministère chargé de l'IA, dont 1,08 milliard d'investissement. Au programme : un data center souverain Jazari Root de 50 MW entre 2027 et 2029, une circulaire « Cloud First » pour l'administration et des modèles nationaux en darija, en amazigh et en arabe, développés avec Mistral AI. Le texte doit encore être voté.\n\nCôté règles, le ministre Ahmed Rahhou a annoncé en décembre un projet de loi sur l'IA pour 2027, inspiré notamment du règlement européen. Il classerait les usages en trois catégories : ceux à interdire, ceux à encadrer davantage (santé, éducation, justice) et ceux à encourager. La DGSSI, l'autorité de cybersécurité, a de son côté publié un guide pour les administrations, avec six risques majeurs identifiés, dont le « Shadow AI », c'est-à-dire l'usage d'outils d'IA non autorisés par les agents.\n\n## Décembre : le pari des data centers\n\nLe Maroc veut aussi devenir une terre d'accueil pour les infrastructures de l'IA. Le projet Igoudar Dakhla vise un campus de data centers verts de 500 MW, alimenté par les énergies renouvelables, dont l'étude avance. Au sommet Adopt AI, le ministre a présenté le pays comme une destination pour toute la chaîne de valeur, des data centers à la cybersécurité, avec un objectif de 2,5 milliards de dirhams mobilisés pour les startups.\n\n## Ce que l'IA change déjà pour les Marocains\n\nLes usages, eux, n'ont pas attendu les stratégies. Une étude du cabinet W-Adviser montre que les 16-25 ans utilisent ChatGPT pour comprendre leurs cours, réviser ou trouver des idées, surtout dans sa version gratuite. Et selon le Forum économique mondial, 26 % des emplois au Maroc devraient changer en profondeur d'ici 2032, contre 23 % dans le monde. La maîtrise des outils d'IA fait partie des compétences qui vont le plus évoluer.\n\n## Ce qu'il faut surveiller en 2027\n\n- **Le vote de la loi de finances** et la mise en œuvre réelle des budgets annoncés.\n- **Le projet de loi sur l'IA** : son contenu final, et la place laissée à l'innovation.\n- **Les data centers** : Jazari Root à Rabat, Igoudar Dakhla et les projets privés devront passer des études aux chantiers.\n- **Les compétences** : former assez de talents pour que l'IA marocaine soit construite au Maroc.\n\nEn un an, le Maroc a posé une stratégie, des institutions et un budget. 2027 dira si ces fondations deviennent une véritable filière.",
+    "en": "From the \"Morocco AI 2030\" roadmap to the green data centre project in Dakhla, 2026 was the year artificial intelligence in Morocco moved from speeches to the first building sites. Here is a look back at twelve months that laid the foundations of a \"made in Morocco\" AI, and at what still has to be built.\n\n## January: a roadmap and a first centre of excellence\n\nIt all starts on 12 January with the launch of \"Morocco AI 2030\". The roadmap, summed up by the slogan \"AI Made in Morocco\", comes with eight agreements and the opening in Rabat of the first centre of excellence, Jazari Root. The stated ambition: make the Kingdom a regional hub for AI and data.\n\n## Summer: the Jazari network takes shape\n\nIn August, four institutes are officially set up: Jazari Root, Education and Technological Innovation, Industry X.0 and Smart City. They form the backbone of the national network of AI centres of excellence.\n\n## September: first deliverables, and Darija enters AI\n\nIn September, a first version of the national platform of AI solutions is presented in Rabat. A few weeks later, Morocco releases its first open-source Darija tools with French company Mistral AI: a classifier that recognises Arabic dialects and a speech recognition model that transcribes Darija mixed with French and English. A strong symbol: AI is starting to speak Moroccans' everyday language.\n\n## Autumn: a budget and a legal framework in the making\n\nThe 2027 finance bill earmarks 1.34 billion dirhams for the ministry in charge of AI, including 1.08 billion in investment. On the agenda: a 50 MW sovereign Jazari Root data centre between 2027 and 2029, a \"Cloud First\" circular for the administration, and national models in Darija, Amazigh and Arabic developed with Mistral AI. The bill still has to be voted.\n\nOn the rules side, minister Ahmed Rahhou announced in December an AI bill for 2027, inspired in particular by the European regulation. It would sort uses into three categories: those to ban, those to regulate more closely (health, education, justice) and those to encourage. The DGSSI, the cybersecurity authority, has also published a guide for public administrations that identifies six major risks, including \"Shadow AI\", meaning staff using unauthorised AI tools.\n\n## December: the data centre bet\n\nMorocco also wants to become a home for AI infrastructure. The Igoudar Dakhla project targets a 500 MW campus of green data centres powered by renewable energy, and its study is moving forward. At the Adopt AI summit, the minister presented the country as a destination for the whole value chain, from data centres to cybersecurity, with a goal of mobilising 2.5 billion dirhams for startups.\n\n## What AI is already changing for Moroccans\n\nUses, meanwhile, did not wait for strategies. A study by W-Adviser shows that 16 to 25-year-olds use ChatGPT to understand lessons, revise or find ideas, mostly in its free version. And according to the World Economic Forum, 26% of jobs in Morocco are set to change deeply by 2032, compared with 23% worldwide. Mastering AI tools is among the skills expected to change the most.\n\n## What to watch in 2027\n\n- **The vote on the finance bill** and the actual use of the announced budgets.\n- **The AI bill**: its final content, and the room it leaves for innovation.\n- **Data centres**: Jazari Root in Rabat, Igoudar Dakhla and private projects will have to move from studies to construction.\n- **Skills**: training enough talent so that Moroccan AI is built in Morocco.\n\nIn one year, Morocco has set out a strategy, institutions and a budget. 2027 will show whether these foundations become a real industry.",
+    "ar": "من خارطة الطريق «المغرب الذكاء الاصطناعي 2030» إلى مشروع مراكز البيانات الخضراء في الداخلة، كانت سنة 2026 السنة التي انتقل فيها الذكاء الاصطناعي في المغرب من الخطابات إلى أولى الأوراش. نعود هنا إلى اثني عشر شهراً وضعت أسس ذكاء اصطناعي «صُنع في المغرب»، وإلى ما يبقى بناؤه.\n\n## يناير: خارطة طريق وأول مركز للتميز\n\nانطلق كل شيء يوم 12 يناير بإطلاق «المغرب الذكاء الاصطناعي 2030». ورافقت خارطة الطريق، التي يلخصها شعار «AI Made in Morocco»، ثماني اتفاقيات وافتتاح أول مركز للتميز بالرباط، «جزري روت». والطموح المعلن: جعل المملكة قطباً إقليمياً للذكاء الاصطناعي والبيانات.\n\n## الصيف: شبكة الجزري تتشكل\n\nفي غشت، تأسست رسمياً أربعة معاهد: «جزري روت»، والتربية والابتكار التكنولوجي، والصناعة X.0، والمدينة الذكية. وهي تشكل نواة الشبكة الوطنية لمراكز التميز في الذكاء الاصطناعي.\n\n## شتنبر: أولى المخرجات، والدارجة تدخل عالم الذكاء الاصطناعي\n\nفي شتنبر، قُدّمت بالرباط نسخة أولى من المنصة الوطنية لحلول الذكاء الاصطناعي. وبعد أسابيع قليلة، أطلق المغرب مع الشركة الفرنسية Mistral AI أولى أدواته مفتوحة المصدر بالدارجة: مصنِّف يتعرف على اللهجات العربية، ونموذج للتعرف على الكلام يفرّغ دارجة ممزوجة بالفرنسية والإنجليزية. رمزية قوية: الذكاء الاصطناعي بدأ يتحدث لغة المغاربة اليومية.\n\n## الخريف: ميزانية وإطار قانوني قيد الإعداد\n\nيخصص مشروع قانون المالية 2027 مبلغ 1,34 مليار درهم للوزارة المكلفة بالذكاء الاصطناعي، منها 1,08 مليار للاستثمار. ومن بين المشاريع: مركز بيانات سيادي «جزري روت» بقدرة 50 ميغاواط بين 2027 و2029، ودورية «Cloud First» للإدارة، ونماذج وطنية بالدارجة والأمازيغية والعربية تُطوَّر مع Mistral AI. ولا يزال النص في انتظار التصويت.\n\nوعلى مستوى القواعد، أعلن الوزير أحمد رحو في دجنبر عن مشروع قانون للذكاء الاصطناعي في 2027، مستوحى خصوصاً من التنظيم الأوروبي. وسيصنف الاستعمالات إلى ثلاث فئات: ما يجب منعه، وما يجب تأطيره أكثر (الصحة والتعليم والعدالة)، وما يجب تشجيعه. كما نشرت المديرية العامة لأمن نظم المعلومات دليلاً للإدارات يحدد ستة مخاطر كبرى، من بينها «الذكاء الاصطناعي الخفي» (Shadow AI)، أي استعمال الموظفين لأدوات غير مرخص بها.\n\n## دجنبر: رهان مراكز البيانات\n\nيريد المغرب أيضاً أن يصبح أرضاً لاستقبال البنيات التحتية للذكاء الاصطناعي. ويستهدف مشروع «إيكودار الداخلة» مجمعاً لمراكز البيانات الخضراء بقدرة 500 ميغاواط يعمل بالطاقات المتجددة، وتتقدم دراسته. وفي قمة Adopt AI، قدّم الوزير البلاد كوجهة لسلسلة القيمة بأكملها، من مراكز البيانات إلى الأمن السيبراني، مع هدف تعبئة 2,5 مليار درهم لفائدة المقاولات الناشئة.\n\n## ما يغيّره الذكاء الاصطناعي اليوم في حياة المغاربة\n\nأما الاستعمالات، فلم تنتظر الاستراتيجيات. إذ تُظهر دراسة لمكتب W-Adviser أن الشباب بين 16 و25 سنة يستعملون ChatGPT لفهم دروسهم والمراجعة والبحث عن الأفكار، وغالباً في نسخته المجانية. وحسب المنتدى الاقتصادي العالمي، فإن 26 في المائة من الوظائف في المغرب ستتغير بعمق في أفق 2032، مقابل 23 في المائة عالمياً. ويُعدّ إتقان أدوات الذكاء الاصطناعي من أكثر الكفاءات المرشحة للتطور.\n\n## ما يجب متابعته في 2027\n\n- **التصويت على قانون المالية** والتنفيذ الفعلي للميزانيات المعلنة.\n- **مشروع قانون الذكاء الاصطناعي**: مضمونه النهائي والمساحة التي يتركها للابتكار.\n- **مراكز البيانات**: «جزري روت» بالرباط و«إيكودار الداخلة» والمشاريع الخاصة مطالبة بالانتقال من الدراسات إلى الأوراش.\n- **الكفاءات**: تكوين ما يكفي من المواهب ليُبنى الذكاء الاصطناعي المغربي في المغرب.\n\nفي سنة واحدة، وضع المغرب استراتيجية ومؤسسات وميزانية. وستكشف سنة 2027 ما إذا كانت هذه الأسس ستتحول إلى قطاع حقيقي."
+   },
+   "u": [
+    [
+     "Hespress",
+     "https://fr.hespress.com/457928-ia-le-maroc-lance-sa-feuille-de-route-ai-made-in-morocco-pour-structurer-lecosysteme-national.html"
+    ],
+    [
+     "SNRT News",
+     "https://snrtnews.com/fr/article/le-maroc-mise-sur-lintelligence-artificielle-pour-creer-50000-emplois-144591"
+    ],
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/08/334868/morocco-establishes-four-institutes-to-drive-ai-industry-and-smart-cities/"
+    ],
+    [
+     "TelQuel",
+     "https://telquel.ma/2026/10/12/ai-made-in-morocco-produire-lintelligence-artificielle-pas-seulement-lutiliser_2012677"
+    ],
+    [
+     "Le Matin",
+     "https://lematin.ma/economie/le-maroc-pose-les-premieres-briques-de-son-infrastructure-nationale-dia/364164/amp"
+    ],
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/09/340193/morocco-mistral-ai-release-first-open-source-darija-ai-tools/"
+    ],
+    [
+     "TelQuel",
+     "https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"
+    ],
+    [
+     "WeAreTechAfrica via Osiris",
+     "https://osiris.sn/de-l-hebergement-des-donnees-a-la-conception-le-maroc-vise-toute-la-chaine-de-l.html"
+    ],
+    [
+     "Le Desk",
+     "https://ledesk.ma/2026/12/07/intelligence-artificielle-le-maroc-peaufine-un-projet-de-loi-pour-2027/"
+    ],
+    [
+     "Hespress",
+     "https://fr.hespress.com/499536-ia-rahhou-promet-un-cadre-juridique-pour-proteger-les-donnees-des-citoyens.html"
+    ],
+    [
+     "Finances News",
+     "https://fnh.ma/articles/intelligence-artificielle-la-dgssi-trace-les-contours-d-un-usage-maitrise"
+    ],
+    [
+     "EcoActu",
+     "https://ecoactu.ma/ia-dans-le-secteur-public-la-dgssi-appelle-prudence/"
+    ],
+    [
+     "La Vie éco",
+     "https://www.lavieeco.com/au-royaume/dakhla-reunion-du-comite-de-suivi-du-developpement-de-data-centers/"
+    ],
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/12/351542/morocco-advances-plans-for-500-mw-green-data-center-campus-in-dakhla/"
+    ],
+    [
+     "Le360",
+     "https://fr.le360.ma/societe/emploi-26-de-metiers-au-maroc-vont-muter-dici-2032-sous-leffet-de-lia_4POV6GFBENGGHIVPTPHRYNMKVY/"
+    ],
+    [
+     "Médias24",
+     "https://medias24.com/2026/12/21/ce-que-les-usages-numeriques-revelent-des-ambitions-des-jeunes-marocains-etude-1805845"
+    ]
+   ],
+   "g": [
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  }
+ ]
 }

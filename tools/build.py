@@ -35,6 +35,11 @@ T = {
     "nl_b": {"fr": "S'abonner gratuitement", "en": "Subscribe for free", "ar": "اشترك مجاناً"},
     "share": {"fr": "Partager :", "en": "Share:", "ar": "شارك:"},
     "tag": {"fr": "L'actualité de l'IA au Maroc et dans le monde", "en": "AI news from Morocco and the world", "ar": "أخبار الذكاء الاصطناعي من المغرب والعالم"},
+    "ess": {"fr": "L'essentiel", "en": "Key points", "ar": "باختصار"},
+    "orig": {"fr": "Article IA212", "en": "IA212 article", "ar": "مقال IA212"},
+    "by": {"fr": "Par la rédaction IA212, avec l'aide d'outils d'IA, à partir des sources citées.",
+           "en": "By the IA212 newsroom, with the help of AI tools, based on the sources cited.",
+           "ar": "بقلم هيئة تحرير IA212، بالاستعانة بأدوات الذكاء الاصطناعي، انطلاقاً من المصادر المذكورة."},
     "legal": {"fr": "Résumés rédigés par IA212 à partir des articles cités, qui restent la propriété de leurs auteurs.",
               "en": "Summaries written by IA212 from the articles cited, which remain the property of their authors.",
               "ar": "ملخصات من تحرير IA212 انطلاقاً من المقالات المذكورة، التي تبقى ملكاً لأصحابها."},
@@ -48,6 +53,30 @@ def slugify(d, title):
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
     s = s[:70].rstrip("-")
     return f"{d}-{s}"
+
+
+def md(text):
+    out, ul = [], []
+    def flush():
+        if ul:
+            out.append("<ul>" + "".join(ul) + "</ul>")
+            ul.clear()
+    inline = lambda x: re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", E(x))
+    for block in re.split(r"\n\s*\n", text.strip()):
+        for line in block.split("\n"):
+            line = line.strip()
+            if not line:
+                continue
+            if line.startswith("- "):
+                ul.append("<li>" + inline(line[2:]) + "</li>")
+                continue
+            flush()
+            if line.startswith("## "):
+                out.append("<h2>" + inline(line[3:]) + "</h2>")
+            else:
+                out.append("<p>" + inline(line) + "</p>")
+        flush()
+    return "\n".join(out)
 
 
 def fdate(d, lg):
@@ -77,6 +106,10 @@ nav.bc{font-size:14px;color:var(--mut);margin:26px 0 10px}nav.bc a{color:var(--m
 .tag{font-weight:700;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--y);color:#000}.tag.monde{background:transparent;color:#fff;border:1px solid #fff}
 h1{font:700 clamp(30px,5vw,46px)/1.12 "Reem Kufi",Figtree,sans-serif;margin:14px 0 18px}[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
 .lead{font-size:19px;color:#e6e6e6;margin:0 0 22px}
+.body{font-size:18px;line-height:1.7;color:#e9e9e9}.body h2{font:700 24px/1.25 "Reem Kufi",Figtree,sans-serif;color:#fff;margin:32px 0 10px}[dir=rtl] .body h2{font-family:"IBM Plex Sans Arabic",sans-serif}
+.body p{margin:0 0 16px}.body ul{margin:0 0 18px;padding-inline-start:22px}.body li{margin:6px 0}.body strong{color:#fff}
+.ess{background:#0d0d0d;border-inline-start:4px solid var(--y);border-radius:8px;padding:14px 18px;margin:0 0 22px}.ess strong{color:var(--y)}.ess ul{margin:8px 0 0;padding-inline-start:20px}
+.by{font-size:14px;color:var(--mut);margin:8px 0 18px}.tag.orig{background:#fff;color:#000}
 .src{border-top:1px solid var(--rule);padding-top:14px;font-size:15px}.src ul{margin:6px 0 0;padding-inline-start:20px}
 .share{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:14px;color:var(--mut);margin:18px 0}.share a{color:#fff;font-weight:700;text-decoration:none;padding:8px 2px}
 .nl{background:var(--card);border:1px solid var(--y);border-radius:16px;padding:22px;margin:30px 0;text-align:center}.nl h2{margin:0 0 6px;font:700 24px "Reem Kufi",Figtree,sans-serif}[dir=rtl] .nl h2{font-family:"IBM Plex Sans Arabic",sans-serif}
@@ -138,7 +171,13 @@ def article(a, lg, latest):
         "isBasedOn": [u[1] for u in a.get("u", [])],
     }
     extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
-    cat = "maroc" if a["c"] == "maroc" else "monde"
+    cat = a["c"] if a["c"] in ("maroc", "monde") else "maroc"
+    orig = a.get("type") == "analyse"
+    kp = a.get("k", {}).get(lg) or []
+    ess = ("<div class=\"ess\"><strong>" + E(T["ess"][lg]) + "</strong><ul>" + "".join("<li>" + E(x) + "</li>" for x in kp) + "</ul></div>") if kp else ""
+    body = a.get("x", {}).get(lg) or ""
+    bodyh = ("<div class=\"body\">" + md(body) + "</div>") if body else ""
+    tagh = ("<span class=\"tag orig\">" + E(tx(a.get("tag"), lg) or T["orig"][lg]) + "</span>") if orig else ("<span class=\"tag " + cat + "\">" + E(T[cat][lg]) + "</span><span>" + E(tx(a["r"], lg)) + "</span>")
     url = SITE + path(a["slug"], lg)
     q = lambda x: __import__("urllib.parse").parse.quote(x, safe="")
     srcs = "".join(f'<li><a href="{E(u[1])}" target="_blank" rel="noopener">{E(u[0])}</a></li>' for u in a.get("u", []))
@@ -148,9 +187,11 @@ def article(a, lg, latest):
     return head(lg, t, s[:160], path(a["slug"], lg), alts, extra) + f"""
 <nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a> › <a href="{PREFIX[lg] or ''}/archives.html">{E(T['all'][lg])}</a></nav>
 <article>
-<div class="meta"><span class="tag {cat}">{E(T[cat][lg])}</span><span>{E(tx(a['r'], lg))}</span><time datetime="{a['d']}">{fdate(a['d'], lg)}</time></div>
+<div class="meta">{tagh}<time datetime="{a['d']}">{fdate(a['d'], lg)}</time></div>
 <h1>{E(t)}</h1>
 <p class="lead">{E(s)}</p>
+<p class="by">{E(T['by'][lg])}</p>
+{ess}{bodyh}
 <div class="src"><strong>{E(T['src'][lg])}</strong><ul>{srcs}</ul></div>
 <div class="share"><span>{E(T['share'][lg])}</span><a href="https://wa.me/?text={q(t + ' · IA212 ' + url)}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/sharing/share-offsite/?url={q(url)}" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/intent/post?text={q(t + ' · IA212')}&url={q(url)}" target="_blank" rel="noopener">X</a></div>
 </article>
@@ -162,7 +203,7 @@ def article(a, lg, latest):
 def archives(arts, lg):
     alts = {l: f"{PREFIX[l]}/archives.html" for l in LANGS}
     items = "".join(
-        f'<li><a href="{path(a["slug"], lg)}">{E(tx(a["t"], lg))}</a><time datetime="{a["d"]}">{fdate(a["d"], lg)} · {E(T["maroc" if a["c"] == "maroc" else "monde"][lg])}</time></li>'
+        f'<li><a href="{path(a["slug"], lg)}">{E(tx(a["t"], lg))}</a><time datetime="{a["d"]}">{fdate(a["d"], lg)} · {E(tx(a.get("tag"), lg) or T["orig"][lg]) if a.get("type") == "analyse" else E(T["maroc" if a["c"] == "maroc" else "monde"][lg])}</time></li>'
         for a in arts)
     return head(lg, T["arch"][lg], T["archd"][lg], alts[lg], alts) + f"""
 <nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a></nav>
@@ -184,6 +225,16 @@ def main():
         known[slug] = {"slug": slug, "c": it["c"], "d": it["d"],
                        "r": {l: tx(it["r"], l) for l in LANGS}, "t": {l: tx(it["t"], l) for l in LANGS},
                        "s": {l: tx(it["s"], l) for l in LANGS}, "u": it.get("u", [])}
+        for k in ("x", "k"):
+            if it.get(k):
+                known[slug][k] = it[k]
+    for an in news.get("analyses", []):
+        if not tx(an.get("t"), "fr"):
+            continue
+        slug = slugify(an["d"], an["t"]["fr"])
+        known[slug] = {"slug": slug, "type": "analyse", "c": "maroc", "d": an["d"], "tag": an.get("tag", {}),
+                       "r": {l: "" for l in LANGS}, "t": {l: tx(an["t"], l) for l in LANGS},
+                       "s": {l: tx(an["chapo"], l) for l in LANGS}, "x": an.get("body", {}), "u": an.get("u", [])}
     arts = sorted(known.values(), key=lambda a: (a["d"], a["slug"]), reverse=True)
     json.dump({"articles": arts}, open(ap, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     latest = arts[:7]

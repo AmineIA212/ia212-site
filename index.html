@@ -243,6 +243,27 @@ header nav a:hover{background:rgba(255,255,255,.12)}
   </div>
 </section>
 
+<style>
+#art .wrap{display:grid}
+.artc{display:grid;gap:12px;background:linear-gradient(135deg,#141414,#0b0b0b);border:1px solid var(--y);border-radius:18px;padding:clamp(20px,4vw,36px);text-decoration:none;color:inherit}
+.artc .k{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.artc .k b{background:var(--y);color:#000;border-radius:999px;padding:3px 10px;font-size:13px}
+.artc h2{font-size:clamp(26px,3.4vw,40px);margin:0;line-height:1.15}
+.artc p{margin:0;color:#d6d6d6;font-size:17px;max-width:70ch}
+.artc .go2{font-weight:700;color:var(--y)}
+.artc:hover h2{color:var(--y)}
+</style>
+<section class="band" id="art" aria-labelledby="h-art" hidden>
+  <div class="wrap">
+    <a class="artc" id="artl" href="/archives.html">
+      <span class="k"><b data-i="art-k">L'article du jour</b><span id="art-d"></span></span>
+      <h2 id="h-art"></h2>
+      <p id="art-c"></p>
+      <span class="go2" data-i="art-go">Lire l'article →</span>
+    </a>
+  </div>
+</section>
+
 
 
 <style>
@@ -452,6 +473,8 @@ const I={
 "g-l1":["Actus","News","الأخبار"],
 "g-l2":["Data centers géants","Giant data centres","مراكز البيانات العملاقة"],
 "g-more":["Voir toutes dans le fil","See all in the feed","عرض الكل في الأخبار"],
+"art-k":["L'article du jour","Today's article","مقال اليوم"],
+"art-go":["Lire l'article →","Read the article →","اقرأ المقال ←"],
 "n7":["Archives","Archive","الأرشيف"],
 "contact":["Contact :","Contact:","للتواصل:","Twasel:"],
 "share":["Partager :","Share:","شارك:","Partagi:"],
@@ -543,6 +566,8 @@ const hero=()=>{
     $("tr-w").textContent=tx(J.mot.w);$("tr-d").textContent=tx(J.mot.def);
     $("tr-t").textContent=tx(J.prompt.titre);$("tr-p").textContent=tx(J.prompt.p);
   }
+  const A=(D.analyses||[]).slice().sort((a,b)=>b.d.localeCompare(a.d))[0];
+  if(A){$("art").hidden=false;$("h-art").textContent=tx(A.t);$("art-c").textContent=tx(A.chapo);$("art-d").textContent=(A.tag?tx(A.tag)+" · ":"")+fd(A.d);$("artl").href=(lg==="fr"?"":"/"+lg)+"/a/"+slug(A)+".html"}
   window.__tk=S.slice(0,9).map(n=>tx(n.t));window.__tkStart&&window.__tkStart();
   const U=D.une;
   if(!U)return;
