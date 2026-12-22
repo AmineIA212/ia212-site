@@ -1,0 +1,247 @@
+[
+ {
+  "g": [
+   35.06,
+   -90.03
+  ],
+  "n": "Colossus 2",
+  "o": "xAI / SpaceXAI",
+  "p": {
+   "fr": "Memphis, États-Unis",
+   "en": "Memphis, USA",
+   "ar": "ممفيس، الولايات المتحدة"
+  },
+  "f": {
+   "fr": "Le plus puissant du monde en calcul : environ 1,5 million d'équivalents GPU H100. Son petit frère, Colossus 1, avait été monté en 122 jours seulement.",
+   "en": "The world's most powerful by compute: about 1.5 million H100-equivalent GPUs. Its little brother, Colossus 1, was built in just 122 days.",
+   "ar": "الأقوى في العالم من حيث قدرة الحوسبة: نحو 1,5 مليون وحدة معالجة رسومية مكافئة لـH100. وقد بُني سلفه Colossus 1 في 122 يوماً فقط."
+  },
+  "s": [
+   "Epoch AI",
+   "https://epoch.ai/data/data-centers?view=table"
+  ]
+ },
+ {
+  "g": [
+   41.72,
+   -86.48
+  ],
+  "n": "Project Rainier",
+  "o": "Amazon · Anthropic",
+  "p": {
+   "fr": "New Carlisle, États-Unis",
+   "en": "New Carlisle, USA",
+   "ar": "نيو كارلايل، الولايات المتحدة"
+  },
+  "f": {
+   "fr": "Le plus gros consommateur d'électricité de tous les data centers IA : plus de 1 000 MW de puissance informatique, l'équivalent d'une grande ville.",
+   "en": "The biggest power user of all AI data centres: over 1,000 MW of IT power, as much as a large city.",
+   "ar": "الأكبر استهلاكاً للكهرباء بين مراكز بيانات الذكاء الاصطناعي: أكثر من 1000 ميغاواط من القدرة المعلوماتية، أي ما يعادل مدينة كبيرة."
+  },
+  "s": [
+   "Epoch AI",
+   "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity"
+  ]
+ },
+ {
+  "g": [
+   32.45,
+   -99.73
+  ],
+  "n": "Stargate Abilene",
+  "o": "OpenAI · Oracle",
+  "p": {
+   "fr": "Abilene, Texas",
+   "en": "Abilene, Texas",
+   "ar": "أبيلين، تكساس"
+  },
+  "f": {
+   "fr": "1,2 GW répartis sur 8 bâtiments, là où poussaient encore des broussailles quelques années plus tôt. C'est ici qu'OpenAI a entraîné GPT-5.5.",
+   "en": "1.2 GW across 8 buildings, on land that was scrubland only a few years earlier. OpenAI trained GPT-5.5 here.",
+   "ar": "1,2 جيغاواط موزعة على 8 مبانٍ، في أرض كانت قبل سنوات قليلة مجرد شجيرات. وهنا درّبت OpenAI نموذج GPT-5.5."
+  },
+  "s": [
+   "OpenAI",
+   "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age/"
+  ]
+ },
+ {
+  "g": [
+   32.45,
+   -91.7
+  ],
+  "n": "Hyperion",
+  "o": "Meta",
+  "p": {
+   "fr": "Louisiane, États-Unis",
+   "en": "Louisiana, USA",
+   "ar": "لويزيانا، الولايات المتحدة"
+  },
+  "f": {
+   "fr": "Objectif 5 GW. Selon Mark Zuckerberg, le site couvrira une bonne partie de la surface de Manhattan, pour plus de 50 milliards de dollars d'investissement.",
+   "en": "Target: 5 GW. Mark Zuckerberg says the site will cover a large part of Manhattan's footprint, with over $50 billion invested.",
+   "ar": "الهدف: 5 جيغاواط. ويقول مارك زوكربيرغ إن الموقع سيغطي جزءاً كبيراً من مساحة مانهاتن، باستثمار يفوق 50 مليار دولار."
+  },
+  "s": [
+   "TechCrunch",
+   "https://techcrunch.com/2025/07/14/mark-zuckerberg-says-meta-is-building-a-5gw-ai-data-center"
+  ]
+ },
+ {
+  "g": [
+   42.71,
+   -87.9
+  ],
+  "n": "Fairwater",
+  "o": "Microsoft",
+  "p": {
+   "fr": "Wisconsin, États-Unis",
+   "en": "Wisconsin, USA",
+   "ar": "ويسكونسن، الولايات المتحدة"
+  },
+  "f": {
+   "fr": "Construit sur un ancien site de Foxconn : sa seule zone de stockage s'étend sur la longueur de cinq terrains de football.",
+   "en": "Built on a former Foxconn site: its storage area alone stretches the length of five football fields.",
+   "ar": "بُني على موقع سابق لشركة Foxconn: وتمتد منطقة التخزين وحدها على طول خمسة ملاعب لكرة القدم."
+  },
+  "s": [
+   "Microsoft",
+   "https://blogs.microsoft.com/blog/2025/09/18/inside-the-worlds-most-powerful-ai-datacenter/"
+  ]
+ },
+ {
+  "g": [
+   40.08,
+   -82.8
+  ],
+  "n": "Prometheus",
+  "o": "Meta",
+  "p": {
+   "fr": "Ohio, États-Unis",
+   "en": "Ohio, USA",
+   "ar": "أوهايو، الولايات المتحدة"
+  },
+  "f": {
+   "fr": "L'un des premiers « superclusters » d'IA à atteindre 1 GW, prévu pour 2026 selon Meta.",
+   "en": "One of the first AI 'superclusters' to reach 1 GW, planned for 2026 according to Meta.",
+   "ar": "من أوائل «العناقيد الفائقة» للذكاء الاصطناعي التي تبلغ 1 جيغاواط، ومن المرتقب تشغيله في 2026 حسب Meta."
+  },
+  "s": [
+   "TechCrunch",
+   "https://techcrunch.com/2025/07/14/mark-zuckerberg-says-meta-is-building-a-5gw-ai-data-center"
+  ]
+ },
+ {
+  "g": [
+   40.84,
+   111.75
+  ],
+  "n": "Inner Mongolia Information Park",
+  "o": "China Telecom",
+  "p": {
+   "fr": "Mongolie-Intérieure, Chine",
+   "en": "Inner Mongolia, China",
+   "ar": "منغوليا الداخلية، الصين"
+  },
+  "f": {
+   "fr": "Le plus grand pôle de data centers au monde en puissance installée : plus de 3 000 MW au total.",
+   "en": "The world's largest data centre hub by installed power: over 3,000 MW in total.",
+   "ar": "أكبر تجمع لمراكز البيانات في العالم من حيث القدرة المركّبة: أكثر من 3000 ميغاواط إجمالاً."
+  },
+  "s": [
+   "The Nation",
+   "https://www.nationthailand.com/business/tech/40070832"
+  ]
+ },
+ {
+  "g": [
+   39.53,
+   -119.6
+  ],
+  "n": "The Citadel",
+  "o": "Switch",
+  "p": {
+   "fr": "Nevada, États-Unis",
+   "en": "Nevada, USA",
+   "ar": "نيفادا، الولايات المتحدة"
+  },
+  "f": {
+   "fr": "L'un des plus grands campus de data centers au monde, avec une capacité de 650 MW.",
+   "en": "One of the world's largest data centre campuses, with 650 MW of capacity.",
+   "ar": "من أكبر مجمعات مراكز البيانات في العالم، بقدرة 650 ميغاواط."
+  },
+  "s": [
+   "TelQuel",
+   "https://telquel.ma/2026/05/05/moroccos-risky-bet-on-ai-mega-data-centers_1986659"
+  ]
+ },
+ {
+  "g": [
+   23.72,
+   -15.94
+  ],
+  "n": "Igoudar Dakhla",
+  "o": "Maroc",
+  "ma": 1,
+  "p": {
+   "fr": "Dakhla, Maroc",
+   "en": "Dakhla, Morocco",
+   "ar": "الداخلة، المغرب"
+  },
+  "f": {
+   "fr": "Projet de 500 MW alimenté à 100 % par les énergies renouvelables : à lui seul, plus que la puissance cumulée des cinq premiers pays africains du secteur.",
+   "en": "A 500 MW project powered 100% by renewables: on its own, more than the combined capacity of Africa's top five countries in the sector.",
+   "ar": "مشروع بقدرة 500 ميغاواط يعمل كلياً بالطاقات المتجددة: يفوق وحده القدرة المجمّعة لأول خمس دول إفريقية في القطاع."
+  },
+  "s": [
+   "AllAfrica",
+   "https://fr.allafrica.com/stories/202608100156.html"
+  ]
+ },
+ {
+  "g": [
+   33.37,
+   -7.58
+  ],
+  "n": "Data center IA de Nouaceur",
+  "o": "Maroc",
+  "ma": 1,
+  "p": {
+   "fr": "Nouaceur, Maroc",
+   "en": "Nouaceur, Morocco",
+   "ar": "النواصر، المغرب"
+  },
+  "f": {
+   "fr": "Deuxième mégaprojet marocain dédié à l'IA, avec lui aussi une capacité visée de 500 MW.",
+   "en": "Morocco's second AI mega-project, also targeting 500 MW of capacity.",
+   "ar": "ثاني مشروع مغربي ضخم مخصص للذكاء الاصطناعي، بقدرة مستهدفة تبلغ بدورها 500 ميغاواط."
+  },
+  "s": [
+   "TelQuel",
+   "https://telquel.ma/2026/05/05/moroccos-risky-bet-on-ai-mega-data-centers_1986659"
+  ]
+ },
+ {
+  "g": [
+   34.02,
+   -6.84
+  ],
+  "n": "Jazari Root",
+  "o": "Maroc",
+  "ma": 1,
+  "p": {
+   "fr": "Rabat, Maroc",
+   "en": "Rabat, Morocco",
+   "ar": "الرباط، المغرب"
+  },
+  "f": {
+   "fr": "Le futur data center souverain du Maroc : 50 MW prévus entre 2027 et 2029, au cœur du réseau d'instituts Jazari.",
+   "en": "Morocco's future sovereign data centre: 50 MW planned for 2027-2029, at the heart of the Jazari institutes network.",
+   "ar": "مركز البيانات السيادي المستقبلي للمغرب: 50 ميغاواط مرتقبة بين 2027 و2029، في قلب شبكة معاهد الجزري."
+  },
+  "s": [
+   "TelQuel",
+   "https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"
+  ]
+ }
+]

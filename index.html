@@ -111,6 +111,14 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 #gc{display:block;width:100%;aspect-ratio:1/1;touch-action:pan-y;cursor:grab;-webkit-tap-highlight-color:transparent}
 #gc:active{cursor:grabbing}
 .gcnt{margin:4px 0 0;font-weight:700;color:var(--y);font-size:15px}
+.glg{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:4px}
+.glg button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #3a3a3a;background:transparent;color:#fff;font:600 14px Figtree,"IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.glg button[aria-pressed=false]{opacity:.45}
+.glg .dot{width:10px;height:10px;border-radius:50%;background:var(--y)}
+.glg .dia{width:9px;height:9px;background:#fff;transform:rotate(45deg)}
+.gb .gn{margin:0 0 4px;font-weight:700;font-size:15px}
+.gb .gf{margin:0 0 8px;font-size:14px;line-height:1.45;color:#ddd}
+.gb .gs{font-size:13px;font-weight:600;color:var(--y)}
 .gb{position:absolute;z-index:3;width:min(300px,88%);background:#111;border:1px solid var(--y);border-radius:12px;padding:12px 14px;text-align:start;box-shadow:0 12px 30px rgba(0,0,0,.7);transform:translate(-50%,calc(-100% - 14px))}
 .gb.below{transform:translate(-50%,14px)}
 .gb .gp{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
@@ -128,8 +136,9 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 <section class="band" id="globe" aria-labelledby="h-gl">
   <div class="wrap">
     <h2 id="h-gl" data-i="h-gl">Le monde de l'IA aujourd'hui</h2>
-    <p class="gsub" data-i="p-gl">Chaque point lumineux est une actu. Touchez-le pour la lire, faites tourner le globe du doigt.</p>
+    <p class="gsub" data-i="p-gl">Les points jaunes sont les actus du jour, les losanges les plus grands data centers du monde. Touchez-les pour en savoir plus.</p>
     <div class="gwrap" id="gw"><canvas id="gc" role="img" aria-label="Globe des actualités IA"></canvas><div class="gb" id="gb" role="dialog" hidden></div></div>
+    <div class="glg"><button type="button" id="gtn" aria-pressed="true"><i class="dot"></i><span data-i="g-l1">Actus</span></button><button type="button" id="gtd" aria-pressed="true"><i class="dia"></i><span data-i="g-l2">Data centers géants</span></button></div>
     <p class="gcnt" id="gcnt"></p>
   </div>
 </section>
@@ -434,8 +443,12 @@ const I={
 "copied":["Copié !","Copied!","تم النسخ!"],
 "more":["Voir plus d'actualités","Show more news","عرض المزيد من الأخبار"],
 "h-gl":["Le monde de l'IA aujourd'hui","The world of AI today","عالم الذكاء الاصطناعي اليوم"],
-"p-gl":["Chaque point lumineux est une actu. Touchez-le pour la lire, faites tourner le globe du doigt.","Each glowing dot is a story. Tap it to read, spin the globe with your finger.","كل نقطة مضيئة خبر. المسها لقراءته، وأدر الكرة بإصبعك."],
+"p-gl":["Les points jaunes sont les actus du jour, les losanges les plus grands data centers du monde. Touchez-les pour en savoir plus.","Yellow dots are today's stories, diamonds the world's biggest data centres. Tap them to learn more.","النقاط الصفراء هي أخبار اليوم، والمعيّنات أكبر مراكز البيانات في العالم. المسها لمعرفة المزيد."],
 "g-n":["actu(s)","stor(ies)","خبر"],
+"g-dc":["data centers","data centres","مراكز بيانات"],
+"g-dc1":["Data center","Data centre","مركز بيانات"],
+"g-l1":["Actus","News","الأخبار"],
+"g-l2":["Data centers géants","Giant data centres","مراكز البيانات العملاقة"],
 "g-more":["Voir toutes dans le fil","See all in the feed","عرض الكل في الأخبار"],
 "contact":["Contact :","Contact:","للتواصل:","Twasel:"],
 "share":["Partager :","Share:","شارك:","Partagi:"],
@@ -550,7 +563,7 @@ const statics=()=>{
   $("steps").innerHTML=T.map(([d,t])=>`<li><time datetime="${d}">${sd(d)}</time><span>${esc(t[i])}</span></li>`).join("");
   $("jz").innerHTML=J.map(([n,c,p,s])=>`<div><h3>${esc(n[i])}</h3><p class="city">${esc(c[i])}</p><p>${esc(p[i])}</p><span class="st">${esc(s[i])}</span></div>`).join("");
 };
-const GL={dots:null,mk:[],c:-7,t:28,run:false,vis:true,open:null,drag:null,ph:0,w:0,h:0,R:0,dpr:1,ctx:null};
+const GL={dc:[],showN:true,showD:true,dots:null,mk:[],c:-7,t:28,run:false,vis:true,open:null,drag:null,ph:0,w:0,h:0,R:0,dpr:1,ctx:null};
 window.__GL=GL;const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const gProj=(la,lo)=>{const p=la*Math.PI/180,l=(lo-GL.c)*Math.PI/180,t=GL.t*Math.PI/180;
   const x=Math.cos(p)*Math.sin(l),y=Math.cos(t)*Math.sin(p)-Math.sin(t)*Math.cos(p)*Math.cos(l),z=Math.sin(t)*Math.sin(p)+Math.cos(t)*Math.cos(p)*Math.cos(l);
@@ -566,10 +579,12 @@ const gDraw=()=>{const c=GL.ctx;if(!c||!GL.dots)return;const{w,h,R}=GL;c.clearRe
   const D=GL.dots;for(let i=0;i<D.length;i+=3){const[x,y,z]=gProj(D[i]/10,D[i+1]/10);if(z<=0)continue;const m=D[i+2],s=(.7+1.3*z)*R/260;
     if(m){c.fillStyle=`rgba(234,255,0,${.6+.4*z})`;c.beginPath();c.arc(x,y,s*.62,0,7);c.fill()}else{c.fillStyle=`rgba(255,255,255,${.08+.32*z})`;c.fillRect(x-s/2,y-s/2,s,s)}}
   GL.ph=(GL.ph+0.012)%1;
-  for(const g of GL.mk){const[x,y,z]=gProj(g.la,g.lo);g.x=x;g.y=y;g.z=z;if(z<=0.04)continue;const r=(3.5+2.2*Math.sqrt(g.items.length))*R/240;
+  for(const g of GL.mk){const[x,y,z]=gProj(g.la,g.lo);g.x=x;g.y=y;g.z=z;if(z<=0.04||!GL.showN)continue;const r=(3.5+2.2*Math.sqrt(g.items.length))*R/240;
     for(const k of[0,.5]){const q=(GL.ph+k)%1;c.beginPath();c.arc(x,y,r*(1+q*2.2),0,7);c.strokeStyle=`rgba(234,255,0,${(1-q)*.7*z})`;c.lineWidth=1.5;c.stroke()}
     if(g.ma){c.beginPath();c.arc(x,y,r*3,0,7);const hg=c.createRadialGradient(x,y,0,x,y,r*3);hg.addColorStop(0,"rgba(234,255,0,.35)");hg.addColorStop(1,"rgba(234,255,0,0)");c.fillStyle=hg;c.fill()}
-    c.beginPath();c.arc(x,y,r,0,7);c.fillStyle="#eaff00";c.fill();c.strokeStyle="#000";c.lineWidth=1.5;c.stroke()}};
+    c.beginPath();c.arc(x,y,r,0,7);c.fillStyle="#eaff00";c.fill();c.strokeStyle="#000";c.lineWidth=1.5;c.stroke()}
+  if(GL.showD)for(const d of GL.dc){const[x,y,z]=gProj(d.g[0],d.g[1]);d.x=x;d.y=y;d.z=z;if(z<=0.04)continue;const k=(5+1.5*z)*R/240;
+    c.save();c.translate(x,y);c.rotate(Math.PI/4);c.globalAlpha=.55+.45*z;c.fillStyle=d.ma?"#eaff00":"#fff";c.fillRect(-k,-k,2*k,2*k);c.strokeStyle="#000";c.lineWidth=1.5;c.strokeRect(-k,-k,2*k,2*k);c.restore()}};
 const gLoop=()=>{if(!GL.run)return;if(GL.vis){if(!GL.drag&&!GL.open&&!RM)GL.c=(GL.c+0.07+540)%360-180;gDraw()}requestAnimationFrame(gLoop)};
 const gClose=()=>{GL.open=null;$("gb").hidden=true};
 const gGo=n=>{gClose();cat="all";q="";$("q").value="";document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c==="all"?"true":"false"));
@@ -581,8 +596,16 @@ const gOpen=g=>{GL.open=g;const b=$("gb");b.replaceChildren();
   b.append(hd,ul);if(g.items.length>3){const m=document.createElement("button");m.type="button";m.className="gm";m.textContent="+ "+(g.items.length-3)+" · "+u("g-more");
     m.onclick=e=>{e.stopPropagation();gClose();cat=g.ma?"maroc":"all";q="";$("q").value="";lim=40;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===cat?"true":"false"));draw();$("actu").scrollIntoView({behavior:RM?"auto":"smooth"})};b.append(m)}
   b.style.left=Math.min(Math.max(g.x,150),GL.w-150)+"px";b.style.top=g.y+"px";b.classList.toggle("below",g.y<GL.h*.45);b.hidden=false};
+const gOpenDc=d=>{GL.open=d;const b=$("gb");b.replaceChildren();
+  const hd=document.createElement("div");hd.className="gp";const t=document.createElement("b");t.textContent="◆ "+u("g-dc1")+" · "+tx(d.p);
+  const x=document.createElement("button");x.type="button";x.className="gx";x.textContent="✕";x.setAttribute("aria-label","Fermer");x.onclick=e=>{e.stopPropagation();gClose()};hd.append(t,x);
+  const h=document.createElement("p");h.className="gn";h.textContent=d.n+" · "+d.o;const f=document.createElement("p");f.className="gf";f.textContent=tx(d.f);
+  const a=document.createElement("a");a.className="gs";a.href=d.s[1];a.target="_blank";a.rel="noopener";a.textContent=u("src")+d.s[0]+" ↗";
+  b.append(hd,h,f,a);b.style.left=Math.min(Math.max(d.x,150),GL.w-150)+"px";b.style.top=d.y+"px";b.classList.toggle("below",d.y<GL.h*.45);b.hidden=false};
+const gCount=()=>{$("gcnt").textContent=S.length+" "+u("g-n")+" · "+GL.mk.length+(lg==="ar"?" موقعاً":lg==="en"?" places":" lieux")+(GL.dc.length?" · "+GL.dc.length+" "+u("g-dc"):"")};
 const gInit=()=>{if(GL.run||!D)return;GL.mk=gGroups();if(!GL.mk.length)return;$("globe").hidden=false;
-  $("gcnt").textContent=S.length+" "+u("g-n")+" · "+GL.mk.length+(lg==="ar"?" موقعاً":lg==="en"?" places":" lieux");
+  gCount();
+  fetch("datacenters.json").then(r=>r.json()).then(d=>{GL.dc=d;gCount()}).catch(()=>{});
   fetch("globe-dots.json").then(r=>r.json()).then(d=>{GL.dots=d;gSize();GL.run=true;gLoop();
     new ResizeObserver(()=>{gSize();gClose()}).observe($("gw"));
     if("IntersectionObserver" in window)new IntersectionObserver(e=>{GL.vis=e[0].isIntersecting},{rootMargin:"100px"}).observe($("gc"));
@@ -591,8 +614,10 @@ const gInit=()=>{if(GL.run||!D)return;GL.mk=gGroups();if(!GL.mk.length)return;$(
     cv.addEventListener("pointermove",e=>{const d=GL.drag;if(!d)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;d.m=Math.max(d.m,Math.hypot(dx,dy));
       if(d.m>4){if(!cv.hasPointerCapture(d.id))try{cv.setPointerCapture(d.id)}catch(_){}GL.c=d.c-dx*90/GL.R;if(e.pointerType==="mouse")GL.t=Math.max(-50,Math.min(60,d.t+dy*60/GL.R));gClose()}});
     const up=e=>{const d=GL.drag;GL.drag=null;if(!d||d.m>4)return;const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
-      let best=null,bd=1e9;for(const g of GL.mk){if(!(g.z>0.04))continue;const dd=Math.hypot(g.x-px,g.y-py);if(dd<bd){bd=dd;best=g}}
-      if(best&&bd<Math.max(22,(3.5+2.2*Math.sqrt(best.items.length))*GL.R/240+12)){e.stopPropagation();gOpen(best)}else gClose()};
+      let best=null,bd=1e9;for(const g of GL.showN?GL.mk:[]){if(!(g.z>0.04))continue;const dd=Math.hypot(g.x-px,g.y-py);if(dd<bd){bd=dd;best=g}}
+      for(const d of GL.showD?GL.dc:[]){if(!(d.z>0.04))continue;const dd=Math.hypot(d.x-px,d.y-py)-2;if(dd<bd){bd=dd;best=d}}
+      const lim=best&&best.items?(3.5+2.2*Math.sqrt(best.items.length))*GL.R/240+12:16;
+      if(best&&bd<Math.max(22,lim)){e.stopPropagation();best.items?gOpen(best):gOpenDc(best)}else gClose()};
     cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",()=>{GL.drag=null});
     cv.addEventListener("click",e=>e.stopPropagation());$("gb").addEventListener("click",e=>e.stopPropagation());
     document.addEventListener("click",()=>{if(GL.open)gClose()});
@@ -603,7 +628,7 @@ const tkShow=()=>{const el=$("tk"),L=window.__tk||[];if(!L.length)return;const o
   if(old&&!matchMedia("(prefers-reduced-motion: reduce)").matches){old.className="out";setTimeout(put,430)}else put();
   tkI++};
 window.__tkStart=()=>{clearInterval(tkT);tkI=0;tkShow();tkT=setInterval(tkShow,4500)};
-const render=()=>{statics();hero();draw();if(GL.run){gClose();$("gcnt").textContent=S.length+" "+u("g-n")+" · "+GL.mk.length+(lg==="ar"?" موقعاً":lg==="en"?" places":" lieux")}};
+const render=()=>{statics();hero();draw();if(GL.run){gClose();gCount()}};
 
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{
   lg=b.dataset.l;
@@ -617,6 +642,8 @@ document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",
 }));
 $("q").addEventListener("input",e=>{q=e.target.value;lim=8;draw()});
 $("more").addEventListener("click",()=>{lim+=8;draw()});
+$("gtn").addEventListener("click",e=>{e.stopPropagation();GL.showN=!GL.showN;e.currentTarget.setAttribute("aria-pressed",GL.showN);gClose()});
+$("gtd").addEventListener("click",e=>{e.stopPropagation();GL.showD=!GL.showD;e.currentTarget.setAttribute("aria-pressed",GL.showD);gClose()});
 const tkClose=()=>{tkOpen=false;$("tkb").hidden=true;$("tkr").setAttribute("aria-expanded","false")};
 const tkToggle=()=>{if(tkOpen){tkClose();return}if(!tkCur)return;$("tkt").textContent=tkCur;tkOpen=true;$("tkb").hidden=false;$("tkr").setAttribute("aria-expanded","true")};
 $("tkr").addEventListener("click",e=>{e.stopPropagation();tkToggle()});
