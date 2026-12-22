@@ -202,6 +202,38 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 </section>
 
 <style>
+#globe{border-top:1px solid var(--rule)}
+#globe .wrap{display:grid;gap:10px;justify-items:center;text-align:center}
+#globe h2{font-size:clamp(26px,3vw,36px)}
+#globe .gsub{color:var(--mut);margin:0;max-width:52ch}
+.gwrap{position:relative;width:100%;max-width:560px;margin-top:6px}
+#gc{display:block;width:100%;touch-action:pan-y;cursor:grab;-webkit-tap-highlight-color:transparent}
+#gc:active{cursor:grabbing}
+.gcnt{margin:4px 0 0;font-weight:700;color:var(--y);font-size:15px}
+.gb{position:absolute;z-index:3;width:min(300px,88%);background:#111;border:1px solid var(--y);border-radius:12px;padding:12px 14px;text-align:start;box-shadow:0 12px 30px rgba(0,0,0,.7);transform:translate(-50%,calc(-100% - 14px))}
+.gb.below{transform:translate(-50%,14px)}
+.gb .gp{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.gb .gp b{color:var(--y);font-size:14px}
+.gb .gx{border:0;background:transparent;color:var(--y);font-size:15px;width:30px;height:30px;border-radius:8px;cursor:pointer;flex:none}
+.gb ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.gb li button{all:unset;display:block;cursor:pointer;font-weight:600;font-size:14px;line-height:1.35;padding:6px 0;color:#fff}
+.gb li button:hover,.gb li button:focus-visible{color:var(--y)}
+.gb li button::after{content:" →";color:var(--y)}
+[dir=rtl] .gb li button::after{content:" ←"}
+.gb .gm{all:unset;cursor:pointer;display:block;font-size:13px;font-weight:600;color:var(--y);margin-top:6px;text-decoration:underline;text-underline-offset:3px}
+.card.flash{animation:flash 1.6s ease-out}
+@keyframes flash{0%{box-shadow:0 0 0 3px var(--y)}100%{box-shadow:0 0 0 0 transparent}}
+</style>
+<section class="band" id="globe" aria-labelledby="h-gl" hidden>
+  <div class="wrap">
+    <h2 id="h-gl" data-i="h-gl">Le monde de l'IA aujourd'hui</h2>
+    <p class="gsub" data-i="p-gl">Chaque point lumineux est une actu. Touchez-le pour la lire, faites tourner le globe du doigt.</p>
+    <div class="gwrap" id="gw"><canvas id="gc" role="img" aria-label="Globe des actualités IA"></canvas><div class="gb" id="gb" role="dialog" hidden></div></div>
+    <p class="gcnt" id="gcnt"></p>
+  </div>
+</section>
+
+<style>
 #actu .top{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;margin-bottom:22px}
 #actu h2{font-size:clamp(30px,3.6vw,42px)}
 #actu .sub{margin:6px 0 0;color:var(--mut)}
@@ -399,6 +431,10 @@ const I={
 "copy":["Copier le prompt","Copy the prompt","انسخ الأمر"],
 "copied":["Copié !","Copied!","تم النسخ!"],
 "more":["Voir plus d'actualités","Show more news","عرض المزيد من الأخبار"],
+"h-gl":["Le monde de l'IA aujourd'hui","The world of AI today","عالم الذكاء الاصطناعي اليوم"],
+"p-gl":["Chaque point lumineux est une actu. Touchez-le pour la lire, faites tourner le globe du doigt.","Each glowing dot is a story. Tap it to read, spin the globe with your finger.","كل نقطة مضيئة خبر. المسها لقراءته، وأدر الكرة بإصبعك."],
+"g-n":["actu(s)","stor(ies)","خبر"],
+"g-more":["Voir toutes dans le fil","See all in the feed","عرض الكل في الأخبار"],
 "contact":["Contact :","Contact:","للتواصل:","Twasel:"],
 "share":["Partager :","Share:","شارك:","Partagi:"],
 "n6":["À propos","About","من نحن","3lina"],
@@ -465,7 +501,7 @@ const share=t=>{const m=encodeURIComponent(t+" · IA212"),url=encodeURIComponent
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 
 let D=null,S=[],cat="all",q="",st="load",lim=8;
-const card=n=>`<article class="card"><div class="meta"><span class="tag ${n.c}">${u(n.c==="maroc"?"maroc":"monde")}</span><span>${esc(tx(n.r))}</span><time datetime="${esc(n.d)}">${fd(n.d)}</time></div><h3>${esc(tx(n.t))}</h3><p>${esc(tx(n.s))}</p><div class="src">${links(n.u)}</div>${share(tx(n.t))}</article>`;
+const card=n=>`<article class="card" id="n-${S.indexOf(n)}"><div class="meta"><span class="tag ${n.c}">${u(n.c==="maroc"?"maroc":"monde")}</span><span>${esc(tx(n.r))}</span><time datetime="${esc(n.d)}">${fd(n.d)}</time></div><h3>${esc(tx(n.t))}</h3><p>${esc(tx(n.s))}</p><div class="src">${links(n.u)}</div>${share(tx(n.t))}</article>`;
 const draw=()=>{
   if(!D){$("grid").innerHTML=`<p class="empty">${u(st)}</p>`;$("cnt").textContent="";return}
   const k=norm(q.trim());
@@ -512,13 +548,60 @@ const statics=()=>{
   $("steps").innerHTML=T.map(([d,t])=>`<li><time datetime="${d}">${sd(d)}</time><span>${esc(t[i])}</span></li>`).join("");
   $("jz").innerHTML=J.map(([n,c,p,s])=>`<div><h3>${esc(n[i])}</h3><p class="city">${esc(c[i])}</p><p>${esc(p[i])}</p><span class="st">${esc(s[i])}</span></div>`).join("");
 };
+const GL={dots:null,mk:[],c:-7,t:28,run:false,vis:true,open:null,drag:null,ph:0,w:0,h:0,R:0,dpr:1,ctx:null};
+window.__GL=GL;const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const gProj=(la,lo)=>{const p=la*Math.PI/180,l=(lo-GL.c)*Math.PI/180,t=GL.t*Math.PI/180;
+  const x=Math.cos(p)*Math.sin(l),y=Math.cos(t)*Math.sin(p)-Math.sin(t)*Math.cos(p)*Math.cos(l),z=Math.sin(t)*Math.sin(p)+Math.cos(t)*Math.cos(p)*Math.cos(l);
+  return [GL.w/2+GL.R*x,GL.h/2-GL.R*y,z]};
+const gGroups=()=>{const G=[];for(const n of S){for(const [la,lo] of (n.g||[])){let g=G.find(g=>Math.abs(g.la-la)<2.6&&Math.abs(g.lo-lo)<2.6);if(!g){g={la,lo,items:[]};G.push(g)}if(!g.items.includes(n))g.items.push(n)}}
+  for(const g of G)g.ma=g.la>20&&g.la<36.5&&g.lo>-18&&g.lo<-0.8;return G};
+const gSize=()=>{const cv=$("gc"),w=$("gw").clientWidth;GL.dpr=Math.min(2,devicePixelRatio||1);GL.w=w;GL.h=Math.min(w,560);GL.R=Math.min(GL.w,GL.h)/2*0.9;
+  cv.width=Math.round(GL.w*GL.dpr);cv.height=Math.round(GL.h*GL.dpr);cv.style.height=GL.h+"px";GL.ctx=cv.getContext("2d");GL.ctx.setTransform(GL.dpr,0,0,GL.dpr,0,0)};
+const gDraw=()=>{const c=GL.ctx;if(!c||!GL.dots)return;const{w,h,R}=GL;c.clearRect(0,0,w,h);
+  const gr=c.createRadialGradient(w/2,h/2,R*.75,w/2,h/2,R*1.12);gr.addColorStop(0,"rgba(234,255,0,0)");gr.addColorStop(.7,"rgba(234,255,0,.07)");gr.addColorStop(1,"rgba(234,255,0,0)");
+  c.fillStyle=gr;c.fillRect(0,0,w,h);
+  c.beginPath();c.arc(w/2,h/2,R,0,7);c.fillStyle="#060606";c.fill();c.strokeStyle="rgba(234,255,0,.22)";c.lineWidth=1;c.stroke();
+  const D=GL.dots;for(let i=0;i<D.length;i+=3){const[x,y,z]=gProj(D[i]/10,D[i+1]/10);if(z<=0)continue;const m=D[i+2],s=(.7+1.3*z)*R/260;
+    if(m){c.fillStyle=`rgba(234,255,0,${.6+.4*z})`;c.beginPath();c.arc(x,y,s*.62,0,7);c.fill()}else{c.fillStyle=`rgba(255,255,255,${.08+.32*z})`;c.fillRect(x-s/2,y-s/2,s,s)}}
+  GL.ph=(GL.ph+0.012)%1;
+  for(const g of GL.mk){const[x,y,z]=gProj(g.la,g.lo);g.x=x;g.y=y;g.z=z;if(z<=0.04)continue;const r=(3.5+2.2*Math.sqrt(g.items.length))*R/240;
+    for(const k of[0,.5]){const q=(GL.ph+k)%1;c.beginPath();c.arc(x,y,r*(1+q*2.2),0,7);c.strokeStyle=`rgba(234,255,0,${(1-q)*.7*z})`;c.lineWidth=1.5;c.stroke()}
+    if(g.ma){c.beginPath();c.arc(x,y,r*3,0,7);const hg=c.createRadialGradient(x,y,0,x,y,r*3);hg.addColorStop(0,"rgba(234,255,0,.35)");hg.addColorStop(1,"rgba(234,255,0,0)");c.fillStyle=hg;c.fill()}
+    c.beginPath();c.arc(x,y,r,0,7);c.fillStyle="#eaff00";c.fill();c.strokeStyle="#000";c.lineWidth=1.5;c.stroke()}};
+const gLoop=()=>{if(!GL.run)return;if(GL.vis){if(!GL.drag&&!GL.open&&!RM)GL.c=(GL.c+0.07+540)%360-180;gDraw()}requestAnimationFrame(gLoop)};
+const gClose=()=>{GL.open=null;$("gb").hidden=true};
+const gGo=n=>{gClose();cat="all";q="";$("q").value="";document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c==="all"?"true":"false"));
+  const i=S.indexOf(n);lim=Math.max(lim,Math.ceil((i+1)/8)*8);draw();const el=$("n-"+i);if(el){el.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")}};
+const gOpen=g=>{GL.open=g;const b=$("gb");b.replaceChildren();
+  const hd=document.createElement("div");hd.className="gp";const t=document.createElement("b");t.textContent=(g.ma?u("maroc"):tx(g.items[0].r))+" · "+g.items.length+" "+u("g-n");
+  const x=document.createElement("button");x.type="button";x.className="gx";x.textContent="✕";x.setAttribute("aria-label","Fermer");x.onclick=e=>{e.stopPropagation();gClose()};hd.append(t,x);
+  const ul=document.createElement("ul");for(const n of g.items.slice(0,3)){const li=document.createElement("li"),bt=document.createElement("button");bt.type="button";bt.textContent=tx(n.t);bt.onclick=e=>{e.stopPropagation();gGo(n)};li.append(bt);ul.append(li)}
+  b.append(hd,ul);if(g.items.length>3){const m=document.createElement("button");m.type="button";m.className="gm";m.textContent="+ "+(g.items.length-3)+" · "+u("g-more");
+    m.onclick=e=>{e.stopPropagation();gClose();cat=g.ma?"maroc":"all";q="";$("q").value="";lim=40;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===cat?"true":"false"));draw();$("actu").scrollIntoView({behavior:RM?"auto":"smooth"})};b.append(m)}
+  b.style.left=Math.min(Math.max(g.x,150),GL.w-150)+"px";b.style.top=g.y+"px";b.classList.toggle("below",g.y<GL.h*.45);b.hidden=false};
+const gInit=()=>{if(GL.run||!D)return;GL.mk=gGroups();if(!GL.mk.length)return;$("globe").hidden=false;
+  $("gcnt").textContent=S.length+" "+u("g-n")+" · "+GL.mk.length+(lg==="ar"?" موقعاً":lg==="en"?" places":" lieux");
+  fetch("globe-dots.json").then(r=>r.json()).then(d=>{GL.dots=d;gSize();GL.run=true;gLoop();
+    new ResizeObserver(()=>{gSize();gClose()}).observe($("gw"));
+    if("IntersectionObserver" in window)new IntersectionObserver(e=>{GL.vis=e[0].isIntersecting},{rootMargin:"100px"}).observe($("gc"));
+    const cv=$("gc");
+    cv.addEventListener("pointerdown",e=>{GL.drag={x:e.clientX,y:e.clientY,c:GL.c,t:GL.t,m:0,id:e.pointerId}});
+    cv.addEventListener("pointermove",e=>{const d=GL.drag;if(!d)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;d.m=Math.max(d.m,Math.hypot(dx,dy));
+      if(d.m>4){if(!cv.hasPointerCapture(d.id))try{cv.setPointerCapture(d.id)}catch(_){}GL.c=d.c-dx*90/GL.R;if(e.pointerType==="mouse")GL.t=Math.max(-50,Math.min(60,d.t+dy*60/GL.R));gClose()}});
+    const up=e=>{const d=GL.drag;GL.drag=null;if(!d||d.m>4)return;const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
+      let best=null,bd=1e9;for(const g of GL.mk){if(!(g.z>0.04))continue;const dd=Math.hypot(g.x-px,g.y-py);if(dd<bd){bd=dd;best=g}}
+      if(best&&bd<Math.max(22,(3.5+2.2*Math.sqrt(best.items.length))*GL.R/240+12)){e.stopPropagation();gOpen(best)}else gClose()};
+    cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",()=>{GL.drag=null});
+    cv.addEventListener("click",e=>e.stopPropagation());$("gb").addEventListener("click",e=>e.stopPropagation());
+    document.addEventListener("click",()=>{if(GL.open)gClose()});
+  }).catch(()=>{$("globe").hidden=true})};
 let tkI=0,tkT=null,tkOpen=false,tkCur="";
 const tkShow=()=>{const el=$("tk"),L=window.__tk||[];if(!L.length)return;const old=el.querySelector("span");
   if(tkOpen)return;const txt=L[tkI%L.length];tkCur=txt;const put=()=>{el.replaceChildren();const sp=document.createElement("span");sp.textContent=txt;sp.className="in";el.append(sp)};
   if(old&&!matchMedia("(prefers-reduced-motion: reduce)").matches){old.className="out";setTimeout(put,430)}else put();
   tkI++};
 window.__tkStart=()=>{clearInterval(tkT);tkI=0;tkShow();tkT=setInterval(tkShow,4500)};
-const render=()=>{statics();hero();draw()};
+const render=()=>{statics();hero();draw();if(GL.run){gClose();$("gcnt").textContent=S.length+" "+u("g-n")+" · "+GL.mk.length+(lg==="ar"?" موقعاً":lg==="en"?" places":" lieux")}};
 
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{
   lg=b.dataset.l;
@@ -546,7 +629,7 @@ $("tr-c").addEventListener("click",()=>{const b=$("tr-c"),t=$("tr-p").textConten
 
 render();
 fetch("news.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
-  .then(d=>{D=d;S=[...(d.items||[])].sort((a,b)=>b.d.localeCompare(a.d));hero();draw()})
+  .then(d=>{D=d;S=[...(d.items||[])].sort((a,b)=>b.d.localeCompare(a.d));hero();draw();gInit()})
   .catch(()=>{st="err";draw()});
 
 addEventListener("claude:export",e=>e.detail.setRows("#grid",S.map(n=>({Date:fd(n.d),Rubrique:u(n.c==="maroc"?"maroc":"monde"),Lieu:tx(n.r),Titre:tx(n.t),Résumé:tx(n.s),Sources:(n.u||[]).map(([a,b])=>a+" : "+b).join(" ; ")}))));
