@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ia212.news/sitemap.xml
+Sitemap: https://ia212.news/news-sitemap.xml

@@ -1,0 +1,229 @@
+#!/usr/bin/env python3
+"""Génère une page par actu (fr, en, ar), la page Archives et les plans du site.
+
+Usage : python3 tools/build.py   (depuis la racine du dépôt)
+Les pages déjà créées ne sont jamais supprimées : articles.json garde
+la liste de toutes les actus publiées, même après leur sortie du fil.
+"""
+import html, json, os, re, unicodedata
+from datetime import datetime, timedelta, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = "https://ia212.news"
+LANGS = ["fr", "en", "ar"]
+PREFIX = {"fr": "", "en": "/en", "ar": "/ar"}
+MONTHS = {
+    "fr": ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."],
+    "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "ar": ["يناير", "فبراير", "مارس", "أبريل", "ماي", "يونيو", "يوليوز", "غشت", "شتنبر", "أكتوبر", "نونبر", "دجنبر"],
+}
+T = {
+    "home": {"fr": "Accueil", "en": "Home", "ar": "الرئيسية"},
+    "maroc": {"fr": "Maroc", "en": "Morocco", "ar": "المغرب"},
+    "monde": {"fr": "International", "en": "World", "ar": "العالم"},
+    "src": {"fr": "Sources", "en": "Sources", "ar": "المصادر"},
+    "more": {"fr": "Les dernières actus IA", "en": "Latest AI news", "ar": "آخر أخبار الذكاء الاصطناعي"},
+    "all": {"fr": "Toutes les actus", "en": "All the news", "ar": "كل الأخبار"},
+    "arch": {"fr": "Archives des actus IA", "en": "AI news archive", "ar": "أرشيف أخبار الذكاء الاصطناعي"},
+    "archd": {"fr": "Toutes les actualités de l'intelligence artificielle publiées par IA212, au Maroc et dans le monde.",
+              "en": "Every artificial intelligence story published by IA212, in Morocco and around the world.",
+              "ar": "كل أخبار الذكاء الاصطناعي التي نشرها IA212، في المغرب والعالم."},
+    "nl_t": {"fr": "Ne ratez plus aucune actu de l'IA", "en": "Never miss another AI story", "ar": "لا تفوّت أي خبر عن الذكاء الاصطناعي"},
+    "nl_p": {"fr": "L'essentiel de l'IA au Maroc et dans le monde, chaque lundi dans votre boîte mail. Gratuit.",
+             "en": "The essentials of AI in Morocco and around the world, every Monday in your inbox. Free.",
+             "ar": "خلاصة الذكاء الاصطناعي في المغرب والعالم، كل يوم اثنين في بريدك. مجاناً."},
+    "nl_b": {"fr": "S'abonner gratuitement", "en": "Subscribe for free", "ar": "اشترك مجاناً"},
+    "share": {"fr": "Partager :", "en": "Share:", "ar": "شارك:"},
+    "tag": {"fr": "L'actualité de l'IA au Maroc et dans le monde", "en": "AI news from Morocco and the world", "ar": "أخبار الذكاء الاصطناعي من المغرب والعالم"},
+    "legal": {"fr": "Résumés rédigés par IA212 à partir des articles cités, qui restent la propriété de leurs auteurs.",
+              "en": "Summaries written by IA212 from the articles cited, which remain the property of their authors.",
+              "ar": "ملخصات من تحرير IA212 انطلاقاً من المقالات المذكورة، التي تبقى ملكاً لأصحابها."},
+}
+E = lambda s: html.escape(str(s), quote=True)
+
+
+def slugify(d, title):
+    s = unicodedata.normalize("NFD", title)
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn").lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    s = s[:70].rstrip("-")
+    return f"{d}-{s}"
+
+
+def fdate(d, lg):
+    y, m, dd = (int(x) for x in d.split("-"))
+    return f"{dd} {MONTHS[lg][m - 1]} {y}"
+
+
+def path(slug, lg):
+    return f"{PREFIX[lg]}/a/{slug}.html"
+
+
+def tx(o, lg):
+    if isinstance(o, dict):
+        return o.get(lg) or o.get("fr") or ""
+    return o or ""
+
+
+CSS = """:root{color-scheme:dark;--bg:#000;--ink:#fff;--mut:#a9a9a9;--rule:#2a2a2a;--y:#eaff00;--card:#111}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif}
+[dir=rtl] body,[dir=rtl]{font-family:"IBM Plex Sans Arabic",Figtree,system-ui,sans-serif}
+a{color:var(--y)}.w{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
+header{border-bottom:1px solid var(--rule)}header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;max-width:1100px}
+.logo{font:700 28px "Reem Kufi",Figtree,sans-serif;color:#fff;text-decoration:none;letter-spacing:.01em}.logo b{color:var(--y)}
+.lg{display:flex;gap:4px;background:#151515;border-radius:10px;padding:4px}.lg a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:6px 10px;border-radius:7px}.lg a[aria-current]{background:var(--y);color:#000}
+nav.bc{font-size:14px;color:var(--mut);margin:26px 0 10px}nav.bc a{color:var(--mut)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:14px;color:var(--mut)}
+.tag{font-weight:700;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--y);color:#000}.tag.monde{background:transparent;color:#fff;border:1px solid #fff}
+h1{font:700 clamp(30px,5vw,46px)/1.12 "Reem Kufi",Figtree,sans-serif;margin:14px 0 18px}[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
+.lead{font-size:19px;color:#e6e6e6;margin:0 0 22px}
+.src{border-top:1px solid var(--rule);padding-top:14px;font-size:15px}.src ul{margin:6px 0 0;padding-inline-start:20px}
+.share{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:14px;color:var(--mut);margin:18px 0}.share a{color:#fff;font-weight:700;text-decoration:none;padding:8px 2px}
+.nl{background:var(--card);border:1px solid var(--y);border-radius:16px;padding:22px;margin:30px 0;text-align:center}.nl h2{margin:0 0 6px;font:700 24px "Reem Kufi",Figtree,sans-serif}[dir=rtl] .nl h2{font-family:"IBM Plex Sans Arabic",sans-serif}
+.nl p{margin:0 0 14px;color:#d6d6d6}.go{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:12px;background:var(--y);color:#000;font-weight:700;text-decoration:none}
+h2.more{font:700 22px "Reem Kufi",Figtree,sans-serif;margin:34px 0 8px}[dir=rtl] h2.more{font-family:"IBM Plex Sans Arabic",sans-serif}
+ul.list{list-style:none;margin:0;padding:0}ul.list li{border-top:1px solid var(--rule);padding:12px 0}ul.list a{color:#fff;text-decoration:none;font-weight:600}ul.list a:hover{color:var(--y)}ul.list time{display:block;font-size:13px;color:var(--mut)}
+footer{border-top:1px solid var(--rule);margin-top:40px;padding:24px 0 40px;font-size:13px;color:var(--mut)}
+"""
+
+
+def head(lg, title, desc, canon, alts, extra=""):
+    altl = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{alts[l]}">' for l in LANGS if l in alts)
+    if "fr" in alts:
+        altl += f'<link rel="alternate" hreflang="x-default" href="{SITE}{alts["fr"]}">'
+    return f"""<!DOCTYPE html>
+<html lang="{lg}" dir="{'rtl' if lg == 'ar' else 'ltr'}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(title)} · IA212</title>
+<meta name="description" content="{E(desc)}">
+<link rel="canonical" href="{SITE}{canon}">{altl}
+<meta property="og:type" content="article"><meta property="og:site_name" content="IA212">
+<meta property="og:url" content="{SITE}{canon}"><meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{SITE}/og.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/og.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&family=Figtree:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>{CSS}</style>{extra}
+</head>
+<body>
+<header><div class="w"><a class="logo" href="{home_url(lg)}"><b>IA</b>212</a>
+<nav class="lg" aria-label="Langue">{''.join(f'<a href="{alts[l]}" hreflang="{l}"{" aria-current=page" if l == lg else ""}>{ {"fr": "FR", "en": "EN", "ar": "عربي"}[l]}</a>' for l in LANGS if l in alts)}</nav>
+</div></header>
+<main class="w">"""
+
+
+def foot(lg):
+    return f"""</main>
+<footer><div class="w"><p>IA212 · {E(T['tag'][lg])}</p><p>{E(T['legal'][lg])}</p><p><a href="{PREFIX[lg] or ''}/archives.html">{E(T['arch'][lg])}</a> · contact.ia212news@gmail.com</p></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "218c6d8b914d428587def7918c4e3acc"}}'></script>
+</body></html>
+"""
+
+
+def home_url(lg):
+    return "/" if lg == "fr" else f"/?lang={lg}"
+
+
+def article(a, lg, latest):
+    t, s = tx(a["t"], lg), tx(a["s"], lg)
+    alts = {l: path(a["slug"], l) for l in LANGS}
+    ld = {
+        "@context": "https://schema.org", "@type": "NewsArticle", "headline": t[:110], "description": s,
+        "inLanguage": lg, "datePublished": a["d"], "dateModified": a["d"],
+        "mainEntityOfPage": SITE + path(a["slug"], lg), "image": [SITE + "/og.png"],
+        "author": {"@type": "Organization", "name": "IA212", "url": SITE},
+        "publisher": {"@type": "Organization", "name": "IA212", "logo": {"@type": "ImageObject", "url": SITE + "/icon-512.png"}},
+        "isBasedOn": [u[1] for u in a.get("u", [])],
+    }
+    extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    cat = "maroc" if a["c"] == "maroc" else "monde"
+    url = SITE + path(a["slug"], lg)
+    q = lambda x: __import__("urllib.parse").parse.quote(x, safe="")
+    srcs = "".join(f'<li><a href="{E(u[1])}" target="_blank" rel="noopener">{E(u[0])}</a></li>' for u in a.get("u", []))
+    more = "".join(
+        f'<li><a href="{path(o["slug"], lg)}">{E(tx(o["t"], lg))}</a><time datetime="{o["d"]}">{fdate(o["d"], lg)}</time></li>'
+        for o in latest if o["slug"] != a["slug"])[:]
+    return head(lg, t, s[:160], path(a["slug"], lg), alts, extra) + f"""
+<nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a> › <a href="{PREFIX[lg] or ''}/archives.html">{E(T['all'][lg])}</a></nav>
+<article>
+<div class="meta"><span class="tag {cat}">{E(T[cat][lg])}</span><span>{E(tx(a['r'], lg))}</span><time datetime="{a['d']}">{fdate(a['d'], lg)}</time></div>
+<h1>{E(t)}</h1>
+<p class="lead">{E(s)}</p>
+<div class="src"><strong>{E(T['src'][lg])}</strong><ul>{srcs}</ul></div>
+<div class="share"><span>{E(T['share'][lg])}</span><a href="https://wa.me/?text={q(t + ' · IA212 ' + url)}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/sharing/share-offsite/?url={q(url)}" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/intent/post?text={q(t + ' · IA212')}&url={q(url)}" target="_blank" rel="noopener">X</a></div>
+</article>
+<section class="nl"><h2>{E(T['nl_t'][lg])}</h2><p>{E(T['nl_p'][lg])}</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">{E(T['nl_b'][lg])}</a></section>
+<h2 class="more">{E(T['more'][lg])}</h2><ul class="list">{more}</ul>
+""" + foot(lg)
+
+
+def archives(arts, lg):
+    alts = {l: f"{PREFIX[l]}/archives.html" for l in LANGS}
+    items = "".join(
+        f'<li><a href="{path(a["slug"], lg)}">{E(tx(a["t"], lg))}</a><time datetime="{a["d"]}">{fdate(a["d"], lg)} · {E(T["maroc" if a["c"] == "maroc" else "monde"][lg])}</time></li>'
+        for a in arts)
+    return head(lg, T["arch"][lg], T["archd"][lg], alts[lg], alts) + f"""
+<nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a></nav>
+<h1>{E(T['arch'][lg])}</h1><p class="lead">{E(T['archd'][lg])}</p>
+<section class="nl"><h2>{E(T['nl_t'][lg])}</h2><p>{E(T['nl_p'][lg])}</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">{E(T['nl_b'][lg])}</a></section>
+<ul class="list">{items}</ul>
+""" + foot(lg)
+
+
+def main():
+    news = json.load(open(os.path.join(ROOT, "news.json"), encoding="utf-8"))
+    ap = os.path.join(ROOT, "articles.json")
+    store = json.load(open(ap, encoding="utf-8")) if os.path.exists(ap) else {"articles": []}
+    known = {a["slug"]: a for a in store["articles"]}
+    for it in news.get("items", []):
+        if not tx(it.get("t"), "fr"):
+            continue
+        slug = slugify(it["d"], it["t"]["fr"])
+        known[slug] = {"slug": slug, "c": it["c"], "d": it["d"],
+                       "r": {l: tx(it["r"], l) for l in LANGS}, "t": {l: tx(it["t"], l) for l in LANGS},
+                       "s": {l: tx(it["s"], l) for l in LANGS}, "u": it.get("u", [])}
+    arts = sorted(known.values(), key=lambda a: (a["d"], a["slug"]), reverse=True)
+    json.dump({"articles": arts}, open(ap, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    latest = arts[:7]
+    for lg in LANGS:
+        d = os.path.join(ROOT, PREFIX[lg].lstrip("/"), "a")
+        os.makedirs(d, exist_ok=True)
+        for a in arts:
+            open(os.path.join(d, a["slug"] + ".html"), "w", encoding="utf-8").write(article(a, lg, latest))
+        open(os.path.join(ROOT, PREFIX[lg].lstrip("/"), "archives.html"), "w", encoding="utf-8").write(archives(arts, lg))
+    # sitemap.xml
+    def urlx(locs, lastmod=None):
+        first = locs[0]
+        alt = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}{p}"/>' for l, p in locs[1])
+        lm = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
+        return f"<url><loc>{SITE}{first}</loc>{lm}{alt}</url>"
+    today = news.get("maj") or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    rows = [f"<url><loc>{SITE}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
+    archalts = [(l, f"{PREFIX[l]}/archives.html") for l in LANGS]
+    for l, p in archalts:
+        rows.append(urlx((p, archalts), today))
+    for a in arts:
+        al = [(l, path(a["slug"], l)) for l in LANGS]
+        for l, p in al:
+            rows.append(urlx((p, al), a["d"]))
+    open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + "\n".join(rows) + "\n</urlset>\n")
+    # news-sitemap.xml (articles des 2 derniers jours, exigence Google News)
+    lim = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=2)).strftime("%Y-%m-%d")
+    nrows = []
+    for a in arts:
+        if a["d"] < lim:
+            continue
+        for l in LANGS:
+            nrows.append(f"<url><loc>{SITE}{path(a['slug'], l)}</loc><news:news><news:publication><news:name>IA212</news:name><news:language>{l}</news:language></news:publication><news:publication_date>{a['d']}</news:publication_date><news:title>{E(tx(a['t'], l))}</news:title></news:news></url>")
+    open(os.path.join(ROOT, "news-sitemap.xml"), "w", encoding="utf-8").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+        + "\n".join(nrows) + "\n</urlset>\n")
+    print(f"{len(arts)} actus · {len(arts) * 3} pages · sitemap {len(rows)} URL · news-sitemap {len(nrows)} URL")
+
+
+if __name__ == "__main__":
+    main()
