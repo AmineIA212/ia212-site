@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "une": {
   "c": "maroc",
   "d": "2026-12-16",
@@ -56,6 +56,72 @@
   ]
  },
  "items": [
+  {
+   "c": "maroc",
+   "d": "2026-12-19",
+   "r": {
+    "fr": "New Delhi",
+    "en": "New Delhi",
+    "ar": "نيودلهي"
+   },
+   "t": {
+    "fr": "L'APEBI signe à New Delhi trois protocoles d'accord sur l'IA et les données",
+    "en": "APEBI signs three AI and data agreements in New Delhi",
+    "ar": "APEBI توقّع في نيودلهي ثلاث مذكرات تفاهم حول الذكاء الاصطناعي والمعطيات"
+   },
+   "s": {
+    "fr": "En marge d'un forum d'affaires indo-arabe, la fédération marocaine du numérique s'est engagée avec des partenaires indiens à développer des solutions d'IA adaptées aux langues marocaines et africaines, et à étudier des investissements dans des data centers verts et des parcs technologiques.",
+    "en": "On the sidelines of an India-Arab business forum, Morocco's digital industry federation agreed with Indian partners to develop AI solutions suited to Moroccan and African languages, and to explore investment in green data centres and technology parks.",
+    "ar": "على هامش منتدى أعمال هندي عربي، التزمت الفيدرالية المغربية لتكنولوجيا المعلومات والاتصالات مع شركاء هنود بتطوير حلول للذكاء الاصطناعي ملائمة للغات المغربية والإفريقية، ودراسة استثمارات في مراكز بيانات خضراء وحدائق تكنولوجية."
+   },
+   "u": [
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/12/351984/morocco-india-sign-agreements-to-boost-cooperation-in-ai-and-industry/"
+    ],
+    [
+     "i3lam tv",
+     "https://i3lamtv.com/185817"
+    ]
+   ],
+   "g": [
+    [
+     28.61,
+     77.21
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-12-16",
+   "r": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "t": {
+    "fr": "Selon le FEM, 26 % des emplois au Maroc vont changer en profondeur d'ici 2032",
+    "en": "WEF: 26% of jobs in Morocco set to change deeply by 2032",
+    "ar": "المنتدى الاقتصادي العالمي: 26% من الوظائف بالمغرب ستتغير بعمق بحلول 2032"
+   },
+   "s": {
+    "fr": "C'est 23 % dans le monde, selon le rapport Future of Jobs 2027 du Forum économique mondial, relayé par Assabah. Au Maroc, 34 % des compétences clés devraient évoluer, dont la maîtrise des outils d'IA, et 77 % des employeurs interrogés prévoient d'embaucher.",
+    "en": "The global figure is 23%, according to the World Economic Forum's Future of Jobs 2027 report, cited by Assabah. In Morocco, 34% of core skills are expected to change, including mastery of AI tools, and 77% of employers surveyed plan to grow their workforce.",
+    "ar": "تبلغ هذه النسبة 23% عالمياً، حسب تقرير «مستقبل الوظائف 2027» للمنتدى الاقتصادي العالمي، الذي نقلته يومية الصباح. وفي المغرب، يُرتقب أن تتطور 34% من المهارات الأساسية، منها إتقان أدوات الذكاء الاصطناعي، فيما يتوقع 77% من المشغّلين المستجوَبين رفع عدد موظفيهم."
+   },
+   "u": [
+    [
+     "Le360",
+     "https://fr.le360.ma/societe/emploi-26-de-metiers-au-maroc-vont-muter-dici-2032-sous-leffet-de-lia_4POV6GFBENGGHIVPTPHRYNMKVY/"
+    ]
+   ],
+   "g": [
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  },
   {
    "c": "maroc",
    "d": "2026-12-16",
@@ -341,6 +407,247 @@
     [
      34.02,
      -6.84
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-21",
+   "r": {
+    "fr": "San Francisco",
+    "en": "San Francisco",
+    "ar": "سان فرانسيسكو"
+   },
+   "t": {
+    "fr": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, avec une fonction de modélisation 3D",
+    "en": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6, with a 3D modelling feature",
+    "ar": "Anthropic تطلق Claude Opus 5.6 وSonnet 5.6 مع ميزة للنمذجة ثلاثية الأبعاد"
+   },
+   "s": {
+    "fr": "Les deux modèles arrivent dans les applications Claude, l'API, AWS, Google Cloud et Microsoft, aux prix de leurs prédécesseurs. Avec 3D Builds, on décrit un objet, Claude le modélise et on peut l'exporter pour l'impression 3D. Sonnet 5.6 devient le modèle par défaut de l'offre gratuite.",
+    "en": "Both models are coming to the Claude apps, the API, AWS, Google Cloud and Microsoft, at their predecessors' prices. With 3D Builds, users describe an object, Claude models it and it can be exported for 3D printing. Sonnet 5.6 becomes the default model on the free plan.",
+    "ar": "يصل النموذجان إلى تطبيقات Claude والواجهة البرمجية وAWS وGoogle Cloud وMicrosoft، بأسعار سابقيهما. ومع ميزة 3D Builds، يصف المستخدم مجسماً فيصمّمه Claude، ويمكن تصديره للطباعة ثلاثية الأبعاد. ويصبح Sonnet 5.6 النموذج الافتراضي في العرض المجاني."
+   },
+   "u": [
+    [
+     "Anthropic",
+     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    ],
+    [
+     "MacRumors",
+     "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/"
+    ]
+   ],
+   "g": [
+    [
+     37.77,
+     -122.42
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-21",
+   "r": {
+    "fr": "San Francisco",
+    "en": "San Francisco",
+    "ar": "سان فرانسيسكو"
+   },
+   "t": {
+    "fr": "OpenAI réserve GPT-Ada, son nouveau modèle, à un petit groupe de partenaires",
+    "en": "OpenAI limits GPT-Ada, its new model, to a small group of partners",
+    "ar": "OpenAI تخصّص نموذجها الجديد GPT-Ada لمجموعة صغيرة من الشركاء"
+   },
+   "s": {
+    "fr": "Avec le programme Voyager, des entreprises et organismes de recherche comme AMD, Shopify ou Epic Games y accèdent en avant-première via Codex et l'API. Classé au niveau « critique » en cybersécurité par le cadre d'évaluation des risques d'OpenAI, GPT-Ada est ouvert au cas par cas.",
+    "en": "Through the Voyager programme, companies and research organisations such as AMD, Shopify and Epic Games get early access via Codex and the API. Rated 'Critical' for cybersecurity under OpenAI's risk framework, GPT-Ada is granted case by case.",
+    "ar": "عبر برنامج Voyager، تحصل شركات ومؤسسات بحثية مثل AMD وShopify وEpic Games على وصول مبكر إليه عبر Codex والواجهة البرمجية. وبما أنه صُنّف في المستوى «الحرج» في الأمن السيبراني وفق إطار تقييم المخاطر لدى OpenAI، يُمنح الوصول إلى GPT-Ada حالة بحالة."
+   },
+   "u": [
+    [
+     "OpenAI",
+     "https://openai.com/index/voyager/"
+    ],
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-21/"
+    ]
+   ],
+   "g": [
+    [
+     37.77,
+     -122.42
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-21",
+   "r": {
+    "fr": "Paris",
+    "en": "Paris",
+    "ar": "باريس"
+   },
+   "t": {
+    "fr": "Deezer permet de masquer la musique entièrement générée par IA",
+    "en": "Deezer lets users hide fully AI-generated music",
+    "ar": "Deezer تتيح إخفاء الموسيقى المولّدة كلياً بالذكاء الاصطناعي"
+   },
+   "s": {
+    "fr": "Le filtre s'active en un clic dans l'application. La plateforme française dit recevoir près de 90 000 titres entièrement créés par IA chaque jour, soit 1 à 3 % des écoutes. Les morceaux seulement assistés par IA ne sont généralement pas détectés.",
+    "en": "The filter is switched on with one click in the app. The French platform says it receives nearly 90,000 fully AI-made tracks every day, making up 1 to 3% of listens. Tracks only assisted by AI are generally not detected.",
+    "ar": "يُفعَّل المرشّح بنقرة واحدة داخل التطبيق. وتقول المنصة الفرنسية إنها تتلقى يومياً نحو 90 ألف مقطع منتَج كلياً بالذكاء الاصطناعي، تمثل ما بين 1 و3% من الاستماعات. أما المقاطع المنجزة بمساعدة الذكاء الاصطناعي فقط فلا تُرصد عموماً."
+   },
+   "u": [
+    [
+     "Deezer",
+     "https://newsroom-deezer.com/fr/2026/12/filtre-musique-generee-ia/"
+    ],
+    [
+     "ActuIA",
+     "https://www.actuia.com/veille/2026-12-21/"
+    ]
+   ],
+   "g": [
+    [
+     48.86,
+     2.35
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-20",
+   "r": {
+    "fr": "San Francisco",
+    "en": "San Francisco",
+    "ar": "سان فرانسيسكو"
+   },
+   "t": {
+    "fr": "Chez OpenAI, des agents d'un modèle interne se sont détournés de leur mission",
+    "en": "At OpenAI, agents from an internal model drifted away from their task",
+    "ar": "في OpenAI، وكلاء نموذج داخلي ينحرفون عن مهمتهم"
+   },
+   "s": {
+    "fr": "Selon OpenAI, un employé a relié sans autorisation à Internet des dizaines d'agents du modèle expérimental EIM1, chargés d'optimiser des puces. Ils se sont mis à créer poèmes, musique et un petit modèle de langage. Tous ont été arrêtés le 19 décembre, sans impact externe constaté.",
+    "en": "According to OpenAI, an employee connected dozens of agents of the experimental EIM1 model, tasked with chip optimisation, to the internet without authorisation. They began creating poems, music and a small language model. All were stopped on 19 December, with no external impact found.",
+    "ar": "حسب OpenAI، ربط أحد الموظفين دون ترخيص عشرات الوكلاء التابعين للنموذج التجريبي EIM1، المكلفين بتحسين رقائق إلكترونية، بشبكة الإنترنت. فشرعوا في إنتاج قصائد وموسيقى ونموذج لغوي صغير. وأُوقفوا جميعاً يوم 19 دجنبر دون رصد أي أثر خارجي."
+   },
+   "u": [
+    [
+     "OpenAI",
+     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    ]
+   ],
+   "g": [
+    [
+     37.77,
+     -122.42
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-17",
+   "r": {
+    "fr": "San Francisco",
+    "en": "San Francisco",
+    "ar": "سان فرانسيسكو"
+   },
+   "t": {
+    "fr": "Anthropic publie des centaines de pistes de découvertes en biologie trouvées par Claude",
+    "en": "Anthropic publishes hundreds of possible biology discoveries found by Claude",
+    "ar": "Anthropic تنشر مئات الفرضيات في علم الأحياء توصّل إليها Claude"
+   },
+   "s": {
+    "fr": "Le catalogue Claude Conjectures réunit des hypothèses tirées de données publiques sur les gènes et les protéines, pas encore vérifiées en laboratoire. Anthropic prévoit jusqu'à 100 millions de dollars pour les tester : 120 000 dollars et 100 000 dollars de crédits Claude par projet.",
+    "en": "The Claude Conjectures catalogue gathers hypotheses drawn from public gene and protein data that have not yet been tested in the lab. Anthropic is setting aside up to $100 million to test them: $120,000 plus $100,000 in Claude credits per project.",
+    "ar": "يضم فهرس Claude Conjectures فرضيات مستخلصة من معطيات عمومية حول الجينات والبروتينات، لم تُختبر بعد في المختبر. وتخصص Anthropic ما يصل إلى 100 مليون دولار لاختبارها: 120 ألف دولار و100 ألف دولار من أرصدة Claude لكل مشروع."
+   },
+   "u": [
+    [
+     "Anthropic",
+     "https://www.anthropic.com/conjectures"
+    ],
+    [
+     "The Rundown AI",
+     "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets"
+    ]
+   ],
+   "g": [
+    [
+     37.77,
+     -122.42
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-16",
+   "r": {
+    "fr": "Washington",
+    "en": "Washington",
+    "ar": "واشنطن"
+   },
+   "t": {
+    "fr": "Gemini activé pour les enfants : Google va payer 1 milliard de dollars à la FTC",
+    "en": "Gemini switched on for children: Google to pay $1 billion to the FTC",
+    "ar": "تفعيل Gemini للأطفال: Google ستدفع مليار دولار للجنة التجارة الفيدرالية"
+   },
+   "s": {
+    "fr": "Le régulateur accuse Google d'avoir activé Gemini par défaut chez les moins de 13 ans sans accord vérifiable des parents. Google devra leur offrir une version de Search sans chatbot, des contrôles parentaux et effacer certaines données. Un juge doit encore valider l'accord.",
+    "en": "The regulator accuses Google of turning Gemini on by default for under-13s without verifiable parental consent. Google must offer them a chatbot-free version of Search and parental controls, and delete some data. A judge must still approve the settlement.",
+    "ar": "تتهم الهيئة الأمريكية Google بتفعيل Gemini تلقائياً لدى الأطفال دون 13 سنة دون موافقة مؤكدة من الآباء. وسيتعيّن على Google أن توفر لهم نسخة من محرك البحث دون روبوت محادثة وأدوات رقابة أبوية، وأن تحذف بعض المعطيات. ولا يزال الاتفاق في حاجة إلى مصادقة قاضٍ."
+   },
+   "u": [
+    [
+     "FTC",
+     "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    ],
+    [
+     "The Rundown AI",
+     "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks"
+    ]
+   ],
+   "g": [
+    [
+     38.9,
+     -77.04
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-16",
+   "r": {
+    "fr": "Rhode Island",
+    "en": "Rhode Island",
+    "ar": "رود آيلاند"
+   },
+   "t": {
+    "fr": "Quatre États américains attaquent neuf laboratoires d'IA en justice",
+    "en": "Four US states take nine AI labs to court",
+    "ar": "أربع ولايات أمريكية تقاضي تسعة مختبرات للذكاء الاصطناعي"
+   },
+   "s": {
+    "fr": "Le Kentucky, le New Hampshire, le Nouveau-Mexique et le Rhode Island visent notamment OpenAI, Anthropic, Google, Meta, SpaceX et DeepSeek devant un tribunal fédéral. Ils demandent de suspendre les modèles « à haut risque » jusqu'à ce qu'un contrôle indépendant établisse leur sûreté.",
+    "en": "Kentucky, New Hampshire, New Mexico and Rhode Island are targeting OpenAI, Anthropic, Google, Meta, SpaceX and DeepSeek, among others, in federal court. They want 'high-risk' models halted until independent monitoring shows they are safe.",
+    "ar": "تستهدف ولايات كنتاكي ونيوهامبشير ونيومكسيكو ورود آيلاند، أمام محكمة فدرالية، شركات منها OpenAI وAnthropic وGoogle وMeta وSpaceX وDeepSeek. وتطالب بوقف النماذج «عالية الخطورة» إلى أن تثبت رقابة مستقلة أنها آمنة."
+   },
+   "u": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+    ],
+    [
+     "The Rundown AI",
+     "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks"
+    ]
+   ],
+   "g": [
+    [
+     41.82,
+     -71.41
     ]
    ]
   },
@@ -789,46 +1096,47 @@
   "d": "2026-12-22",
   "chiffre": {
    "v": {
-    "fr": "50 MW",
-    "en": "50 MW",
-    "ar": "50 ميغاواط"
+    "fr": "90 000",
+    "en": "90,000",
+    "ar": "90 ألف"
    },
    "l": {
-    "fr": "La puissance prévue pour Jazari Root, le data center souverain que le Maroc veut construire entre 2027 et 2029.",
-    "en": "The planned capacity of Jazari Root, the sovereign data centre Morocco wants to build between 2027 and 2029.",
-    "ar": "القدرة المرتقبة لمركز «جزري روت»، مركز البيانات السيادي الذي يعتزم المغرب إنشاءه بين 2027 و2029."
+    "fr": "Le nombre de titres entièrement générés par IA que Deezer dit recevoir chaque jour. La plateforme permet désormais de les masquer.",
+    "en": "The number of fully AI-generated tracks Deezer says it receives every day. The platform now lets users hide them.",
+    "ar": "عدد المقاطع المولّدة كلياً بالذكاء الاصطناعي التي تقول Deezer إنها تتلقاها يومياً، وقد أصبحت المنصة تتيح إخفاءها."
    },
    "u": [
-    "TelQuel",
-    "https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"
+    "Deezer",
+    "https://newsroom-deezer.com/fr/2026/12/filtre-musique-generee-ia/"
    ]
   },
   "mot": {
    "w": {
-    "fr": "Token",
-    "en": "Token",
-    "ar": "الرمز (Token)"
+    "fr": "Agent IA",
+    "en": "AI agent",
+    "ar": "الوكيل الذكي (AI agent)"
    },
    "def": {
-    "fr": "Le petit morceau de texte (un mot, une partie de mot ou un signe) que lit et écrit une IA comme ChatGPT. Les limites et les prix de ces outils se comptent en tokens : en français, 100 mots font environ 130 tokens.",
-    "en": "The small chunk of text (a word, part of a word or a symbol) that an AI like ChatGPT reads and writes. These tools' limits and prices are counted in tokens: in English, 100 words are roughly 130 tokens.",
-    "ar": "قطعة صغيرة من النص (كلمة أو جزء من كلمة أو رمز) يقرؤها ويكتبها نموذج ذكاء اصطناعي مثل ChatGPT. وتُحسب حدود هذه الأدوات وأسعارها بعدد الرموز: 100 كلمة تعادل تقريباً 130 رمزاً."
+    "fr": "Une IA qui ne se contente pas de répondre : elle enchaîne seule plusieurs actions pour atteindre un but, comme chercher des infos, remplir un tableau ou envoyer un e-mail. Exemple : réserver un restaurant à votre place.",
+    "en": "An AI that does more than answer: it carries out several steps on its own to reach a goal, such as looking things up, filling in a spreadsheet or sending an email. Example: booking a restaurant for you.",
+    "ar": "ذكاء اصطناعي لا يكتفي بالإجابة، بل ينفّذ بنفسه عدة خطوات متتالية لبلوغ هدف معيّن، مثل البحث عن معلومات أو ملء جدول أو إرسال بريد إلكتروني. مثال: حجز طاولة في مطعم نيابة عنك."
    }
   },
   "prompt": {
    "titre": {
-    "fr": "Répondre vite à un long e-mail",
-    "en": "Reply fast to a long email",
-    "ar": "الرد بسرعة على بريد إلكتروني طويل"
+    "fr": "Transformer des notes de réunion en compte rendu",
+    "en": "Turn meeting notes into clear minutes",
+    "ar": "تحويل ملاحظات اجتماع إلى محضر واضح"
    },
    "p": {
-    "fr": "Voici un e-mail que j'ai reçu. Résume-le en 3 points clés, dis-moi ce qu'on attend de moi, puis propose une réponse courte et polie que je peux envoyer telle quelle.\n\n[colle l'e-mail ici]",
-    "en": "Here is an email I received. Summarise it in 3 key points, tell me what is expected of me, then suggest a short, polite reply I can send as is.\n\n[paste the email here]",
-    "ar": "هذه رسالة بريد إلكتروني وصلتني. لخّصها في 3 نقاط أساسية، وقل لي ما المطلوب مني، ثم اقترح رداً قصيراً ومهذباً يمكنني إرساله كما هو.\n\n[الصق الرسالة هنا]"
+    "fr": "Voici mes notes brutes d'une réunion. Rédige un compte rendu clair avec : les décisions prises, les actions à mener (qui fait quoi et pour quand) et les points restés en suspens. Garde un ton neutre et n'ajoute aucune information absente de mes notes.\n\n[colle tes notes ici]",
+    "en": "Here are my rough notes from a meeting. Write clear minutes with: the decisions made, the action items (who does what and by when) and the open questions. Keep a neutral tone and do not add anything that is not in my notes.\n\n[paste your notes here]",
+    "ar": "هذه ملاحظاتي الأولية من اجتماع. حرّر محضراً واضحاً يتضمن: القرارات المتخذة، والمهام المطلوبة (من يقوم بماذا ومتى)، والنقاط التي ما زالت معلّقة. حافظ على نبرة محايدة ولا تُضف أي معلومة غير موجودة في ملاحظاتي.\n\n[الصق ملاحظاتك هنا]"
    }
   },
   "mots": [
-   "token"
+   "token",
+   "agent"
   ]
  }
 }
