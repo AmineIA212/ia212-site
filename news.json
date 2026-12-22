@@ -2,60 +2,86 @@
  "maj": "2026-12-22",
  "une": {
   "c": "maroc",
-  "d": "2026-12-16",
+  "d": "2026-12-15",
   "r": {
-   "fr": "Casablanca",
-   "en": "Casablanca",
-   "ar": "الدار البيضاء",
-   "da": "Kaza"
+   "fr": "Dakhla",
+   "en": "Dakhla",
+   "ar": "الداخلة"
   },
   "t": {
-   "fr": "AI:Casablanca : le Maroc veut faire de l'IA une filière industrielle",
-   "en": "AI:Casablanca: Morocco wants to turn AI into a real industry",
-   "ar": "AI:Casablanca: المغرب يريد جعل الذكاء الاصطناعي صناعة قائمة الذات",
-   "da": "AI:Casablanca: lMaghrib bgha ydir mn l'IA sina3a 7a9i9iya"
+   "fr": "Data centers verts : Rabat fait avancer le projet de campus de 500 MW à Dakhla",
+   "en": "Green data centres: Rabat moves its 500 MW Dakhla campus project forward",
+   "ar": "مراكز بيانات خضراء: الرباط تدفع بمشروع مجمّع الداخلة بقدرة 500 ميغاواط"
   },
   "s": {
-   "fr": "Pour sa deuxième édition, le 16 décembre, la conférence a réuni trois ministres et le patron de la CDG autour d'une question : comment passer de l'usage de l'IA importée à une production marocaine, des services publics aux startups. Ahmed Rahhou, ministre de l'Intelligence artificielle, a insisté sur une capacité nationale de calcul et de stockage pour protéger les données du pays.",
-   "en": "At its second edition on 16 December, the conference brought together three ministers and the head of the CDG around one question: how to move from using imported AI to producing it in Morocco, from public services to startups. AI Minister Ahmed Rahhou stressed national computing and storage capacity to protect the country's data.",
-   "ar": "جمعت الدورة الثانية من المؤتمر، يوم 16 دجنبر، ثلاثة وزراء والمدير العام لصندوق الإيداع والتدبير حول سؤال واحد: كيف ننتقل من استعمال ذكاء اصطناعي مستورد إلى إنتاج مغربي، من الخدمات العمومية إلى المقاولات الناشئة. وشدّد وزير الذكاء الاصطناعي أحمد رحو على قدرات وطنية للحوسبة والتخزين لحماية معطيات البلاد.",
-   "da": "F ttab3a tanya, nhar 16 dujanbir, lmo2tamar jm3 tlata d lwozara w lmodir dyal CDG 3la so2al wa7d: kifach ndouzo mn nst3mlo IA jaya mn barra l IA msnou3a f lMaghrib, mn lkhadamat l3omoumiya 7tta l startups. Lwazir dyal l'IA Ahmed Rahhou 7ded 3la l9odra lwataniya dyal l7isab w ttakhzin bach n7miw ldata dyal lblad."
+   "fr": "Réuni le 15 décembre, le comité stratégique du programme « Igoudar Numérique » a fait le point sur l'étude en cours : positionnement du campus, demande potentielle, faisabilité et compétitivité. Il souhaite préparer en parallèle une offre nationale, « Maroc Data Centers », et continuer d'accompagner les projets d'implantation déjà déposés.",
+   "en": "Meeting on 15 December, the strategic committee of the 'Igoudar Numérique' programme reviewed the ongoing study: the campus's positioning, potential demand, feasibility and competitiveness. It wants to prepare a national offering, 'Maroc Data Centers', in parallel and to keep supporting the investment projects already submitted.",
+   "ar": "في اجتماعها يوم 15 دجنبر، استعرضت اللجنة الاستراتيجية لبرنامج «Igoudar Numérique» تقدّم الدراسة الجارية: تموقع المجمّع والطلب المحتمل والجدوى والتنافسية. وتريد اللجنة أن تُعدّ بالتوازي عرضاً وطنياً باسم «Maroc Data Centers»، وأن تواصل مواكبة مشاريع الاستقرار المقدَّمة."
   },
-  "fig": "49 %",
+  "fig": "500 MW",
   "figl": {
-   "fr": "de gains de compétitivité possibles dans les usines équipées d'IA, selon le ministre de l'Industrie Ryad Mezzour.",
-   "en": "potential competitiveness gains in factories equipped with AI, according to Industry Minister Ryad Mezzour.",
-   "ar": "مكاسب تنافسية ممكنة في المصانع المجهّزة بالذكاء الاصطناعي، حسب وزير الصناعة رياض مزور.",
-   "da": "zyada momkina f lcompétitivité dyal lm3amel li fihom l'IA, 3la 7sab wazir sina3a Ryad Mezzour."
+   "fr": "la capacité visée par le campus de data centers verts de Dakhla.",
+   "en": "the target capacity of the green data centre campus in Dakhla.",
+   "ar": "القدرة المستهدفة لمجمّع مراكز البيانات الخضراء بالداخلة."
   },
   "who": {
-   "fr": "Avec aussi Jalal Charaf (Tourisme) et Khalid Safir (CDG). Dix startups marocaines ont pitché devant le fonds Mighty Capital.",
-   "en": "Also attending: Jalal Charaf (Tourism) and Khalid Safir (CDG). Ten Moroccan startups pitched to the Mighty Capital fund.",
-   "ar": "بحضور جلال شرف (السياحة) وخالد سفير (صندوق الإيداع والتدبير). وقدّمت عشر مقاولات ناشئة مغربية مشاريعها أمام صندوق Mighty Capital.",
-   "da": "Kano tta Jalal Charaf (Siya7a) w Khalid Safir (CDG). 3achra d startups maghribiya 9eddmo projets dyalhom 9eddam fond Mighty Capital."
+   "fr": "Réunion coprésidée par les ministres Ahmed Rahhou (IA) et Charafat Afailal (Énergie), avec le Fonds Mohammed VI pour l'investissement et la CDG.",
+   "en": "Meeting co-chaired by ministers Ahmed Rahhou (AI) and Charafat Afailal (Energy), with the Mohammed VI Investment Fund and the CDG.",
+   "ar": "ترأس الاجتماع بشكل مشترك الوزيران أحمد رحو (الذكاء الاصطناعي) وشرفات أفيلال (الطاقة)، بمشاركة صندوق محمد السادس للاستثمار وصندوق الإيداع والتدبير."
   },
   "u": [
    [
-    "Le360",
-    "https://fr.le360.ma/economie/aicasablanca-le-maroc-face-aux-defis-de-lintelligence-artificielle-et-de-lavenir-du-travail_ZBLN3J4LQ5EPNER7WBTJAPCS7E/"
-   ],
-   [
-    "Le Matin",
-    "https://lematin.ma/economie/aicasablanca-met-le-cap-sur-les-usages-et-le-financement-de-lia-au-maroc/381673/amp"
+    "La Vie éco",
+    "https://www.lavieeco.com/au-royaume/dakhla-reunion-du-comite-de-suivi-du-developpement-de-data-centers/"
    ],
    [
     "Morocco World News",
-    "https://www.moroccoworldnews.com/2026/12/351609/morocco-pushes-to-strengthen-local-ai-industry-ahead-of-2030/"
+    "https://www.moroccoworldnews.com/2026/12/351542/morocco-advances-plans-for-500-mw-green-data-center-campus-in-dakhla/"
+   ],
+   [
+    "Industries.ma",
+    "https://industries.ma/dakhla-le-maroc-etudie-un-projet-de-500-mw-pour-accueillir-des-centres-de-donnees/"
    ]
   ],
   "g": [
    [
-    33.57,
-    -7.59
+    23.68,
+    -15.96
    ]
   ]
  },
  "items": [
+  {
+   "c": "maroc",
+   "d": "2026-12-21",
+   "r": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "t": {
+    "fr": "Cours, résumés, examens : comment les jeunes Marocains utilisent ChatGPT",
+    "en": "Lessons, summaries, exams: how young Moroccans use ChatGPT",
+    "ar": "الدروس والملخصات والامتحانات: كيف يستعمل الشباب المغاربة ChatGPT"
+   },
+   "s": {
+    "fr": "Une étude du cabinet W-Adviser sur les 16-25 ans, présentée pour les 7 ans de Win by inwi, décrit des lycéens et étudiants qui s'en servent pour comprendre leurs cours et réviser. Les jeunes actifs y cherchent des idées et automatisent des tâches. Les versions gratuites dominent.",
+    "en": "A study of 16-25 year-olds by consultancy W-Adviser, presented for the 7th anniversary of Win by inwi, describes school and university students using it to understand lessons and revise. Young workers use such tools to find ideas and automate tasks. Free versions dominate.",
+    "ar": "تصف دراسة لمكتب W-Adviser حول الفئة العمرية 16-25 سنة، قُدّمت بمناسبة الذكرى السابعة لـWin by inwi، تلاميذ وطلبة يستعملونه لفهم الدروس والمراجعة. أما الشباب العاملون فيبحثون بهذه الأدوات عن أفكار ويؤتمتون بعض المهام. وتهيمن النسخ المجانية."
+   },
+   "u": [
+    [
+     "Médias24",
+     "https://medias24.com/2026/12/21/ce-que-les-usages-numeriques-revelent-des-ambitions-des-jeunes-marocains-etude-1805845"
+    ]
+   ],
+   "g": [
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  },
   {
    "c": "maroc",
    "d": "2026-12-19",
@@ -162,6 +188,41 @@
   },
   {
    "c": "maroc",
+   "d": "2026-12-15",
+   "r": {
+    "fr": "Dakhla",
+    "en": "Dakhla",
+    "ar": "الداخلة"
+   },
+   "t": {
+    "fr": "Data centers verts à Dakhla : l'étude du campus de 500 MW avance",
+    "en": "Green data centres in Dakhla: study for the 500 MW campus moves forward",
+    "ar": "مراكز بيانات خضراء بالداخلة: تقدّم دراسة مجمّع بقدرة 500 ميغاواط"
+   },
+   "s": {
+    "fr": "Le comité stratégique du programme « Igoudar Numérique » a examiné le positionnement du campus, la demande potentielle et son attractivité pour les investisseurs. Il veut avancer en parallèle sur une offre nationale, « Maroc Data Centers ».",
+    "en": "The strategic committee of the 'Igoudar Numérique' programme reviewed the campus's positioning, potential demand and appeal to investors. It wants to move forward in parallel on a national offering, 'Maroc Data Centers'.",
+    "ar": "درست اللجنة الاستراتيجية لبرنامج «Igoudar Numérique» تموقع المجمّع والطلب المحتمل وجاذبيته للمستثمرين. وتريد التقدم بالتوازي في إعداد عرض وطني يحمل اسم «Maroc Data Centers»."
+   },
+   "u": [
+    [
+     "La Vie éco",
+     "https://www.lavieeco.com/au-royaume/dakhla-reunion-du-comite-de-suivi-du-developpement-de-data-centers/"
+    ],
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/12/351542/morocco-advances-plans-for-500-mw-green-data-center-campus-in-dakhla/"
+    ]
+   ],
+   "g": [
+    [
+     23.68,
+     -15.96
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
    "d": "2026-12-10",
    "r": {
     "fr": "Rabat",
@@ -189,6 +250,41 @@
     [
      "EcoActu",
      "https://ecoactu.ma/ia-dans-le-secteur-public-la-dgssi-appelle-prudence/"
+    ]
+   ],
+   "g": [
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-12-07",
+   "r": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط"
+   },
+   "t": {
+    "fr": "Le Maroc prévoit un projet de loi sur l'IA en 2027",
+    "en": "Morocco plans an AI bill in 2027",
+    "ar": "المغرب يعتزم تقديم مشروع قانون حول الذكاء الاصطناعي في 2027"
+   },
+   "s": {
+    "fr": "Devant les députés, le ministre Ahmed Rahhou a décrit un texte inspiré notamment du règlement européen. Il classerait les usages en trois groupes : à interdire, à encadrer davantage (santé, éducation, justice) et à encourager. Un modèle de langue national open source intégrant l'amazighe est aussi prévu.",
+    "en": "Speaking to MPs, Minister Ahmed Rahhou described a text drawing notably on the EU's AI Act. It would sort uses into three groups: to ban, to oversee more strictly (health, education, justice) and to encourage. A national open-source language model including Amazigh is also planned.",
+    "ar": "أمام النواب، عرض الوزير أحمد رحو ملامح نص يستلهم خصوصاً القانون الأوروبي. وسيصنّف الاستعمالات إلى ثلاث فئات: ما يجب منعه، وما يتطلب مراقبة أشد (الصحة والتعليم والعدل)، وما ينبغي تشجيعه. كما يُرتقب نموذج لغوي وطني مفتوح المصدر يشمل الأمازيغية."
+   },
+   "u": [
+    [
+     "Le Desk",
+     "https://ledesk.ma/2026/12/07/intelligence-artificielle-le-maroc-peaufine-un-projet-de-loi-pour-2027/"
+    ],
+    [
+     "Hespress",
+     "https://fr.hespress.com/499536-ia-rahhou-promet-un-cadre-juridique-pour-proteger-les-donnees-des-citoyens.html"
     ]
    ],
    "g": [
@@ -414,6 +510,66 @@
    "c": "monde",
    "d": "2026-12-21",
    "r": {
+    "fr": "Washington",
+    "en": "Washington",
+    "ar": "واشنطن"
+   },
+   "t": {
+    "fr": "Puces IA : le Congrès américain vote un contrôle renforcé des exportations",
+    "en": "AI chips: US Congress votes for tighter export controls",
+    "ar": "رقائق الذكاء الاصطناعي: الكونغرس الأمريكي يصوّت على تشديد مراقبة الصادرات"
+   },
+   "s": {
+    "fr": "Après le Sénat, la Chambre des représentants a adopté le texte par 331 voix contre 0. Il donne au Congrès un pouvoir sur les ventes de puces avancées, impose leur suivi contre la contrebande et pousse les pays alliés à limiter leurs ventes d'équipements à la Chine. Il reste à Donald Trump à le signer.",
+    "en": "Following the Senate, the House of Representatives passed the bill by 331 votes to 0. It gives Congress power over advanced chip sales, requires chips to be tracked to fight smuggling and presses allies to limit equipment sales to China. It now awaits Donald Trump's signature.",
+    "ar": "بعد مجلس الشيوخ، اعتمد مجلس النواب النص بـ331 صوتاً مقابل لا شيء. ويمنح الكونغرس سلطة على مبيعات الرقائق المتقدمة، ويفرض تتبّعها لمحاربة التهريب، ويدفع الدول الحليفة إلى الحد من بيع المعدات للصين. ويبقى توقيع دونالد ترامب."
+   },
+   "u": [
+    [
+     "The Korea Times / Reuters",
+     "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump"
+    ],
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+    ]
+   ],
+   "g": [
+    [
+     38.9,
+     -77.04
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-21",
+   "r": {
+    "fr": "Monde",
+    "en": "World",
+    "ar": "العالم"
+   },
+   "t": {
+    "fr": "Avec Muse Network, les agents IA de Meta se coordonnent entre proches",
+    "en": "With Muse Network, Meta's AI agents coordinate between friends and family",
+    "ar": "مع Muse Network، وكلاء Meta الأذكياء ينسّقون بين الأقارب والأصدقاء"
+   },
+   "s": {
+    "fr": "L'agent personnel Muse peut désormais échanger avec ceux de personnes de confiance pour comparer des agendas ou organiser un projet. Selon Meta, l'utilisateur choisit ce qui est partagé, peut suivre la conversation des agents et le canal est chiffré.",
+    "en": "The Muse personal agent can now talk to those of trusted people to compare calendars or organise plans. According to Meta, users choose what is shared, can follow the agents' conversation, and the channel is encrypted.",
+    "ar": "أصبح بإمكان الوكيل الشخصي Muse التواصل مع وكلاء أشخاص موثوقين لمقارنة المواعيد أو تنظيم المشاريع. وحسب Meta، يختار المستخدم ما تتم مشاركته، ويمكنه متابعة محادثة الوكلاء، والقناة مشفّرة."
+   },
+   "u": [
+    [
+     "Meta",
+     "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-21",
+   "r": {
     "fr": "San Francisco",
     "en": "San Francisco",
     "ar": "سان فرانسيسكو"
@@ -543,6 +699,66 @@
     [
      37.77,
      -122.42
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-18",
+   "r": {
+    "fr": "Japon",
+    "en": "Japan",
+    "ar": "اليابان"
+   },
+   "t": {
+    "fr": "Le Japon ouvre ses premiers modèles issus d'un projet public d'IA physique",
+    "en": "Japan opens first models from its public physical AI project",
+    "ar": "اليابان تتيح أولى نماذج مشروعها العمومي للذكاء الاصطناعي المادي"
+   },
+   "s": {
+    "fr": "Noetra donne accès à deux modèles de langue, de 110 et 226 milliards de paramètres, pour un usage non commercial et d'abord réservé aux organisations basées au Japon. Le projet FRONTia, porté par le ministère de l'Économie, vise des modèles pour robots.",
+    "en": "Noetra is giving access to two language models, with 110 and 226 billion parameters, for non-commercial use and initially only for organisations based in Japan. The FRONTia project, backed by the economy ministry, targets models for robots.",
+    "ar": "تتيح Noetra نموذجين لغويين، بـ110 و226 مليار معامل، للاستعمال غير التجاري، ويقتصر الأمر في البداية على المنظمات الموجودة في اليابان. ويستهدف مشروع FRONTia، الذي ترعاه وزارة الاقتصاد، نماذج موجّهة للروبوتات."
+   },
+   "u": [
+    [
+     "Noetra",
+     "https://www.noetra.co.jp/news/press/20261218_01/"
+    ]
+   ],
+   "g": [
+    [
+     35.68,
+     139.69
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-17",
+   "r": {
+    "fr": "Monde",
+    "en": "World",
+    "ar": "العالم"
+   },
+   "t": {
+    "fr": "ChatGPT compte 1,2 milliard d'utilisateurs par semaine, selon OpenAI",
+    "en": "ChatGPT has 1.2 billion weekly users, OpenAI says",
+    "ar": "ChatGPT يستقطب 1,2 مليار مستخدم أسبوعياً، حسب OpenAI"
+   },
+   "s": {
+    "fr": "Le chiffre, arrêté à octobre 2026, figure dans le premier rapport d'impact de l'entreprise. Plus de 90 % de ces utilisateurs ont un accès gratuit et plus de 300 millions posent chaque semaine des questions de santé.",
+    "en": "The figure, as of October 2026, appears in the company's first impact report. More than 90% of these users have free access, and more than 300 million ask health questions each week.",
+    "ar": "يرد هذا الرقم، المسجّل إلى غاية أكتوبر 2026، في أول تقرير أثر للشركة. ويستفيد أكثر من 90% من هؤلاء المستخدمين من ولوج مجاني، فيما يطرح أكثر من 300 مليون شخص أسئلة صحية كل أسبوع."
+   },
+   "u": [
+    [
+     "OpenAI",
+     "https://openai.com/index/pbc-impact-report-2026/"
+    ],
+    [
+     "AI Weekly",
+     "https://aiweekly.co/alerts/openais-first-pbc-impact-report-discloses-12b-weekly-users-and-two-safety"
     ]
    ]
   },
@@ -754,6 +970,37 @@
     [
      38.5,
      -98
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-15",
+   "r": {
+    "fr": "Londres",
+    "en": "London",
+    "ar": "لندن"
+   },
+   "t": {
+    "fr": "Londres demande à Meta de rouvrir WhatsApp aux agents IA concurrents",
+    "en": "UK tells Meta to reopen WhatsApp to rival AI agents",
+    "ar": "لندن تطالب Meta بإعادة فتح WhatsApp أمام وكلاء الذكاء الاصطناعي المنافسين"
+   },
+   "s": {
+    "fr": "L'autorité britannique de la concurrence (CMA) impose cette mesure le temps de son enquête, après que l'assistant Instinct a annoncé devoir quitter la messagerie. Meta critique la décision et rappelle que ces assistants sont accessibles par d'autres canaux.",
+    "en": "The UK competition authority (CMA) is imposing the measure while its investigation continues, after the assistant Instinct said it had to leave the messaging app. Meta criticises the decision, noting that such assistants are available through other channels.",
+    "ar": "تفرض هيئة المنافسة البريطانية (CMA) هذا الإجراء خلال فترة تحقيقها، بعدما أعلن المساعد Instinct اضطراره إلى مغادرة تطبيق المراسلة. وتنتقد Meta القرار، مذكّرة بأن هذه المساعدات متاحة عبر قنوات أخرى."
+   },
+   "u": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+    ]
+   ],
+   "g": [
+    [
+     51.51,
+     -0.13
     ]
    ]
   },
@@ -1096,47 +1343,48 @@
   "d": "2026-12-22",
   "chiffre": {
    "v": {
-    "fr": "90 000",
-    "en": "90,000",
-    "ar": "90 ألف"
+    "fr": "9,1 millions",
+    "en": "9.1 million",
+    "ar": "9,1 ملايين"
    },
    "l": {
-    "fr": "Le nombre de titres entièrement générés par IA que Deezer dit recevoir chaque jour. La plateforme permet désormais de les masquer.",
-    "en": "The number of fully AI-generated tracks Deezer says it receives every day. The platform now lets users hide them.",
-    "ar": "عدد المقاطع المولّدة كلياً بالذكاء الاصطناعي التي تقول Deezer إنها تتلقاها يومياً، وقد أصبحت المنصة تتيح إخفاءها."
+    "fr": "Le nombre approximatif de comportements numériques analysés sur 30 jours par W-Adviser pour comprendre les usages des Marocains de 16 à 25 ans, dont ChatGPT.",
+    "en": "The approximate number of digital behaviours W-Adviser analysed over 30 days to understand how Moroccans aged 16 to 25 use digital tools, including ChatGPT.",
+    "ar": "العدد التقريبي للسلوكيات الرقمية التي حلّلها مكتب W-Adviser خلال 30 يوماً لفهم استعمالات المغاربة بين 16 و25 سنة، ومنها ChatGPT."
    },
    "u": [
-    "Deezer",
-    "https://newsroom-deezer.com/fr/2026/12/filtre-musique-generee-ia/"
+    "Médias24",
+    "https://medias24.com/2026/12/21/ce-que-les-usages-numeriques-revelent-des-ambitions-des-jeunes-marocains-etude-1805845"
    ]
   },
   "mot": {
    "w": {
-    "fr": "Agent IA",
-    "en": "AI agent",
-    "ar": "الوكيل الذكي (AI agent)"
+    "fr": "Hallucination",
+    "en": "Hallucination",
+    "ar": "الهلوسة (Hallucination)"
    },
    "def": {
-    "fr": "Une IA qui ne se contente pas de répondre : elle enchaîne seule plusieurs actions pour atteindre un but, comme chercher des infos, remplir un tableau ou envoyer un e-mail. Exemple : réserver un restaurant à votre place.",
-    "en": "An AI that does more than answer: it carries out several steps on its own to reach a goal, such as looking things up, filling in a spreadsheet or sending an email. Example: booking a restaurant for you.",
-    "ar": "ذكاء اصطناعي لا يكتفي بالإجابة، بل ينفّذ بنفسه عدة خطوات متتالية لبلوغ هدف معيّن، مثل البحث عن معلومات أو ملء جدول أو إرسال بريد إلكتروني. مثال: حجز طاولة في مطعم نيابة عنك."
+    "fr": "Quand une IA donne avec assurance une réponse fausse ou inventée. Exemple : elle cite un livre ou un article de loi qui n'existe pas. D'où l'intérêt de vérifier les informations importantes à la source.",
+    "en": "When an AI confidently gives an answer that is false or made up. Example: it cites a book or a legal article that does not exist. That is why important information should be checked at the source.",
+    "ar": "عندما يقدّم الذكاء الاصطناعي بثقة جواباً خاطئاً أو مختلقاً. مثال: يستشهد بكتاب أو بمادة قانونية لا وجود لها. لذلك يُستحسن التحقق من المعلومات المهمة في مصدرها."
    }
   },
   "prompt": {
    "titre": {
-    "fr": "Transformer des notes de réunion en compte rendu",
-    "en": "Turn meeting notes into clear minutes",
-    "ar": "تحويل ملاحظات اجتماع إلى محضر واضح"
+    "fr": "Réviser un cours avec un quiz sur mesure",
+    "en": "Revise a lesson with a tailored quiz",
+    "ar": "مراجعة درس باختبار على المقاس"
    },
    "p": {
-    "fr": "Voici mes notes brutes d'une réunion. Rédige un compte rendu clair avec : les décisions prises, les actions à mener (qui fait quoi et pour quand) et les points restés en suspens. Garde un ton neutre et n'ajoute aucune information absente de mes notes.\n\n[colle tes notes ici]",
-    "en": "Here are my rough notes from a meeting. Write clear minutes with: the decisions made, the action items (who does what and by when) and the open questions. Keep a neutral tone and do not add anything that is not in my notes.\n\n[paste your notes here]",
-    "ar": "هذه ملاحظاتي الأولية من اجتماع. حرّر محضراً واضحاً يتضمن: القرارات المتخذة، والمهام المطلوبة (من يقوم بماذا ومتى)، والنقاط التي ما زالت معلّقة. حافظ على نبرة محايدة ولا تُضف أي معلومة غير موجودة في ملاحظاتي.\n\n[الصق ملاحظاتك هنا]"
+    "fr": "Aide-moi à réviser le cours ci-dessous. Résume-le d'abord en 5 points simples, puis pose-moi 8 questions, une par une, en attendant ma réponse à chaque fois. Corrige-moi avec une courte explication et termine par la liste des notions à revoir. Appuie-toi uniquement sur mon cours.\n\n[colle ton cours ici]",
+    "en": "Help me revise the lesson below. First sum it up in 5 simple points, then ask me 8 questions, one at a time, waiting for my answer each time. Correct me with a short explanation and finish with a list of the topics I should review. Rely only on my lesson.\n\n[paste your lesson here]",
+    "ar": "ساعدني على مراجعة الدرس أدناه. لخّصه أولاً في 5 نقاط بسيطة، ثم اطرح عليّ 8 أسئلة، واحداً تلو الآخر، مع انتظار جوابي في كل مرة. صحّح لي بشرح قصير، واختم بقائمة المفاهيم التي يجب أن أراجعها. اعتمد فقط على درسي.\n\n[الصق درسك هنا]"
    }
   },
   "mots": [
    "token",
-   "agent"
+   "agent",
+   "hallucination"
   ]
  }
 }
