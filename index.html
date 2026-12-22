@@ -80,9 +80,15 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 </header>
 
 <style>
-.tick{background:var(--y);color:#000;display:flex;align-items:center;overflow:hidden;font-size:15px}
+.tick{background:var(--y);color:#000;display:flex;align-items:center;font-size:15px}
 .tick strong{flex:none;padding-block:9px;padding-inline:max(5vw,16px) 14px;background:#000;color:var(--y);font-weight:700}
-.tick .rail{overflow:hidden;flex:1;position:relative;height:42px}
+.tick{position:relative}
+.tick .rail{overflow:hidden;flex:1;position:relative;height:42px;cursor:pointer}
+.tkb{position:absolute;top:100%;inset-inline:max(5vw,16px);z-index:6;margin-top:8px;background:#111;color:#fff;border:1px solid var(--y);border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.6);font-weight:600;line-height:1.45}
+[dir=rtl] .tkb{padding:14px 16px 14px 44px}
+.tkb::before{content:"";position:absolute;top:-7px;inset-inline-start:24px;width:12px;height:12px;background:#111;border-left:1px solid var(--y);border-top:1px solid var(--y);transform:rotate(45deg)}
+.tkb p{margin:0}
+.tkb button{position:absolute;top:8px;inset-inline-end:8px;width:32px;height:32px;border:0;border-radius:8px;background:transparent;color:var(--y);font-size:16px;cursor:pointer}
 .tick .run{position:absolute;inset:0;display:flex;align-items:center;padding-inline:16px}
 .tick .run span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
 .tick .run span::before{content:"◆";margin-inline-end:10px;opacity:.6;font-size:10px;vertical-align:2px}
@@ -94,7 +100,7 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 @keyframes runr{to{transform:translateX(50%)}}
 
 </style>
-<div class="tick" id="top"><strong data-i="tick">En bref</strong><div class="rail"><div class="run" id="tk"></div></div></div>
+<div class="tick" id="top"><strong data-i="tick">En bref</strong><div class="rail" id="tkr" role="button" tabindex="0" aria-expanded="false" aria-controls="tkb"><div class="run" id="tk"></div></div><div class="tkb" id="tkb" role="dialog" hidden><p id="tkt"></p><button type="button" id="tkx" aria-label="Fermer">✕</button></div></div>
 
 <style>
 .cta{background:var(--bg);text-align:center;border-bottom:1px solid var(--rule)}
@@ -506,9 +512,9 @@ const statics=()=>{
   $("steps").innerHTML=T.map(([d,t])=>`<li><time datetime="${d}">${sd(d)}</time><span>${esc(t[i])}</span></li>`).join("");
   $("jz").innerHTML=J.map(([n,c,p,s])=>`<div><h3>${esc(n[i])}</h3><p class="city">${esc(c[i])}</p><p>${esc(p[i])}</p><span class="st">${esc(s[i])}</span></div>`).join("");
 };
-let tkI=0,tkT=null;
+let tkI=0,tkT=null,tkOpen=false,tkCur="";
 const tkShow=()=>{const el=$("tk"),L=window.__tk||[];if(!L.length)return;const old=el.querySelector("span");
-  const txt=L[tkI%L.length];const put=()=>{el.replaceChildren();const sp=document.createElement("span");sp.textContent=txt;sp.className="in";el.append(sp)};
+  if(tkOpen)return;const txt=L[tkI%L.length];tkCur=txt;const put=()=>{el.replaceChildren();const sp=document.createElement("span");sp.textContent=txt;sp.className="in";el.append(sp)};
   if(old&&!matchMedia("(prefers-reduced-motion: reduce)").matches){old.className="out";setTimeout(put,430)}else put();
   tkI++};
 window.__tkStart=()=>{clearInterval(tkT);tkI=0;tkShow();tkT=setInterval(tkShow,4500)};
@@ -526,6 +532,14 @@ document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",
 }));
 $("q").addEventListener("input",e=>{q=e.target.value;lim=8;draw()});
 $("more").addEventListener("click",()=>{lim+=8;draw()});
+const tkClose=()=>{tkOpen=false;$("tkb").hidden=true;$("tkr").setAttribute("aria-expanded","false")};
+const tkToggle=()=>{if(tkOpen){tkClose();return}if(!tkCur)return;$("tkt").textContent=tkCur;tkOpen=true;$("tkb").hidden=false;$("tkr").setAttribute("aria-expanded","true")};
+$("tkr").addEventListener("click",e=>{e.stopPropagation();tkToggle()});
+$("tkr").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();tkToggle()}});
+$("tkx").addEventListener("click",e=>{e.stopPropagation();tkClose()});
+$("tkb").addEventListener("click",e=>e.stopPropagation());
+document.addEventListener("click",()=>{if(tkOpen)tkClose()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&tkOpen)tkClose()});
 $("tr-c").addEventListener("click",()=>{const b=$("tr-c"),t=$("tr-p").textContent;
   const done=()=>{b.textContent=u("copied");setTimeout(()=>{b.textContent=u("copy")},1800)};
   (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(done).catch(()=>{const r=document.createRange();r.selectNodeContents($("tr-p"));const sl=getSelection();sl.removeAllRanges();sl.addRange(r)});});
