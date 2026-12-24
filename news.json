@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "une": {
   "c": "maroc",
   "d": "2026-12-22",
@@ -47,6 +47,63 @@
   ]
  },
  "items": [
+  {
+   "c": "maroc",
+   "d": "2026-12-22",
+   "r": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "t": {
+    "fr": "Accès à l'IA : 12 % des Marocains l'utilisent, 8 % peuvent payer un abonnement",
+    "en": "AI access: 12% of Moroccans use it, 8% can afford a subscription",
+    "ar": "الولوج إلى الذكاء الاصطناعي: 12% من المغاربة يستعملونه و8% يمكنهم أداء اشتراك"
+   },
+   "s": {
+    "fr": "L'AI Access Atlas compare l'accès à l'IA dans le monde. Au Maroc, 12 % des 15-64 ans ont utilisé un outil d'IA en juin 2026, contre 18,8 % en moyenne mondiale. Le prix, l'accès à Internet et la darija expliquent une partie du retard.",
+    "en": "The AI Access Atlas compares access to AI around the world. In Morocco, 12% of 15-64 year-olds used an AI tool in June 2026, against a world average of 18.8%. Price, internet access and Darija explain part of the gap.",
+    "ar": "يقارن AI Access Atlas الولوج إلى الذكاء الاصطناعي في العالم. ففي المغرب، استعمل 12% من الفئة العمرية 15-64 سنة أداة ذكاء اصطناعي في يونيو 2026، مقابل 18,8% كمتوسط عالمي. ويفسّر الثمن والولوج إلى الإنترنت والدارجة جزءاً من هذا التأخر."
+   },
+   "x": {
+    "fr": "Le chiffre de 12 % vient d'estimations de Microsoft reprises par l'Atlas. Un autre indicateur, fondé sur des données d'OpenAI, place le Maroc au 98e rang sur 173 pays pour le nombre de messages envoyés à ChatGPT par habitant, entre juillet et septembre 2026. Il était 89e début 2025.\n\nLe premier frein est l'équipement. Si 90 % des adultes ont un téléphone personnel, 60 % seulement vont sur Internet avec. L'écart est net selon le revenu : 49 % dans les 40 % de ménages les plus modestes, 72 % chez les 20 % les plus aisés.\n\nLe deuxième est le prix. L'abonnement le moins cher relevé, Google AI Plus, coûte 4,99 dollars par mois. Pour les auteurs, il est abordable s'il ne dépasse pas 2 % du revenu, à condition d'avoir aussi un smartphone connecté et un moyen de paiement accepté. Environ 8 % des adultes remplissent ces critères, contre 9 % dans les 79 pays comparés.\n\nReste la langue : à l'écrit, les modèles obtiennent 16 points de moins en darija qu'en anglais, et les langues amazighes n'ont pas été évaluées. Ces résultats sont des estimations : les données sur l'équipement viennent d'une enquête menée en 2024 auprès de 1 019 personnes.",
+    "en": "The 12% figure comes from Microsoft estimates used by the Atlas. Another indicator, based on OpenAI data, ranks Morocco 98th out of 173 countries for the number of messages sent to ChatGPT per inhabitant between July and September 2026. It was 89th in early 2025.\n\nThe first obstacle is equipment. While 90% of adults have a personal phone, only 60% go online with it. The gap by income is clear: 49% in the poorest 40% of households, 72% among the richest 20%.\n\nThe second is price. The cheapest subscription found, Google AI Plus, costs $4.99 a month. The authors consider it affordable if it takes up no more than 2% of income, provided the person also has a connected smartphone and an accepted means of payment. About 8% of adults meet these criteria, against 9% across the 79 countries compared.\n\nThen there is language: in writing, models score 16 points lower in Darija than in English, and the Amazigh languages were not assessed. These results are estimates: the equipment data come from a survey of 1,019 people carried out in 2024.",
+    "ar": "يأتي رقم 12% من تقديرات لـMicrosoft اعتمدها الأطلس. ويضع مؤشر آخر، يستند إلى معطيات OpenAI، المغرب في المرتبة 98 من أصل 173 بلداً من حيث عدد الرسائل المرسلة إلى ChatGPT لكل نسمة، بين يوليوز وشتنبر 2026. وكان في المرتبة 89 مطلع سنة 2025.\n\nالعائق الأول هو التجهيز. فإذا كان 90% من البالغين يملكون هاتفاً شخصياً، فإن 60% فقط يلجون الإنترنت عبره. والفارق واضح حسب الدخل: 49% لدى 40% من الأسر الأقل دخلاً، و72% لدى 20% الأكثر يسراً.\n\nوالعائق الثاني هو الثمن. فأرخص اشتراك تم رصده، وهو Google AI Plus، يكلف 4,99 دولارات شهرياً. ويعتبره المؤلفون في المتناول إذا لم يتجاوز 2% من الدخل، شرط التوفر أيضاً على هاتف ذكي متصل ووسيلة أداء مقبولة. ويستوفي نحو 8% من البالغين هذه المعايير، مقابل 9% في البلدان الـ79 المقارَنة.\n\nوتبقى اللغة: ففي الكتابة، تحصل النماذج على 16 نقطة أقل في الدارجة مقارنة بالإنجليزية، ولم تُقيَّم اللغات الأمازيغية. وهذه النتائج تقديرات: فالمعطيات المتعلقة بالتجهيز مصدرها بحث أُجري سنة 2024 وشمل 1019 شخصاً."
+   },
+   "k": {
+    "fr": [
+     "12 % d'utilisateurs en juin 2026, contre 18,8 % dans le monde",
+     "60 % des adultes vont sur Internet avec leur propre téléphone",
+     "16 points d'écart entre la darija et l'anglais à l'écrit"
+    ],
+    "en": [
+     "12% of users in June 2026, against 18.8% worldwide",
+     "60% of adults go online with their own phone",
+     "A 16-point gap between Darija and English in writing"
+    ],
+    "ar": [
+     "12% من المستعملين في يونيو 2026، مقابل 18,8% عالمياً",
+     "60% من البالغين يلجون الإنترنت بهاتفهم الخاص",
+     "فارق 16 نقطة بين الدارجة والإنجليزية في الكتابة"
+    ]
+   },
+   "u": [
+    [
+     "TelQuel",
+     "https://telquel.ma/instant-t/2026/12/22/seuls-8-des-marocains-peuvent-soffrir-un-abonnement-a-lia_2024066"
+    ],
+    [
+     "Le360",
+     "https://fr.le360.ma/societe/ia-seuls-12-des-marocains-ont-franchi-le-pas_LOE6AZCQC5FEBGCQHGUUOWZHDQ/"
+    ]
+   ],
+   "g": [
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  },
   {
    "c": "maroc",
    "d": "2026-12-22",
@@ -300,7 +357,29 @@
      34.02,
      -6.84
     ]
-   ]
+   ],
+   "x": {
+    "fr": "Le chiffre ne parle pas de suppressions de postes. Il mesure les emplois dont les tâches et la nature devraient être nettement transformées. Leur effet sur le nombre total d'emplois reste incertain, et l'article relayé par Le360 ne cite pas de métiers précis.\n\nLes employeurs marocains se montrent plus optimistes que la moyenne : 77 % de ceux qui ont été interrogés prévoient d'augmenter leurs effectifs d'ici 2032, contre 49 % dans le monde. Mais ils disent aussi avoir du mal à trouver les bons profils. Le décalage entre les formations et les besoins des entreprises est au cœur du problème.\n\nLes compétences mises en avant ne sont pas toutes techniques. On y trouve la créativité, la capacité d'analyse, l'utilisation des données et la maîtrise de plusieurs langues, à côté des outils d'IA.\n\nPour un étudiant ou un salarié marocain, le signal est double : apprendre à se servir de l'IA et renforcer ce qu'elle remplace mal. Pour les écoles et les entreprises, l'enjeu est de proposer de la formation continue et des reconversions. Sans cela, l'écart pourrait se creuser entre ceux qui peuvent se former et les autres.",
+    "en": "The figure is not about job cuts. It measures jobs whose tasks and nature are expected to be clearly transformed. Their effect on the total number of jobs remains uncertain, and the article relayed by Le360 does not name specific occupations.\n\nMoroccan employers are more optimistic than average: 77% of those surveyed plan to increase their workforce by 2032, against 49% worldwide. But they also say they struggle to find the right profiles. The mismatch between training and companies' needs is at the heart of the problem.\n\nThe skills highlighted are not all technical. They include creativity, analytical ability, the use of data and command of several languages, alongside AI tools.\n\nFor a Moroccan student or employee, the signal is twofold: learn to use AI and strengthen what it replaces poorly. For schools and companies, the challenge is to offer continuing education and retraining. Without that, the gap could widen between those who can train and the rest.",
+    "ar": "لا يتحدث الرقم عن حذف مناصب شغل. فهو يقيس الوظائف التي يُنتظر أن تتغير مهامها وطبيعتها بشكل واضح. ويبقى أثرها على العدد الإجمالي للوظائف غير مؤكد، كما أن المقال الذي نقله Le360 لا يذكر مهناً محددة.\n\nويبدو المشغّلون المغاربة أكثر تفاؤلاً من المتوسط: إذ يتوقع 77% ممن شملهم الاستطلاع زيادة عدد موظفيهم بحلول 2032، مقابل 49% عالمياً. لكنهم يقولون أيضاً إنهم يجدون صعوبة في العثور على الكفاءات المناسبة. ويوجد عدم التوافق بين التكوينات وحاجات المقاولات في صلب المشكلة.\n\nوالمهارات التي تم إبرازها ليست كلها تقنية. فمنها الإبداع والقدرة على التحليل واستعمال المعطيات وإتقان عدة لغات، إلى جانب أدوات الذكاء الاصطناعي.\n\nوبالنسبة إلى طالب أو أجير مغربي، فالإشارة مزدوجة: تعلّم استعمال الذكاء الاصطناعي، وتعزيز ما يصعب عليه تعويضه. أما بالنسبة إلى المدارس والمقاولات، فالتحدي هو توفير التكوين المستمر وإعادة التأهيل. ودون ذلك، قد تتسع الهوة بين من يستطيعون التكوّن وغيرهم."
+   },
+   "k": {
+    "fr": [
+     "26 % d'emplois transformés, pas supprimés",
+     "77 % des employeurs interrogés comptent recruter",
+     "34 % des compétences clés appelées à changer"
+    ],
+    "en": [
+     "26% of jobs transformed, not eliminated",
+     "77% of employers surveyed plan to hire",
+     "34% of core skills set to change"
+    ],
+    "ar": [
+     "26% من الوظائف ستتغير ولن تُحذف",
+     "77% من المشغّلين المستجوَبين يعتزمون التوظيف",
+     "34% من المهارات الأساسية ستتغير"
+    ]
+   }
   },
   {
    "c": "maroc",
@@ -338,7 +417,29 @@
      33.57,
      -7.59
     ]
-   ]
+   ],
+   "x": {
+    "fr": "Trois ministres ont pris la parole le 16 décembre. Ryad Mezzour, chargé de l'Industrie, a cité des gains de compétitivité pouvant atteindre 49 % dans des usines équipées de solutions d'IA. Il voit dans la baisse du coût des modèles une ouverture pour créer des produits au Maroc, puis les exporter.\n\nAhmed Rahhou, chargé de l'Intelligence artificielle, juge irréaliste de vouloir maîtriser toute la chaîne. Il met la priorité sur l'éducation, la santé, la justice et l'administration, avec une décision finale humaine. Jalal Charaf, au Tourisme, a rappelé que des agents IA conseillent déjà des voyageurs dans le choix de leur destination.\n\nDu côté du financement, Khalid Safir, directeur général de la CDG, a appelé les financeurs et l'administration à accepter davantage de risque, à former élèves, enseignants et cadres, et à renforcer le calcul et le stockage dans le pays. Dix startups marocaines ont présenté leurs projets au fonds Mighty Capital.\n\nPour Anas Mbasso, patron d'Ekinox Group, la carte à jouer est celle de modèles spécialisés par métier. Les comptes rendus consultés ne mentionnent toutefois ni budget ni calendrier. La suite se jugera donc sur les financements et les premiers contrats.",
+    "en": "Three ministers spoke on 16 December. Ryad Mezzour, in charge of Industry, cited competitiveness gains of up to 49% in factories equipped with AI solutions. He sees the falling cost of models as an opening to create products in Morocco and then export them.\n\nAhmed Rahhou, in charge of Artificial Intelligence, considers it unrealistic to try to master the whole chain. He gives priority to education, health, justice and public administration, with a human final decision. Jalal Charaf, in charge of Tourism, pointed out that AI agents already advise travellers on their choice of destination.\n\nOn funding, Khalid Safir, director general of the CDG, called on financiers and public services to accept more risk, to train pupils, teachers and managers, and to strengthen computing and storage in the country. Ten Moroccan startups presented their projects to the Mighty Capital fund.\n\nFor Anas Mbasso, head of Ekinox Group, the card to play is that of models specialised by profession. However, the reports consulted mention neither a budget nor a timetable. What follows will therefore be judged on funding and the first contracts.",
+    "ar": "تحدث ثلاثة وزراء يوم 16 دجنبر. فقد أشار رياض مزور، المكلف بالصناعة، إلى مكاسب في التنافسية قد تصل إلى 49% في مصانع مجهزة بحلول الذكاء الاصطناعي. ويرى في انخفاض كلفة النماذج فرصة لابتكار منتجات في المغرب ثم تصديرها.\n\nويعتبر أحمد رحو، المكلف بالذكاء الاصطناعي، أن السعي إلى التحكم في السلسلة كاملة غير واقعي. ويعطي الأولوية للتعليم والصحة والعدل والإدارة، مع قرار نهائي بيد الإنسان. وذكّر جلال شرف، المكلف بالسياحة، بأن وكلاء الذكاء الاصطناعي ينصحون بالفعل مسافرين في اختيار وجهتهم.\n\nوفي جانب التمويل، دعا خالد سفير، المدير العام لصندوق الإيداع والتدبير، الممولين والإدارة إلى قبول قدر أكبر من المخاطرة، وإلى تكوين التلاميذ والأساتذة والأطر، وإلى تعزيز الحوسبة والتخزين داخل البلاد. وقدمت عشر مقاولات ناشئة مغربية مشاريعها أمام صندوق Mighty Capital.\n\nوبالنسبة إلى أنس مباسو، رئيس Ekinox Group، فالورقة الرابحة هي النماذج المتخصصة حسب المهن. غير أن التقارير التي اطّلعنا عليها لا تذكر ميزانية ولا جدولاً زمنياً. ولذلك سيُحكم على ما سيأتي من خلال التمويلات والعقود الأولى."
+   },
+   "k": {
+    "fr": [
+     "Dix startups marocaines face au fonds Mighty Capital",
+     "La CDG appelle à accepter davantage de risque",
+     "Priorité à des modèles spécialisés par métier"
+    ],
+    "en": [
+     "Ten Moroccan startups pitched to Mighty Capital",
+     "The CDG calls for accepting more risk",
+     "Focus on models specialised by profession"
+    ],
+    "ar": [
+     "عشر مقاولات ناشئة مغربية أمام صندوق Mighty Capital",
+     "صندوق الإيداع يدعو إلى قبول مخاطرة أكبر",
+     "التركيز على نماذج متخصصة حسب المهن"
+    ]
+   }
   },
   {
    "c": "maroc",
@@ -372,6 +473,63 @@
     [
      23.68,
      -15.96
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-12-10",
+   "r": {
+    "fr": "Nouaceur",
+    "en": "Nouaceur",
+    "ar": "النواصر"
+   },
+   "t": {
+    "fr": "À Nouaceur, Aleria veut la moitié du futur centre de calcul IA de Nexus",
+    "en": "In Nouaceur, Aleria wants half of Nexus's future AI computing centre",
+    "ar": "في النواصر، Aleria تريد نصف مركز الحوسبة المقبل لشركة Nexus"
+   },
+   "s": {
+    "fr": "L'entreprise émiratie, spécialisée dans l'IA souveraine, prévoit d'exploiter au moins 80 MW sur les 160 MW du campus de Nexus Core Systems, près de Casablanca. Les contrats restent à négocier et aucune date de mise en service n'est donnée.",
+    "en": "The Emirati company, which specialises in sovereign AI, plans to use at least 80 MW of the 160 MW at Nexus Core Systems' campus near Casablanca. The contracts have yet to be negotiated and no opening date is given.",
+    "ar": "تعتزم الشركة الإماراتية المتخصصة في الذكاء الاصطناعي السيادي استغلال 80 ميغاواط على الأقل من أصل 160 ميغاواط في مجمّع Nexus Core Systems قرب الدار البيضاء. ولا تزال العقود في انتظار التفاوض ولم يُعلن أي تاريخ للتشغيل."
+   },
+   "x": {
+    "fr": "L'accord a été annoncé au salon GITEX GLOBAL, à Dubaï. Il lie Nexus Core Systems, qui développe des infrastructures pour l'IA, et Aleria. Au-delà des 80 MW, toute capacité supplémentaire dépendrait d'un nouvel accord et de la place disponible. Les deux partenaires prévoient aussi d'associer leurs technologies et de vendre leurs services ensemble.\n\nLe chantier avance par étapes. Un accord foncier contraignant a été signé en juin 2026 pour un terrain de 20 hectares. La Commission nationale des investissements a accordé au projet un statut stratégique le 2 juillet. La demande de permis de construire est déposée et des engins sont déjà sur place.\n\nL'électricité sera déterminante. Des accords de raccordement portant sur 90 MW ont été signés avec l'ONEE, et 70 MW sont en cours de finalisation. Ces mégawatts mesurent la puissance électrique, pas la puissance de calcul, qui dépendra aussi des serveurs et du refroidissement.\n\nPour les entreprises marocaines, un tel site pourrait permettre de traiter des données localement. Son intérêt réel dépendra des prix, de la connexion et des garanties proposées, trois points encore inconnus. Le communiqué ne donne pas non plus de montant d'investissement.",
+    "en": "The agreement was announced at the GITEX GLOBAL show in Dubai. It links Nexus Core Systems, which develops infrastructure for AI, and Aleria. Beyond the 80 MW, any extra capacity would depend on a further agreement and on the space available. The two partners also plan to combine their technologies and sell their services together.\n\nThe project is moving forward in stages. A binding land agreement was signed in June 2026 for a 20-hectare site. The National Investment Commission granted the project strategic status on 2 July. The building permit application has been filed and machinery is already on site.\n\nElectricity will be decisive. Connection agreements covering 90 MW have been signed with ONEE, and a further 70 MW are being finalised. These megawatts measure electrical power, not computing power, which will also depend on the servers and cooling.\n\nFor Moroccan companies, such a site could make it possible to process data locally. Its real value will depend on the prices, the connection and the guarantees offered, three points that are still unknown. The press release does not give an investment amount either.",
+    "ar": "أُعلن عن الاتفاق في معرض GITEX GLOBAL بدبي. وهو يجمع Nexus Core Systems، التي تطوّر بنيات تحتية للذكاء الاصطناعي، وAleria. وبعد 80 ميغاواط، ستتوقف أي قدرة إضافية على اتفاق جديد وعلى المساحة المتاحة. ويعتزم الشريكان أيضاً الجمع بين تقنياتهما وتسويق خدماتهما معاً.\n\nويتقدم المشروع على مراحل. فقد وُقّع اتفاق عقاري ملزم في يونيو 2026 بشأن قطعة أرضية مساحتها 20 هكتاراً. ومنحت اللجنة الوطنية للاستثمارات المشروع طابعاً استراتيجياً في 2 يوليوز. كما أُودع طلب رخصة البناء، وتوجد آليات في الموقع بالفعل.\n\nوستكون الكهرباء حاسمة. فقد وُقّعت مع المكتب الوطني للكهرباء والماء الصالح للشرب اتفاقات ربط تشمل 90 ميغاواط، فيما توجد 70 ميغاواط أخرى في طور اللمسات الأخيرة. وتقيس هذه الميغاواط القدرة الكهربائية لا قدرة الحوسبة، التي ستتوقف أيضاً على الخوادم والتبريد.\n\nوبالنسبة إلى المقاولات المغربية، قد يتيح موقع كهذا معالجة المعطيات محلياً. وستتوقف فائدته الفعلية على الأسعار والربط والضمانات المقترحة، وهي ثلاث نقاط ما زالت مجهولة. ولا يذكر البلاغ كذلك مبلغ الاستثمار."
+   },
+   "k": {
+    "fr": [
+     "Au moins 80 MW visés sur un campus de 160 MW",
+     "90 MW de raccordement déjà signés avec l'ONEE",
+     "Contrats à négocier, pas de date de mise en service"
+    ],
+    "en": [
+     "At least 80 MW targeted on a 160 MW campus",
+     "90 MW of grid connection already signed with ONEE",
+     "Contracts to be negotiated, no opening date"
+    ],
+    "ar": [
+     "استهداف 80 ميغاواط على الأقل من مجمّع بقدرة 160 ميغاواط",
+     "توقيع ربط بقدرة 90 ميغاواط مع مكتب الكهرباء",
+     "عقود قيد التفاوض ولا تاريخ للتشغيل"
+    ]
+   },
+   "u": [
+    [
+     "Nexus Core Systems",
+     "https://nexuscoresystems.com/news/ncs-and-aleria-announce-strategic-ai-partnership-and-80-mw-offtake-plan-in-morocco"
+    ],
+    [
+     "Industries.ma",
+     "https://industries.ma/intelligence-artificielle-aleria-se-positionne-sur-au-moins-80-mw-a-nouaceur/"
+    ]
+   ],
+   "g": [
+    [
+     33.37,
+     -7.59
     ]
    ]
   },
@@ -449,30 +607,171 @@
    ]
   },
   {
-   "c": "maroc",
-   "d": "2026-12-04",
+   "c": "monde",
+   "d": "2026-12-23",
    "r": {
-    "fr": "Paris",
-    "en": "Paris",
-    "ar": "باريس",
-    "da": "Paris"
+    "fr": "Pékin",
+    "en": "Beijing",
+    "ar": "بكين"
    },
    "t": {
-    "fr": "Au sommet Adopt AI, Rabat se présente comme une destination pour toute la chaîne de l'IA",
-    "en": "At Adopt AI, Rabat pitches itself as a destination for the whole AI value chain",
-    "ar": "في قمة Adopt AI، الرباط تقدّم نفسها وجهة لكامل سلسلة قيمة الذكاء الاصطناعي",
-    "da": "F Adopt AI, Rbat kat9eddem rasha blasa l ga3 sensla dyal l'IA"
+    "fr": "Puces IA : Pékin envisagerait de bloquer ses exportations de terres rares",
+    "en": "AI chips: Beijing said to be weighing a block on rare earth exports",
+    "ar": "رقائق الذكاء الاصطناعي: بكين قد توقف صادراتها من المعادن الأرضية النادرة"
    },
    "s": {
-    "fr": "Le ministre Ahmed Rahhou veut attirer data centers, cloud, cybersécurité et capacités de calcul, de l'hébergement des données à la conception de solutions. Pour les startups, l'objectif est de mobiliser 2,5 milliards de dirhams.",
-    "en": "Minister Ahmed Rahhou wants to attract data centres, cloud, cybersecurity and computing capacity, from data hosting to solution design. For startups, the goal is to raise MAD 2.5 billion.",
-    "ar": "يسعى الوزير أحمد رحو إلى جذب مراكز البيانات والحوسبة السحابية والأمن السيبراني وقدرات الحوسبة، من استضافة المعطيات إلى تصميم الحلول. وبالنسبة للمقاولات الناشئة، الهدف هو تعبئة 2,5 مليار درهم.",
-    "da": "Lwazir Ahmed Rahhou bgha yjib data centers, cloud, cybersécurité w l9odra dyal l7isab, mn hosting dyal ldata 7tta l tasmim dyal l7lol. L startups, lhadaf howa njm3o 2,5 milyar DH."
+    "fr": "Selon deux sources citées par Reuters, la Chine étudie de nouvelles restrictions, jusqu'à une interdiction totale, en réponse à la loi américaine sur les puces IA votée le 21 décembre. Reuters n'a pas pu confirmer qu'une décision a été prise.",
+    "en": "According to two sources cited by Reuters, China is considering new restrictions, up to a total ban, in response to the US law on AI chips passed on 21 December. Reuters could not confirm that any decision has been made.",
+    "ar": "حسب مصدرين نقلت عنهما رويترز، تدرس الصين قيوداً جديدة قد تصل إلى حظر تام، رداً على القانون الأمريكي بشأن رقائق الذكاء الاصطناعي الذي صُوّت عليه يوم 21 دجنبر. ولم تتمكن رويترز من تأكيد اتخاذ أي قرار."
+   },
+   "x": {
+    "fr": "Les terres rares sont des métaux indispensables à de nombreux aimants et équipements électroniques. La Chine domine ce marché : en 2024, elle a produit 91 % des terres rares raffinées destinées aux aimants, selon l'Agence internationale de l'énergie. Elle exige déjà des licences d'exportation pour 7 des 17 éléments.\n\nLes mesures étudiées pourraient aussi viser les machines étrangères servant à fabriquer des puces, lorsqu'elles contiennent des terres rares chinoises. Des fournisseurs américains, néerlandais et japonais seraient alors concernés. Le Premier ministre néerlandais, Rob Jetten, a critiqué la loi américaine auprès de Donald Trump, et le Japon a exprimé des réserves.\n\nDeux échéances comptent. Donald Trump n'a pas dit s'il signerait le texte. Et la suspension de règles chinoises plus strictes, annoncées en octobre 2025, prend fin le 10 janvier 2027, sauf si la trêve commerciale est prolongée.\n\nL'enjeu dépasse les deux puissances. Si la fabrication de puces ralentit ou coûte plus cher, les pays qui veulent construire des centres de données pour l'IA, dont le Maroc, pourraient en ressentir les effets. À ce stade, il s'agit d'options à l'étude et non de mesures adoptées.",
+    "en": "Rare earths are metals essential to many magnets and electronic devices. China dominates this market: in 2024 it produced 91% of the refined rare earths used for magnets, according to the International Energy Agency. It already requires export licences for 7 of the 17 elements.\n\nThe measures under study could also target foreign machines used to make chips when they contain Chinese rare earths. American, Dutch and Japanese suppliers would then be affected. The Dutch prime minister, Rob Jetten, criticised the US law to Donald Trump, and Japan has expressed reservations.\n\nTwo dates matter. Donald Trump has not said whether he will sign the text. And the suspension of stricter Chinese rules, announced in October 2025, ends on 10 January 2027 unless the trade truce is extended.\n\nThe issue goes beyond the two powers. If chip production slows down or becomes more expensive, countries that want to build data centres for AI, including Morocco, could feel the effects. At this stage, these are options under study and not measures that have been adopted.",
+    "ar": "المعادن الأرضية النادرة ضرورية لصناعة عدد كبير من المغناطيسات والأجهزة الإلكترونية. وتهيمن الصين على هذه السوق: ففي سنة 2024، أنتجت 91% من المعادن الأرضية النادرة المكررة الموجهة إلى المغناطيسات، حسب وكالة الطاقة الدولية. وهي تشترط بالفعل تراخيص تصدير لـ7 عناصر من أصل 17.\n\nوقد تشمل الإجراءات قيد الدراسة أيضاً الآلات الأجنبية المستعملة في صنع الرقائق، حين تحتوي على معادن أرضية نادرة صينية. وسيتأثر حينها موردون أمريكيون وهولنديون ويابانيون. وقد انتقد رئيس الوزراء الهولندي روب يتن القانون الأمريكي لدى دونالد ترامب، كما أبدت اليابان تحفظات.\n\nوهناك موعدان مهمان. فدونالد ترامب لم يقل إن كان سيوقّع النص. كما أن تعليق قواعد صينية أكثر صرامة، أُعلنت في أكتوبر 2025، ينتهي في 10 يناير 2027 ما لم تُمدَّد الهدنة التجارية.\n\nويتجاوز الرهان القوتين. فإذا تباطأ إنتاج الرقائق أو ارتفعت كلفته، فقد تشعر بالأثر البلدان التي تريد بناء مراكز بيانات للذكاء الاصطناعي، ومنها المغرب. وفي هذه المرحلة، يتعلق الأمر بخيارات قيد الدراسة لا بإجراءات معتمدة."
+   },
+   "k": {
+    "fr": [
+     "Une interdiction totale fait partie des options étudiées",
+     "La Chine raffine 91 % des terres rares pour aimants",
+     "Des règles plus strictes suspendues jusqu'au 10 janvier 2027"
+    ],
+    "en": [
+     "A total ban is among the options being studied",
+     "China refines 91% of the rare earths used in magnets",
+     "Stricter rules suspended until 10 January 2027"
+    ],
+    "ar": [
+     "الحظر التام من بين الخيارات المدروسة",
+     "الصين تكرر 91% من المعادن النادرة الموجهة للمغناطيسات",
+     "قواعد أكثر صرامة معلّقة إلى غاية 10 يناير 2027"
+    ]
    },
    "u": [
     [
-     "WeAreTechAfrica via Osiris",
-     "https://osiris.sn/de-l-hebergement-des-donnees-a-la-conception-le-maroc-vise-toute-la-chaine-de-l.html"
+     "BNN Bloomberg / Reuters",
+     "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+    ],
+    [
+     "AI Weekly",
+     "https://aiweekly.co/alerts/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill"
+    ]
+   ],
+   "g": [
+    [
+     39.9,
+     116.4
+    ],
+    [
+     38.9,
+     -77.04
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-23",
+   "r": {
+    "fr": "San Francisco",
+    "en": "San Francisco",
+    "ar": "سان فرانسيسكو"
+   },
+   "t": {
+    "fr": "Failles : l'outil d'Anthropic a envoyé 85 077 signalements à des logiciels libres",
+    "en": "Bugs: Anthropic's tool sent 85,077 reports to open-source projects",
+    "ar": "ثغرات: أداة Anthropic ترسل 85077 تبليغاً إلى مشاريع مفتوحة المصدر"
+   },
+   "s": {
+    "fr": "Lancé le 8 octobre, l'OSS Scanner cherche des failles de sécurité avec Claude dans 594 projets volontaires. Au 15 décembre, 21 337 signalements avaient été corrigés, soit un sur quatre. Ces chiffres sont ceux d'Anthropic.",
+    "en": "Launched on 8 October, the OSS Scanner uses Claude to look for security flaws in 594 enrolled projects. By 15 December, 21,337 reports had been fixed, or one in four. These figures are Anthropic's own.",
+    "ar": "أُطلقت أداة OSS Scanner في 8 أكتوبر، وهي تبحث بواسطة Claude عن ثغرات أمنية في 594 مشروعاً مسجلاً. وإلى غاية 15 دجنبر، تم إصلاح 21337 تبليغاً، أي واحد من كل أربعة. وهذه الأرقام صادرة عن Anthropic."
+   },
+   "x": {
+    "fr": "Beaucoup de logiciels utilisés chaque jour reposent sur des briques libres, souvent entretenues par de petites équipes. L'outil analyse leur code et propose des corrections : 84 % des signalements arrivaient avec au moins un correctif vérifié par Claude.\n\nLes failles jugées élevées ou critiques avancent plus vite : 4 378 sur 12 253 ont été réparées, soit 36 %. La moitié des corrections, toutes gravités confondues, ont pris moins de 6,6 jours environ. Moins de 5 % des signalements ont suscité une plainte des responsables de projets, surtout parce que la gravité annoncée leur semblait exagérée.\n\nL'autre lecture est moins flatteuse : environ les trois quarts des signalements n'étaient pas corrigés à la mi-décembre. Le total mélange aussi de vraies failles, des bogues ordinaires et de simples conseils de renforcement. Trouver des problèmes devient rapide ; les vérifier et les réparer demande encore du temps humain.\n\nL'opération a coûté environ 8,7 millions de dollars d'utilisation du modèle en deux mois. Anthropic a ajouté des seuils de gravité et un canal d'envoi privé pour mieux trier. Pour les entreprises, marocaines ou non, le message est simple : installer les mises à jour sans attendre reste essentiel.",
+    "en": "Much of the software used every day relies on open-source building blocks, often maintained by small teams. The tool analyses their code and suggests fixes: 84% of reports arrived with at least one patch checked by Claude.\n\nFlaws rated high or critical move faster: 4,378 out of 12,253 have been repaired, or 36%. Half of the fixes, across all severity levels, took less than about 6.6 days. Fewer than 5% of reports drew a complaint from project maintainers, mainly because the stated severity seemed exaggerated to them.\n\nThe other reading is less flattering: about three quarters of the reports had not been fixed by mid-December. The total also mixes real flaws, ordinary bugs and simple hardening suggestions. Finding problems is becoming fast; checking and repairing them still takes human time.\n\nThe operation cost about $8.7 million in model usage over two months. Anthropic has added severity thresholds and a private reporting channel to sort reports better. For companies, Moroccan or not, the message is simple: installing updates without delay remains essential.",
+    "ar": "تعتمد برامج كثيرة نستعملها يومياً على مكونات مفتوحة المصدر، غالباً ما تتولى صيانتها فرق صغيرة. وتحلل الأداة شفرتها وتقترح إصلاحات: فقد وصل 84% من التبليغات مرفقاً بإصلاح واحد على الأقل تحقق منه Claude.\n\nوتتقدم معالجة الثغرات المصنفة عالية أو حرجة بسرعة أكبر: فقد أُصلحت 4378 من أصل 12253، أي 36%. واستغرق نصف الإصلاحات، بجميع درجات الخطورة، أقل من 6,6 أيام تقريباً. وأثار أقل من 5% من التبليغات شكوى من المسؤولين عن المشاريع، خصوصاً لأن درجة الخطورة المعلنة بدت لهم مبالغاً فيها.\n\nأما القراءة الأخرى فأقل إيجابية: نحو ثلاثة أرباع التبليغات لم تكن قد أُصلحت في منتصف دجنبر. كما يخلط المجموع بين ثغرات حقيقية وأخطاء عادية ومجرد نصائح لتعزيز الحماية. لقد أصبح العثور على المشاكل سريعاً، لكن التحقق منها وإصلاحها ما زال يتطلب وقتاً بشرياً.\n\nوكلفت العملية نحو 8,7 ملايين دولار من استعمال النموذج خلال شهرين. وأضافت Anthropic عتبات للخطورة وقناة خاصة للإرسال من أجل فرز أفضل. وبالنسبة إلى المقاولات، مغربية كانت أم لا، الرسالة بسيطة: يظل تثبيت التحديثات دون انتظار أمراً أساسياً."
+   },
+   "k": {
+    "fr": [
+     "594 projets libres inscrits depuis le 8 octobre",
+     "36 % des failles élevées ou critiques corrigées",
+     "Environ trois signalements sur quatre encore ouverts mi-décembre"
+    ],
+    "en": [
+     "594 open-source projects enrolled since 8 October",
+     "36% of high or critical flaws fixed",
+     "About three in four reports still open in mid-December"
+    ],
+    "ar": [
+     "594 مشروعاً مفتوح المصدر منذ 8 أكتوبر",
+     "إصلاح 36% من الثغرات العالية أو الحرجة",
+     "نحو ثلاثة تبليغات من أربعة دون إصلاح منتصف دجنبر"
+    ]
+   },
+   "u": [
+    [
+     "AI Weekly",
+     "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches"
+    ],
+    [
+     "Sam on AI",
+     "https://samonai.substack.com/p/ai-brief-december-23-2026"
+    ]
+   ],
+   "g": [
+    [
+     37.77,
+     -122.42
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-22",
+   "r": {
+    "fr": "Paris",
+    "en": "Paris",
+    "ar": "باريس"
+   },
+   "t": {
+    "fr": "SAP veut racheter la start-up française d'IA Pigment, pour environ 3 milliards",
+    "en": "SAP wants to buy French AI start-up Pigment, for around 3 billion",
+    "ar": "SAP تريد شراء الشركة الناشئة الفرنسية Pigment بنحو 3 ملايير"
+   },
+   "s": {
+    "fr": "Le géant allemand des logiciels est entré en négociations exclusives avec les actionnaires de Pigment, spécialiste de la planification d'entreprise. Le prix n'est pas officiel : la presse évoque 3 milliards, en dollars ou en euros selon les médias.",
+    "en": "The German software giant has entered exclusive negotiations with the shareholders of Pigment, a business planning specialist. The price is not official: the press mentions 3 billion, in dollars or euros depending on the outlet.",
+    "ar": "دخلت المجموعة الألمانية العملاقة للبرمجيات في مفاوضات حصرية مع المساهمين في Pigment، المتخصصة في تخطيط المقاولات. والثمن غير رسمي: إذ تتحدث الصحافة عن 3 ملايير، بالدولار أو بالأورو حسب وسائل الإعلام."
+   },
+   "x": {
+    "fr": "Pigment a été fondée à Paris en 2019 par Éléonore Crespo et Romain Niccoli. Sa plateforme aide les entreprises à construire leurs budgets et leurs prévisions, un travail souvent fait dans des tableurs. Elle cite parmi ses clients Unilever, Siemens, Danone, Uber et Anthropic.\n\nLa société a grandi vite. Ses revenus annuels récurrents dépassent 100 millions de dollars, dont plus de la moitié en Amérique du Nord. En octobre, elle avait levé 250 millions de dollars sur la base d'une valorisation de 2,3 milliards.\n\nSAP compte en faire sa principale plateforme de planification et la relier à Joule, son assistant d'IA. Ses outils actuels, dont SAP Analytics Cloud, resteraient dans son catalogue. Pour l'éditeur, l'opération est un moyen d'accélérer dans l'IA destinée aux entreprises.\n\nRien n'est encore signé. Le comité d'entreprise de Pigment doit être consulté et les autorités doivent donner leur accord. La clôture est attendue au premier semestre 2027. Au Maroc, l'opération est à suivre pour les directions financières équipées de logiciels SAP : la planification assistée par l'IA pourrait y être proposée plus directement.",
+    "en": "Pigment was founded in Paris in 2019 by Éléonore Crespo and Romain Niccoli. Its platform helps companies build their budgets and forecasts, work often done in spreadsheets. It lists Unilever, Siemens, Danone, Uber and Anthropic among its customers.\n\nThe company has grown fast. Its annual recurring revenue exceeds $100 million, more than half of it in North America. In October, it raised $250 million at a valuation of $2.3 billion.\n\nSAP intends to make it its main planning platform and connect it to Joule, its AI assistant. Its current tools, including SAP Analytics Cloud, would remain in its catalogue. For the software maker, the deal is a way to speed up in AI for businesses.\n\nNothing has been signed yet. Pigment's works council must be consulted and the authorities must give their approval. Closing is expected in the first half of 2027. In Morocco, the deal is one to watch for finance departments that use SAP software: AI-assisted planning could be offered to them more directly.",
+    "ar": "تأسست Pigment في باريس سنة 2019 على يد إيليونور كريسبو ورومان نيكولي. وتساعد منصتها المقاولات على إعداد ميزانياتها وتوقعاتها، وهو عمل يُنجز غالباً في جداول البيانات. وتذكر من بين زبنائها Unilever وSiemens وDanone وUber وAnthropic.\n\nوقد نمت الشركة بسرعة. إذ تتجاوز إيراداتها السنوية المتكررة 100 مليون دولار، أكثر من نصفها في أمريكا الشمالية. وفي أكتوبر، جمعت 250 مليون دولار على أساس تقييم بلغ 2,3 مليار دولار.\n\nوتعتزم SAP جعلها منصتها الرئيسية للتخطيط وربطها بـJoule، مساعدها القائم على الذكاء الاصطناعي. وستبقى أدواتها الحالية، ومنها SAP Analytics Cloud، ضمن عروضها. وبالنسبة إلى المجموعة، تمثل العملية وسيلة للتسريع في مجال الذكاء الاصطناعي الموجه إلى المقاولات.\n\nولم يُوقَّع أي شيء بعد. فلا بد من استشارة مجلس العاملين في Pigment ومن موافقة السلطات. ويُنتظر إتمام الصفقة في النصف الأول من سنة 2027. وفي المغرب، تستحق العملية المتابعة من طرف الإدارات المالية التي تستعمل برامج SAP: فقد يُقترح عليها التخطيط المدعوم بالذكاء الاصطناعي بشكل مباشر أكثر."
+   },
+   "k": {
+    "fr": [
+     "Négociations exclusives annoncées le 22 décembre",
+     "Pigment était valorisée 2,3 milliards de dollars en octobre",
+     "Clôture attendue au premier semestre 2027"
+    ],
+    "en": [
+     "Exclusive negotiations announced on 22 December",
+     "Pigment was valued at $2.3 billion in October",
+     "Closing expected in the first half of 2027"
+    ],
+    "ar": [
+     "الإعلان عن مفاوضات حصرية في 22 دجنبر",
+     "قُيّمت Pigment بـ2,3 مليار دولار في أكتوبر",
+     "إتمام الصفقة منتظر في النصف الأول من 2027"
+    ]
+   },
+   "u": [
+    [
+     "Le Monde Informatique",
+     "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise"
+    ],
+    [
+     "Trending Topics",
+     "https://www.trendingtopics.eu/sap-pigment-3-billion-dollars/"
     ]
    ],
    "g": [
@@ -483,36 +782,116 @@
    ]
   },
   {
-   "c": "maroc",
-   "d": "2026-11-05",
+   "c": "monde",
+   "d": "2026-12-22",
    "r": {
-    "fr": "Rabat",
-    "en": "Rabat",
-    "ar": "الرباط",
-    "da": "Rbat"
+    "fr": "Paris",
+    "en": "Paris",
+    "ar": "باريس"
    },
    "t": {
-    "fr": "PLF 2027 : 1,34 milliard de dirhams pour le ministère de l'IA",
-    "en": "2027 draft budget: MAD 1.34 billion for the AI ministry",
-    "ar": "مشروع قانون مالية 2027: 1,34 مليار درهم لوزارة الذكاء الاصطناعي",
-    "da": "Machrou3 lmaliya 2027: 1,34 milyar DH l wizarat l'IA"
+    "fr": "Mistral crée une équipe scientifique pour mettre l'IA au service de la recherche",
+    "en": "Mistral sets up a science team to put AI to work for research",
+    "ar": "Mistral تنشئ فريقاً علمياً لوضع الذكاء الاصطناعي في خدمة البحث"
    },
    "s": {
-    "fr": "Dont 1,08 milliard d'investissement. Au programme : un data center souverain Jazari Root de 50 MW (2027-2029), une circulaire « Cloud First », et des modèles nationaux en darija, amazigh et arabe (GemMaroc, IsMa) développés avec Mistral AI. Le texte doit encore être voté.",
-    "en": "Including MAD 1.08bn of investment. Planned: a 50 MW sovereign Jazari Root data centre (2027-2029), a 'Cloud First' circular, and national models in Darija, Amazigh and Arabic (GemMaroc, IsMa) built with Mistral AI. Parliament has yet to vote.",
-    "ar": "منها 1,08 مليار للاستثمار. ومن المرتقب: مركز بيانات سيادي «جزري روت» بقدرة 50 ميغاواط (2027-2029)، ودورية «Cloud First»، ونماذج وطنية بالدارجة والأمازيغية والعربية (GemMaroc وIsMa) تُطوَّر مع ميسترال. ولم يصوّت البرلمان على النص بعد.",
-    "da": "Fiha 1,08 milyar l l'istithmar. F lbarnamaj: data center siyadi Jazari Root dyal 50 MW (2027-2029), circulaire « Cloud First », w models wataniyin b darija, tamazight w l3arbiya (GemMaroc, IsMa) m3a Mistral AI. Lparlman mazal ma swwet."
+    "fr": "Mistral Discovery réunit une dizaine de scientifiques et travaille avec le CNRS, l'Inria, le CERN, ASML ou Samsung. L'entreprise française promet de publier ses méthodes et ses données, et de s'en servir pour ses futurs modèles ouverts.",
+    "en": "Mistral Discovery brings together about ten scientists and works with the CNRS, Inria, CERN, ASML and Samsung, among others. The French company promises to publish its methods and data, and to use them for its future open models.",
+    "ar": "يجمع Mistral Discovery نحو عشرة علماء ويعمل مع مؤسسات منها CNRS وInria وCERN وASML وSamsung. وتعد الشركة الفرنسية بنشر مناهجها ومعطياتها، وبالاستفادة منها في نماذجها المفتوحة المقبلة."
+   },
+   "x": {
+    "fr": "L'équipe, active depuis plusieurs mois, associe des chercheurs de différentes disciplines, des spécialistes de l'IA et des ingénieurs. Avec le CERN, une déclaration d'intention prévoit un modèle entraîné sur des milliards de collisions de particules simulées. Avec l'École polytechnique, les premiers travaux portent sur la matière quantique.\n\nIl y a aussi des usages industriels. Un modèle conçu avec ASML prédit la pression et la vitesse de fluides pour un coût de calcul réduit. Un autre estime la déformation d'une voiture lors d'un choc.\n\nMistral met en avant ses résultats en mathématiques. Son modèle Mistral 5 Flash aurait obtenu la note maximale de 42 sur 42 aux épreuves de l'Olympiade internationale 2026, pour moins d'un dollar de calcul. Ces performances sont annoncées par l'entreprise et n'ont pas été vérifiées de façon indépendante.\n\nLe sujet concerne aussi le Maroc, où Mistral a présenté en septembre, avec le ministère chargé du numérique, deux premiers outils pour la darija. Si les méthodes et les données sont bien publiées, des laboratoires universitaires pourraient les réutiliser. L'entreprise recrute et veut élargir les disciplines couvertes.",
+    "en": "The team, active for several months, combines researchers from different disciplines, AI specialists and engineers. With CERN, a declaration of intent provides for a model trained on billions of simulated particle collisions. With École polytechnique, the first work concerns quantum matter.\n\nThere are industrial uses too. A model designed with ASML predicts the pressure and speed of fluids at a lower computing cost. Another estimates how a car deforms in a crash.\n\nMistral highlights its results in mathematics. Its Mistral 5 Flash model is said to have scored the maximum 42 out of 42 on the problems of the 2026 International Olympiad, for less than one dollar of computing. These results are announced by the company and have not been independently verified.\n\nThe subject also concerns Morocco, where in September Mistral presented two first tools for Darija with the ministry in charge of digital affairs. If the methods and data are indeed published, university laboratories could reuse them. The company is hiring and wants to widen the range of disciplines covered.",
+    "ar": "يضم الفريق، الذي يشتغل منذ عدة أشهر، باحثين من تخصصات مختلفة وخبراء في الذكاء الاصطناعي ومهندسين. ومع CERN، ينص إعلان نوايا على تطوير نموذج فيزيائي يُدرَّب على ملايير من تصادمات الجسيمات المحاكاة. ومع مدرسة البوليتكنيك الفرنسية، تتناول الأعمال الأولى المادة الكمومية.\n\nوهناك أيضاً استعمالات صناعية. فنموذج صُمم مع ASML يتوقع ضغط السوائل وسرعتها بكلفة حوسبة أقل. ويقدّر نموذج آخر تشوه السيارة عند الاصطدام.\n\nوتبرز Mistral نتائجها في الرياضيات. إذ يُقال إن نموذجها Mistral 5 Flash حصل على العلامة القصوى، 42 من 42، في مسائل الأولمبياد الدولي 2026، مقابل أقل من دولار واحد من الحوسبة. وهذه النتائج أعلنتها الشركة ولم يُتحقق منها بشكل مستقل.\n\nويهم الموضوع المغرب أيضاً، حيث قدمت Mistral في شتنبر، مع الوزارة المكلفة بالرقمنة، أداتين أوليين للدارجة. وإذا نُشرت المناهج والمعطيات فعلاً، فقد تتمكن مختبرات جامعية من إعادة استعمالها. وتوظف الشركة حالياً وتريد توسيع التخصصات المشمولة."
+   },
+   "k": {
+    "fr": [
+     "Une dizaine de scientifiques, des partenaires comme le CERN",
+     "Méthodes et jeux de données annoncés en accès ouvert",
+     "Résultats en mathématiques annoncés par Mistral, non vérifiés"
+    ],
+    "en": [
+     "About ten scientists, with partners such as CERN",
+     "Methods and datasets announced as open access",
+     "Maths results announced by Mistral, not verified"
+    ],
+    "ar": [
+     "نحو عشرة علماء وشركاء مثل CERN",
+     "الإعلان عن نشر المناهج ومجموعات المعطيات للعموم",
+     "نتائج في الرياضيات أعلنتها Mistral دون تحقق مستقل"
+    ]
    },
    "u": [
     [
-     "TelQuel",
-     "https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"
+     "Mistral AI",
+     "https://mistral.ai/fr/news/mistral-discovery/"
+    ],
+    [
+     "Le Brief",
+     "https://www.lebrief.ma/100178000-ia-reglementation/"
     ]
    ],
    "g": [
     [
-     34.02,
-     -6.84
+     48.86,
+     2.35
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-21",
+   "r": {
+    "fr": "Chine",
+    "en": "China",
+    "ar": "الصين"
+   },
+   "t": {
+    "fr": "DeepSeek préparerait une option payante pour son chatbot, l'accès gratuit resterait",
+    "en": "DeepSeek said to be preparing a paid option for its chatbot, free access would stay",
+    "ar": "DeepSeek قد تُعدّ خياراً مؤدى عنه لروبوت المحادثة مع الإبقاء على الولوج المجاني"
+   },
+   "s": {
+    "fr": "Selon le média chinois LatePost, l'entreprise ferait payer à l'usage ceux qui dépassent leur quota gratuit, au lieu de proposer un abonnement. L'information repose sur des sources anonymes et aucun prix n'est connu.",
+    "en": "According to Chinese outlet LatePost, the company would charge people who exceed their free quota according to use, rather than offer a subscription. The information rests on anonymous sources and no price is known.",
+    "ar": "حسب وسيلة الإعلام الصينية LatePost، ستجعل الشركة من يتجاوزون حصتهم المجانية يؤدون حسب الاستعمال بدل اقتراح اشتراك. ويستند الخبر إلى مصادر مجهولة ولا يُعرف أي ثمن."
+   },
+   "x": {
+    "fr": "Jusqu'ici, le site et l'application de DeepSeek étaient gratuits pour le grand public. Le projet décrit par LatePost, repris par le South China Morning Post et VnExpress, garderait cet accès par défaut, avec une limite d'utilisation. Au-delà, l'utilisateur pourrait payer pour continuer, sur la base des tarifs déjà pratiqués auprès des développeurs.\n\nLa plupart des concurrents ont choisi l'abonnement mensuel. Payer selon sa consommation peut convenir à ceux qui utilisent l'IA de temps en temps, mais la facture est plus difficile à prévoir.\n\nLe service est déjà sous tension. En novembre, DeepSeek a instauré des quotas quotidiens et limité la longueur des textes acceptés, en invoquant un manque de capacité de calcul. L'entreprise a levé environ 100 milliards de yuans en octobre, soit près de 15 milliards de dollars, et viserait une introduction en Bourse à Shanghai.\n\nLa question du prix compte au Maroc, où l'AI Access Atlas estime qu'environ 8 % des adultes seulement peuvent s'offrir l'abonnement à l'IA le moins cher. Une offre à la demande pourrait élargir le choix, si elle voit le jour et si les moyens de paiement locaux sont acceptés.",
+    "en": "Until now, DeepSeek's website and app have been free for the general public. The plan described by LatePost, and relayed by the South China Morning Post and VnExpress, would keep this access as the default, with a usage limit. Beyond that, users could pay to continue, based on the rates already charged to developers.\n\nMost competitors have chosen a monthly subscription. Paying according to consumption may suit those who use AI from time to time, but the bill is harder to predict.\n\nThe service is already under strain. In November, DeepSeek introduced daily quotas and limited the length of the texts it accepts, citing a lack of computing capacity. The company raised about 100 billion yuan in October, nearly $15 billion, and is reportedly aiming for a stock market listing in Shanghai.\n\nPrice matters in Morocco, where the AI Access Atlas estimates that only about 8% of adults can afford the cheapest AI subscription. A pay-per-use offer could widen the choice, if it sees the light of day and if local means of payment are accepted.",
+    "ar": "حتى الآن، كان موقع DeepSeek وتطبيقها مجانيين لعموم الناس. والمشروع الذي وصفته LatePost، ونقلته South China Morning Post وVnExpress، سيُبقي على هذا الولوج بشكل افتراضي مع حد للاستعمال. وبعد ذلك، يمكن للمستخدم أن يؤدي ليواصل، على أساس الأسعار المطبقة أصلاً على المطورين.\n\nوقد اختار معظم المنافسين الاشتراك الشهري. وقد يناسب الأداء حسب الاستهلاك من يستعملون الذكاء الاصطناعي من حين لآخر، لكن توقع مبلغ الفاتورة مسبقاً يصبح أصعب.\n\nوتعاني الخدمة أصلاً من الضغط. ففي نونبر، اعتمدت DeepSeek حصصاً يومية وحدّت من طول النصوص المقبولة، مبررة ذلك بنقص قدرة الحوسبة. وجمعت الشركة نحو 100 مليار يوان في أكتوبر، أي ما يقارب 15 مليار دولار، ويُذكر أنها تستهدف إدراجاً في بورصة شنغهاي.\n\nومسألة الثمن مهمة في المغرب، حيث يقدّر AI Access Atlas أن نحو 8% فقط من البالغين يمكنهم تحمل كلفة أرخص اشتراك في الذكاء الاصطناعي. وقد يوسّع عرض حسب الطلب مجال الاختيار، إذا رأى النور وإذا قُبلت وسائل الأداء المحلية."
+   },
+   "k": {
+    "fr": [
+     "L'accès gratuit resterait, avec une limite d'utilisation",
+     "Paiement à l'usage plutôt qu'abonnement mensuel",
+     "Projet non confirmé, aucun prix connu"
+    ],
+    "en": [
+     "Free access would stay, with a usage limit",
+     "Pay-per-use rather than a monthly subscription",
+     "Unconfirmed plan, no known price"
+    ],
+    "ar": [
+     "بقاء الولوج المجاني مع حد للاستعمال",
+     "الأداء حسب الاستعمال بدل الاشتراك الشهري",
+     "مشروع غير مؤكد ولا ثمن معروف"
+    ]
+   },
+   "u": [
+    [
+     "South China Morning Post",
+     "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report"
+    ],
+    [
+     "VnExpress",
+     "https://e.vnexpress.net/news/tech/tech-news/deepseek-reportedly-plans-to-charge-web-and-mobile-app-users-for-first-time-5158771.html"
+    ]
+   ],
+   "g": [
+    [
+     39.9,
+     116.4
     ]
    ]
   },
@@ -1118,6 +1497,10 @@
     [
      "Noetra",
      "https://www.noetra.co.jp/news/press/20261218_01/"
+    ],
+    [
+     "Unite.AI",
+     "https://unite.ai/noetra-opens-applications-for-first-frontia-language-models"
     ]
    ],
    "g": [
@@ -1125,7 +1508,29 @@
      35.68,
      139.69
     ]
-   ]
+   ],
+   "x": {
+    "fr": "Le premier modèle, Noetra-110B, peut traiter de très longs documents. Le second, Noetra-226B-A20B, n'active qu'une vingtaine de milliards de paramètres à la fois, ce qui réduit la puissance nécessaire pour répondre. Les demandes sont ouvertes depuis le 18 décembre. Après examen, les organisations retenues reçoivent le modèle gratuitement et l'installent sur leurs propres machines. Les particuliers et les bureaux à l'étranger sont exclus.\n\nCes modèles de langue ne sont qu'une première étape. FRONTia a démarré en juin 2026 pour une durée allant jusqu'à cinq ans. L'objectif est un modèle capable de traiter texte, image, vidéo et son d'ici l'exercice 2028, puis une IA qui comprend les propriétés physiques du monde réel, comme l'espace, d'ici 2030.\n\nNoetra s'appuie sur de grands groupes japonais : Sony, SoftBank, NEC et Honda en sont les membres principaux, et 44 entreprises et organisations y investissent. Un centre de calcul d'environ 27 500 processeurs Nvidia Rubin est prévu, avec un chantier à partir d'avril 2027 et une mise en service en juin 2028.\n\nLa démarche montre une voie possible pour les pays qui cherchent leur autonomie en IA : réunir État et industriels autour d'un même projet. Le Maroc suit une piste différente, à une autre échelle, avec son projet de modèle de langage national.",
+    "en": "The first model, Noetra-110B, can handle very long documents. The second, Noetra-226B-A20B, activates only about twenty billion parameters at a time, which reduces the power needed to answer. Applications have been open since 18 December. After review, selected organisations receive the model free of charge and install it on their own machines. Individuals and offices abroad are excluded.\n\nThese language models are only a first step. FRONTia started in June 2026 and can run for up to five years. The aim is a model able to handle text, images, video and sound by fiscal 2028, then an AI that understands the physical properties of the real world, such as space, by 2030.\n\nNoetra relies on large Japanese groups: Sony, SoftBank, NEC and Honda are its core members, and 44 companies and organisations are investing in it. A computing centre with about 27,500 Nvidia Rubin processors is planned, with construction from April 2027 and operations in June 2028.\n\nThe approach shows one possible path for countries seeking autonomy in AI: bringing the state and industry together around a single project. Morocco is following a different track, on another scale, with its planned national language model.",
+    "ar": "يستطيع النموذج الأول، Noetra-110B، معالجة وثائق طويلة جداً. أما الثاني، Noetra-226B-A20B، فلا يشغّل سوى نحو عشرين مليار معامل في كل مرة، ما يقلل القدرة اللازمة للإجابة. والطلبات مفتوحة منذ 18 دجنبر. وبعد دراستها، تحصل المنظمات المقبولة على النموذج مجاناً وتثبّته على أجهزتها الخاصة. ويُستثنى الأفراد والمكاتب الموجودة في الخارج.\n\nوليست هذه النماذج اللغوية سوى خطوة أولى. فقد انطلق FRONTia في يونيو 2026 لمدة قد تصل إلى خمس سنوات. والهدف هو نموذج قادر على معالجة النص والصورة والفيديو والصوت بحلول السنة المالية 2028، ثم ذكاء اصطناعي يفهم الخصائص المادية للعالم الحقيقي، مثل الفضاء المكاني، بحلول 2030.\n\nوتعتمد Noetra على مجموعات يابانية كبرى: فـSony وSoftBank وNEC وHonda هي أعضاؤها الرئيسيون، وتستثمر فيها 44 شركة ومنظمة. ومن المقرر إنشاء مركز حوسبة يضم نحو 27500 معالج Nvidia Rubin، على أن تبدأ الأشغال في أبريل 2027 والتشغيل في يونيو 2028.\n\nويُظهر هذا النهج مساراً ممكناً للبلدان الباحثة عن الاستقلالية في الذكاء الاصطناعي: جمع الدولة والصناعيين حول مشروع واحد. ويتبع المغرب مساراً مختلفاً، وعلى نطاق آخر، من خلال مشروع نموذجه اللغوي الوطني."
+   },
+   "k": {
+    "fr": [
+     "Deux modèles de 110 et 226 milliards de paramètres",
+     "Accès gratuit, non commercial, réservé au Japon",
+     "44 entreprises et organisations investissent dans Noetra"
+    ],
+    "en": [
+     "Two models with 110 and 226 billion parameters",
+     "Free, non-commercial access, limited to Japan",
+     "44 companies and organisations invest in Noetra"
+    ],
+    "ar": [
+     "نموذجان بـ110 و226 مليار معامل",
+     "ولوج مجاني غير تجاري ومقتصر على اليابان",
+     "44 شركة ومنظمة تستثمر في Noetra"
+    ]
+   }
   },
   {
    "c": "monde",
@@ -1154,7 +1559,29 @@
      "AI Weekly",
      "https://aiweekly.co/alerts/openais-first-pbc-impact-report-discloses-12b-weekly-users-and-two-safety"
     ]
-   ]
+   ],
+   "x": {
+    "fr": "Les services d'OpenAI sont utilisés dans 180 pays et territoires et dans près de 150 langues. Plus de la moitié des adultes actifs sur une formule individuelle de ChatGPT s'en servent surtout dans une autre langue que l'anglais. L'outil n'est donc plus un produit d'abord anglophone, un point important pour les utilisateurs francophones et arabophones.\n\nCe document est le premier du genre. OpenAI fonctionne depuis 2025 comme une société à mission, contrôlée par une fondation à but non lucratif, et compte publier un tel rapport chaque année. L'entreprise y affirme avoir suspendu des entraînements de modèles pour renforcer la sécurité ; deux pauses auraient eu lieu en 2026, sans dates ni durées précisées.\n\nLe rapport évoque aussi l'argent engagé : plus de 175 millions de dollars promis aux communautés qui accueillent des centres de données et plus d'un milliard de dollars de subventions signées par la fondation.\n\nLe poids des questions de santé mérite l'attention. Une réponse de chatbot peut aider à préparer une consultation, mais elle peut être fausse et ne remplace pas un médecin. Ces chiffres viennent de l'entreprise elle-même, qui choisit ce qu'elle publie.",
+    "en": "OpenAI's services are used in 180 countries and territories and in nearly 150 languages. More than half of adults active on an individual ChatGPT plan use it mainly in a language other than English. The tool is therefore no longer a primarily English-speaking product, an important point for French- and Arabic-speaking users.\n\nThis document is the first of its kind. Since 2025, OpenAI has operated as a public benefit corporation controlled by a non-profit foundation, and it plans to publish such a report every year. In it, the company says it suspended model training to strengthen safety; two pauses reportedly took place in 2026, with no dates or durations given.\n\nThe report also mentions the money committed: more than $175 million promised to communities that host data centres, and more than $1 billion in grants signed by the foundation.\n\nThe weight of health questions deserves attention. A chatbot's answer can help prepare for an appointment, but it can be wrong and does not replace a doctor. These figures come from the company itself, which chooses what it publishes.",
+    "ar": "تُستعمل خدمات OpenAI في 180 بلداً وإقليماً وبما يقارب 150 لغة. وأكثر من نصف البالغين النشطين في صيغة فردية من ChatGPT يستعملونه أساساً بلغة غير الإنجليزية. ولم تعد الأداة إذن منتجاً ناطقاً بالإنجليزية في المقام الأول، وهي نقطة مهمة بالنسبة إلى المستخدمين الناطقين بالفرنسية والعربية.\n\nوهذه الوثيقة هي الأولى من نوعها. فمنذ 2025، تعمل OpenAI كشركة ذات منفعة عامة تتحكم فيها مؤسسة غير ربحية، وتعتزم نشر تقرير مماثل كل سنة. وتؤكد الشركة فيه أنها علّقت عمليات تدريب نماذج لتعزيز السلامة؛ ويُذكر أن توقفين حدثا سنة 2026، دون تحديد التواريخ أو المدة.\n\nويتطرق التقرير أيضاً إلى الأموال الملتزم بها: أكثر من 175 مليون دولار للمجتمعات المحلية التي تستضيف مراكز بيانات، وأكثر من مليار دولار من المنح التي وقّعتها المؤسسة.\n\nويستحق حجم الأسئلة الصحية الانتباه. فقد يساعد جواب روبوت المحادثة على التحضير لاستشارة طبية، لكنه قد يكون خاطئاً ولا يعوض الطبيب. وهذه الأرقام صادرة عن الشركة نفسها، وهي التي تختار ما تنشره."
+   },
+   "k": {
+    "fr": [
+     "180 pays et territoires, près de 150 langues",
+     "Plus de 90 % des utilisateurs ne paient pas",
+     "Premier rapport d'impact, annuel désormais"
+    ],
+    "en": [
+     "180 countries and territories, nearly 150 languages",
+     "More than 90% of users do not pay",
+     "First impact report, now to be annual"
+    ],
+    "ar": [
+     "180 بلداً وإقليماً ونحو 150 لغة",
+     "أكثر من 90% من المستخدمين لا يؤدون",
+     "أول تقرير أثر، وسيصبح سنوياً"
+    ]
+   }
   },
   {
    "c": "monde",
@@ -1189,7 +1616,29 @@
      37.77,
      -122.42
     ]
-   ]
+   ],
+   "x": {
+    "fr": "Pendant environ deux mois, des agents Claude ont parcouru des bases de données biologiques publiques. Ils en ont tiré à peu près 2,3 millions de pistes brutes. D'autres agents ont ensuite joué les contradicteurs et comparé ces idées à la littérature scientifique. Environ 60 000 sont arrivées à l'étape d'examen et 270 figurent dans le catalogue final.\n\nLes exemples donnent une idée de l'ambition. L'une des pistes concerne une possible famille d'enzymes capables de couper l'ADN, baptisée FRIDGE, qui pourrait servir à la modification génétique. Une autre suggère qu'un modèle de cancer très utilisé chez la souris regrouperait en réalité quatre tumeurs sans lien entre elles.\n\nIl faut lire ces résultats avec prudence. Ce sont des hypothèses, et le laboratoire d'Anthropic ne dispose de premiers éléments favorables que pour quatre d'entre elles. Les autres attendent des équipes prêtes à les tester, d'où les financements proposés.\n\nL'intérêt est surtout dans la méthode : l'IA trie un volume de données qu'aucune équipe ne pourrait lire, puis les chercheurs vérifient. Comme le point de départ est constitué de données publiques, la démarche peut aussi intéresser des laboratoires disposant de moyens limités, y compris au Maroc.",
+    "en": "For about two months, Claude agents went through public biological databases. They drew roughly 2.3 million raw leads from them. Other agents then played devil's advocate and compared these ideas with the scientific literature. About 60,000 reached the review stage and 270 appear in the final catalogue.\n\nThe examples give an idea of the ambition. One of the leads concerns a possible family of enzymes able to cut DNA, named FRIDGE, which could be used for gene editing. Another suggests that a widely used cancer model in mice may actually group together four unrelated tumours.\n\nThese results should be read with caution. They are hypotheses, and Anthropic's laboratory has early supporting evidence for only four of them. The others are waiting for teams ready to test them, hence the funding on offer.\n\nThe interest lies mainly in the method: AI sorts through a volume of data that no team could read, then researchers check. Since the starting point is public data, the approach may also interest laboratories with limited means, including in Morocco.",
+    "ar": "طوال نحو شهرين، تصفّح وكلاء Claude قواعد بيانات بيولوجية عمومية، واستخلصوا منها ما يقارب 2,3 مليون فرضية خام. ثم أدى وكلاء آخرون دور المعارض وقارنوا هذه الأفكار بالأدبيات العلمية. ووصلت نحو 60 ألف فرضية إلى مرحلة الفحص، وتوجد 270 منها في الفهرس النهائي.\n\nوتعطي الأمثلة فكرة عن الطموح. فإحدى الفرضيات تتعلق بعائلة محتملة من الإنزيمات القادرة على قطع الحمض النووي، سُميت FRIDGE، وقد تُستعمل في التعديل الجيني. وتشير أخرى إلى أن نموذجاً لسرطان يُستعمل كثيراً لدى الفئران قد يجمع في الواقع أربعة أورام لا رابط بينها.\n\nوينبغي قراءة هذه النتائج بحذر. فهي فرضيات، ولا يتوفر مختبر Anthropic على مؤشرات أولية مؤيدة إلا بشأن أربع منها. أما البقية فتنتظر فرقاً مستعدة لاختبارها، ومن هنا التمويلات المقترحة.\n\nوتكمن الأهمية خصوصاً في المنهج: يفرز الذكاء الاصطناعي حجماً من المعطيات لا يستطيع أي فريق قراءته، ثم يتحقق الباحثون. وبما أن نقطة الانطلاق معطيات عمومية، فقد يهم هذا النهج أيضاً مختبرات محدودة الإمكانات، بما في ذلك في المغرب."
+   },
+   "k": {
+    "fr": [
+     "2,3 millions de pistes brutes, 270 retenues",
+     "Quatre hypothèses seulement ont de premiers appuis",
+     "Des financements pour les laboratoires volontaires"
+    ],
+    "en": [
+     "2.3 million raw leads, 270 selected",
+     "Only four hypotheses have early support",
+     "Funding for laboratories that volunteer"
+    ],
+    "ar": [
+     "2,3 مليون فرضية خام، اختيرت منها 270",
+     "أربع فرضيات فقط لها مؤشرات أولية مؤيدة",
+     "تمويلات للمختبرات الراغبة"
+    ]
+   }
   },
   {
    "c": "monde",
@@ -1217,6 +1666,10 @@
     [
      "The Rundown AI",
      "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks"
+    ],
+    [
+     "MediaPost",
+     "https://www.mediapost.com/publications/article/420161/ftc-fines-google-1b-over-gemini-chatbot-for-child.html"
     ]
    ],
    "g": [
@@ -1224,7 +1677,29 @@
      38.9,
      -77.04
     ]
-   ]
+   ],
+   "x": {
+    "fr": "Google a ouvert Gemini aux comptes d'enfants en mai 2025. Selon la FTC, l'entreprise avait assuré aux parents qu'ils garderaient la main, puis avait activé ces fonctions par défaut. Elle n'aurait pas non plus signalé que le chatbot n'était pas conçu pour de jeunes enfants. Lors de tests où l'enquêteur se faisait passer pour un enfant de 7 ans, l'outil aurait donné des réponses violentes et détaillées.\n\nDeux associations, EPIC et Fairplay, avaient saisi le régulateur trois semaines environ après le lancement. Google ne reconnaît ni ne conteste les accusations. L'entreprise annonce que les écoles et les parents pourront bientôt choisir une version de Search sans résumés ni mode IA.\n\nLe montant est un record pour ce type de dossier : le précédent, 400 millions de dollars payés par TikTok, datait d'août. L'argent ira au Trésor américain, pas aux familles. L'option sans IA pour les écoles devra rester disponible pendant cinq ans.\n\nL'accord vise les États-Unis, et rien n'indique dans les sources consultées qu'il s'étendra à d'autres pays. Pour les parents marocains, il rappelle un réflexe utile : vérifier les réglages du compte de l'enfant, car une fonction d'IA peut être activée sans choix explicite.",
+    "en": "Google opened Gemini to children's accounts in May 2025. According to the FTC, the company had assured parents that they would stay in control, then switched these features on by default. It also allegedly failed to disclose that the chatbot was not designed for young children. In tests where the investigator posed as a 7-year-old, the tool reportedly gave violent and detailed answers.\n\nTwo associations, EPIC and Fairplay, had complained to the regulator about three weeks after the launch. Google neither admits nor disputes the accusations. The company says schools and parents will soon be able to choose a version of Search without AI summaries or AI mode.\n\nThe amount is a record for this type of case: the previous one, $400 million paid by TikTok, dated from August. The money will go to the US Treasury, not to families. The AI-free option for schools must remain available for five years.\n\nThe settlement concerns the United States, and nothing in the sources consulted indicates that it will extend to other countries. For Moroccan parents, it is a reminder of a useful habit: check the settings of the child's account, because an AI feature may be switched on without an explicit choice.",
+    "ar": "فتحت Google خدمة Gemini أمام حسابات الأطفال في ماي 2025. وحسب لجنة التجارة الفيدرالية، كانت الشركة قد أكدت للآباء أنهم سيحتفظون بالتحكم، ثم فعّلت هذه الوظائف تلقائياً. كما أنها لم تُشر، حسب الاتهام، إلى أن روبوت المحادثة غير مصمم للأطفال الصغار. وفي اختبارات تظاهر فيها المحقق بأنه طفل عمره 7 سنوات، قدمت الأداة أجوبة عنيفة ومفصلة.\n\nوكانت جمعيتان، هما EPIC وFairplay، قد لجأتا إلى الهيئة بعد نحو ثلاثة أسابيع من الإطلاق. ولا تقر Google بالاتهامات ولا تنفيها. وتعلن الشركة أن المدارس والآباء سيتمكنون قريباً من اختيار نسخة من محرك البحث دون ملخصات أو وضع للذكاء الاصطناعي.\n\nويمثل المبلغ رقماً قياسياً في هذا النوع من الملفات: فالرقم السابق، 400 مليون دولار أدتها TikTok، يعود إلى غشت. وستذهب الأموال إلى الخزينة الأمريكية لا إلى الأسر. ويجب أن يظل الخيار الخالي من الذكاء الاصطناعي متاحاً للمدارس لمدة خمس سنوات.\n\nويخص الاتفاق الولايات المتحدة، ولا شيء في المصادر التي اطّلعنا عليها يشير إلى أنه سيمتد إلى بلدان أخرى. وبالنسبة إلى الآباء المغاربة، فهو يذكّر بعادة مفيدة: التحقق من إعدادات حساب الطفل، لأن وظيفة للذكاء الاصطناعي قد تكون مفعّلة دون اختيار صريح."
+   },
+   "k": {
+    "fr": [
+     "Un milliard de dollars, un montant record",
+     "Gemini activé par défaut chez des moins de 13 ans",
+     "Une recherche sans IA pour les écoles pendant cinq ans"
+    ],
+    "en": [
+     "One billion dollars, a record amount",
+     "Gemini on by default for under-13s",
+     "AI-free search for schools for five years"
+    ],
+    "ar": [
+     "مليار دولار، مبلغ قياسي",
+     "تفعيل Gemini تلقائياً لمن هم دون 13 سنة",
+     "بحث دون ذكاء اصطناعي للمدارس لمدة خمس سنوات"
+    ]
+   }
   },
   {
    "c": "monde",
@@ -1252,6 +1727,10 @@
     [
      "The Rundown AI",
      "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks"
+    ],
+    [
+     "Scripps News",
+     "https://www.scrippsnews.com/science-and-tech/artificial-intelligence/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models"
     ]
    ],
    "g": [
@@ -1259,7 +1738,29 @@
      41.82,
      -71.41
     ]
-   ]
+   ],
+   "x": {
+    "fr": "La plainte a été déposée le 16 décembre devant le tribunal fédéral de Rhode Island. Elle vise cinq entreprises américaines et quatre chinoises : DeepSeek, Alibaba, Moonshot et Z.ai. Les États accusent ces laboratoires de développer en connaissance de cause des systèmes dangereux. Ils ne réclament pas d'argent et disent ne pas être opposés à l'IA.\n\nLeur liste de demandes est longue : accès des contrôleurs indépendants aux systèmes, signalement des incidents, protection contre le vol des modèles et fin des accords de confidentialité qui feraient taire les lanceurs d'alerte. Ils veulent aussi que 10 % au moins de la puissance de calcul aille à la recherche sur la sûreté.\n\nSelon le procureur général du Kentucky, les usages courants, comme la recherche ou la discussion, ne sont pas visés. OpenAI a renvoyé à ses annonces précédentes sur la sécurité, dont la pause d'un entraînement. Anthropic, Meta, Google et SpaceX n'ont pas répondu aux demandes de commentaire.\n\nLes plaignants réclament des mesures d'urgence, mais aucune date d'audience n'est connue. Pour les utilisateurs marocains de ces outils, rien ne change à court terme. Une décision américaine pourrait en revanche peser sur le rythme de sortie des prochains modèles.",
+    "en": "The complaint was filed on 16 December in the federal court in Rhode Island. It targets five American companies and four Chinese ones: DeepSeek, Alibaba, Moonshot and Z.ai. The states accuse these labs of knowingly developing dangerous systems. They are not asking for money and say they are not against AI.\n\nTheir list of demands is long: access to systems for independent assessors, reporting of incidents, protection against the theft of models and an end to confidentiality agreements that would silence whistleblowers. They also want at least 10% of computing power to go to safety research.\n\nAccording to Kentucky's attorney general, everyday uses such as search or chat are not targeted. OpenAI pointed to its earlier safety announcements, including a pause in training. Anthropic, Meta, Google and SpaceX did not respond to requests for comment.\n\nThe plaintiffs are asking for urgent measures, but no hearing date is known. For Moroccan users of these tools, nothing changes in the short term. A US ruling could, however, affect the pace at which the next models are released.",
+    "ar": "رُفعت الدعوى يوم 16 دجنبر أمام المحكمة الفدرالية في رود آيلاند. وهي تستهدف خمس شركات أمريكية وأربعاً صينية: DeepSeek وAlibaba وMoonshot وZ.ai. وتتهم الولايات هذه المختبرات بتطوير أنظمة خطيرة عن علم. وهي لا تطالب بالمال، وتقول إنها ليست ضد الذكاء الاصطناعي.\n\nولائحة مطالبها طويلة: ولوج مراقبين مستقلين إلى الأنظمة، والتبليغ عن الحوادث، والحماية من سرقة النماذج، وإنهاء اتفاقات السرية التي قد تُسكت المبلّغين عن المخالفات. وتريد أيضاً تخصيص 10% على الأقل من قدرة الحوسبة للبحث في السلامة.\n\nوحسب المدعي العام لولاية كنتاكي، فإن الاستعمالات اليومية، مثل البحث أو المحادثة، ليست مستهدفة. وأحالت OpenAI على إعلاناتها السابقة بشأن السلامة، ومنها توقيف عملية تدريب. ولم ترد Anthropic وMeta وGoogle وSpaceX على طلبات التعليق.\n\nويطالب المدّعون بإجراءات مستعجلة، لكن لا يُعرف أي تاريخ لجلسة. وبالنسبة إلى مستعملي هذه الأدوات في المغرب، لا شيء يتغير على المدى القصير. غير أن قراراً أمريكياً قد يؤثر في وتيرة إصدار النماذج المقبلة."
+   },
+   "k": {
+    "fr": [
+     "Cinq entreprises américaines et quatre chinoises visées",
+     "Aucune sanction financière réclamée",
+     "Au moins 10 % du calcul exigés pour la sûreté"
+    ],
+    "en": [
+     "Five American and four Chinese companies targeted",
+     "No financial penalty requested",
+     "At least 10% of computing demanded for safety"
+    ],
+    "ar": [
+     "استهداف خمس شركات أمريكية وأربع صينية",
+     "دون المطالبة بأي عقوبة مالية",
+     "المطالبة بـ10% على الأقل من الحوسبة للسلامة"
+    ]
+   }
   },
   {
    "c": "monde",
@@ -1293,7 +1794,29 @@
      38.5,
      -98
     ]
-   ]
+   ],
+   "x": {
+    "fr": "Le tour de table est mené par Avenir et Lux Capital, déjà actionnaires. La progression est rapide : plus tôt en 2026, l'entreprise était valorisée 11,5 milliards de dollars. Elle avait auparavant réuni environ 2 milliards, notamment auprès de Jeff Bezos, de Thrive Capital et de CapitalG.\n\nPhysical Intelligence a été fondée en 2024 par d'anciens chercheurs de Google DeepMind et des universitaires de Stanford et de Berkeley. Elle ne fabrique pas de robots. Son pari est de vendre le « cerveau » : des modèles d'IA capables de piloter les machines d'autres constructeurs.\n\nElle profite d'un engouement plus large. D'après PitchBook, les startups de la robotique et de l'IA physique ont levé 50,4 milliards de dollars sur les neuf premiers mois de 2026, près du double de toute l'année 2025.\n\nL'information vient d'une personne proche du dossier, citée par Forbes sans être nommée ; elle reste donc à confirmer officiellement. Si ces modèles tiennent leurs promesses, ils pourraient rendre les robots plus simples à programmer. C'est un sujet à suivre pour les pays industriels, dont le Maroc et ses usines, même si l'article consulté n'évoque aucun projet dans le pays.",
+    "en": "The funding round is led by Avenir and Lux Capital, both existing shareholders. Progress is rapid: earlier in 2026, the company was valued at $11.5 billion. It had previously raised about $2 billion, notably from Jeff Bezos, Thrive Capital and CapitalG.\n\nPhysical Intelligence was founded in 2024 by former Google DeepMind researchers and academics from Stanford and Berkeley. It does not make robots. Its bet is to sell the \"brain\": AI models able to control other manufacturers' machines.\n\nIt is benefiting from a wider enthusiasm. According to PitchBook, robotics and physical AI startups raised $50.4 billion in the first nine months of 2026, nearly double the whole of 2025.\n\nThe information comes from a person close to the matter, cited by Forbes without being named; it therefore remains to be officially confirmed. If these models keep their promises, they could make robots simpler to program. It is a subject to watch for industrial countries, including Morocco and its factories, even though the article consulted mentions no project in the country.",
+    "ar": "يقود جولة التمويل كل من Avenir وLux Capital، وهما مساهمان سابقان. والتقدم سريع: ففي وقت سابق من سنة 2026، كانت قيمة الشركة 11,5 مليار دولار. وكانت قد جمعت من قبل نحو ملياري دولار، خصوصاً من جيف بيزوس وThrive Capital وCapitalG.\n\nتأسست Physical Intelligence سنة 2024 على يد باحثين سابقين في Google DeepMind وجامعيين من ستانفورد وبيركلي. وهي لا تصنع الروبوتات. ورهانها هو بيع «الدماغ»: نماذج ذكاء اصطناعي قادرة على قيادة آلات مصنّعين آخرين.\n\nوتستفيد الشركة من إقبال أوسع. فحسب PitchBook، جمعت الشركات الناشئة في الروبوتات والذكاء الاصطناعي المادي 50,4 مليار دولار خلال الأشهر التسعة الأولى من 2026، أي ما يقارب ضعف ما جُمع في سنة 2025 كاملة.\n\nومصدر الخبر شخص مطلع على الملف نقلت عنه فوربس دون ذكر اسمه؛ ولذلك يبقى في حاجة إلى تأكيد رسمي. وإذا أوفت هذه النماذج بوعودها، فقد تجعل برمجة الروبوتات أبسط. وهو موضوع يستحق المتابعة بالنسبة إلى البلدان الصناعية، ومنها المغرب ومصانعه، حتى وإن كان المقال الذي اطّلعنا عليه لا يذكر أي مشروع في البلاد."
+   },
+   "k": {
+    "fr": [
+     "Valorisation de 20,6 milliards, contre 11,5 plus tôt en 2026",
+     "Des modèles pour piloter les robots d'autres fabricants",
+     "Information de Forbes, sans confirmation officielle"
+    ],
+    "en": [
+     "$20.6 billion valuation, up from 11.5 earlier in 2026",
+     "Models to control other makers' robots",
+     "Reported by Forbes, not officially confirmed"
+    ],
+    "ar": [
+     "تقييم بـ20,6 مليار دولار مقابل 11,5 في وقت سابق من 2026",
+     "نماذج لقيادة روبوتات مصنّعين آخرين",
+     "خبر من فوربس دون تأكيد رسمي"
+    ]
+   }
   },
   {
    "c": "monde",
@@ -1561,233 +2084,127 @@
      -98
     ]
    ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-07",
-   "r": {
-    "fr": "Europe",
-    "en": "Europe",
-    "ar": "أوروبا",
-    "da": "Oroppa"
-   },
-   "t": {
-    "fr": "Meta ouvre son agent personnel Muse dans toute l'Union européenne",
-    "en": "Meta opens its Muse personal agent across the European Union",
-    "ar": "ميتا تتيح وكيلها الشخصي Muse في كامل الاتحاد الأوروبي",
-    "da": "Meta 7llat l'agent chakhsi dyalha Muse f ga3 l'Union européenne"
-   },
-   "s": {
-    "fr": "Accessible dès 18 ans sur iOS, Android et le web.",
-    "en": "Available from age 18 on iOS, Android and the web.",
-    "ar": "متاح ابتداءً من 18 سنة على iOS وAndroid والويب.",
-    "da": "Mwjjoud mn 18 3am w lfo9, 3la iOS, Android w lweb."
-   },
-   "u": [
-    [
-     "ActuIA",
-     "https://www.actuia.com/veille/2026-12-07/"
-    ]
-   ],
-   "g": [
-    [
-     50.8,
-     4.4
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-04",
-   "r": {
-    "fr": "Afrique de l'Est et australe",
-    "en": "Eastern and Southern Africa",
-    "ar": "شرق وجنوب أفريقيا",
-    "da": "Charq w jnoub Ifri9ya"
-   },
-   "t": {
-    "fr": "Le COMESA valide une stratégie IA commune pour 21 pays",
-    "en": "COMESA approves a joint AI strategy for 21 countries",
-    "ar": "الكوميسا تصادق على استراتيجية مشتركة للذكاء الاصطناعي لفائدة 21 دولة",
-    "da": "COMESA sadqat 3la stratijiya mouchtaraka f l'IA l 21 dawla"
-   },
-   "s": {
-    "fr": "Réunis à Nairobi du 2 au 4 décembre, les membres du marché commun ont validé une stratégie régionale, des lignes directrices et un cadre réglementaire.",
-    "en": "Meeting in Nairobi from 2 to 4 December, members of the common market approved a regional strategy, guidelines and a regulatory framework.",
-    "ar": "صادق أعضاء السوق المشتركة، المجتمعون في نيروبي من 2 إلى 4 دجنبر، على استراتيجية إقليمية ومبادئ توجيهية وإطار تنظيمي.",
-    "da": "Tjm3o f Nairobi mn 2 l 4 dujanbir, w l'a3da2 sadqo 3la stratijiya jihawiya, tawjihat w itar tandimi."
-   },
-   "u": [
-    [
-     "af.net",
-     "https://af.net/fr/realtime/page/581/?news_page=7"
-    ]
-   ],
-   "g": [
-    [
-     -1.29,
-     36.82
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-02",
-   "r": {
-    "fr": "États-Unis",
-    "en": "United States",
-    "ar": "الولايات المتحدة",
-    "da": "Mirikan"
-   },
-   "t": {
-    "fr": "Discovery Loop, la startup de Jeff Dean, lève 1,2 milliard en amorçage",
-    "en": "Discovery Loop, Jeff Dean's startup, raises $1.2 billion in seed funding",
-    "ar": "Discovery Loop، شركة جيف دين الناشئة، تجمع 1,2 مليار دولار في جولة التمويل الأولي",
-    "da": "Discovery Loop, startup dyal Jeff Dean, jm3at 1,2 milyar dollar f seed"
-   },
-   "s": {
-    "fr": "Le tour de table a été révélé par TechCrunch.",
-    "en": "The round was reported by TechCrunch.",
-    "ar": "كشف موقع TechCrunch عن جولة التمويل هذه.",
-    "da": "TechCrunch howa li jab had lkhbar."
-   },
-   "u": [
-    [
-     "ActuIA",
-     "https://www.actuia.com/veille/2026-12-03/"
-    ]
-   ],
-   "g": [
-    [
-     38.5,
-     -98
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-02",
-   "r": {
-    "fr": "États-Unis",
-    "en": "United States",
-    "ar": "الولايات المتحدة",
-    "da": "Mirikan"
-   },
-   "t": {
-    "fr": "Salesforce s'installe dans ChatGPT avec « ChatGPTforce »",
-    "en": "Salesforce moves into ChatGPT with 'ChatGPTforce'",
-    "ar": "سيلزفورس تدخل ChatGPT عبر «ChatGPTforce»",
-    "da": "Salesforce dkhlat l ChatGPT b « ChatGPTforce »"
-   },
-   "s": {
-    "fr": "Salesforce et OpenAI étendent leur partenariat pour intégrer le CRM directement dans ChatGPT.",
-    "en": "Salesforce and OpenAI extend their partnership to integrate the CRM directly into ChatGPT.",
-    "ar": "وسّعت سيلزفورس وOpenAI شراكتهما لدمج نظام إدارة علاقات الزبناء مباشرة في ChatGPT.",
-    "da": "Salesforce w OpenAI wss3o charaka dyalhom bach ydkhlo CRM direct f ChatGPT."
-   },
-   "u": [
-    [
-     "ActuIA",
-     "https://www.actuia.com/veille/2026-12-03/"
-    ]
-   ],
-   "g": [
-    [
-     38.5,
-     -98
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-11-30",
-   "r": {
-    "fr": "Chine",
-    "en": "China",
-    "ar": "الصين",
-    "da": "Ssin"
-   },
-   "t": {
-    "fr": "La Chine fixe un cadre de compétences IA pour les élèves",
-    "en": "China sets an AI skills framework for school pupils",
-    "ar": "الصين تضع إطاراً لكفاءات الذكاء الاصطناعي لدى التلاميذ",
-    "da": "Ssin dart itar dyal kafa2at l'IA l tlamed"
-   },
-   "s": {
-    "fr": "Le ministère de l'Éducation a publié son référentiel 2026 pour le primaire et le secondaire.",
-    "en": "The Ministry of Education published its 2026 framework for primary and secondary schools.",
-    "ar": "نشرت وزارة التربية إطارها لسنة 2026 الخاص بالتعليم الابتدائي والثانوي.",
-    "da": "Wizarat tta3lim nchrat l'itar dyal 2026 l l'ibtida2i w ttanawi."
-   },
-   "u": [
-    [
-     "af.net",
-     "https://af.net/fr/realtime/page/580/?news_page=20"
-    ]
-   ],
-   "g": [
-    [
-     39.9,
-     116.4
-    ]
-   ]
   }
  ],
  "jour": {
-  "d": "2026-12-23",
+  "d": "2026-12-24",
   "chiffre": {
    "v": {
-    "fr": "90 000",
-    "en": "90,000",
-    "ar": "90 ألف"
+    "fr": "8 %",
+    "en": "8%",
+    "ar": "8%"
    },
    "l": {
-    "fr": "C'est, à peu près, le nombre de morceaux entièrement créés par IA que Deezer dit recevoir chaque jour. Ils représentent 1 à 3 % des écoutes.",
-    "en": "Roughly the number of fully AI-generated tracks Deezer says it receives every day. They account for 1 to 3% of streams.",
-    "ar": "العدد التقريبي للمقاطع المنتجة كلياً بالذكاء الاصطناعي التي تقول Deezer إنها تتلقاها يومياً. وهي تمثل 1 إلى 3% من الاستماعات."
+    "fr": "C'est, environ, la part des adultes marocains qui ont l'équipement et les revenus pour s'offrir l'abonnement à l'IA le moins cher (4,99 $ par mois).",
+    "en": "Roughly the share of Moroccan adults who have the equipment and income to afford the cheapest AI subscription ($4.99 a month).",
+    "ar": "نسبة البالغين المغاربة، تقريباً، الذين يملكون التجهيز والدخل اللازمين لأرخص اشتراك في الذكاء الاصطناعي (4,99 دولارات شهرياً)."
    },
    "u": [
-    "NR Magazine",
-    "https://www.nrmagazine.com/le-filtre-anti-ia-de-deezer-est-arrive-mais-que-masque-t-il-vraiment"
+    "TelQuel",
+    "https://telquel.ma/instant-t/2026/12/22/seuls-8-des-marocains-peuvent-soffrir-un-abonnement-a-lia_2024066"
    ]
   },
   "mot": {
    "w": {
-    "fr": "Open source",
-    "en": "Open source",
-    "ar": "المصدر المفتوح (Open source)"
+    "fr": "GPU",
+    "en": "GPU",
+    "ar": "معالج الرسوميات (GPU)"
    },
    "def": {
-    "fr": "Se dit d'un logiciel ou d'un modèle d'IA que chacun peut utiliser, étudier et modifier. Exemple : une startup reprend un modèle ouvert et l'adapte à la darija sans repartir de zéro.",
-    "en": "Describes software or an AI model that anyone can use, study and modify. Example: a startup takes an open model and adapts it to Darija without starting from scratch.",
-    "ar": "يُقال عن برنامج أو نموذج ذكاء اصطناعي يمكن للجميع استعماله ودراسته وتعديله. مثال: شركة ناشئة تأخذ نموذجاً مفتوحاً وتكيّفه مع الدارجة دون البدء من الصفر."
+    "fr": "Une puce capable de faire énormément de calculs en même temps. Conçue au départ pour l'image et les jeux vidéo, elle sert aujourd'hui à entraîner et à faire tourner des IA comme ChatGPT.",
+    "en": "A chip that can do a huge number of calculations at the same time. Originally designed for graphics and video games, it is now used to train and run AIs such as ChatGPT.",
+    "ar": "رقاقة قادرة على إجراء عدد هائل من العمليات الحسابية في الوقت نفسه. صُممت في البداية للصور وألعاب الفيديو، وتُستعمل اليوم لتدريب وتشغيل أنظمة ذكاء اصطناعي مثل ChatGPT."
    }
   },
   "prompt": {
    "titre": {
-    "fr": "Transformer des notes de réunion en plan d'action",
-    "en": "Turn meeting notes into an action plan",
-    "ar": "تحويل ملاحظات اجتماع إلى خطة عمل"
+    "fr": "Préparer un entretien d'embauche",
+    "en": "Prepare for a job interview",
+    "ar": "التحضير لمقابلة عمل"
    },
    "p": {
-    "fr": "Voici mes notes de réunion en vrac. Fais-en un compte rendu d'une demi-page : décisions prises, points encore ouverts, puis un tableau des actions avec le responsable et l'échéance. Si une information manque, écris « à préciser » au lieu de l'inventer. Termine par un court e-mail que je peux envoyer aux participants.\n\n[colle tes notes ici]",
-    "en": "Here are my rough meeting notes. Turn them into a half-page summary: decisions made, points still open, then a table of actions with the person responsible and the deadline. If any information is missing, write \"to be confirmed\" instead of making it up. Finish with a short email I can send to the participants.\n\n[paste your notes here]",
-    "ar": "هذه ملاحظاتي غير المرتبة عن الاجتماع. حوّلها إلى محضر من نصف صفحة: القرارات المتخذة، والنقاط التي ما زالت مفتوحة، ثم جدول بالمهام مع المسؤول عن كل مهمة والأجل. إذا كانت معلومة ناقصة، فاكتب «للتحديد» بدل اختلاقها. واختم برسالة إلكترونية قصيرة يمكنني إرسالها إلى المشاركين.\n\n[الصق ملاحظاتك هنا]"
+    "fr": "Tu es recruteur et tu me fais passer un entretien pour l'offre ci-dessous. Pose-moi cinq questions, une par une, et attends ma réponse avant de continuer. Après chaque réponse, dis-moi ce qui était convaincant et ce que je peux améliorer, sans inventer d'expérience à ma place. Termine par trois questions intelligentes que je pourrais poser à l'employeur.\n\n[colle l'offre d'emploi et ton CV ici]",
+    "en": "You are a recruiter interviewing me for the job below. Ask me five questions, one at a time, and wait for my answer before going on. After each answer, tell me what was convincing and what I can improve, without inventing experience on my behalf. Finish with three smart questions I could ask the employer.\n\n[paste the job ad and your CV here]",
+    "ar": "أنت مسؤول توظيف وتُجري معي مقابلة بخصوص عرض العمل أدناه. اطرح علي خمسة أسئلة، واحداً تلو الآخر، وانتظر جوابي قبل المتابعة. وبعد كل جواب، قل لي ما كان مقنعاً وما يمكنني تحسينه، دون اختلاق تجارب نيابة عني. واختم بثلاثة أسئلة ذكية يمكنني طرحها على المشغّل.\n\n[الصق عرض العمل وسيرتك الذاتية هنا]"
    }
   },
   "top3": [
-   "Médecins, juges, enseignants « augmentés » : le Maroc prépare un programme national d'IA",
-   "Rachat de Hugging Face par Nvidia : Bruxelles va examiner l'opération",
-   "En Californie, les infirmiers de Kaiser en grève pour encadrer l'IA à l'hôpital"
+   "Accès à l'IA : 12 % des Marocains l'utilisent, 8 % peuvent payer un abonnement",
+   "Puces IA : Pékin envisagerait de bloquer ses exportations de terres rares",
+   "SAP veut racheter la start-up française d'IA Pigment, pour environ 3 milliards"
   ],
   "mots": [
    "token",
    "agent",
    "hallucination",
-   "open source"
+   "open source",
+   "gpu"
   ]
  },
  "analyses": [
+  {
+   "d": "2026-12-24",
+   "tag": {
+    "fr": "Monde",
+    "en": "World",
+    "ar": "العالم"
+   },
+   "t": {
+    "fr": "Accès à l'IA : pourquoi le Maroc est-il encore sous la moyenne mondiale ?",
+    "en": "Access to AI: why is Morocco still below the world average?",
+    "ar": "الولوج إلى الذكاء الاصطناعي: لماذا ما زال المغرب دون المتوسط العالمي؟"
+   },
+   "chapo": {
+    "fr": "Téléphone, prix, langue : plusieurs études publiées ces derniers mois mesurent la fracture mondiale de l'IA. Voici où se situe le Maroc, et ce qui pourrait réduire l'écart.",
+    "en": "Phones, prices, language: several studies published in recent months measure the global AI divide. Here is where Morocco stands, and what could narrow the gap.",
+    "ar": "الهاتف والثمن واللغة: دراسات عدة نُشرت في الأشهر الأخيرة تقيس الفجوة العالمية في الذكاء الاصطناعي. إليك موقع المغرب، وما قد يقلص الفارق."
+   },
+   "body": {
+    "fr": "On parle de l'intelligence artificielle comme si tout le monde s'en servait. Les chiffres racontent autre chose. En juin 2026, moins d'une personne sur cinq en âge de travailler avait utilisé un outil d'IA générative dans le monde. Au Maroc, c'était environ une sur huit. Qu'est-ce qui explique cet écart, et peut-il se réduire ?\n\n## Un monde à deux vitesses\n\nMicrosoft estime chaque trimestre la part des 15-64 ans qui utilisent l'IA générative. En juin, la moyenne mondiale atteignait **18,8 %**. Mais elle cache deux réalités : 28,8 % dans les pays du Nord, 16,2 % dans ceux du Sud. Et l'écart s'agrandit. Tout en haut, les Émirats arabes unis affichent 73,3 %.\n\nGoogle arrive à un constat voisin avec une autre méthode. Son étude ATLAS 2.0, publiée en décembre, porte sur 60 millions d'échanges avec ses outils dans 151 pays. Dans le cinquième des pays les plus avancés, la part d'habitants qui utilisent ces outils chaque semaine est environ **26 fois** plus élevée que dans le dernier cinquième.\n\nUn détail change la lecture. Si l'on ne compte que les personnes connectées à Internet, l'écart tombe de 26 à 7. Autrement dit, la fracture de l'IA est d'abord une fracture de connexion.\n\n## Où se situe le Maroc\n\nL'AI Access Atlas, dont la fiche marocaine a été relayée le 22 décembre par TelQuel et Le360, reprend l'estimation de Microsoft : **12 %** des Marocains de 15 à 64 ans ont utilisé l'IA en juin. Le pays est aussi 98e sur 173 pour le nombre de messages envoyés à ChatGPT par habitant, alors qu'il était 89e début 2025.\n\nReculer au classement ne veut pas dire que l'usage baisse. Cela peut simplement signifier que d'autres pays avancent plus vite.\n\nLes profils sont intéressants : les femmes envoient 51 % des messages, et les 18-24 ans environ 37 %.\n\n## Trois freins très concrets\n\n**Le téléphone.** 90 % des adultes ont un téléphone personnel, mais 60 % seulement vont sur Internet avec. C'est mieux qu'en Égypte (53 %), moins bien qu'en Tunisie (65 %) ou en Jordanie (79 %). Pour les 20 % les plus pauvres, le smartphone le moins cher recensé, à 97 dollars, représente environ six semaines et demie de revenus.\n\n**Le prix.** L'abonnement payant le moins cher relevé au Maroc coûte 4,99 dollars par mois. En ajoutant l'équipement et le moyen de paiement nécessaires, environ **8 %** des adultes seulement peuvent en prendre un sans y consacrer plus de 2 % de leurs revenus.\n\n**La langue.** À l'écrit, les modèles testés obtiennent 16 points de moins en darija qu'en anglais. Les langues amazighes n'ont même pas été évaluées.\n\n## Ce qui pourrait changer la donne\n\nPlusieurs pistes se dessinent déjà :\n\n- **La voix.** D'après l'Atlas, des services vocaux pourraient atteindre 90 % des adultes, contre 60 % pour une application ou un site. Le portail administratif Idarati doit justement recevoir une version vocale en 2027.\n- **La darija.** En septembre, le ministère et Mistral AI ont présenté deux premiers outils, dont un de reconnaissance de la parole en darija.\n- **Le paiement.** 38 % des adultes pourraient payer via leur facture de téléphone, une solution qui contourne la carte bancaire.\n- **Le prix à l'usage.** Le chinois DeepSeek préparerait une option payante à la consommation, tout en gardant un accès gratuit. L'information n'est pas confirmée.\n\nLa connexion devrait aussi progresser : selon l'Atlas, 78 % des adultes marocains pourraient être connectés depuis leur propre téléphone en 2035, dans une fourchette de 71 à 90 %.\n\n## Ce que cela change pour vous\n\nLa bonne nouvelle, c'est que l'abonnement n'est pas indispensable. OpenAI indique que plus de 90 % des utilisateurs de ChatGPT ne paient pas. Pour réviser un cours, préparer un entretien ou reformuler un e-mail, une version gratuite est un bon point de départ.\n\nPour une entreprise marocaine, le message est différent. Un service d'IA pensé seulement en français, sur une application et payé par carte laissera de côté une grande partie du public. Proposer la voix, la darija et un paiement simple n'est pas un détail : c'est ce qui décide de la taille du marché.\n\n## Des chiffres à lire avec prudence\n\nCes études mesurent des usages, pas des bénéfices. Celles de Microsoft et de Google reposent sur leurs propres données et sur des estimations. Et les résultats marocains sur l'équipement viennent d'une enquête menée en 2024 auprès de 1 019 personnes. La situation a pu évoluer depuis.\n\nL'ordre de grandeur, lui, est clair. Le retard marocain tient moins à un manque de curiosité qu'à des obstacles connus : la connexion, le prix et la langue. Ce sont aussi des obstacles sur lesquels on peut agir, et c'est sans doute là que se jouera l'accès à l'IA dans les prochaines années.",
+    "en": "People talk about artificial intelligence as if everyone used it. The figures tell a different story. In June 2026, fewer than one in five people of working age worldwide had used a generative AI tool. In Morocco, it was about one in eight. What explains this gap, and can it narrow?\n\n## A two-speed world\n\nEvery quarter, Microsoft estimates the share of 15-64 year-olds who use generative AI. In June, the world average reached **18.8%**. But it hides two realities: 28.8% in the countries of the North, 16.2% in those of the South. And the gap is widening. At the very top, the United Arab Emirates stands at 73.3%.\n\nGoogle reaches a similar conclusion using another method. Its ATLAS 2.0 study, published in December, covers 60 million exchanges with its tools in 151 countries. In the most advanced fifth of countries, the share of inhabitants who use these tools every week is about **26 times** higher than in the bottom fifth.\n\nOne detail changes the picture. If we count only people connected to the internet, the gap falls from 26 to 7. In other words, the AI divide is first and foremost a connection divide.\n\n## Where Morocco stands\n\nThe AI Access Atlas, whose Moroccan profile was reported on 22 December by TelQuel and Le360, uses Microsoft's estimate: **12%** of Moroccans aged 15 to 64 used AI in June. The country also ranks 98th out of 173 for the number of messages sent to ChatGPT per inhabitant, whereas it was 89th in early 2025.\n\nFalling in the ranking does not mean that use is declining. It may simply mean that other countries are moving faster.\n\nThe profiles are interesting: women send 51% of the messages, and 18-24 year-olds about 37%.\n\n## Three very concrete obstacles\n\n**The phone.** 90% of adults have a personal phone, but only 60% go online with it. That is better than in Egypt (53%), but not as good as in Tunisia (65%) or Jordan (79%). For the poorest 20%, the cheapest smartphone listed, at $97, represents about six and a half weeks of income.\n\n**The price.** The cheapest paid subscription found in Morocco costs $4.99 a month. Once the necessary equipment and means of payment are added, only about **8%** of adults can take one out without spending more than 2% of their income on it.\n\n**The language.** In writing, the models tested score 16 points lower in Darija than in English. The Amazigh languages were not even assessed.\n\n## What could change things\n\nSeveral avenues are already emerging:\n\n- **Voice.** According to the Atlas, voice services could reach 90% of adults, against 60% for an app or a website. The Idarati administrative portal is due to get a voice version in 2027.\n- **Darija.** In September, the ministry and Mistral AI presented two first tools, including one for speech recognition in Darija.\n- **Payment.** 38% of adults could pay through their phone bill, a solution that gets around the bank card.\n- **Pay-per-use pricing.** China's DeepSeek is said to be preparing a paid option based on consumption, while keeping free access. The information is unconfirmed.\n\nConnection should also improve: according to the Atlas, 78% of Moroccan adults could be online with their own phone in 2035, within a range of 71 to 90%.\n\n## What this means for you\n\nThe good news is that a subscription is not essential. OpenAI says that more than 90% of ChatGPT users do not pay. To revise a lesson, prepare for an interview or rephrase an email, a free version is a good starting point.\n\nFor a Moroccan company, the message is different. An AI service designed only in French, on an app and paid for by card will leave out a large part of the public. Offering voice, Darija and simple payment is not a detail: it is what decides the size of the market.\n\n## Figures to read with caution\n\nThese studies measure use, not benefits. Those by Microsoft and Google rely on their own data and on estimates. And the Moroccan results on equipment come from a survey of 1,019 people carried out in 2024. The situation may have changed since then.\n\nThe order of magnitude, however, is clear. Morocco's lag has less to do with a lack of curiosity than with known obstacles: connection, price and language. They are also obstacles that can be acted on, and that is probably where access to AI will be decided in the coming years.",
+    "ar": "نتحدث عن الذكاء الاصطناعي وكأن الجميع يستعمله. لكن الأرقام تقول شيئاً آخر. ففي يونيو 2026، كان أقل من شخص واحد من كل خمسة في سن العمل قد استعمل أداة للذكاء الاصطناعي التوليدي في العالم. وفي المغرب، كانت النسبة نحو واحد من كل ثمانية. فما الذي يفسر هذا الفارق، وهل يمكن أن يتقلص؟\n\n## عالم بسرعتين\n\nتقدّر Microsoft كل ثلاثة أشهر نسبة من يستعملون الذكاء الاصطناعي التوليدي ضمن الفئة العمرية 15-64 سنة. وفي يونيو، بلغ المتوسط العالمي **18,8%**. لكنه يخفي واقعين: 28,8% في بلدان الشمال، و16,2% في بلدان الجنوب. والفارق يتسع. وفي أعلى الترتيب، تسجل الإمارات العربية المتحدة 73,3%.\n\nوتصل Google إلى خلاصة قريبة بمنهج آخر. فدراستها ATLAS 2.0، المنشورة في دجنبر، تشمل 60 مليون تفاعل مع أدواتها في 151 بلداً. وفي خُمس البلدان الأكثر تقدماً، تفوق نسبة السكان الذين يستعملون هذه الأدوات كل أسبوع نظيرتها في الخُمس الأخير بنحو **26 مرة**.\n\nوهناك تفصيل يغيّر القراءة. فإذا احتسبنا فقط الأشخاص المتصلين بالإنترنت، ينخفض الفارق من 26 إلى 7. وبعبارة أخرى، فجوة الذكاء الاصطناعي هي أولاً فجوة اتصال.\n\n## أين يقع المغرب\n\nيعتمد AI Access Atlas، الذي نقلت TelQuel وLe360 بطاقته الخاصة بالمغرب يوم 22 دجنبر، تقدير Microsoft: **12%** من المغاربة بين 15 و64 سنة استعملوا الذكاء الاصطناعي في يونيو. ويحتل البلد أيضاً المرتبة 98 من أصل 173 من حيث عدد الرسائل المرسلة إلى ChatGPT لكل نسمة، بعدما كان في المرتبة 89 مطلع سنة 2025.\n\nوالتراجع في الترتيب لا يعني أن الاستعمال ينخفض. فقد يعني ببساطة أن بلداناً أخرى تتقدم بسرعة أكبر.\n\nوملامح المستعملين مثيرة للاهتمام: ترسل النساء 51% من الرسائل، والفئة العمرية 18-24 سنة نحو 37%.\n\n## ثلاثة عوائق ملموسة جداً\n\n**الهاتف.** يملك 90% من البالغين هاتفاً شخصياً، لكن 60% فقط يلجون الإنترنت عبره. وهذا أفضل من مصر (53%)، وأقل من تونس (65%) والأردن (79%). وبالنسبة إلى 20% الأكثر فقراً، يمثل أرخص هاتف ذكي تم رصده، بسعر 97 دولاراً، نحو ستة أسابيع ونصف من الدخل.\n\n**الثمن.** يكلف أرخص اشتراك مؤدى عنه تم رصده في المغرب 4,99 دولارات شهرياً. وبإضافة التجهيز ووسيلة الأداء اللازمين، لا يستطيع سوى نحو **8%** من البالغين الاشتراك دون تخصيص أكثر من 2% من دخلهم.\n\n**اللغة.** في الكتابة، تحصل النماذج المختبَرة على 16 نقطة أقل في الدارجة مقارنة بالإنجليزية. أما اللغات الأمازيغية فلم تُقيَّم أصلاً.\n\n## ما الذي قد يغيّر المعادلة\n\nترتسم بالفعل عدة مسارات:\n\n- **الصوت.** حسب الأطلس، قد تصل الخدمات الصوتية إلى 90% من البالغين، مقابل 60% لتطبيق أو موقع. ومن المنتظر أن تحصل البوابة الإدارية «إدارتي» على نسخة صوتية سنة 2027.\n- **الدارجة.** في شتنبر، قدمت الوزارة وMistral AI أداتين أوليين، إحداهما للتعرف على الكلام بالدارجة.\n- **الأداء.** يمكن لـ38% من البالغين الأداء عبر فاتورة الهاتف، وهو حل يغني عن البطاقة البنكية.\n- **الثمن حسب الاستعمال.** يُذكر أن شركة DeepSeek الصينية تُعدّ خياراً مؤدى عنه حسب الاستهلاك، مع الإبقاء على ولوج مجاني. والخبر غير مؤكد.\n\nومن المنتظر أن يتحسن الاتصال أيضاً: فحسب الأطلس، قد يصبح 78% من البالغين المغاربة متصلين عبر هاتفهم الخاص سنة 2035، ضمن نطاق يتراوح بين 71% و90%.\n\n## ماذا يعني هذا بالنسبة إليك\n\nالخبر الجيد هو أن الاشتراك ليس ضرورياً. إذ تفيد OpenAI بأن أكثر من 90% من مستعملي ChatGPT لا يؤدون شيئاً. ولمراجعة درس أو التحضير لمقابلة أو إعادة صياغة رسالة إلكترونية، تشكل النسخة المجانية نقطة انطلاق جيدة.\n\nأما بالنسبة إلى مقاولة مغربية، فالرسالة مختلفة. فخدمة ذكاء اصطناعي مصممة بالفرنسية فقط، وعلى تطبيق، ويُؤدى ثمنها بالبطاقة، ستترك جانباً جزءاً كبيراً من الجمهور. واقتراح الصوت والدارجة وأداء بسيط ليس تفصيلاً: إنه ما يحدد حجم السوق.\n\n## أرقام تُقرأ بحذر\n\nتقيس هذه الدراسات الاستعمال لا الفوائد. وتعتمد دراستا Microsoft وGoogle على معطياتهما الخاصة وعلى تقديرات. كما أن النتائج المغربية المتعلقة بالتجهيز مصدرها بحث أُجري سنة 2024 وشمل 1019 شخصاً. وربما تطور الوضع منذ ذلك الحين.\n\nأما الصورة العامة فواضحة. فالتأخر المغربي لا يعود إلى نقص في الفضول بقدر ما يعود إلى عوائق معروفة: الاتصال والثمن واللغة. وهي أيضاً عوائق يمكن العمل عليها، وهناك على الأرجح سيُحسم الولوج إلى الذكاء الاصطناعي في السنوات المقبلة."
+   },
+   "u": [
+    [
+     "TelQuel",
+     "https://telquel.ma/instant-t/2026/12/22/seuls-8-des-marocains-peuvent-soffrir-un-abonnement-a-lia_2024066"
+    ],
+    [
+     "Le360",
+     "https://fr.le360.ma/societe/ia-seuls-12-des-marocains-ont-franchi-le-pas_LOE6AZCQC5FEBGCQHGUUOWZHDQ/"
+    ],
+    [
+     "Microsoft",
+     "https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/"
+    ],
+    [
+     "Google (arXiv)",
+     "https://arxiv.org/html/2612.24667"
+    ],
+    [
+     "Le Brief",
+     "https://www.lebrief.ma/100178000-ia-reglementation/"
+    ],
+    [
+     "TelQuel (Idarati)",
+     "https://telquel.ma/instant-t/2026/12/07/ia-ahmed-rahhou-vise-2027-pour-le-premier-modele-de-langage-national-en-open-source-et-la-version-vocale-didarati_2021611/"
+    ],
+    [
+     "South China Morning Post",
+     "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report"
+    ],
+    [
+     "OpenAI",
+     "https://openai.com/index/pbc-impact-report-2026/"
+    ]
+   ],
+   "g": [
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  },
   {
    "d": "2026-12-23",
    "tag": {
