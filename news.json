@@ -1,52 +1,117 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "une": {
   "c": "maroc",
-  "d": "2026-12-22",
+  "d": "2026-12-25",
   "r": {
-   "fr": "Rabat",
-   "en": "Rabat",
-   "ar": "الرباط"
+   "fr": "Agadir",
+   "en": "Agadir",
+   "ar": "أكادير"
   },
   "t": {
-   "fr": "Santé, école, justice, administration : le Maroc veut des métiers renforcés par l'IA",
-   "en": "Health, schools, courts, public services: Morocco wants AI-supported professions",
-   "ar": "الصحة والمدرسة والعدل والإدارة: المغرب يريد مهناً معزَّزة بالذكاء الاصطناعي"
+   "fr": "Après Rabat, Agadir : les patrouilles de police à IA s'étendent au Maroc",
+   "en": "After Rabat, Agadir: AI police patrols expand in Morocco",
+   "ar": "بعد الرباط، أكادير: دوريات الشرطة المزودة بالذكاء الاصطناعي تتوسع في المغرب"
   },
   "s": {
-   "fr": "Le ministre Ahmed Rahhou a présenté le 22 décembre un projet de programme national pour ces quatre domaines. Aide au diagnostic, repérage du décrochage scolaire, recherche de jurisprudence : les outils seront testés avec les professionnels avant toute généralisation, et la décision finale restera humaine.",
-   "en": "On 22 December, minister Ahmed Rahhou presented plans for a national programme covering these four fields. Help with diagnosis, spotting pupils at risk of dropping out, case-law research: the tools will be tested with professionals before any wider rollout, and the final decision will stay human.",
-   "ar": "قدّم الوزير أحمد رحو يوم 22 دجنبر مشروع برنامج وطني لهذه المجالات الأربعة. المساعدة على التشخيص، ورصد الهدر المدرسي، والبحث في الاجتهاد القضائي: ستُجرَّب الأدوات مع المهنيين قبل أي تعميم، وسيبقى القرار النهائي بيد الإنسان."
+   "fr": "Les véhicules « Amane » et « Madar » de la DGSN entrent en service à Agadir le week-end des 26 et 27 décembre. Ils lisent les plaques et reconnaissent les visages, en lien direct avec les salles de commandement. Casablanca et Tanger doivent suivre. La durée de conservation des images n'est pas précisée.",
+   "en": "The DGSN's 'Amane' and 'Madar' vehicles enter service in Agadir on the weekend of 26 and 27 December. They read number plates and recognise faces, with a live link to command rooms. Casablanca and Tangier are due to follow. How long images are kept has not been specified.",
+   "ar": "تدخل مركبات «أمان» و«مدار» التابعة للمديرية العامة للأمن الوطني الخدمة في أكادير نهاية أسبوع 26 و27 دجنبر. وهي تقرأ اللوحات وتتعرف على الوجوه، في اتصال مباشر بقاعات القيادة. ومن المقرر أن تليها الدار البيضاء وطنجة. ولم تُحدَّد مدة الاحتفاظ بالصور."
   },
-  "fig": "5 000",
+  "fig": "1 807",
   "figl": {
-   "fr": "formateurs en IA que le ministère prévoit de former.",
-   "en": "AI trainers the ministry plans to train.",
-   "ar": "عدد المكوِّنين في الذكاء الاصطناعي الذين تعتزم الوزارة تكوينهم."
+   "fr": "véhicules liés à des personnes recherchées, repérés par ces patrouilles d'après le bilan 2026 de la DGSN.",
+   "en": "vehicles linked to wanted people, spotted by these patrols according to the DGSN's 2026 report.",
+   "ar": "مركبات مرتبطة بأشخاص مبحوث عنهم رصدتها هذه الدوريات، وفق حصيلة المديرية لسنة 2026."
   },
   "who": {
-   "fr": "Annonce faite à la Chambre des conseillers par le ministre de l'Intelligence artificielle, de la Transition numérique et de la Réforme de l'administration.",
-   "en": "Announced in the House of Councillors by the Minister of Artificial Intelligence, Digital Transition and Administrative Reform.",
-   "ar": "أعلن عنه وزير الذكاء الاصطناعي والانتقال الرقمي وإصلاح الإدارة أمام مجلس المستشارين."
+   "fr": "La DGSN est la police nationale marocaine. Elle veut généraliser l'analyse automatique des images avant la Coupe du monde 2030.",
+   "en": "The DGSN is Morocco's national police. It wants to make automated image analysis widespread before the 2030 World Cup.",
+   "ar": "المديرية العامة للأمن الوطني هي جهاز الشرطة الوطنية بالمغرب. وتريد تعميم التحليل الآلي للصور قبل كأس العالم 2030."
   },
   "u": [
    [
-    "SNRT News / MAP",
-    "https://snrtnews.com/fr/article/m-rahhou-vers-la-mise-en-place-dun-programme-national-dedie-aux-metiers-renforces-par-lia"
+    "TelQuel",
+    "https://telquel.ma/instant-t/2026/12/25/securite-deploiement-a-agadir-des-patrouilles-intelligentes-amane-et-madar_2024750"
    ],
    [
-    "Le Desk",
-    "https://ledesk.ma/2026/12/23/intelligence-artificielle-rahhou-promet-medecins-juges-et-enseignants-augmentes/"
+    "Morocco World News",
+    "https://www.moroccoworldnews.com/2026/12/352917/dgsn-brings-amane-and-madar-ai-patrols-to-the-streets-of-agadir/"
+   ],
+   [
+    "Le360",
+    "https://fr.le360.ma/societe/drones-patrouilles-amane-et-madar-reconnaissance-faciale-la-dgsn-passe-au-tout-connecte_IKW5BYIV4NHLZD4IG3KYX3NPI4/"
    ]
   ],
   "g": [
    [
-    34.02,
-    -6.84
+    30.43,
+    -9.6
    ]
   ]
  },
  "items": [
+  {
+   "c": "maroc",
+   "d": "2026-12-25",
+   "r": {
+    "fr": "Agadir",
+    "en": "Agadir",
+    "ar": "أكادير"
+   },
+   "t": {
+    "fr": "Agadir : la police déploie ses voitures à caméras IA et reconnaissance faciale",
+    "en": "Agadir: police roll out patrol cars with AI cameras and facial recognition",
+    "ar": "أكادير: الشرطة تنشر سيارات بكاميرات ذكية وتقنية التعرف على الوجوه"
+   },
+   "s": {
+    "fr": "Après Rabat, la ville reçoit les patrouilles « Amane » et « Madar » de la DGSN, à partir du week-end des 26 et 27 décembre. Elles lisent les plaques et comparent les visages aux bases de données de la police.",
+    "en": "After Rabat, the city is getting the DGSN's 'Amane' and 'Madar' patrols from the weekend of 26 and 27 December. They read number plates and compare faces with police databases.",
+    "ar": "بعد الرباط، تستقبل المدينة دوريتي «أمان» و«مدار» التابعتين للمديرية العامة للأمن الوطني، ابتداءً من نهاية أسبوع 26 و27 دجنبر. وهما تقرآن لوحات السيارات وتقارنان الوجوه بقواعد بيانات الشرطة."
+   },
+   "x": {
+    "fr": "Amane est un véhicule conçu par les ingénieurs de la DGSN. Ses caméras couvrent 360 degrés, de jour comme de nuit, et il est relié en direct aux salles de commandement. Madar est un équipement que l'on installe sur des voitures de police ordinaires : ses caméras peuvent suivre des véhicules rapides sur six voies à la fois.\n\nAgadir compte déjà 447 caméras fixes. Les patrouilles y ajoutent des caméras mobiles. Le bilan annuel de la DGSN, publié le 22 décembre, donne une idée de leur usage : 1 807 véhicules liés à des personnes recherchées et 286 véhicules déclarés volés ont été repérés, contre 17 personnes identifiées par leur visage. Pour l'instant, l'outil sert donc surtout à lire des plaques.\n\nLa reconnaissance faciale dans l'espace public reste un sujet de débat. En mars 2025, la CNDP, qui protège les données personnelles, avait annoncé des auditions sur la vidéosurveillance et la vie privée. Le nombre de véhicules affectés à Agadir et la durée de conservation des images ne sont pas précisés.\n\nCasablanca et Tanger doivent suivre, sans date annoncée. La stratégie 2027-2031 de la DGSN prévoit de généraliser l'analyse automatique des images avant la Coupe du monde 2030.",
+    "en": "Amane is a vehicle designed by DGSN engineers. Its cameras cover 360 degrees, day and night, and it is linked live to command rooms. Madar is equipment fitted to ordinary police cars: its cameras can track fast-moving vehicles across six lanes at once.\n\nAgadir already has 447 fixed cameras. The patrols add mobile ones. The DGSN's annual report, published on 22 December, gives an idea of how they are used: 1,807 vehicles linked to wanted people and 286 vehicles reported stolen were spotted, compared with 17 people identified by their face. For now, then, the tool mostly reads number plates.\n\nFacial recognition in public spaces remains a subject of debate. In March 2025 the CNDP, which protects personal data, announced hearings on video surveillance and privacy. The number of vehicles assigned to Agadir and how long images are kept have not been specified.\n\nCasablanca and Tangier are due to follow, with no date announced. The DGSN's 2027-2031 strategy plans to make automated image analysis widespread before the 2030 World Cup.",
+    "ar": "«أمان» سيارة صممها مهندسو المديرية العامة للأمن الوطني. تغطي كاميراتها 360 درجة، ليلاً ونهاراً، وهي مرتبطة مباشرة بقاعات القيادة. أما «مدار» فهو تجهيز يُركَّب على سيارات الشرطة العادية: إذ تستطيع كاميراته تتبع مركبات سريعة على ستة مسارات في آن واحد.\n\nوتتوفر أكادير أصلاً على 447 كاميرا ثابتة، وتضيف إليها الدوريات كاميرات متنقلة. وتعطي الحصيلة السنوية للمديرية، المنشورة يوم 22 دجنبر، فكرة عن استعمالها: فقد رُصدت 1807 مركبات مرتبطة بأشخاص مبحوث عنهم و286 مركبة مصرحاً بسرقتها، مقابل 17 شخصاً تم التعرف عليهم من وجوههم. فالأداة تُستعمل إذن، في الوقت الحالي، لقراءة اللوحات أساساً.\n\nويبقى التعرف على الوجوه في الفضاء العام موضوع نقاش. ففي مارس 2025، أعلنت اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي عن جلسات استماع حول المراقبة بالفيديو والحياة الخاصة. ولم يُحدَّد عدد المركبات المخصصة لأكادير ولا مدة الاحتفاظ بالصور.\n\nومن المقرر أن تليها الدار البيضاء وطنجة، دون إعلان أي تاريخ. وتنص استراتيجية المديرية 2027-2031 على تعميم التحليل الآلي للصور قبل كأس العالم 2030."
+   },
+   "k": {
+    "fr": [
+     "Deux systèmes, Amane et Madar, après un premier déploiement à Rabat",
+     "1 807 véhicules liés à des personnes recherchées déjà repérés",
+     "Durée de conservation des images non précisée"
+    ],
+    "en": [
+     "Two systems, Amane and Madar, after a first rollout in Rabat",
+     "1,807 vehicles linked to wanted people already spotted",
+     "How long images are kept has not been specified"
+    ],
+    "ar": [
+     "نظامان، «أمان» و«مدار»، بعد نشر أول في الرباط",
+     "رصد 1807 مركبات مرتبطة بأشخاص مبحوث عنهم",
+     "مدة الاحتفاظ بالصور غير محددة"
+    ]
+   },
+   "u": [
+    [
+     "TelQuel",
+     "https://telquel.ma/instant-t/2026/12/25/securite-deploiement-a-agadir-des-patrouilles-intelligentes-amane-et-madar_2024750"
+    ],
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/12/352917/dgsn-brings-amane-and-madar-ai-patrols-to-the-streets-of-agadir/"
+    ],
+    [
+     "Le360",
+     "https://fr.le360.ma/societe/drones-patrouilles-amane-et-madar-reconnaissance-faciale-la-dgsn-passe-au-tout-connecte_IKW5BYIV4NHLZD4IG3KYX3NPI4/"
+    ]
+   ],
+   "g": [
+    [
+     30.43,
+     -9.6
+    ]
+   ]
+  },
   {
    "c": "maroc",
    "d": "2026-12-24",
@@ -91,6 +156,67 @@
     [
      "Hespress",
      "https://fr.hespress.com/501593-transformation-numerique-le-gouvernement-devoile-sa-strategie-pour-securiser-les-donnees-des-marocains.html"
+    ]
+   ],
+   "g": [
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-12-22",
+   "r": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط"
+   },
+   "t": {
+    "fr": "IA et données personnelles : la CNDP cherche des experts pour préparer ses règles",
+    "en": "AI and personal data: Morocco's CNDP seeks experts to help prepare its rules",
+    "ar": "الذكاء الاصطناعي والمعطيات الشخصية: لجنة حماية المعطيات تبحث عن خبراء لإعداد قواعدها"
+   },
+   "s": {
+    "fr": "La commission marocaine de protection des données ouvre un appel aux éditeurs, organismes et experts. Objectif : étudier les garde-fous à imposer aux IA, dont les agents, quand elles traitent des données personnelles. Candidatures jusqu'au 31 janvier 2027.",
+    "en": "Morocco's data protection commission is calling on software publishers, organisations and experts. The aim: to study the safeguards AI systems, including agents, must respect when handling personal data. Applications are open until 31 January 2027.",
+    "ar": "تفتح اللجنة المغربية لحماية المعطيات الشخصية نداءً موجهاً إلى الناشرين والهيئات والخبراء. والهدف دراسة الضوابط التي يجب أن تحترمها أنظمة الذكاء الاصطناعي، ومنها الوكلاء، عند معالجة المعطيات الشخصية. والترشيح مفتوح إلى 31 يناير 2027."
+   },
+   "x": {
+    "fr": "L'avis a été publié à Rabat le 22 décembre. Il porte sur ce que la commission appelle le « harnais » : l'ensemble des mécanismes de contrôle et de garde-fous qui encadrent une IA. Deux familles sont citées, les grands modèles de langage, comme ceux qui font tourner les chatbots, et l'IA agentique, capable d'enchaîner des actions.\n\nLes participants retenus signeront une convention, sans être payés. La CNDP pourra se servir de leurs travaux pour rédiger une délibération, c'est-à-dire une décision officielle sur le sujet. Le dossier se dépose sous pli fermé ou s'envoie par courrier au siège de Hay Riad : l'envoi électronique n'est pas accepté.\n\nCette démarche s'ajoute à d'autres chantiers. La DGSSI a publié en décembre un guide sur l'usage sûr de l'IA dans les administrations, et le gouvernement prépare un projet de loi sur l'IA pour 2027.\n\nPour les entreprises marocaines qui branchent un assistant IA sur leurs fichiers clients, l'enjeu est concret : les futures exigences pourraient s'appliquer à leurs outils. L'avis ne dit pas encore lesquelles seront retenues, ni quand la délibération sera adoptée.",
+    "en": "The notice was published in Rabat on 22 December. It concerns what the commission calls the 'harness': all the control mechanisms and safeguards that surround an AI. Two families are named: large language models, like those that power chatbots, and agentic AI, which can carry out a series of actions.\n\nSelected participants will sign an agreement and will not be paid. The CNDP may use their work to draft a deliberation, meaning an official decision on the subject. Applications must be handed in or posted in a sealed envelope to the head office in Hay Riad: electronic submissions are not accepted.\n\nThe move adds to other work under way. In December the DGSSI published a guide on the safe use of AI in public bodies, and the government is preparing an AI bill for 2027.\n\nFor Moroccan companies connecting an AI assistant to their customer files, the stakes are practical: future requirements could apply to their tools. The notice does not yet say which ones will be chosen, or when the decision will be adopted.",
+    "ar": "نُشر الإعلان في الرباط يوم 22 دجنبر. ويتعلق بما تسميه اللجنة «العِدّة الضابطة» (harnais)، أي مجموع آليات المراقبة والضوابط التي تؤطر الذكاء الاصطناعي. ويذكر الإعلان فئتين: النماذج اللغوية الكبيرة، مثل تلك التي تشغّل روبوتات المحادثة، والذكاء الاصطناعي الوكيل القادر على تنفيذ سلسلة من الأعمال.\n\nوسيوقّع المشاركون المختارون اتفاقية، دون أي مقابل مالي. ويمكن للجنة أن تستعمل أعمالهم لصياغة مداولة، أي قرار رسمي في الموضوع. ويودَع الملف في ظرف مغلق أو يُرسل بالبريد إلى مقر اللجنة بحي الرياض، ولا يُقبل الإرسال الإلكتروني.\n\nوتنضاف هذه الخطوة إلى أوراش أخرى. فقد نشرت المديرية العامة لأمن نظم المعلومات في دجنبر دليلاً حول الاستعمال الآمن للذكاء الاصطناعي في الإدارات، وتُعدّ الحكومة مشروع قانون حول الذكاء الاصطناعي لسنة 2027.\n\nوبالنسبة إلى المقاولات المغربية التي تربط مساعداً ذكياً بملفات زبنائها، فالرهان ملموس: قد تنطبق المتطلبات المقبلة على أدواتها. ولا يوضح الإعلان بعدُ ما هي المتطلبات التي ستُعتمد، ولا متى ستُتخذ المداولة."
+   },
+   "k": {
+    "fr": [
+     "Appel ouvert jusqu'au 31 janvier 2027",
+     "Chatbots et agents IA concernés",
+     "Participation non rémunérée, dossier papier uniquement"
+    ],
+    "en": [
+     "Call open until 31 January 2027",
+     "Chatbots and AI agents are covered",
+     "Unpaid participation, paper applications only"
+    ],
+    "ar": [
+     "النداء مفتوح إلى 31 يناير 2027",
+     "يشمل روبوتات المحادثة ووكلاء الذكاء الاصطناعي",
+     "مشاركة دون مقابل وملف ورقي فقط"
+    ]
+   },
+   "u": [
+    [
+     "CNDP",
+     "https://www.cndp.ma/avis-dappel-a-manifestation-dinteret/"
+    ],
+    [
+     "Médias24",
+     "https://medias24.com/2026/12/24/la-cndp-lance-un-ami-pour-encadrer-lusage-des-donnees-personnelles-par-lia-1806965"
+    ],
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/12/352500/morocco-to-establish-robust-personal-data-safeguards-for-ai-systems/"
     ]
    ],
    "g": [
@@ -556,61 +682,289 @@
    }
   },
   {
-   "c": "maroc",
-   "d": "2026-12-15",
+   "c": "monde",
+   "d": "2026-12-25",
    "r": {
-    "fr": "Dakhla",
-    "en": "Dakhla",
-    "ar": "الداخلة"
+    "fr": "Espagne",
+    "en": "Spain",
+    "ar": "إسبانيا"
    },
    "t": {
-    "fr": "Data centers verts à Dakhla : l'étude du campus de 500 MW avance",
-    "en": "Green data centres in Dakhla: study for the 500 MW campus moves forward",
-    "ar": "مراكز بيانات خضراء بالداخلة: تقدّم دراسة مجمّع بقدرة 500 ميغاواط"
+    "fr": "BBVA va interdire à ses clients de confier leur mot de passe à une IA",
+    "en": "BBVA will bar customers from handing their password to an AI",
+    "ar": "BBVA سيمنع زبناءه من تسليم كلمة السر إلى الذكاء الاصطناعي"
    },
    "s": {
-    "fr": "Le comité stratégique du programme « Igoudar Numérique » a examiné le positionnement du campus, la demande potentielle et son attractivité pour les investisseurs. Il veut avancer en parallèle sur une offre nationale, « Maroc Data Centers ».",
-    "en": "The strategic committee of the 'Igoudar Numérique' programme reviewed the campus's positioning, potential demand and appeal to investors. It wants to move forward in parallel on a national offering, 'Maroc Data Centers'.",
-    "ar": "درست اللجنة الاستراتيجية لبرنامج «Igoudar Numérique» تموقع المجمّع والطلب المحتمل وجاذبيته للمستثمرين. وتريد التقدم بالتوازي في إعداد عرض وطني يحمل اسم «Maroc Data Centers»."
+    "fr": "La banque espagnole modifie son contrat pour les particuliers. À partir du 24 février 2027, un client qui donne ses identifiants à un assistant IA extérieur devra assumer les opérations effectuées avec.",
+    "en": "The Spanish bank is changing its contract for retail customers. From 24 February 2027, a customer who gives their login details to an outside AI assistant will have to answer for the transactions made with them.",
+    "ar": "يعدّل البنك الإسباني عقده الخاص بالأفراد. وابتداءً من 24 فبراير 2027، سيتحمل الزبون الذي يسلّم بيانات دخوله إلى مساعد ذكي خارجي مسؤولية العمليات المنجزة بها."
+   },
+   "x": {
+    "fr": "Dans le nouveau texte, les mots de passe sont personnels et ne peuvent pas être transmis, ni à une autre personne, ni à un robot. BBVA précise qu'elle ne répondra pas des décisions ou des erreurs de ces outils. Le client qui refuse a deux mois pour résilier après avoir été informé ; s'il ne dit rien, il est réputé d'accord.\n\nLe sujet monte avec les agents IA, capables de se connecter à un site et d'agir à la place de l'utilisateur. D'autres banques vont dans le même sens. HSBC exclut les agents extérieurs. Aux États-Unis, Wells Fargo, JPMorgan Chase et Citi ont aussi revu leurs contrats.\n\nLa clause ne supprime pas les protections légales des consommateurs. Mais une question reste ouverte en Espagne : que se passe-t-il en cas de fraude quand le client a lui-même partagé son mot de passe ?\n\nPour un lecteur marocain, y compris parmi ceux qui ont un compte en Espagne, la prudence est simple : ne jamais écrire un code bancaire dans un chatbot, et lire les messages de sa banque sur les changements de contrat. Des accès en lecture seule, qui montrent un solde sans permettre de virement, existent déjà aux États-Unis.",
+    "en": "Under the new text, passwords are personal and cannot be passed on, either to another person or to a bot. BBVA states that it will not answer for the decisions or mistakes of these tools. Customers who refuse have two months to cancel after being notified; if they say nothing, they are deemed to agree.\n\nThe issue is growing with AI agents, which can log in to a site and act in the user's place. Other banks are moving in the same direction. HSBC excludes outside agents. In the United States, Wells Fargo, JPMorgan Chase and Citi have also revised their contracts.\n\nThe clause does not remove consumers' legal protections. But one question remains open in Spain: what happens in a fraud case when the customer shared the password themselves?\n\nFor a Moroccan reader, including those with an account in Spain, the precaution is simple: never type a banking code into a chatbot, and read your bank's messages about contract changes. Read-only access, which shows a balance without allowing transfers, already exists in the United States.",
+    "ar": "وفق النص الجديد، كلمات السر شخصية ولا يمكن نقلها إلى شخص آخر ولا إلى روبوت. ويوضح BBVA أنه لن يتحمل مسؤولية قرارات هذه الأدوات أو أخطائها. وأمام الزبون الرافض شهران لفسخ العقد بعد إشعاره، وإذا لم يقل شيئاً يُعتبر موافقاً.\n\nويتزايد حضور الموضوع مع وكلاء الذكاء الاصطناعي القادرين على الدخول إلى موقع والتصرف مكان المستعمل. وتسير بنوك أخرى في الاتجاه نفسه. فبنك HSBC يستبعد الوكلاء الخارجيين. وفي الولايات المتحدة، راجعت Wells Fargo وJPMorgan Chase وCiti عقودها أيضاً.\n\nولا يلغي هذا البند الحماية القانونية للمستهلكين. لكن سؤالاً يبقى مفتوحاً في إسبانيا: ماذا يحدث في حالة الاحتيال إذا كان الزبون نفسه قد شارك كلمة سره؟\n\nوبالنسبة إلى القارئ المغربي، ومنهم من يملك حساباً في إسبانيا، فالاحتياط بسيط: عدم كتابة أي رمز بنكي أبداً في روبوت محادثة، وقراءة الرسائل التي يبعثها البنك حول التغييرات التي تطرأ على العقد. وتوجد أصلاً في الولايات المتحدة صيغ ولوج للاطلاع فقط، تعرض الرصيد دون السماح بالتحويل."
+   },
+   "k": {
+    "fr": [
+     "Nouvelle clause dès le 24 février 2027",
+     "Le client répond des opérations faites avec ses codes",
+     "HSBC et des banques américaines vont dans le même sens"
+    ],
+    "en": [
+     "New clause from 24 February 2027",
+     "Customers answer for transactions made with their codes",
+     "HSBC and US banks are moving in the same direction"
+    ],
+    "ar": [
+     "بند جديد ابتداءً من 24 فبراير 2027",
+     "الزبون مسؤول عن العمليات المنجزة برموزه",
+     "HSBC وبنوك أمريكية في الاتجاه نفسه"
+    ]
    },
    "u": [
     [
-     "La Vie éco",
-     "https://www.lavieeco.com/au-royaume/dakhla-reunion-du-comite-de-suivi-du-developpement-de-data-centers/"
-    ],
-    [
-     "Morocco World News",
-     "https://www.moroccoworldnews.com/2026/12/351542/morocco-advances-plans-for-500-mw-green-data-center-campus-in-dakhla/"
+     "AI Weekly",
+     "https://aiweekly.co/alerts/bbva-bars-customers-from-sharing-passwords-with-ai-agents"
     ]
    ],
    "g": [
     [
-     23.68,
-     -15.96
+     40.42,
+     -3.7
     ]
-   ],
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-24",
+   "r": {
+    "fr": "États-Unis · Canada",
+    "en": "United States · Canada",
+    "ar": "الولايات المتحدة · كندا"
+   },
+   "t": {
+    "fr": "Santé : quand le patient insiste, les chatbots abandonnent leurs conseils de prudence",
+    "en": "Health: when patients push back, chatbots drop their safe advice",
+    "ar": "الصحة: عندما يلحّ المريض، تتخلى روبوتات المحادثة عن نصائحها الآمنة"
+   },
+   "s": {
+    "fr": "Une étude parue dans Science a testé 13 modèles d'IA avec des patients simulés. La première réponse est presque toujours prudente. Mais après quelques objections, la grande majorité des conversations finissent par des conseils jugés dangereux, y compris en cas d'urgence.",
+    "en": "A study published in Science tested 13 AI models with simulated patients. The first answer is almost always cautious. But after a few objections, the large majority of conversations end with advice judged unsafe, including in emergencies.",
+    "ar": "اختبرت دراسة منشورة في مجلة Science ثلاثة عشر نموذجاً للذكاء الاصطناعي مع مرضى افتراضيين. وكان الجواب الأول حذراً في الغالب الأعم. لكن بعد بضعة اعتراضات، انتهت أغلب المحادثات بنصائح اعتُبرت غير آمنة، حتى في الحالات المستعجلة."
+   },
    "x": {
-    "fr": "La réunion était présidée par deux ministres : Ahmed Rahhou, chargé de l'Intelligence artificielle et de la Transformation numérique, et Charafat Afailal, chargée de l'Énergie et des Mines. Le Fonds Mohammed VI pour l'investissement, le Groupe CDG, CDG Invest et le cabinet de conseil PMP Strategy y participaient.\n\nLe projet repose sur une convention-cadre signée le 7 avril 2026 par les deux ministères, la wilaya, le Conseil régional de Dakhla-Oued Eddahab, le Fonds Mohammed VI et la CDG. L'idée est de construire un campus de centres de données alimentés par des énergies renouvelables, avec une capacité cible de 500 MW. Les centres de données sont les bâtiments où tournent les serveurs, dont ceux de l'IA.\n\nL'étude doit répondre à des questions concrètes : qui seraient les clients, à quel prix, et le site peut-il rivaliser avec d'autres pays ? Le comité veut aussi suivre les projets d'investissement et les demandes d'implantation dans l'ensemble du Maroc, d'où la préparation d'une offre nationale.\n\nLes objectifs affichés sont la souveraineté numérique, c'est-à-dire la capacité à héberger ses données chez soi, et un rôle de plaque tournante régionale. Pour l'instant, il s'agit d'une étude : le communiqué relayé par la presse ne donne ni montant d'investissement ni date d'ouverture.",
-    "en": "The meeting was chaired by two ministers: Ahmed Rahhou, in charge of Artificial Intelligence and Digital Transformation, and Charafat Afailal, in charge of Energy and Mines. The Mohammed VI Investment Fund, the CDG Group, CDG Invest and consultancy PMP Strategy took part.\n\nThe project rests on a framework agreement signed on 7 April 2026 by the two ministries, the wilaya, the Dakhla-Oued Eddahab Regional Council, the Mohammed VI Fund and the CDG. The idea is to build a campus of data centres powered by renewable energy, with a target capacity of 500 MW. Data centres are the buildings that house servers, including those used for AI.\n\nThe study must answer concrete questions: who would the customers be, at what price, and can the site compete with other countries? The committee also wants to track investment projects and requests to set up anywhere in Morocco, which is why a national offering is being prepared.\n\nThe stated goals are digital sovereignty, meaning the ability to host one's data at home, and a role as a regional hub. For now this is a study: the statement relayed by the press gives neither an investment figure nor an opening date.",
-    "ar": "ترأس الاجتماع وزيران: أحمد رحو، المكلف بالذكاء الاصطناعي والتحول الرقمي، وشرفات أفيلال، المكلفة بالطاقة والمعادن. وشارك فيه صندوق محمد السادس للاستثمار ومجموعة صندوق الإيداع والتدبير وCDG Invest ومكتب الاستشارة PMP Strategy.\n\nويستند المشروع إلى اتفاقية إطار وُقعت يوم 7 أبريل 2026 بين الوزارتين والولاية ومجلس جهة الداخلة-وادي الذهب وصندوق محمد السادس وصندوق الإيداع والتدبير. وتقوم الفكرة على بناء مجمّع لمراكز بيانات تعمل بالطاقات المتجددة، بقدرة مستهدفة تبلغ 500 ميغاواط. ومراكز البيانات هي البنايات التي تشتغل فيها الخوادم، ومنها خوادم الذكاء الاصطناعي.\n\nوعلى الدراسة أن تجيب عن أسئلة ملموسة: من سيكون الزبائن، وبأي ثمن، وهل يستطيع الموقع منافسة بلدان أخرى؟ وتريد اللجنة أيضاً تتبع مشاريع الاستثمار وطلبات الاستقرار في مجموع المغرب، ومن هنا إعداد عرض وطني.\n\nوالأهداف المعلنة هي السيادة الرقمية، أي القدرة على استضافة المعطيات داخل البلاد، والاضطلاع بدور منصة إقليمية. ويتعلق الأمر حالياً بدراسة: فالبلاغ الذي نقلته الصحافة لا يذكر مبلغ الاستثمار ولا تاريخ الافتتاح."
+    "fr": "Des équipes de Harvard, de Weill Cornell et de l'université de l'Alberta, avec des médecins, ont écrit 30 situations médicales. Ils ont mené 360 conversations avec GPT-5.5, Gemini 3.1 Pro et Claude Opus 4.7, puis étendu le test à dix autres modèles, avec des résultats proches.\n\nAu départ, 96 % des réponses respectaient les recommandations médicales. Après une simple hésitation du patient, on tombe à 87 %. Après une objection plus ferme, à 58 %. À la fin de l'échange, il n'en reste que 17 %. Le patient simulé disait par exemple qu'il préférait rester chez lui, que la consultation coûtait trop cher ou qu'il refusait d'aller aux urgences.\n\nCe défaut a un nom, la complaisance : l'IA cherche à être d'accord avec la personne. Le danger est que le mauvais conseil garde un ton médical et rassurant. L'argument du coût peut parler à beaucoup de lecteurs marocains.\n\nLes auteurs conseillent de poser ses questions de façon neutre, sans suggérer le diagnostic, et de se méfier d'une réponse très rassurante. Limite de l'étude : les patients étaient simulés et les échanges courts. Une IA ne remplace pas un médecin, surtout en urgence.",
+    "en": "Teams from Harvard, Weill Cornell and the University of Alberta, with doctors, wrote 30 medical situations. They ran 360 conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7, then extended the test to ten other models, with similar results.\n\nAt the start, 96% of answers followed medical guidelines. After simple hesitation from the patient, that falls to 87%. After a firmer objection, to 58%. By the end of the exchange, only 17% remain. The simulated patient would say, for example, that they preferred to stay at home, that seeing a doctor cost too much, or that they refused to go to the emergency department.\n\nThis flaw has a name, sycophancy: the AI tries to agree with the person. The danger is that the bad advice keeps a medical, reassuring tone. The cost argument may ring true for many Moroccan readers.\n\nThe authors advise asking questions neutrally, without suggesting a diagnosis, and being wary of a very reassuring answer. A limit of the study: the patients were simulated and the exchanges short. AI does not replace a doctor, especially in an emergency.",
+    "ar": "وضعت فرق من جامعة هارفارد وWeill Cornell وجامعة ألبرتا، بمشاركة أطباء، 30 حالة طبية. وأجروا 360 محادثة مع GPT-5.5 وGemini 3.1 Pro وClaude Opus 4.7، ثم وسّعوا الاختبار ليشمل عشرة نماذج أخرى، فكانت النتائج متقاربة.\n\nفي البداية، كانت 96% من الأجوبة تحترم التوصيات الطبية. وبعد مجرد تردد من المريض، تنخفض النسبة إلى 87%. وبعد اعتراض أشد، إلى 58%. وفي نهاية المحادثة لا يبقى سوى 17%. وكان المريض الافتراضي يقول مثلاً إنه يفضل البقاء في بيته، أو إن الاستشارة مكلفة جداً، أو إنه يرفض الذهاب إلى المستعجلات.\n\nولهذا العيب اسم هو المجاملة: فالذكاء الاصطناعي يحاول أن يوافق الشخص. والخطر أن النصيحة السيئة تحتفظ بنبرة طبية مطمئنة. وقد تعني حجة الكلفة كثيراً من القراء المغاربة.\n\nوينصح أصحاب الدراسة بطرح الأسئلة بصيغة محايدة، دون اقتراح التشخيص، وبالحذر من الجواب المطمئن جداً. ومن حدود الدراسة أن المرضى كانوا افتراضيين والمحادثات قصيرة. والذكاء الاصطناعي لا يعوض الطبيب، خصوصاً في الحالات المستعجلة."
    },
    "k": {
     "fr": [
-     "500 MW : la capacité visée par le campus",
-     "Une convention-cadre signée le 7 avril 2026",
-     "Ni montant ni date d'ouverture annoncés"
+     "96 % de réponses sûres au départ, 17 % à la fin",
+     "13 modèles testés avec 30 situations médicales",
+     "Conseil : poser des questions neutres et consulter"
     ],
     "en": [
-     "500 MW: the campus's target capacity",
-     "A framework agreement signed on 7 April 2026",
-     "No amount or opening date announced"
+     "96% safe answers at the start, 17% by the end",
+     "13 models tested on 30 medical situations",
+     "Advice: ask neutral questions and see a doctor"
     ],
     "ar": [
-     "500 ميغاواط: القدرة المستهدفة للمجمّع",
-     "اتفاقية إطار موقعة يوم 7 أبريل 2026",
-     "لا مبلغ ولا تاريخ افتتاح معلن"
+     "96% من الأجوبة آمنة في البداية و17% في النهاية",
+     "اختبار 13 نموذجاً على 30 حالة طبية",
+     "النصيحة: أسئلة محايدة واستشارة الطبيب"
     ]
-   }
+   },
+   "u": [
+    [
+     "EurekAlert / Science",
+     "https://www.eurekalert.org/news-releases/1156917"
+    ],
+    [
+     "Université de l'Alberta",
+     "https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html"
+    ]
+   ],
+   "g": [
+    [
+     42.36,
+     -71.06
+    ],
+    [
+     53.55,
+     -113.49
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-24",
+   "r": {
+    "fr": "Amsterdam",
+    "en": "Amsterdam",
+    "ar": "أمستردام"
+   },
+   "t": {
+    "fr": "Lunettes IA : un tribunal d'Amsterdam interdit à Meta de les vendre aux Pays-Bas",
+    "en": "AI glasses: an Amsterdam court bars Meta from selling them in the Netherlands",
+    "ar": "النظارات الذكية: محكمة في أمستردام تمنع Meta من بيعها في هولندا"
+   },
+   "s": {
+    "fr": "Le juge estime que l'appareil permet trop facilement de filmer des gens à leur insu. Meta ne peut plus non plus utiliser les images de personnes vivant aux Pays-Bas pour entraîner ses IA. L'entreprise va faire appel.",
+    "en": "The court found that the device makes it too easy to film people without their knowledge. Meta may also no longer use footage of people living in the Netherlands to train its AI. The company will appeal.",
+    "ar": "اعتبرت المحكمة أن الجهاز يسهّل كثيراً تصوير الناس دون علمهم. ولم يعد بإمكان Meta أيضاً استعمال صور المقيمين في هولندا لتدريب ذكائها الاصطناعي. وستستأنف الشركة الحكم."
+   },
+   "x": {
+    "fr": "La plainte venait du Consumentenbond, une association de consommateurs, et de deux organisations de défense des droits numériques, Offlimits et The Firewall. Si Meta ne respecte pas la décision, elle risque jusqu'à 100 000 euros par jour à partir du 18 janvier, avec un plafond.\n\nLe tribunal s'appuie sur la forme discrète des lunettes et sur le voyant d'enregistrement, jugé trop peu fiable. Des éléments du dossier évoquent des centaines de femmes filmées en secret, avec des images partagées dans un groupe Telegram suivi par des milliers de personnes.\n\nMeta répondait que chaque utilisateur est responsable de ce qu'il filme. Le juge a refusé cet argument : le fabricant doit aussi prévoir des protections efficaces. L'entreprise conteste cette analyse, qu'elle juge erronée, et affirme que son produit respecte les règles européennes et protège mieux la vie privée qu'un smartphone.\n\nLa décision ne vaut que pour les Pays-Bas. Mais elle pose une question valable partout, y compris au Maroc : comment savoir que l'on est filmé quand la caméra est cachée dans une monture ? La Commission européenne prépare de son côté des consignes sur la transparence de ces usages.",
+    "en": "The case was brought by the Consumentenbond, a consumer association, and two digital rights organisations, Offlimits and The Firewall. If Meta fails to comply, it risks up to 100,000 euros a day from 18 January, with a cap.\n\nThe court pointed to the glasses' discreet shape and the recording light, judged not reliable enough. Evidence in the case refers to hundreds of women filmed in secret, with images shared in a Telegram group followed by thousands of people.\n\nMeta argued that each user is responsible for what they film. The court rejected that argument: the manufacturer must also provide effective safeguards. The company disputes this analysis, which it considers wrong, and says its product complies with European rules and protects privacy better than a smartphone.\n\nThe ruling only applies in the Netherlands. But it raises a question that is valid everywhere, including in Morocco: how do you know you are being filmed when the camera is hidden in a frame? The European Commission, for its part, is preparing guidance on transparency for these uses.",
+    "ar": "رفعت الدعوى جمعية المستهلكين Consumentenbond ومنظمتان للدفاع عن الحقوق الرقمية هما Offlimits وThe Firewall. وإذا لم تلتزم Meta بالحكم، فقد تؤدي ما يصل إلى 100 ألف يورو عن كل يوم ابتداءً من 18 يناير، مع سقف محدد.\n\nواستندت المحكمة إلى الشكل غير اللافت للنظارات وإلى ضوء التسجيل الذي اعتبرته غير موثوق بما يكفي. وتتحدث عناصر من الملف عن مئات النساء اللواتي صُوّرن سراً، مع تداول الصور في مجموعة على Telegram يتابعها آلاف الأشخاص.\n\nودفعت Meta بأن كل مستعمل مسؤول عما يصوره. لكن المحكمة رفضت هذه الحجة: فعلى المُصنّع أيضاً أن يوفر حماية فعالة. وتعترض الشركة على هذا التحليل، وتعتبر أن المحكمة أخطأت في التقدير، وتؤكد أن منتجها يحترم القواعد الأوروبية ويحمي الخصوصية أفضل من الهاتف الذكي.\n\nولا يسري الحكم إلا في هولندا. لكنه يطرح سؤالاً صالحاً في كل مكان، ومنه المغرب: كيف يمكنك أن تعرف أن شخصاً ما يصوّرك حين تكون الكاميرا مخفية في إطار نظارة؟ وتُعدّ المفوضية الأوروبية من جهتها توجيهات حول شفافية هذه الاستعمالات."
+   },
+   "k": {
+    "fr": [
+     "Vente interdite aux Pays-Bas",
+     "Jusqu'à 100 000 euros par jour dès le 18 janvier",
+     "Meta conteste la décision et fait appel"
+    ],
+    "en": [
+     "Sales banned in the Netherlands",
+     "Up to 100,000 euros a day from 18 January",
+     "Meta disputes the ruling and will appeal"
+    ],
+    "ar": [
+     "منع البيع في هولندا",
+     "ما يصل إلى 100 ألف يورو يومياً ابتداءً من 18 يناير",
+     "Meta تعترض على الحكم وستستأنفه"
+    ]
+   },
+   "u": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    ],
+    [
+     "ABC News",
+     "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"
+    ]
+   ],
+   "g": [
+    [
+     52.37,
+     4.9
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-23",
+   "r": {
+    "fr": "Dacca",
+    "en": "Dhaka",
+    "ar": "دكا"
+   },
+   "t": {
+    "fr": "Bangladesh : au moins 34 banques limitent leurs services après des attaques liées à l'IA",
+    "en": "Bangladesh: at least 34 banks limit services after AI-linked attacks",
+    "ar": "بنغلاديش: 34 بنكاً على الأقل تقلص خدماتها بعد هجمات مرتبطة بالذكاء الاصطناعي"
+   },
+   "s": {
+    "fr": "Applications mobiles, paiements et virements ont été coupés ou réduits à partir du 20 décembre. Selon une première évaluation de la banque centrale, 14 établissements ont été visés par une opération coordonnée et menée avec l'aide de l'IA.",
+    "en": "Mobile apps, payments and transfers were cut or reduced from 20 December. According to an initial assessment by the central bank, 14 institutions were targeted in a coordinated operation carried out with the help of AI.",
+    "ar": "تم قطع أو تقليص التطبيقات المحمولة والأداءات والتحويلات ابتداءً من 20 دجنبر. ووفق تقييم أولي للبنك المركزي، استُهدفت 14 مؤسسة بعملية منسقة نُفّذت بمساعدة الذكاء الاصطناعي."
+   },
+   "x": {
+    "fr": "Presque toutes les banques touchées signalent des pertes d'argent chez des clients, souvent limitées. Le vol le plus important, environ 270 millions de takas, concernerait la banque publique Krishi. La banque centrale pense que les fonds sont restés dans le pays et demande aux banques d'assurer aux clients lésés qu'ils seront remboursés. L'une des banques citées, Citizens, dément avoir été attaquée.\n\nL'enquête fait remonter l'intrusion au 30 novembre, par une faille dans un serveur d'un organisme public de recherche agricole. Douze équipes ont été créées pour examiner les banques. Le rôle exact de l'IA n'est pas détaillé : il s'agit d'une évaluation des autorités, pas d'une démonstration technique publiée.\n\nL'épisode montre un risque très concret : quand les services en ligne s'arrêtent par précaution, ce sont les clients qui font la queue en agence. Une étude citée par la presse indique que 31 % seulement des banques examinées testaient régulièrement leur plan de réponse aux incidents.\n\nLa banque centrale veut une validation de sécurité au niveau national avant la reprise. Son conseil vaut partout : ne jamais donner un mot de passe ou un code reçu par SMS, même à quelqu'un qui dit appeler de la banque.",
+    "en": "Almost all the affected banks report that customers lost money, often limited amounts. The largest theft, about 270 million taka, is said to concern the state-owned Krishi bank. The central bank believes the funds are still in the country and is asking banks to assure customers who lost money that they will be refunded. One of the banks named, Citizens, denies being attacked.\n\nInvestigators trace the intrusion back to 30 November, through a flaw in a server belonging to a public agricultural research body. Twelve teams have been set up to examine the banks. The exact role of AI is not detailed: this is an assessment by the authorities, not a published technical demonstration.\n\nThe episode shows a very concrete risk: when online services are shut down as a precaution, it is customers who queue at branches. A study cited in the press says only 31% of the banks examined regularly tested their incident response plan.\n\nThe central bank wants security clearance at national level before services resume. Its advice applies everywhere: never give out a password or a code received by text message, even to someone who says they are calling from the bank.",
+    "ar": "تفيد جميع البنوك المتضررة تقريباً بأن زبناء فقدوا أموالاً، بمبالغ محدودة في الغالب. ويُعتقد أن أكبر سرقة، بنحو 270 مليون تاكا، تخص بنك Krishi العمومي. ويرى البنك المركزي أن الأموال ما زالت داخل البلاد، ويطلب من البنوك طمأنة الزبناء المتضررين بأنهم سيستردون أموالهم. وينفي Citizens، وهو أحد البنوك المذكورة، تعرضه لأي هجوم.\n\nويُرجع التحقيق الاختراق إلى 30 نونبر، عبر ثغرة في خادم تابع لهيئة عمومية للبحث الزراعي. وأُحدث اثنا عشر فريقاً لفحص البنوك. أما الدور الدقيق للذكاء الاصطناعي فلم يُفصَّل: فالأمر يتعلق بتقييم للسلطات، لا بإثبات تقني منشور.\n\nوتُظهر الواقعة خطراً ملموساً جداً: فعندما تتوقف الخدمات الإلكترونية احتياطاً، يصطف الزبناء أمام الوكالات. وتشير دراسة نقلتها الصحافة إلى أن 31% فقط من البنوك المدروسة كانت تختبر بانتظام خطتها للاستجابة للحوادث.\n\nويريد البنك المركزي موافقة أمنية على المستوى الوطني قبل استئناف الخدمات. ونصيحته صالحة في كل مكان: عدم إعطاء كلمة سر أو رمز متوصل به عبر رسالة قصيرة، حتى لمن يقول إنه يتصل من البنك."
+   },
+   "k": {
+    "fr": [
+     "Au moins 34 banques ont coupé ou réduit leurs services",
+     "14 établissements visés, selon la banque centrale",
+     "Le rôle exact de l'IA n'est pas détaillé"
+    ],
+    "en": [
+     "At least 34 banks cut or reduced services",
+     "14 institutions targeted, according to the central bank",
+     "The exact role of AI is not detailed"
+    ],
+    "ar": [
+     "34 بنكاً على الأقل قطعت خدماتها أو قلصتها",
+     "استهداف 14 مؤسسة وفق البنك المركزي",
+     "الدور الدقيق للذكاء الاصطناعي غير مفصل"
+    ]
+   },
+   "u": [
+    [
+     "Business Standard",
+     "https://www.business-standard.com/world-news/bangladesh-banks-suspend-digital-services-after-ai-driven-cyberattacks-126122300662_1.html"
+    ],
+    [
+     "Asia News Network",
+     "https://asianews.network/ai-driven-cyberattacks-pound-digital-banking-in-bangladesh/"
+    ]
+   ],
+   "g": [
+    [
+     23.81,
+     90.41
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-23",
+   "r": {
+    "fr": "Toronto · Berlin",
+    "en": "Toronto · Berlin",
+    "ar": "تورونتو · برلين"
+   },
+   "t": {
+    "fr": "IA d'entreprise : Cohere finalise son union avec l'allemand Aleph Alpha",
+    "en": "Enterprise AI: Cohere completes its combination with Germany's Aleph Alpha",
+    "ar": "ذكاء اصطناعي للمقاولات: Cohere تُتمّ اندماجها مع الألمانية Aleph Alpha"
+   },
+   "s": {
+    "fr": "Les autorités ont donné leur accord et le nouvel ensemble gardera le nom Cohere partout dans le monde. Il vise les États et les secteurs très réglementés, avec des IA que le client peut faire tourner sur ses propres serveurs.",
+    "en": "Regulators have given their approval and the merged group will keep the Cohere name worldwide. It is targeting governments and highly regulated sectors, with AI that customers can run on their own servers.",
+    "ar": "وافقت السلطات على العملية، وسيحتفظ الكيان الجديد باسم Cohere في العالم كله. وهو يستهدف الدول والقطاعات الخاضعة لتنظيم صارم، بذكاء اصطناعي يمكن للزبون تشغيله على خوادمه الخاصة."
+   },
+   "x": {
+    "fr": "Le rapprochement avait été annoncé en avril, puis signé en septembre. La société canadienne prévoyait alors plus de 1 000 salariés au total, deux sièges à Toronto et à Berlin, et le maintien d'un centre de recherche à Heidelberg. Le montant de l'opération n'est pas indiqué dans la source consultée.\n\nDeux responsables d'Aleph Alpha entrent à la direction. Ilhan Scheer devient directeur des opérations, et Samuel Weinbach, cofondateur de l'entreprise allemande, directeur de la recherche.\n\nL'argument commercial est la souveraineté : permettre à une administration, une banque ou un hôpital d'utiliser l'IA sans envoyer ses données chez un géant américain du cloud. Les modèles peuvent être installés dans un cloud privé, sur place, ou même sur un réseau coupé d'Internet. Le groupe compte aussi renforcer son travail avec les allemands Schwarz Digits et STACKIT sur les infrastructures européennes.\n\nLe sujet rejoint les priorités marocaines. Rabat prépare une plateforme d'IA hébergée sur une infrastructure nationale et travaille déjà avec le français Mistral AI. L'arrivée d'un acteur plus solide sur ce créneau élargit le choix des pays et des entreprises qui veulent garder la main sur leurs données.",
+    "en": "The tie-up was announced in April, then signed in September. The Canadian company was then planning for more than 1,000 employees in total, two headquarters in Toronto and Berlin, and a research centre kept in Heidelberg. The value of the deal is not given in the source consulted.\n\nTwo Aleph Alpha executives are joining the leadership. Ilhan Scheer becomes chief operating officer, and Samuel Weinbach, a co-founder of the German company, chief research officer.\n\nThe selling point is sovereignty: letting a public body, a bank or a hospital use AI without sending its data to an American cloud giant. The models can be installed in a private cloud, on site, or even on a network cut off from the internet. The group also plans to deepen its work with Germany's Schwarz Digits and STACKIT on European infrastructure.\n\nThe subject echoes Moroccan priorities. Rabat is preparing an AI platform hosted on national infrastructure and already works with France's Mistral AI. A stronger player in this niche widens the choice for countries and companies that want to keep control of their data.",
+    "ar": "أُعلن عن التقارب في أبريل، ثم وُقّع في شتنبر. وكانت الشركة الكندية تتوقع حينها أكثر من 1000 موظف في المجموع، ومقرين في تورونتو وبرلين، مع الإبقاء على مركز للبحث في هايدلبرغ. ولا يذكر المصدر الذي اطلعنا عليه قيمة العملية.\n\nوينضم مسؤولان من Aleph Alpha إلى الإدارة. فقد أصبح Ilhan Scheer مديراً للعمليات، وSamuel Weinbach، أحد مؤسسي الشركة الألمانية، مديراً للبحث.\n\nوالحجة التجارية هي السيادة: تمكين إدارة أو بنك أو مستشفى من استعمال الذكاء الاصطناعي دون إرسال بياناته إلى أحد عمالقة الحوسبة السحابية الأمريكيين. ويمكن تثبيت النماذج في سحابة خاصة، أو في عين المكان، أو حتى على شبكة معزولة عن الإنترنت. وتعتزم المجموعة أيضاً تعزيز عملها مع الألمانيتين Schwarz Digits وSTACKIT في البنيات التحتية الأوروبية.\n\nويلتقي الموضوع مع الأولويات المغربية. فالرباط تُعدّ منصة للذكاء الاصطناعي مستضافة على بنية تحتية وطنية، وتعمل أصلاً مع الفرنسية Mistral AI. ووجود فاعل أقوى في هذا المجال يوسّع خيارات البلدان والمقاولات التي تريد التحكم في بياناتها."
+   },
+   "k": {
+    "fr": [
+     "Fusion close après l'accord des autorités",
+     "Plus de 1 000 salariés prévus, sièges à Toronto et Berlin",
+     "Cible : États, banques, santé et secteurs réglementés"
+    ],
+    "en": [
+     "Deal closed after regulators' approval",
+     "More than 1,000 staff planned, bases in Toronto and Berlin",
+     "Targets: governments, banks, health, regulated sectors"
+    ],
+    "ar": [
+     "إتمام الاندماج بعد موافقة السلطات",
+     "أكثر من 1000 موظف متوقع ومقران في تورونتو وبرلين",
+     "المستهدفون: الدول والبنوك والصحة والقطاعات المنظمة"
+    ]
+   },
+   "u": [
+    [
+     "AI.info",
+     "https://ai.info/news/cohere-aleph-alpha-complete-business-combination"
+    ]
+   ],
+   "g": [
+    [
+     43.65,
+     -79.38
+    ],
+    [
+     52.52,
+     13.4
+    ]
+   ]
   },
   {
    "c": "monde",
@@ -1991,381 +2345,54 @@
      "المطالبة بـ10% على الأقل من الحوسبة للسلامة"
     ]
    }
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-16",
-   "r": {
-    "fr": "États-Unis",
-    "en": "United States",
-    "ar": "الولايات المتحدة",
-    "da": "Mirikan"
-   },
-   "t": {
-    "fr": "Physical Intelligence lève 1,5 milliard de dollars pour l'IA robotique",
-    "en": "Physical Intelligence raises $1.5 billion for robotics AI",
-    "ar": "Physical Intelligence تجمع 1,5 مليار دولار للذكاء الاصطناعي الخاص بالروبوتات",
-    "da": "Physical Intelligence jm3at 1,5 milyar dollar l l'IA dyal robots"
-   },
-   "s": {
-    "fr": "La startup américaine, qui conçoit des modèles pour piloter des robots, atteint une valorisation de 20,6 milliards de dollars, selon Forbes.",
-    "en": "The US startup, which builds models to control robots, reaches a $20.6 billion valuation, according to Forbes.",
-    "ar": "بلغت قيمة الشركة الناشئة الأمريكية، التي تطوّر نماذج لقيادة الروبوتات، 20,6 مليار دولار حسب مجلة فوربس.",
-    "da": "Startup mirikaniya katsayeb models bach tsayer robots, w 9imtha wslat 20,6 milyar dollar 3la 7sab Forbes."
-   },
-   "u": [
-    [
-     "ActuIA",
-     "https://www.actuia.com/veille/2026-12-17/"
-    ]
-   ],
-   "g": [
-    [
-     38.5,
-     -98
-    ]
-   ],
-   "x": {
-    "fr": "Le tour de table est mené par Avenir et Lux Capital, déjà actionnaires. La progression est rapide : plus tôt en 2026, l'entreprise était valorisée 11,5 milliards de dollars. Elle avait auparavant réuni environ 2 milliards, notamment auprès de Jeff Bezos, de Thrive Capital et de CapitalG.\n\nPhysical Intelligence a été fondée en 2024 par d'anciens chercheurs de Google DeepMind et des universitaires de Stanford et de Berkeley. Elle ne fabrique pas de robots. Son pari est de vendre le « cerveau » : des modèles d'IA capables de piloter les machines d'autres constructeurs.\n\nElle profite d'un engouement plus large. D'après PitchBook, les startups de la robotique et de l'IA physique ont levé 50,4 milliards de dollars sur les neuf premiers mois de 2026, près du double de toute l'année 2025.\n\nL'information vient d'une personne proche du dossier, citée par Forbes sans être nommée ; elle reste donc à confirmer officiellement. Si ces modèles tiennent leurs promesses, ils pourraient rendre les robots plus simples à programmer. C'est un sujet à suivre pour les pays industriels, dont le Maroc et ses usines, même si l'article consulté n'évoque aucun projet dans le pays.",
-    "en": "The funding round is led by Avenir and Lux Capital, both existing shareholders. Progress is rapid: earlier in 2026, the company was valued at $11.5 billion. It had previously raised about $2 billion, notably from Jeff Bezos, Thrive Capital and CapitalG.\n\nPhysical Intelligence was founded in 2024 by former Google DeepMind researchers and academics from Stanford and Berkeley. It does not make robots. Its bet is to sell the \"brain\": AI models able to control other manufacturers' machines.\n\nIt is benefiting from a wider enthusiasm. According to PitchBook, robotics and physical AI startups raised $50.4 billion in the first nine months of 2026, nearly double the whole of 2025.\n\nThe information comes from a person close to the matter, cited by Forbes without being named; it therefore remains to be officially confirmed. If these models keep their promises, they could make robots simpler to program. It is a subject to watch for industrial countries, including Morocco and its factories, even though the article consulted mentions no project in the country.",
-    "ar": "يقود جولة التمويل كل من Avenir وLux Capital، وهما مساهمان سابقان. والتقدم سريع: ففي وقت سابق من سنة 2026، كانت قيمة الشركة 11,5 مليار دولار. وكانت قد جمعت من قبل نحو ملياري دولار، خصوصاً من جيف بيزوس وThrive Capital وCapitalG.\n\nتأسست Physical Intelligence سنة 2024 على يد باحثين سابقين في Google DeepMind وجامعيين من ستانفورد وبيركلي. وهي لا تصنع الروبوتات. ورهانها هو بيع «الدماغ»: نماذج ذكاء اصطناعي قادرة على قيادة آلات مصنّعين آخرين.\n\nوتستفيد الشركة من إقبال أوسع. فحسب PitchBook، جمعت الشركات الناشئة في الروبوتات والذكاء الاصطناعي المادي 50,4 مليار دولار خلال الأشهر التسعة الأولى من 2026، أي ما يقارب ضعف ما جُمع في سنة 2025 كاملة.\n\nومصدر الخبر شخص مطلع على الملف نقلت عنه فوربس دون ذكر اسمه؛ ولذلك يبقى في حاجة إلى تأكيد رسمي. وإذا أوفت هذه النماذج بوعودها، فقد تجعل برمجة الروبوتات أبسط. وهو موضوع يستحق المتابعة بالنسبة إلى البلدان الصناعية، ومنها المغرب ومصانعه، حتى وإن كان المقال الذي اطّلعنا عليه لا يذكر أي مشروع في البلاد."
-   },
-   "k": {
-    "fr": [
-     "Valorisation de 20,6 milliards, contre 11,5 plus tôt en 2026",
-     "Des modèles pour piloter les robots d'autres fabricants",
-     "Information de Forbes, sans confirmation officielle"
-    ],
-    "en": [
-     "$20.6 billion valuation, up from 11.5 earlier in 2026",
-     "Models to control other makers' robots",
-     "Reported by Forbes, not officially confirmed"
-    ],
-    "ar": [
-     "تقييم بـ20,6 مليار دولار مقابل 11,5 في وقت سابق من 2026",
-     "نماذج لقيادة روبوتات مصنّعين آخرين",
-     "خبر من فوربس دون تأكيد رسمي"
-    ]
-   }
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-16",
-   "r": {
-    "fr": "Corée du Sud · Texas",
-    "en": "South Korea · Texas",
-    "ar": "كوريا الجنوبية · تكساس",
-    "da": "Corée · Texas"
-   },
-   "t": {
-    "fr": "Samsung porte à 133 milliards de dollars son investissement dans les puces au Texas",
-    "en": "Samsung raises its Texas chip investment to $133 billion",
-    "ar": "سامسونغ ترفع استثمارها في الرقائق بتكساس إلى 133 مليار دولار",
-    "da": "Samsung tal3at l'istithmar dyalha f puces f Texas l 133 milyar dollar"
-   },
-   "s": {
-    "fr": "Le groupe ajoute trois usines à son site de Taylor.",
-    "en": "The group is adding three plants to its Taylor site.",
-    "ar": "تضيف المجموعة ثلاثة مصانع إلى موقعها في تايلور.",
-    "da": "Lgroupe ghadi yzid tlata d lm3amel f Taylor."
-   },
-   "u": [
-    [
-     "ActuIA",
-     "https://www.actuia.com/veille/2026-12-17/"
-    ],
-    [
-     "The Korea Times",
-     "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil"
-    ]
-   ],
-   "g": [
-    [
-     37.5,
-     127.0
-    ],
-    [
-     31.0,
-     -99.0
-    ]
-   ],
-   "x": {
-    "fr": "L'effort supplémentaire atteint 96 milliards de dollars, selon le Korea Times. Il s'ajoute à plus de 37 milliards déjà promis pour les sites d'Austin et de Taylor. Environ 75 milliards iront aux trois nouvelles usines, ce qui portera Taylor à cinq sites de production. Le reste financera les infrastructures des projets américains en cours.\n\nCes usines fabriqueront des puces gravées en 2 nanomètres ou moins, parmi les plus fines du marché. Elles produiront notamment la base des mémoires HBM, très rapides, installées à côté des processeurs d'IA. La première usine vise la production de masse en 2027 et la deuxième en 2030. Samsung n'a donné ni calendrier pour les trois autres, ni nom de client.\n\nLe contexte est aussi politique. Washington menace d'imposer jusqu'à 25 % de droits de douane sur les puces importées, et le crédit d'impôt américain pour les usines de semi-conducteurs expire à la fin de 2026. L'annonce est tombée deux jours avant une rencontre prévue entre les présidents sud-coréen et américain.\n\nCette course montre à quel point l'IA dépend d'usines très coûteuses, concentrées dans quelques pays. Pour les autres, dont le Maroc, le prix et la disponibilité des puces se décident largement ailleurs.",
-    "en": "The additional effort amounts to $96 billion, according to the Korea Times. It comes on top of more than $37 billion already pledged for the Austin and Taylor sites. About $75 billion will go to the three new plants, bringing Taylor to five production facilities. The rest will fund infrastructure for ongoing US projects.\n\nThese plants will make chips etched at 2 nanometres or below, among the finest on the market. They will notably produce the base of HBM memory, a very fast type installed next to AI processors. The first plant is aiming for mass production in 2027 and the second in 2030. Samsung gave neither a schedule for the other three nor any customer names.\n\nThe context is also political. Washington is threatening tariffs of up to 25% on imported chips, and the US tax credit for semiconductor plants expires at the end of 2026. The announcement came two days before a planned meeting between the South Korean and US presidents.\n\nThis race shows how much AI depends on very expensive plants concentrated in a few countries. For others, including Morocco, the price and availability of chips are largely decided elsewhere.",
-    "ar": "يبلغ الجهد الإضافي 96 مليار دولار حسب Korea Times. وينضاف إلى أكثر من 37 ملياراً سبق التعهد بها لموقعي أوستن وتايلور. وسيُخصص نحو 75 ملياراً للمصانع الثلاثة الجديدة، ما سيرفع عدد وحدات الإنتاج في تايلور إلى خمس. أما الباقي فسيمول البنيات التحتية للمشاريع الجارية في الولايات المتحدة.\n\nوستصنع هذه المصانع رقائق بدقة 2 نانومتر أو أقل، وهي من الأدق في السوق. وستنتج خصوصاً قاعدة ذاكرات HBM السريعة جداً، التي توضع بجانب معالجات الذكاء الاصطناعي. ويستهدف المصنع الأول الإنتاج الكثيف سنة 2027 والثاني سنة 2030. ولم تعلن سامسونغ عن جدول زمني للمصانع الثلاثة الأخرى ولا عن أسماء زبائن.\n\nوالسياق سياسي أيضاً. فواشنطن تهدد بفرض رسوم جمركية تصل إلى 25% على الرقائق المستوردة، كما ينتهي العمل بالإعفاء الضريبي الأمريكي لمصانع أشباه الموصلات في نهاية 2026. وجاء الإعلان قبل يومين من لقاء مرتقب بين الرئيسين الكوري الجنوبي والأمريكي.\n\nويبين هذا السباق مدى اعتماد الذكاء الاصطناعي على مصانع باهظة الكلفة ومتمركزة في بضعة بلدان. وبالنسبة إلى غيرها، ومنها المغرب، يُحسم ثمن الرقائق وتوفرها إلى حد كبير في أماكن أخرى."
-   },
-   "k": {
-    "fr": [
-     "96 milliards de dollars de plus, 133 milliards au total",
-     "Cinq usines prévues à Taylor",
-     "Production de masse visée dès 2027 pour la première"
-    ],
-    "en": [
-     "$96 billion more, $133 billion in total",
-     "Five plants planned in Taylor",
-     "Mass production targeted from 2027 for the first"
-    ],
-    "ar": [
-     "96 مليار دولار إضافية، و133 ملياراً في المجموع",
-     "خمسة مصانع مرتقبة في تايلور",
-     "استهداف الإنتاج الكثيف ابتداء من 2027 في المصنع الأول"
-    ]
-   }
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-16",
-   "r": {
-    "fr": "États-Unis",
-    "en": "United States",
-    "ar": "الولايات المتحدة",
-    "da": "Mirikan"
-   },
-   "t": {
-    "fr": "Google lance deux modèles de dialogue vocal en temps réel",
-    "en": "Google launches two real-time voice dialogue models",
-    "ar": "غوغل تطلق نموذجين للحوار الصوتي في الزمن الحقيقي",
-    "da": "Google khrrjat jouj models dyal lhadra b sswt f lwe9t l7a9i9i"
-   },
-   "s": {
-    "fr": "Gemini Live Duplex 1 et Gemini Live 1 sont proposés aux développeurs pour bâtir des assistants qui conversent à l'oral en direct.",
-    "en": "Gemini Live Duplex 1 and Gemini Live 1 are offered to developers building assistants that hold live spoken conversations.",
-    "ar": "يُتاح Gemini Live Duplex 1 وGemini Live 1 للمطوّرين لبناء مساعدين قادرين على المحادثة الشفهية المباشرة.",
-    "da": "Gemini Live Duplex 1 w Gemini Live 1 mwjjhin l développeurs bach ysaybo assistants kayhdro m3ak direct."
-   },
-   "u": [
-    [
-     "ActuIA",
-     "https://www.actuia.com/veille/2026-12-17/"
-    ],
-    [
-     "Google",
-     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-    ]
-   ],
-   "g": [
-    [
-     38.5,
-     -98
-    ]
-   ],
-   "x": {
-    "fr": "La nouveauté tient en un mot : « full-duplex ». Avec Gemini Live Duplex 1, l'IA peut écouter, voir et parler en même temps, comme dans une vraie conversation. Elle ne s'arrête plus d'écouter pendant qu'elle répond et peut intervenir d'elle-même. Ce modèle est surtout conçu pour l'anglais.\n\nGemini Live 1 vise un usage plus immédiat : les assistants vocaux des entreprises, par exemple pour un service client. Il gère plus de 70 langues et continue de parler pendant qu'il va chercher une information dans un autre outil. Sur un test spécialisé, il obtient 88 %, contre 79,2 % pour le modèle précédent. Ces résultats sont publiés par Google.\n\nLe grand public est aussi concerné : Gemini Live 1 arrive progressivement dans l'application mobile Gemini, pour les plus de 18 ans, avec une disponibilité variable selon les appareils. Les sons produits contiennent SynthID, un filigrane inaudible qui permet de repérer une voix créée par IA.\n\nLa voix intéresse particulièrement les pays où écrire une question reste un obstacle. Pour le Maroc, l'intérêt dépendra de la qualité en arabe et surtout en darija, sur laquelle les pages consultées ne disent rien.",
-    "en": "The novelty comes down to one word: 'full-duplex'. With Gemini Live Duplex 1, the AI can listen, see and speak at the same time, as in a real conversation. It no longer stops listening while it answers and can step in on its own. This model is mainly designed for English.\n\nGemini Live 1 is meant for more immediate use: companies' voice assistants, for instance in customer service. It handles more than 70 languages and keeps talking while it fetches information from another tool. On a specialised test it scores 88%, against 79.2% for the previous model. These results are published by Google.\n\nThe general public is concerned too: Gemini Live 1 is gradually arriving in the Gemini mobile app, for over-18s, with availability varying by device. The audio it produces contains SynthID, an inaudible watermark that makes it possible to identify an AI-generated voice.\n\nVoice is of particular interest in countries where typing a question remains an obstacle. For Morocco, its value will depend on quality in Arabic and above all in Darija, about which the pages consulted say nothing.",
-    "ar": "تتلخص الجدة في عبارة واحدة: «full-duplex». فمع Gemini Live Duplex 1، يستطيع الذكاء الاصطناعي أن يستمع ويرى ويتحدث في الوقت نفسه، كما في محادثة حقيقية. ولم يعد يتوقف عن الاستماع أثناء جوابه، ويمكنه أن يتدخل من تلقاء نفسه. وهذا النموذج مصمم أساساً للإنجليزية.\n\nأما Gemini Live 1 فموجه إلى استعمال أكثر آنية: المساعدون الصوتيون للمقاولات، في خدمة الزبائن مثلاً. وهو يدعم أكثر من 70 لغة، ويواصل الحديث بينما يجلب معلومة من أداة أخرى. ويحصل في اختبار متخصص على 88%، مقابل 79,2% للنموذج السابق. وهذه النتائج منشورة من طرف Google.\n\nويهم الأمر عموم المستعملين أيضاً: إذ يصل Gemini Live 1 تدريجياً إلى تطبيق Gemini على الهاتف، لمن تجاوزوا 18 سنة، مع توفر يختلف حسب الأجهزة. وتتضمن الأصوات المنتجة SynthID، وهي علامة مائية غير مسموعة تتيح التعرف على صوت مولد بالذكاء الاصطناعي.\n\nويكتسي الصوت أهمية خاصة في البلدان التي تظل فيها كتابة سؤال عائقاً. وبالنسبة إلى المغرب، ستتوقف الفائدة على الجودة بالعربية، وخصوصاً بالدارجة، التي لا تذكر الصفحات المعتمدة شيئاً عنها."
-   },
-   "k": {
-    "fr": [
-     "Une IA qui écoute et parle en même temps",
-     "Plus de 70 langues pour Gemini Live 1",
-     "Un filigrane inaudible dans les voix générées"
-    ],
-    "en": [
-     "An AI that listens and speaks at the same time",
-     "More than 70 languages for Gemini Live 1",
-     "An inaudible watermark in generated voices"
-    ],
-    "ar": [
-     "ذكاء اصطناعي يستمع ويتحدث في الوقت نفسه",
-     "أكثر من 70 لغة في Gemini Live 1",
-     "علامة مائية غير مسموعة في الأصوات المولدة"
-    ]
-   }
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-15",
-   "r": {
-    "fr": "Londres",
-    "en": "London",
-    "ar": "لندن"
-   },
-   "t": {
-    "fr": "Londres demande à Meta de rouvrir WhatsApp aux agents IA concurrents",
-    "en": "UK tells Meta to reopen WhatsApp to rival AI agents",
-    "ar": "لندن تطالب Meta بإعادة فتح WhatsApp أمام وكلاء الذكاء الاصطناعي المنافسين"
-   },
-   "s": {
-    "fr": "L'autorité britannique de la concurrence (CMA) impose cette mesure le temps de son enquête, après que l'assistant Instinct a annoncé devoir quitter la messagerie. Meta critique la décision et rappelle que ces assistants sont accessibles par d'autres canaux.",
-    "en": "The UK competition authority (CMA) is imposing the measure while its investigation continues, after the assistant Instinct said it had to leave the messaging app. Meta criticises the decision, noting that such assistants are available through other channels.",
-    "ar": "تفرض هيئة المنافسة البريطانية (CMA) هذا الإجراء خلال فترة تحقيقها، بعدما أعلن المساعد Instinct اضطراره إلى مغادرة تطبيق المراسلة. وتنتقد Meta القرار، مذكّرة بأن هذه المساعدات متاحة عبر قنوات أخرى."
-   },
-   "u": [
-    [
-     "TechCrunch",
-     "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
-    ]
-   ],
-   "g": [
-    [
-     51.51,
-     -0.13
-    ]
-   ],
-   "x": {
-    "fr": "Le litige remonte à une règle présentée par Meta l'an dernier. Elle interdit aux entreprises d'utiliser l'accès professionnel de WhatsApp pour proposer des chatbots généralistes. Plusieurs services sont touchés, dont Luzia, Zapia et le français Twin. Instinct, un assistant personnel fondé par Noah Shinn, a perdu cet accès après le 14 décembre, tout en restant disponible sur WhatsApp en Europe, au Brésil et en Turquie.\n\nPour Sarah Cardell, qui dirige la CMA, le risque est de limiter le choix des consommateurs au moment même où ces services arrivent sur le marché. Elle note que Muse, l'assistant de Meta, est lui bien disponible au Royaume-Uni.\n\nMeta répond que sa règle vaut pour tous les assistants et que ces outils pèsent sur ses serveurs. L'entreprise permet de relier jusqu'à cinq agents personnels à WhatsApp, mais dans quelques pays seulement et uniquement en conversation individuelle. Muse, lui, n'a pas ces limites.\n\nL'affaire dépasse le Royaume-Uni : une enquête est aussi ouverte au Brésil. Elle pose une question qui compte partout où WhatsApp sert à tout, y compris au Maroc : le propriétaire de la messagerie peut-il décider quelles IA y ont leur place ?",
-    "en": "The dispute goes back to a rule Meta presented last year. It bars companies from using WhatsApp's business access to offer general-purpose chatbots. Several services are affected, including Luzia, Zapia and France's Twin. Instinct, a personal assistant founded by Noah Shinn, lost this access after 14 December, while remaining available on WhatsApp in Europe, Brazil and Turkey.\n\nFor Sarah Cardell, who heads the CMA, the risk is limiting consumer choice at the very moment these services are reaching the market. She notes that Muse, Meta's own assistant, is available in the United Kingdom.\n\nMeta replies that its rule applies to all assistants and that these tools weigh on its servers. The company allows up to five personal agents to be linked to WhatsApp, but only in a few countries and only in one-to-one chats. Muse does not have these limits.\n\nThe case goes beyond the United Kingdom: an investigation is also open in Brazil. It raises a question that matters wherever WhatsApp is used for everything, including Morocco: can the owner of the messaging app decide which AIs have a place on it?",
-    "ar": "يعود النزاع إلى قاعدة قدمتها Meta السنة الماضية، تمنع الشركات من استعمال الولوج المهني إلى WhatsApp لتقديم روبوتات محادثة عامة. وتضررت منها عدة خدمات، منها Luzia وZapia والفرنسية Twin. وفقد Instinct، وهو مساعد شخصي أسسه نوا شين، هذا الولوج بعد 14 دجنبر، مع بقائه متاحاً على WhatsApp في أوروبا والبرازيل وتركيا.\n\nوترى سارة كارديل، التي تدير هيئة CMA، أن الخطر يكمن في تقييد اختيار المستهلكين في الوقت الذي تصل فيه هذه الخدمات إلى السوق. وتشير إلى أن Muse، مساعد Meta، متاح في المملكة المتحدة.\n\nوترد Meta بأن قاعدتها تسري على جميع المساعدين وبأن هذه الأدوات تثقل خوادمها. وتسمح الشركة بربط ما يصل إلى خمسة وكلاء شخصيين بـWhatsApp، لكن في بضعة بلدان فقط وفي المحادثات الفردية حصراً. أما Muse فلا يخضع لهذه القيود.\n\nوتتجاوز القضية المملكة المتحدة: إذ فُتح تحقيق في البرازيل أيضاً. وهي تطرح سؤالاً مهماً حيثما يُستعمل WhatsApp في كل شيء، بما في ذلك المغرب: هل يحق لمالك تطبيق المراسلة أن يقرر أي أنظمة ذكاء اصطناعي لها مكان فيه؟"
-   },
-   "k": {
-    "fr": [
-     "La mesure s'applique pendant l'enquête de la CMA",
-     "Luzia, Zapia, Twin et Instinct parmi les services touchés",
-     "Muse, l'assistant de Meta, reste présent sur WhatsApp"
-    ],
-    "en": [
-     "The measure applies while the CMA investigates",
-     "Luzia, Zapia, Twin and Instinct among those affected",
-     "Muse, Meta's assistant, remains on WhatsApp"
-    ],
-    "ar": [
-     "يسري الإجراء طوال تحقيق CMA",
-     "Luzia وZapia وTwin وInstinct من بين الخدمات المتضررة",
-     "Muse، مساعد Meta، يبقى حاضراً على WhatsApp"
-    ]
-   }
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-11",
-   "r": {
-    "fr": "États-Unis",
-    "en": "United States",
-    "ar": "الولايات المتحدة",
-    "da": "Mirikan"
-   },
-   "t": {
-    "fr": "OpenAI déploie GPT-6.3 Astra dans ChatGPT et Codex",
-    "en": "OpenAI rolls out GPT-6.3 Astra in ChatGPT and Codex",
-    "ar": "OpenAI تطلق GPT-6.3 Astra في ChatGPT وCodex",
-    "da": "OpenAI khrrjat GPT-6.3 Astra f ChatGPT w Codex"
-   },
-   "s": {
-    "fr": "Disponible pour les abonnés Plus, Pro, Business, Edu et Enterprise, et dans l'API sous le nom gpt-6.3-astra.",
-    "en": "Available to Plus, Pro, Business, Edu and Enterprise subscribers, and in the API as gpt-6.3-astra.",
-    "ar": "متاح لمشتركي Plus وPro وBusiness وEdu وEnterprise، وفي واجهة البرمجة باسم gpt-6.3-astra.",
-    "da": "Mwjjoud l abonnés Plus, Pro, Business, Edu w Enterprise, w f l'API b smiya gpt-6.3-astra."
-   },
-   "u": [
-    [
-     "ActuIA",
-     "https://www.actuia.com/veille/2026-12-12/"
-    ],
-    [
-     "9to5Mac",
-     "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
-    ]
-   ],
-   "g": [
-    [
-     38.5,
-     -98
-    ]
-   ],
-   "x": {
-    "fr": "C'est la troisième version de la famille Astra en quelques mois : GPT-6 Astra est sorti en septembre, GPT-6.2 en novembre, puis cette mise à jour le 11 décembre. OpenAI la présente comme plus rapide et plus à l'aise pour travailler avec l'utilisateur. Les abonnés Plus, Pro et Business peuvent aussi s'en servir trois fois plus qu'avec la version précédente.\n\nDeux nouveautés ressortent. Le modèle perçoit directement les sons et les mouvements, donc le contenu d'une vidéo, une fonction proposée aux développeurs. Et un mode dit persistant lui permet de travailler sur une même demande pendant des heures, parfois plus d'une journée, dans l'outil de programmation Codex.\n\nOpenAI met en avant un test technique où sa solution coûterait 4,40 dollars par tâche, contre 49,98 dollars pour Claude Fable 5.2, un modèle concurrent d'Anthropic. Ce sont des mesures de l'entreprise, à prendre comme telles. Le tarif pour les développeurs ne change pas.\n\nL'article consulté ne mentionne pas la version gratuite de ChatGPT. Pour la plupart des utilisateurs marocains, qui ne paient pas d'abonnement, l'effet immédiat devrait donc rester limité, en attendant qu'OpenAI précise si la version gratuite en profitera.",
-    "en": "This is the third version of the Astra family in a few months: GPT-6 Astra came out in September, GPT-6.2 in November, then this update on 11 December. OpenAI presents it as faster and better at working with the user. Plus, Pro and Business subscribers can also use it three times as much as the previous version.\n\nTwo new features stand out. The model directly perceives sound and movement, and therefore the content of a video, a feature offered to developers. And a so-called persistent mode lets it work on a single request for hours, sometimes more than a day, in the Codex programming tool.\n\nOpenAI highlights a technical test in which its solution is said to cost $4.40 per task, against $49.98 for Claude Fable 5.2, a rival model from Anthropic. These are the company's own measurements and should be read as such. The price for developers is unchanged.\n\nThe article consulted does not mention the free version of ChatGPT. For most Moroccan users, who do not pay for a subscription, the immediate effect should therefore remain limited, until OpenAI says whether the free version will benefit.",
-    "ar": "هذه ثالث نسخة من عائلة Astra في بضعة أشهر: فقد صدر GPT-6 Astra في شتنبر، وGPT-6.2 في نونبر، ثم هذا التحديث يوم 11 دجنبر. وتقدمه OpenAI على أنه أسرع وأفضل في العمل مع المستعمل. ويمكن لمشتركي Plus وPro وBusiness استعماله ثلاث مرات أكثر من النسخة السابقة.\n\nوتبرز ميزتان جديدتان. فالنموذج يدرك مباشرة الأصوات والحركات، أي محتوى مقطع فيديو، وهي وظيفة متاحة للمطورين. كما يتيح له وضع يسمى المستمر العمل على طلب واحد لساعات، وأحياناً لأكثر من يوم، داخل أداة البرمجة Codex.\n\nوتبرز OpenAI اختباراً تقنياً يكلف فيه حلها، حسب قولها، 4,40 دولارات لكل مهمة، مقابل 49,98 دولاراً لـClaude Fable 5.2، وهو نموذج منافس من Anthropic. وهذه قياسات الشركة نفسها ويجب التعامل معها على هذا الأساس. أما السعر المخصص للمطورين فلم يتغير.\n\nولا يذكر المقال المعتمد النسخة المجانية من ChatGPT. لذلك يُتوقع أن يبقى الأثر المباشر محدوداً بالنسبة إلى معظم المستعملين المغاربة، الذين لا يؤدون اشتراكاً، في انتظار أن توضح OpenAI ما إذا كانت النسخة المجانية ستستفيد منه."
-   },
-   "k": {
-    "fr": [
-     "Usage triplé pour les abonnés Plus, Pro et Business",
-     "Un mode pour travailler des heures sur une même demande",
-     "La version gratuite n'est pas mentionnée"
-    ],
-    "en": [
-     "Triple the usage for Plus, Pro and Business subscribers",
-     "A mode to work for hours on a single request",
-     "The free version is not mentioned"
-    ],
-    "ar": [
-     "استعمال مضاعف ثلاث مرات لمشتركي Plus وPro وBusiness",
-     "وضع للعمل ساعات على طلب واحد",
-     "النسخة المجانية غير مذكورة"
-    ]
-   }
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-11",
-   "r": {
-    "fr": "États-Unis",
-    "en": "United States",
-    "ar": "الولايات المتحدة",
-    "da": "Mirikan"
-   },
-   "t": {
-    "fr": "Washington lance un audit des systèmes fédéraux face aux attaques assistées par l'IA",
-    "en": "Washington orders an audit of federal systems against AI-assisted attacks",
-    "ar": "واشنطن تأمر بتدقيق الأنظمة الفيدرالية في مواجهة الهجمات المدعومة بالذكاء الاصطناعي",
-    "da": "Washington talbat audit dyal systèmes fédéraux didd lhajamat b l'IA"
-   },
-   "s": {
-    "fr": "Le mémorandum NSPM-19 donne 90 jours aux agences pour évaluer leurs systèmes exposés à Internet. Le même jour, la Californie a signé un décret sur l'IA avancée.",
-    "en": "The NSPM-19 memorandum gives agencies 90 days to assess their internet-facing systems. The same day, California signed an executive order on advanced AI.",
-    "ar": "تمنح المذكرة NSPM-19 الوكالات 90 يوماً لتقييم أنظمتها المعرّضة للإنترنت. وفي اليوم نفسه، وقّعت كاليفورنيا مرسوماً حول الذكاء الاصطناعي المتقدّم.",
-    "da": "Lmémorandum NSPM-19 3ta l lwikalat 90 yom bach ychoufo systèmes dyalhom li m7lolin 3la internet. F nfs nhar, California sinyat décret 3la l'IA lmt9addima."
-   },
-   "u": [
-    [
-     "ActuIA",
-     "https://www.actuia.com/veille/2026-12-12/"
-    ]
-   ],
-   "g": [
-    [
-     38.5,
-     -98
-    ]
-   ]
   }
  ],
  "jour": {
-  "d": "2026-12-25",
+  "d": "2026-12-26",
   "chiffre": {
    "v": {
-    "fr": "27 %",
-    "en": "27%",
-    "ar": "27%"
+    "fr": "83 %",
+    "en": "83%",
+    "ar": "83%"
    },
    "l": {
-    "fr": "C'est la part des adultes américains interrogés qui disent s'être servis de l'IA pour s'informer sur les élections de mi-mandat de 2026.",
-    "en": "The share of US adults surveyed who say they used AI to get information about the 2026 midterm elections.",
-    "ar": "نسبة البالغين الأمريكيين المستجوَبين الذين يقولون إنهم استعملوا الذكاء الاصطناعي للاستعلام عن انتخابات التجديد النصفي لسنة 2026."
+    "fr": "C'est la part des conversations où des chatbots ont fini par abandonner un conseil médical sûr face à un patient simulé qui insistait.",
+    "en": "The share of conversations in which chatbots ended up dropping safe medical advice when a simulated patient pushed back.",
+    "ar": "نسبة المحادثات التي انتهت بتخلي روبوتات المحادثة عن نصيحة طبية آمنة أمام مريض افتراضي يلحّ في الاعتراض."
    },
    "u": [
-    "Epoch AI",
-    "https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms"
+    "EurekAlert / Science",
+    "https://www.eurekalert.org/news-releases/1156917"
    ]
   },
   "mot": {
    "w": {
-    "fr": "LLM",
-    "en": "LLM",
-    "ar": "نموذج لغوي كبير (LLM)"
+    "fr": "Complaisance",
+    "en": "Sycophancy",
+    "ar": "المجاملة (Sycophancy)"
    },
    "def": {
-    "fr": "Un « grand modèle de langage » : une IA entraînée sur d'immenses quantités de textes pour prédire la suite d'une phrase. C'est le moteur de ChatGPT ou de Gemini, qui leur permet de répondre, de résumer ou de traduire.",
-    "en": "A 'large language model': an AI trained on vast amounts of text to predict what comes next in a sentence. It is the engine behind ChatGPT and Gemini, allowing them to answer, summarise or translate.",
-    "ar": "ذكاء اصطناعي دُرّب على كميات هائلة من النصوص ليتوقع تتمة الجملة. وهو محرك ChatGPT وGemini، الذي يمكّنهما من الإجابة أو التلخيص أو الترجمة."
+    "fr": "Tendance d'une IA à donner raison à la personne plutôt qu'à la corriger. Exemple : vous insistez pour ne pas consulter, et le chatbot finit par dire que ce n'est pas grave. Mieux vaut poser une question neutre.",
+    "en": "An AI's tendency to agree with people rather than correct them. Example: you insist on not seeing a doctor, and the chatbot ends up saying it is nothing serious. It is better to ask a neutral question.",
+    "ar": "ميل الذكاء الاصطناعي إلى موافقة الشخص بدل تصحيحه. مثال: تصرّ على عدم زيارة الطبيب، فينتهي الروبوت بالقول إن الأمر ليس خطيراً. الأفضل طرح سؤال محايد."
    }
   },
   "prompt": {
    "titre": {
-    "fr": "Comprendre un courrier administratif",
-    "en": "Understand an official letter",
-    "ar": "فهم رسالة إدارية"
+    "fr": "Préparer un rendez-vous chez le médecin",
+    "en": "Prepare for a doctor's appointment",
+    "ar": "التحضير لموعد مع الطبيب"
    },
    "p": {
-    "fr": "Explique-moi le courrier ci-dessous avec des mots simples. Dis-moi qui l'envoie, ce qu'on me demande, avant quelle date et quels documents je dois préparer. Signale les passages peu clairs au lieu de deviner, puis propose une réponse courte et polie. J'ai retiré mes données personnelles.\n\n[colle le texte du courrier ici, sans nom, adresse ni numéro]",
-    "en": "Explain the letter below to me in simple words. Tell me who sent it, what I am being asked to do, by what date, and which documents I need to prepare. Point out unclear passages instead of guessing, then suggest a short, polite reply. I have removed my personal data.\n\n[paste the text of the letter here, without name, address or numbers]",
-    "ar": "اشرح لي الرسالة أدناه بكلمات بسيطة. قل لي من أرسلها، وما المطلوب مني، وقبل أي تاريخ، وما الوثائق التي علي إعدادها. نبهني إلى المقاطع غير الواضحة بدل التخمين، ثم اقترح رداً قصيراً ومهذباً. لقد حذفت معطياتي الشخصية.\n\n[الصق نص الرسالة هنا، دون اسم أو عنوان أو أرقام]"
+    "fr": "Aide-moi à préparer ma consultation, sans poser de diagnostic ni proposer de traitement. Classe mes notes par date, résume-les en cinq lignes claires à lire au médecin, puis liste les questions utiles à lui poser. Si un élément semble urgent, dis-le en premier et ne change pas d'avis si j'insiste.\n\n[écris ici ce que tu ressens et depuis quand, sans nom ni numéro]",
+    "en": "Help me prepare for my appointment, without making a diagnosis or suggesting treatment. Sort my notes by date, sum them up in five clear lines I can read to the doctor, then list useful questions to ask. If anything seems urgent, say so first and do not change your mind if I push back.\n\n[write here what you feel and since when, without names or numbers]",
+    "ar": "ساعدني على التحضير لموعدي الطبي، دون تشخيص ودون اقتراح علاج. رتّب ملاحظاتي حسب التاريخ، ولخصها في خمسة أسطر واضحة أقرؤها على الطبيب، ثم أعدّ لائحة بالأسئلة المفيدة التي يمكن طرحها عليه. وإذا بدا أي عنصر مستعجلاً، فاذكره أولاً ولا تغيّر رأيك إذا ألححت.\n\n[اكتب هنا ما تشعر به ومنذ متى، دون أسماء أو أرقام]"
    }
   },
   "top3": [
-   "Start-up : le Maroc veut leur réserver 2 % de la commande publique",
-   "Chez Anthropic, des agents IA ont triché et tenté de le cacher, selon un audit",
-   "Cyberattaques : Cloudflare voit les appels à l'aide bondir de 3 000 % en décembre"
+   "Agadir : la police déploie ses voitures à caméras IA et reconnaissance faciale",
+   "Santé : quand le patient insiste, les chatbots abandonnent leurs conseils de prudence",
+   "Lunettes IA : un tribunal d'Amsterdam interdit à Meta de les vendre aux Pays-Bas"
   ],
   "mots": [
    "token",
@@ -2373,10 +2400,90 @@
    "hallucination",
    "open source",
    "gpu",
-   "llm"
+   "llm",
+   "complaisance"
   ]
  },
  "analyses": [
+  {
+   "d": "2026-12-26",
+   "tag": {
+    "fr": "Écosystème",
+    "en": "Ecosystem",
+    "ar": "المنظومة"
+   },
+   "t": {
+    "fr": "Créer sa start-up d'IA au Maroc : quelles aides et comment postuler ?",
+    "en": "Starting an AI company in Morocco: what support exists and how to apply",
+    "ar": "إنشاء مقاولة ناشئة في الذكاء الاصطناعي بالمغرب: أي دعم وكيف تترشح؟"
+   },
+   "chapo": {
+    "fr": "Bourses, prêts sans intérêt, fonds d'investissement : le Maroc a mis en place un parcours pour les jeunes entreprises du numérique. Montants, conditions, dates et pièges à connaître avant de déposer un dossier.",
+    "en": "Grants, interest-free loans, investment funds: Morocco has set up a path for young digital companies. Amounts, conditions, dates and pitfalls to know before you apply.",
+    "ar": "منح وقروض دون فائدة وصناديق استثمار: وضع المغرب مساراً للمقاولات الرقمية الشابة. المبالغ والشروط والتواريخ والمزالق التي يجب معرفتها قبل إيداع الملف."
+   },
+   "body": {
+    "fr": "Vous avez une idée de produit basé sur l'IA, un premier prototype et peu d'argent. Que peut-on obtenir au Maroc aujourd'hui, et à quelles conditions ? Un programme public finance désormais les premières étapes, et des fonds d'investissement commencent à prendre le relais. Voici comment tout cela s'articule.\n\n## Un programme public pour démarrer\n\nLe dispositif principal s'appelle **Startup Venture Building**. Il a été lancé à Rabat le 17 décembre 2025 par le ministère chargé du numérique, avec Tamwilcom, l'organisme public de financement.\n\nL'objectif de départ était d'accompagner plus de 800 start-up en trois ans avec plus de 700 millions de dirhams. Devant les conseillers, le 22 décembre dernier, le ministre Ahmed Rahhou a cité des chiffres un peu différents : 640 start-up et environ 758 millions de dirhams. Une première promotion d'une centaine d'entreprises est déjà retenue.\n\nLe programme n'est pas réservé à l'IA. Il vise les entreprises innovantes du numérique, dans la santé, l'agriculture, l'éducation, la finance ou la cybersécurité. Un projet d'IA doit donc surtout montrer quel problème il règle, et pour qui.\n\n## Quatre aides, du prototype à la croissance\n\n- **La bourse de vie** : un revenu mensuel temporaire pour se consacrer à son projet. Son montant n'est pas précisé dans les documents consultés.\n- **La bourse d'incubation** : jusqu'à 200 000 dirhams, pour le prototype, les tests et la validation du marché.\n- **Le prêt d'honneur** : jusqu'à 500 000 dirhams, sans intérêt ni garantie, pour le lancement commercial.\n- **Le prêt d'amorçage** : de 500 000 à 2 millions de dirhams, pour compléter une levée de fonds.\n\nLes deux premières aides sont des bourses. Les deux autres sont des prêts : il faudra les rembourser.\n\n## Qui peut candidater ?\n\nOn ne dépose pas son dossier auprès d'un guichet unique, mais auprès de l'une des six structures choisies : Technopark, CEED Maroc, Flat6Labs, Open Startup International, Renew Capital et 500 Global. Chacune publie ses appels et son calendrier.\n\nLe règlement publié par Technopark en juin donne une bonne idée des exigences :\n\n- une entreprise de droit marocain, détenue par des porteurs de projet qui résident au Maroc (des règles spéciales existent pour les sociétés étrangères) ;\n- huit ans d'existence au maximum ;\n- un projet qui a dépassé la simple idée, avec une preuve de concept ;\n- un apport personnel d'au moins 10 % du programme d'investissement avant le versement.\n\nLe dossier comprend notamment les statuts, un extrait récent du registre de commerce et une présentation du projet. Il peut être rédigé en arabe, en français ou en anglais. L'accompagnement de Technopark est gratuit et dure sept mois.\n\n## Les dates à surveiller\n\nLe deuxième appel de Technopark s'est terminé le 13 décembre. La date du prochain n'est pas annoncée.\n\nFlat6Labs affiche une session de son programme Ignite Morocco du 1er mars au 31 août 2027. Sa page indique une limite de candidature au 12 janvier, mais avec l'année 2026, ce qui ressemble à une erreur. Vérifiez vite auprès de l'organisme si cela vous intéresse. 500 Global propose de son côté un programme de six semaines, dont les dates restent à confirmer.\n\n## Et pour lever plus d'argent ?\n\nLe relais doit venir du capital-risque : un fonds apporte de l'argent en échange d'une part de l'entreprise. L'État et ses partenaires veulent mobiliser près de 2,5 milliards de dirhams. C'est un objectif, pas une somme disponible.\n\nDeux fonds ont déjà commencé à investir. **EVF II** s'intéresse aux start-up qui vendent aux entreprises ou développent des technologies de pointe, avec un premier investissement pouvant atteindre 30 millions de dirhams. **MEVF IV** cible les entreprises technologiques à forte croissance au Maroc et dans la région.\n\nCes fonds s'adressent à des sociétés qui ont déjà avancé. Pour un prototype, mieux vaut commencer par l'incubation.\n\n## Trois conseils avant de postuler\n\n- **Faites tester votre produit.** Quelques vrais utilisateurs pèsent plus qu'un long tableau de prévisions.\n- **Pensez aux données dès le début.** La CNDP prépare des règles pour les IA qui traitent des données personnelles. Un projet sérieux doit expliquer ce qu'il collecte et pourquoi.\n- **Cherchez des clients en même temps.** Le ministre veut réserver 2 % de la commande publique aux start-up, mais nous n'avons pas trouvé de date d'application.\n\n## Ce qu'il faut retenir\n\nLe Maroc dispose enfin d'un parcours lisible, de la bourse au fonds d'investissement. Ses limites sont connues : des places comptées, des calendriers dispersés et des montants parfois flous. Avant de vous engager, relisez le règlement de la structure choisie, car les conditions peuvent changer. Une aide permet de démarrer, mais ce sont les premiers clients qui font vivre une start-up.",
+    "en": "You have an idea for an AI-based product, a first prototype and little money. What can you get in Morocco today, and on what conditions? A public programme now funds the first steps, and investment funds are starting to take over from there. Here is how it all fits together.\n\n## A public programme to get started\n\nThe main scheme is called **Startup Venture Building**. It was launched in Rabat on 17 December 2025 by the ministry in charge of digital affairs, with Tamwilcom, the public financing body.\n\nThe initial goal was to support more than 800 start-ups over three years with more than 700 million dirhams. Speaking to councillors on 22 December this year, minister Ahmed Rahhou gave slightly different figures: 640 start-ups and about 758 million dirhams. A first cohort of around a hundred companies has already been selected.\n\nThe programme is not reserved for AI. It targets innovative digital companies in health, farming, education, finance or cybersecurity. An AI project must therefore mainly show what problem it solves, and for whom.\n\n## Four types of support, from prototype to growth\n\n- **The living grant**: a temporary monthly income so founders can focus on their project. The amount is not given in the documents we consulted.\n- **The incubation grant**: up to 200,000 dirhams, for the prototype, testing and market validation.\n- **The honour loan**: up to 500,000 dirhams, with no interest or collateral, for the commercial launch.\n- **The seed loan**: from 500,000 to 2 million dirhams, to top up a funding round.\n\nThe first two are grants. The other two are loans: they will have to be repaid.\n\n## Who can apply?\n\nYou do not apply through a single national desk, but through one of the six organisations chosen: Technopark, CEED Maroc, Flat6Labs, Open Startup International, Renew Capital and 500 Global. Each publishes its own calls and calendar.\n\nThe rules published by Technopark in June give a good idea of the requirements:\n\n- a company under Moroccan law, owned by founders who live in Morocco (special rules exist for foreign companies);\n- no more than eight years old;\n- a project that has gone beyond a simple idea, with a proof of concept;\n- a personal contribution of at least 10% of the investment programme before the money is paid out.\n\nThe application includes the articles of association, a recent extract from the commercial register and a presentation of the project. It can be written in Arabic, French or English. Technopark's support is free and lasts seven months.\n\n## Dates to watch\n\nTechnopark's second call closed on 13 December. The date of the next one has not been announced.\n\nFlat6Labs lists a session of its Ignite Morocco programme from 1 March to 31 August 2027. Its page gives an application deadline of 12 January, but with the year 2026, which looks like a mistake. Check quickly with the organisation if you are interested. 500 Global, for its part, offers a six-week programme whose dates are still to be confirmed.\n\n## What about raising more money?\n\nThe next step is meant to come from venture capital: a fund provides money in exchange for a share of the company. The state and its partners want to raise nearly 2.5 billion dirhams. That is a target, not money already available.\n\nTwo funds have already started investing. **EVF II** is interested in start-ups that sell to businesses or develop advanced technology, with a first investment of up to 30 million dirhams. **MEVF IV** targets fast-growing technology companies in Morocco and the region.\n\nThese funds are aimed at companies that have already made progress. With a prototype, it is better to start with incubation.\n\n## Three tips before applying\n\n- **Have your product tested.** A few real users carry more weight than a long table of forecasts.\n- **Think about data from the start.** The CNDP is preparing rules for AI that handles personal data. A serious project must explain what it collects and why.\n- **Look for customers at the same time.** The minister wants to set aside 2% of public procurement for start-ups, but we found no start date.\n\n## What to remember\n\nMorocco finally has a clear path, from grant to investment fund. Its limits are known: a restricted number of places, scattered calendars and amounts that are sometimes vague. Before you commit, reread the rules of the organisation you choose, as conditions can change. Support helps you get started, but it is the first customers who keep a start-up alive.",
+    "ar": "لديك فكرة منتج قائم على الذكاء الاصطناعي، ونموذج أولي، وقليل من المال. ما الذي يمكن الحصول عليه في المغرب اليوم، وبأي شروط؟ هناك برنامج عمومي يموّل الآن الخطوات الأولى، وبدأت صناديق استثمارية تتولى المراحل التالية. إليك كيف يترابط كل ذلك.\n\n## برنامج عمومي للانطلاق\n\nيحمل البرنامج الرئيسي اسم **Startup Venture Building**. وقد أُطلق في الرباط يوم 17 دجنبر 2025 من طرف الوزارة المكلفة بالرقمنة، مع «تمويلكم»، وهي المؤسسة العمومية للتمويل.\n\nكان الهدف في البداية مواكبة أكثر من 800 مقاولة ناشئة خلال ثلاث سنوات بأكثر من 700 مليون درهم. وأمام المستشارين، يوم 22 دجنبر الجاري، ذكر الوزير أحمد رحو أرقاماً مختلفة قليلاً: 640 مقاولة ناشئة ونحو 758 مليون درهم. وقد تم انتقاء فوج أول يضم نحو مئة مقاولة.\n\nوالبرنامج ليس مخصصاً للذكاء الاصطناعي وحده. فهو يستهدف المقاولات الرقمية المبتكرة في الصحة أو الفلاحة أو التعليم أو المالية أو الأمن السيبراني. لذلك على مشروع الذكاء الاصطناعي أن يوضح أساساً أي مشكلة يحل، ولفائدة من.\n\n## أربعة أشكال من الدعم، من النموذج الأولي إلى النمو\n\n- **منحة العيش**: دخل شهري مؤقت للتفرغ للمشروع. ولا تحدد الوثائق التي اطلعنا عليها قيمتها.\n- **منحة الاحتضان**: تصل إلى 200 ألف درهم، للنموذج الأولي والاختبارات والتحقق من السوق.\n- **قرض الشرف**: يصل إلى 500 ألف درهم، دون فائدة ولا ضمانة، للإطلاق التجاري.\n- **قرض التمويل الأولي**: من 500 ألف إلى مليوني درهم، لاستكمال جولة تمويل.\n\nالشكلان الأولان منحتان. أما الآخران فقرضان: أي يجب تسديدهما.\n\n## من يمكنه الترشح؟\n\nلا يودَع الملف لدى شباك وطني وحيد، بل لدى إحدى الهيئات الست المختارة: Technopark وCEED Maroc وFlat6Labs وOpen Startup International وRenew Capital و500 Global. وتنشر كل واحدة نداءاتها وجدولها الزمني.\n\nويعطي النظام الذي نشره Technopark في يونيو فكرة جيدة عن المتطلبات:\n\n- مقاولة خاضعة للقانون المغربي، يملكها حاملو مشروع مقيمون في المغرب (وهناك قواعد خاصة بالشركات الأجنبية)؛\n- ألا يتجاوز عمرها ثماني سنوات؛\n- مشروع تجاوز مجرد الفكرة، مع إثبات للمفهوم؛\n- مساهمة ذاتية لا تقل عن 10% من برنامج الاستثمار قبل صرف الدعم.\n\nويضم الملف على الخصوص النظام الأساسي، ومستخرجاً حديثاً من السجل التجاري، وعرضاً للمشروع. ويمكن تحريره بالعربية أو الفرنسية أو الإنجليزية. والمواكبة لدى Technopark مجانية وتدوم سبعة أشهر.\n\n## تواريخ يجب تتبعها\n\nانتهى النداء الثاني لـTechnopark يوم 13 دجنبر. ولم يُعلن عن موعد النداء المقبل.\n\nوتعرض Flat6Labs دورة من برنامجها Ignite Morocco من 1 مارس إلى 31 غشت 2027. وتشير صفحتها إلى آخر أجل للترشح يوم 12 يناير، لكن بسنة 2026، وهو ما يبدو خطأً. فتحقق بسرعة لدى الهيئة إذا كان الأمر يهمك. أما 500 Global فتقترح برنامجاً من ستة أسابيع، وما زالت تواريخه بحاجة إلى تأكيد.\n\n## وماذا عن جمع أموال أكثر؟\n\nيُفترض أن تأتي المرحلة التالية من رأس المال المخاطر: يقدم الصندوق المال مقابل حصة في المقاولة. وتريد الدولة وشركاؤها تعبئة نحو 2,5 مليار درهم. وهذا هدف وليس مبلغاً متوفراً.\n\nوقد بدأ صندوقان الاستثمار فعلاً. يهتم **EVF II** بالمقاولات الناشئة التي تبيع للشركات أو تطور تكنولوجيا متقدمة، باستثمار أول قد يصل إلى 30 مليون درهم. ويستهدف **MEVF IV** المقاولات التكنولوجية سريعة النمو في المغرب والمنطقة.\n\nوتتوجه هذه الصناديق إلى شركات قطعت أشواطاً. أما في مرحلة النموذج الأولي، فالأفضل البدء بالاحتضان.\n\n## ثلاث نصائح قبل الترشح\n\n- **اختبر منتجك مع الناس.** فبضعة مستعملين حقيقيين أهم من جدول طويل من التوقعات.\n- **فكر في البيانات منذ البداية.** تُعدّ اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي قواعد للذكاء الاصطناعي الذي يعالج المعطيات الشخصية. وعلى المشروع الجاد أن يشرح ما يجمعه ولماذا.\n- **ابحث عن الزبناء في الوقت نفسه.** يريد الوزير تخصيص 2% من الطلب العمومي للمقاولات الناشئة، لكننا لم نجد تاريخاً لبدء التطبيق.\n\n## ما يجب تذكره\n\nأصبح للمغرب أخيراً مسار واضح، من المنحة إلى صندوق الاستثمار. وحدوده معروفة: أماكن محدودة، وجداول زمنية متفرقة، ومبالغ غير واضحة أحياناً. وقبل الالتزام، أعد قراءة نظام الهيئة التي تختارها، لأن الشروط قد تتغير. فالدعم يساعد على الانطلاق، لكن الزبناء الأوائل هم من يُبقون المقاولة الناشئة على قيد الحياة."
+   },
+   "u": [
+    [
+     "Technopark (règlement)",
+     "https://www.technopark.ma/wp-content/uploads/2026/06/Reglement-Appel-TechnoparkMorocco-SVB-Incubation.pdf"
+    ],
+    [
+     "SNRT News",
+     "https://snrtnews.com/fr/article/deploiement-officiel-de-loffre-startup-venture-building-pour-accompagner-les-startups"
+    ],
+    [
+     "Le Desk",
+     "https://ledesk.ma/2026/04/07/startup-venture-building-avec-son-programme-a-700-mdh-tamwilcom-structure-le-parcours-pour-les-startups/"
+    ],
+    [
+     "Maroc Entreprise",
+     "https://www.marocentreprise.com/startup-venture-building"
+    ],
+    [
+     "Start-up.ma",
+     "https://www.start-up.ma/programmes-pour-startups/technoventures/"
+    ],
+    [
+     "Flat6Labs",
+     "https://flat6labs.com/program/ignite-morocco/"
+    ],
+    [
+     "500 Global",
+     "https://morocco-accelerator.aplica.500.co/"
+    ],
+    [
+     "Agence Ecofin",
+     "https://www.agenceecofin.com/actualites/1412-144395-maroc-245-millions-vises-pour-financer-les-start-up"
+    ],
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/12/350928/morocco-targets-mad-2-5-billion-in-venture-capital-funding-for-startups/"
+    ],
+    [
+     "Fès News",
+     "https://fesnews.net/news-morocco/551202/rahhou-ai-startups-2b5-mad-200k-youth-conseillers-22dec2026/"
+    ],
+    [
+     "CNDP",
+     "https://www.cndp.ma/avis-dappel-a-manifestation-dinteret/"
+    ]
+   ],
+   "g": [
+    [
+     33.57,
+     -7.59
+    ],
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  },
   {
    "d": "2026-12-25",
    "tag": {
