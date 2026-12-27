@@ -69,6 +69,7 @@ header nav a:hover{background:rgba(255,255,255,.12)}
       <a href="#annee">2026</a>
       <a href="#jazari">Jazari</a>
       <a href="#newsletter" data-i="n5">Newsletter</a>
+      <a href="/appels.html" id="apl">Appels start-up</a>
       <a href="/archives.html" id="archl" data-i="n7">Archives</a>
       <a href="#apropos" data-i="n6">À propos</a>
     </nav>
@@ -265,6 +266,15 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 </section>
 
 
+
+<style>
+#appels{padding-block:0 8px}
+.apb{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:space-between;border:1px solid var(--rule);border-radius:14px;padding:16px 20px;text-decoration:none;color:inherit;background:var(--card)}
+.apb:hover{border-color:var(--y)}.apb b{color:var(--y)}.apb .go2{font-weight:700;color:var(--y)}
+</style>
+<section class="band" id="appels" hidden>
+  <div class="wrap"><a class="apb" id="apb" href="/appels.html"><span id="apt"></span><span class="go2" id="apg"></span></a></div>
+</section>
 
 <style>
 #actu .top{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;margin-bottom:22px}
@@ -581,7 +591,17 @@ const hero=()=>{
   $("une-w").textContent=tx(U.who);
   $("une-u").innerHTML=links(U.u);
 };
-const statics=()=>{{const a=$("archl");if(a)a.href=(lg==="fr"?"":"/"+lg)+"/archives.html";}
+let AP=null;
+const apDraw=()=>{const h=(lg==="fr"?"":"/"+lg)+"/appels.html",a=$("apl");if(a){a.href=h;a.textContent={fr:"Appels start-up",en:"Startup calls",ar:"نداءات الترشيح"}[lg]}
+  const t=new Date().toISOString().slice(0,10),O=(AP?.appels||[]).filter(x=>x.limite&&!(x.ouvre&&t<x.ouvre)&&(t<x.limite||(t===x.limite&&!x.strict))).sort((x,y)=>x.limite<y.limite?-1:1);
+  $("appels").hidden=!O.length;if(!O.length)return;$("apb").href=h;
+  const n=O.length,x=O[0],[y,m,d]=x.limite.split("-").map(Number),dt=d+" "+MO[lg][m-1]+" "+y;
+  const w={fr:[n>1?n+" appels à candidatures ouverts":"1 appel à candidatures ouvert"," pour les start-up au Maroc · "+x.org+" : "+(x.strict?"avant le ":"jusqu'au ")+dt,"Voir les appels →"],
+    en:[n>1?n+" open calls":"1 open call"," for startups in Morocco · "+x.org+": "+(x.strict?"before ":"until ")+dt,"See the calls →"],
+    ar:[n>1?"نداءات ترشيح مفتوحة: "+n:"نداء ترشيح مفتوح"," للشركات الناشئة بالمغرب · "+x.org+": "+(x.strict?"قبل ":"إلى غاية ")+dt,"عرض النداءات ←"]}[lg];
+  const b=document.createElement("b");b.textContent=w[0];$("apt").replaceChildren(b,document.createTextNode(w[1]));$("apg").textContent=w[2]};
+fetch("appels.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{AP=d;apDraw()}).catch(()=>{});
+const statics=()=>{{const a=$("archl");if(a)a.href=(lg==="fr"?"":"/"+lg)+"/archives.html";}apDraw();
   const i=li(),doc=document.documentElement;
   doc.lang=lg==="da"?"ary-Latn":lg;doc.dir=lg==="ar"?"rtl":"ltr";
   document.querySelectorAll("[data-i]").forEach(e=>{if(I[e.dataset.i])e.textContent=I[e.dataset.i][i]});

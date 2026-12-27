@@ -61,7 +61,7 @@ def md(text):
         if ul:
             out.append("<ul>" + "".join(ul) + "</ul>")
             ul.clear()
-    inline = lambda x: re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", E(x))
+    inline = lambda x: re.sub(r"\[([^\]]+)\]\((https://ia212\.news/[^)\s]*)\)", r'<a href="\2">\1</a>', re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", E(x)))
     for block in re.split(r"\n\s*\n", text.strip()):
         for line in block.split("\n"):
             line = line.strip()
@@ -149,7 +149,7 @@ def head(lg, title, desc, canon, alts, extra=""):
 
 def foot(lg):
     return f"""</main>
-<footer><div class="w"><p>IA212 · {E(T['tag'][lg])}</p><p>{E(T['legal'][lg])}</p><p><a href="{PREFIX[lg] or ''}/archives.html">{E(T['arch'][lg])}</a> · contact.ia212news@gmail.com</p></div></footer>
+<footer><div class="w"><p>IA212 · {E(T['tag'][lg])}</p><p>{E(T['legal'][lg])}</p><p><a href="{PREFIX[lg] or ''}/archives.html">{E(T['arch'][lg])}</a> · <a href="{PREFIX[lg] or ''}/appels.html">{E(AP['nav'][lg])}</a> · contact.ia212news@gmail.com</p></div></footer>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "218c6d8b914d428587def7918c4e3acc"}}'></script>
 </body></html>
 """
@@ -213,6 +213,91 @@ def archives(arts, lg):
 """ + foot(lg)
 
 
+# ---- Appels à candidatures (appels.json) ----
+AP = {
+    "t": {"fr": "Start-up au Maroc : les appels à candidatures ouverts", "en": "Startups in Morocco: open calls for applications", "ar": "الشركات الناشئة بالمغرب: نداءات الترشيح المفتوحة"},
+    "nav": {"fr": "Appels start-up", "en": "Startup calls", "ar": "نداءات الترشيح"},
+    "d": {"fr": "Dates, montants et conditions des six organismes du programme public Startup Venture Building, réunis sur une seule page.",
+          "en": "Dates, amounts and conditions for the six organisations in Morocco's public Startup Venture Building programme, all on one page.",
+          "ar": "تواريخ ومبالغ وشروط الهيئات الست المشاركة في البرنامج العمومي Startup Venture Building، في صفحة واحدة."},
+    "v": {"fr": "Dernière vérification : {}", "en": "Last checked: {}", "ar": "آخر تحقق: {}"},
+    "open": {"fr": "Ouvert", "en": "Open", "ar": "مفتوح"}, "soon": {"fr": "Bientôt", "en": "Opening soon", "ar": "قريباً"},
+    "closed": {"fr": "Fermé", "en": "Closed", "ar": "مغلق"}, "na": {"fr": "Date non annoncée", "en": "No date announced", "ar": "لم يُعلن عن التاريخ"},
+    "left": {"fr": "J-{}", "en": "{} days left", "ar": "بقي {} يوماً"},
+    "lim": {"fr": "Date limite", "en": "Deadline", "ar": "آخر أجل"}, "before": {"fr": "avant le {}", "en": "before {}", "ar": "قبل {}"},
+    "ouv": {"fr": "Ouverture", "en": "Opens", "ar": "الافتتاح"},
+    "was": {"fr": "Dernier appel clos le {}. Le prochain n'est pas annoncé.", "en": "Last call closed on {}. The next one has not been announced.", "ar": "أُغلق آخر نداء يوم {}. ولم يُعلن بعد عن النداء المقبل."},
+    "nada": {"fr": "Aucune date publiée par l'organisme.", "en": "No date published by the organisation.", "ar": "لم تنشر الهيئة أي تاريخ."},
+    "mo": {"fr": "Aide", "en": "Support", "ar": "الدعم"}, "du": {"fr": "Durée", "en": "Length", "ar": "المدة"}, "co": {"fr": "Conditions principales", "en": "Main conditions", "ar": "الشروط الأساسية"},
+    "go": {"fr": "Voir la page du programme", "en": "See the programme page", "ar": "عرض صفحة البرنامج"},
+    "none": {"fr": "Aucun appel ouvert en ce moment.", "en": "No open call at the moment.", "ar": "لا يوجد نداء مفتوح حالياً."},
+    "nl_t": {"fr": "Être prévenu des prochains appels", "en": "Get notified of the next calls", "ar": "توصّل بإشعار عند النداءات المقبلة"},
+    "nl_p": {"fr": "Les ouvertures et les dates limites, chaque lundi dans la newsletter IA212. Gratuit.", "en": "New calls and deadlines, every Monday in the IA212 newsletter (in French). Free.", "ar": "النداءات الجديدة وآخر الآجال، كل يوم اثنين في نشرة IA212 (بالفرنسية). مجاناً."},
+    "warn": {"fr": "Les conditions peuvent changer. Vérifiez toujours le règlement de l'organisme avant de déposer un dossier. IA212 n'est lié à aucun de ces organismes.",
+             "en": "Conditions can change. Always check the organisation's rules before applying. IA212 is not linked to any of these organisations.",
+             "ar": "قد تتغير الشروط. تحقق دائماً من نظام الهيئة قبل إيداع ملفك. لا تربط IA212 أي علاقة بهذه الهيئات."},
+}
+APCSS = """.ap{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:20px;margin:0 0 14px}.ap.open{border-color:var(--y)}
+.aph{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}.aph h2{margin:0;font:700 24px/1.2 "Reem Kufi",Figtree,sans-serif;flex:1 1 200px}.aph small{display:block;font:600 15px Figtree,"IBM Plex Sans Arabic",sans-serif;color:var(--mut)}
+.st{font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;border:1px solid #6b6b6b;color:#cfcfcf}.open .st,.soon .st{background:var(--y);color:#000;border-color:var(--y)}
+.ap dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0 0;font-size:16px}.ap dt{color:var(--mut)}.ap dd{margin:0}.ap p{margin:12px 0 0;font-size:16px;color:#d6d6d6}
+.ap details{margin-top:12px}.ap summary{cursor:pointer;font-weight:600;padding:8px 0}.ap ul{margin:4px 0 0;padding-inline-start:20px;font-size:16px}
+.ap .l{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14px;color:var(--mut);align-items:center}.ap .l a.m{font-weight:700;font-size:16px;padding:8px 0}
+@media(max-width:480px){.ap dl{grid-template-columns:1fr;gap:0}.ap dd{margin-bottom:8px}}
+"""
+
+
+def ap_state(a, today):
+    if a.get("ouvre") and today < a["ouvre"]:
+        return "soon"
+    if not a.get("limite"):
+        return "na"
+    return "open" if (today < a["limite"] or (today == a["limite"] and not a.get("strict"))) else "closed"
+
+
+def appels(data, lg, today):
+    f = lambda k: E(AP[k][lg])
+    alts = {l: f"{PREFIX[l]}/appels.html" for l in LANGS}
+    order = {"open": 0, "soon": 1, "na": 2, "closed": 3}
+    rows = sorted(data["appels"], key=lambda a: (order[ap_state(a, today)], a.get("limite") or "") if ap_state(a, today) != "closed" else (3, "".join(chr(255 - ord(c)) for c in a["limite"])))
+    out = []
+    for a in rows:
+        st = ap_state(a, today)
+        lim = a.get("limite")
+        limt = (AP["before"][lg].format(fdate(lim, lg)) if a.get("strict") else fdate(lim, lg)) if lim else ""
+        badge = AP[st][lg]
+        if st == "open":
+            n = (datetime.strptime(lim, "%Y-%m-%d") - datetime.strptime(today, "%Y-%m-%d")).days
+            if n > 0:
+                badge += " · " + AP["left"][lg].format(n)
+        dl = ""
+        if st in ("open", "soon"):
+            if st == "soon":
+                dl += f"<dt>{f('ouv')}</dt><dd>{E(fdate(a['ouvre'], lg))}</dd>"
+            if lim:
+                dl += f"<dt>{f('lim')}</dt><dd><strong>{E(limt)}</strong></dd>"
+        for k, key in (("mo", "montant"), ("du", "duree")):
+            if a.get(key):
+                dl += f"<dt>{f(k)}</dt><dd>{E(tx(a[key], lg))}</dd>"
+        info = f"<p>{E(AP['was'][lg].format(fdate(lim, lg)))}</p>" if st == "closed" else (f"<p>{f('nada')}</p>" if st == "na" else "")
+        note = f"<p>{E(tx(a['note'], lg))}</p>" if a.get("note") else ""
+        cond = "".join(f"<li>{E(tx(c, lg))}</li>" for c in a.get("cond", []))
+        cond = f"<details{' open' if st == 'open' else ''}><summary>{f('co')}</summary><ul>{cond}</ul></details>" if cond else ""
+        src = " · ".join(f'<a href="{E(u[1])}" target="_blank" rel="noopener">{E(u[0])}</a>' for u in a.get("u", []))
+        out.append(f"""<article class="ap {st}" id="{E(a['id'])}"><div class="aph"><h2><span dir="ltr">{E(a['org'])}</span><small dir="ltr" style="text-align:{'right' if lg == 'ar' else 'left'}">{E(a['prog'])}</small></h2><span class="st">{E(badge)}</span></div>
+{'<dl>' + dl + '</dl>' if dl else ''}{info}{note}{cond}
+<div class="l"><a class="m" href="{E(a['lien'])}" target="_blank" rel="noopener">{f('go')} ↗</a><span>{E(T['src'][lg])} : {src}</span></div></article>""")
+    none = "" if any(ap_state(a, today) == "open" for a in rows) else f"<p class=\"lead\">{f('none')}</p>"
+    h = head(lg, AP["t"][lg], AP["d"][lg], alts[lg], alts, f"<style>{APCSS}</style>").replace('content="article"', 'content="website"')
+    return h + f"""
+<nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a></nav>
+<h1>{f('t')}</h1><p class="lead">{f('d')}</p><p class="by">{E(AP['v'][lg].format(fdate(data['verifie'], lg)))}</p>{none}
+{''.join(out)}
+<section class="nl"><h2>{f('nl_t')}</h2><p>{f('nl_p')}</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">{E(T['nl_b'][lg])}</a></section>
+<p class="by">{f('warn')}</p>
+""" + foot(lg)
+
+
 def main():
     news = json.load(open(os.path.join(ROOT, "news.json"), encoding="utf-8"))
     ap = os.path.join(ROOT, "articles.json")
@@ -244,6 +329,12 @@ def main():
         for a in arts:
             open(os.path.join(d, a["slug"] + ".html"), "w", encoding="utf-8").write(article(a, lg, latest))
         open(os.path.join(ROOT, PREFIX[lg].lstrip("/"), "archives.html"), "w", encoding="utf-8").write(archives(arts, lg))
+    apf = os.path.join(ROOT, "appels.json")
+    apd = json.load(open(apf, encoding="utf-8")) if os.path.exists(apf) else None
+    if apd:
+        now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        for lg in LANGS:
+            open(os.path.join(ROOT, PREFIX[lg].lstrip("/"), "appels.html"), "w", encoding="utf-8").write(appels(apd, lg, now))
     # sitemap.xml
     def urlx(locs, lastmod=None):
         first = locs[0]
@@ -255,6 +346,10 @@ def main():
     archalts = [(l, f"{PREFIX[l]}/archives.html") for l in LANGS]
     for l, p in archalts:
         rows.append(urlx((p, archalts), today))
+    if apd:
+        apalts = [(l, f"{PREFIX[l]}/appels.html") for l in LANGS]
+        for l, p in apalts:
+            rows.append(urlx((p, apalts), apd["verifie"]))
     for a in arts:
         al = [(l, path(a["slug"], l)) for l in LANGS]
         for l, p in al:

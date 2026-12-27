@@ -1,0 +1,281 @@
+{
+ "verifie": "2026-12-27",
+ "appels": [
+  {
+   "id": "flat6labs",
+   "org": "Flat6Labs",
+   "prog": "Ignite Morocco",
+   "ouvre": null,
+   "limite": "2027-01-12",
+   "strict": true,
+   "duree": {
+    "fr": "6 mois, du 1er mars au 31 août 2027",
+    "en": "6 months, 1 March to 31 August 2027",
+    "ar": "6 أشهر، من 1 مارس إلى 31 غشت 2027"
+   },
+   "montant": {
+    "fr": "Bourse d'incubation : jusqu'à 200 000 DH",
+    "en": "Incubation grant: up to MAD 200,000",
+    "ar": "منحة الاحتضان: إلى غاية 200.000 درهم"
+   },
+   "cond": [
+    {
+     "fr": "8 ans d'existence au maximum",
+     "en": "No more than 8 years old",
+     "ar": "8 سنوات من الوجود كحد أقصى"
+    },
+    {
+     "fr": "Preuve de concept déjà validée",
+     "en": "Proof of concept already validated",
+     "ar": "إثبات مفهوم متحقق منه"
+    },
+    {
+     "fr": "Apport personnel d'au moins 10 %",
+     "en": "Own contribution of at least 10%",
+     "ar": "مساهمة ذاتية لا تقل عن 10 %"
+    },
+    {
+     "fr": "Secteurs : agriculture, santé, énergie propre, industrie, éducation, cybersécurité ou finance",
+     "en": "Sectors: agriculture, health, clean energy, industry, education, cybersecurity or finance",
+     "ar": "القطاعات: الفلاحة أو الصحة أو الطاقة النظيفة أو الصناعة أو التعليم أو الأمن السيبراني أو المالية"
+    }
+   ],
+   "note": {
+    "fr": "Deuxième promotion. La version anglaise du site affiche 2026 au lieu de 2027 ; nous suivons la version française.",
+    "en": "Second cohort. The English version of the site shows 2026 instead of 2027; we follow the French version.",
+    "ar": "الفوج الثاني. النسخة الإنجليزية من الموقع تعرض سنة 2026 بدل 2027؛ نعتمد النسخة الفرنسية."
+   },
+   "lien": "https://flat6labs.com/fr/program/ignite-morocco/",
+   "u": [
+    [
+     "Flat6Labs",
+     "https://flat6labs.com/fr/program/ignite-morocco/"
+    ],
+    [
+     "Tamwilcom (bourse d'incubation)",
+     "https://www.tamwilstartups.ma/bourse_incubation.php"
+    ]
+   ]
+  },
+  {
+   "id": "technopark",
+   "org": "Technopark",
+   "prog": "TechnoVentures",
+   "ouvre": "2026-11-13",
+   "limite": "2026-12-13",
+   "duree": {
+    "fr": "7 mois",
+    "en": "7 months",
+    "ar": "7 أشهر"
+   },
+   "montant": {
+    "fr": "Bourse d'incubation : jusqu'à 200 000 DH",
+    "en": "Incubation grant: up to MAD 200,000",
+    "ar": "منحة الاحتضان: إلى غاية 200.000 درهم"
+   },
+   "cond": [
+    {
+     "fr": "8 ans d'existence au maximum",
+     "en": "No more than 8 years old",
+     "ar": "8 سنوات من الوجود كحد أقصى"
+    },
+    {
+     "fr": "Preuve de concept déjà validée",
+     "en": "Proof of concept already validated",
+     "ar": "إثبات مفهوم متحقق منه"
+    },
+    {
+     "fr": "Apport personnel d'au moins 10 %",
+     "en": "Own contribution of at least 10%",
+     "ar": "مساهمة ذاتية لا تقل عن 10 %"
+    }
+   ],
+   "note": {
+    "fr": "Deuxième promotion, début prévu en février 2027.",
+    "en": "Second cohort, due to start in February 2027.",
+    "ar": "الفوج الثاني، والانطلاق مرتقب في فبراير 2027."
+   },
+   "lien": "https://svb.technopark.ma/",
+   "u": [
+    [
+     "Start-up.ma",
+     "https://www.start-up.ma/calendrier/36457-appel-a-candidatures-technoventures-2e-cohorte/"
+    ],
+    [
+     "Technopark (règlement)",
+     "https://www.technopark.ma/wp-content/uploads/2026/06/Reglement-Appel-TechnoparkMorocco-SVB-Incubation.pdf"
+    ],
+    [
+     "Tamwilcom (bourse d'incubation)",
+     "https://www.tamwilstartups.ma/bourse_incubation.php"
+    ]
+   ]
+  },
+  {
+   "id": "openstartup",
+   "org": "Open Startup",
+   "prog": "Pre-Seed Track Morocco",
+   "ouvre": null,
+   "limite": "2026-09-06",
+   "duree": {
+    "fr": "6 mois",
+    "en": "6 months",
+    "ar": "6 أشهر"
+   },
+   "montant": {
+    "fr": "Bourse d'incubation : jusqu'à 200 000 DH",
+    "en": "Incubation grant: up to MAD 200,000",
+    "ar": "منحة الاحتضان: إلى غاية 200.000 درهم"
+   },
+   "cond": [
+    {
+     "fr": "8 ans d'existence au maximum",
+     "en": "No more than 8 years old",
+     "ar": "8 سنوات من الوجود كحد أقصى"
+    },
+    {
+     "fr": "Preuve de concept déjà validée",
+     "en": "Proof of concept already validated",
+     "ar": "إثبات مفهوم متحقق منه"
+    },
+    {
+     "fr": "Apport personnel d'au moins 10 %",
+     "en": "Own contribution of at least 10%",
+     "ar": "مساهمة ذاتية لا تقل عن 10 %"
+    },
+    {
+     "fr": "Projets fondés sur la recherche scientifique, de préférence en santé ou climat",
+     "en": "Science-based projects, preferably in health or climate",
+     "ar": "مشاريع مبنية على البحث العلمي، ويفضل في الصحة أو المناخ"
+    }
+   ],
+   "note": {
+    "fr": "Le site affiche encore l'appel comme ouvert, mais la date limite est passée.",
+    "en": "The site still shows the call as open, but the deadline has passed.",
+    "ar": "لا يزال الموقع يعرض النداء كأنه مفتوح، لكن آخر أجل قد فات."
+   },
+   "lien": "https://svb.open-startup.org/",
+   "u": [
+    [
+     "Open Startup",
+     "https://svb.open-startup.org/"
+    ],
+    [
+     "Tamwilcom (bourse d'incubation)",
+     "https://www.tamwilstartups.ma/bourse_incubation.php"
+    ]
+   ]
+  },
+  {
+   "id": "ceed",
+   "org": "CEED Maroc",
+   "prog": "The Builders",
+   "ouvre": null,
+   "limite": "2026-07-20",
+   "duree": {
+    "fr": "8 mois",
+    "en": "8 months",
+    "ar": "8 أشهر"
+   },
+   "montant": {
+    "fr": "Bourse d'incubation : jusqu'à 200 000 DH",
+    "en": "Incubation grant: up to MAD 200,000",
+    "ar": "منحة الاحتضان: إلى غاية 200.000 درهم"
+   },
+   "cond": [
+    {
+     "fr": "8 ans d'existence au maximum",
+     "en": "No more than 8 years old",
+     "ar": "8 سنوات من الوجود كحد أقصى"
+    },
+    {
+     "fr": "Preuve de concept déjà validée",
+     "en": "Proof of concept already validated",
+     "ar": "إثبات مفهوم متحقق منه"
+    },
+    {
+     "fr": "Apport personnel d'au moins 10 %",
+     "en": "Own contribution of at least 10%",
+     "ar": "مساهمة ذاتية لا تقل عن 10 %"
+    }
+   ],
+   "note": null,
+   "lien": "https://www.start-up.ma/programmes/36442-the-builders/",
+   "u": [
+    [
+     "The Pulse",
+     "https://www.thepulse.africa/ressources"
+    ],
+    [
+     "Start-up.ma",
+     "https://www.start-up.ma/programmes/36442-the-builders/"
+    ],
+    [
+     "Tamwilcom (bourse d'incubation)",
+     "https://www.tamwilstartups.ma/bourse_incubation.php"
+    ]
+   ]
+  },
+  {
+   "id": "renew",
+   "org": "Renew Capital",
+   "prog": "Renew Venture Lab Morocco",
+   "ouvre": "2026-06-19",
+   "limite": "2026-07-06",
+   "duree": null,
+   "montant": {
+    "fr": "Prêt d'honneur ou prêt d'amorçage, à rembourser",
+    "en": "Honour loan or seed loan, to be repaid",
+    "ar": "قرض شرف أو قرض انطلاق، واجب السداد"
+   },
+   "cond": [
+    {
+     "fr": "8 ans d'existence au maximum",
+     "en": "No more than 8 years old",
+     "ar": "8 سنوات من الوجود كحد أقصى"
+    },
+    {
+     "fr": "Produit déjà lancé, au-delà de la première version",
+     "en": "Product already launched, beyond the first version",
+     "ar": "منتج أُطلق فعلاً وتجاوز النسخة الأولى"
+    }
+   ],
+   "note": null,
+   "lien": "https://www.renewcapital.com/",
+   "u": [
+    [
+     "Maroc Entreprise",
+     "https://www.marocentreprise.com/renew-capital"
+    ],
+    [
+     "The Pulse",
+     "https://www.thepulse.africa/ressources"
+    ]
+   ]
+  },
+  {
+   "id": "500global",
+   "org": "500 Global",
+   "prog": "Morocco Accelerator",
+   "ouvre": null,
+   "limite": null,
+   "duree": null,
+   "montant": null,
+   "cond": [
+    {
+     "fr": "Jeune entreprise technologique avec un lien fort avec le Maroc",
+     "en": "Early-stage tech company with a strong link to Morocco",
+     "ar": "شركة تكنولوجية ناشئة ذات صلة قوية بالمغرب"
+    }
+   ],
+   "note": null,
+   "lien": "https://morocco-accelerator.aplica.500.co/",
+   "u": [
+    [
+     "500 Global",
+     "https://morocco-accelerator.aplica.500.co/"
+    ]
+   ]
+  }
+ ]
+}
