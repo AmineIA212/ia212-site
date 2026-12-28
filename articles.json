@@ -1,6 +1,191 @@
 {
  "articles": [
   {
+   "slug": "2026-12-28-loi-sur-l-ia-la-chine-devoile-les-grandes-lignes-de-son-projet-en-81-a",
+   "c": "monde",
+   "d": "2026-12-28",
+   "r": {
+    "fr": "Pékin",
+    "en": "Beijing",
+    "ar": "بكين"
+   },
+   "t": {
+    "fr": "Loi sur l'IA : la Chine dévoile les grandes lignes de son projet en 81 articles",
+    "en": "AI law: China unveils the outline of its 81-article draft",
+    "ar": "قانون الذكاء الاصطناعي: الصين تكشف الخطوط العريضة لمشروعها المكون من 81 مادة"
+   },
+   "s": {
+    "fr": "Le texte est arrivé ce 28 décembre devant le Comité permanent du Parlement, pour une première lecture. Il prévoit un contrôle par niveaux, des règles spéciales pour les IA jugées essentielles et des responsabilités en cas de manquement. Le texte complet n'est pas public.",
+    "en": "The bill went before the Standing Committee of parliament on 28 December for a first reading. It provides for tiered rules, special rules for AI systems deemed key, and liability for breaches. The full text is not public.",
+    "ar": "عُرض النص يوم 28 دجنبر على اللجنة الدائمة للبرلمان في قراءة أولى. وينص على مراقبة حسب المستويات، وقواعد خاصة بالأنظمة التي تُعد أساسية، ومسؤولية قانونية عند الإخلال. والنص الكامل غير منشور."
+   },
+   "u": [
+    [
+     "China News Service",
+     "https://www.chinanews.com.cn/gn/2026/12-28/10755805.shtml"
+    ],
+    [
+     "Xinhua (via NetEase)",
+     "https://www.163.com/dy/article/LF7QTFNU05346RC6.html"
+    ],
+    [
+     "Startup Fortune",
+     "https://startupfortune.com/chinas-draft-ai-law-reaches-top-lawmakers-with-special-rules-for-critical-ai/"
+    ],
+    [
+     "Le Desk",
+     "https://ledesk.ma/2026/12/07/intelligence-artificielle-le-maroc-peaufine-un-projet-de-loi-pour-2027/"
+    ]
+   ],
+   "x": {
+    "fr": "Le projet compte six chapitres. D'après l'agence officielle Xinhua, il veut concilier développement et sécurité. L'État créerait un mécanisme de coordination de l'IA et un système de prévention des risques qui suit un outil pendant toute sa vie, de sa conception à son usage.\n\nLe contrôle serait organisé par niveaux et par catégories, et pourrait évoluer avec la technologie. Le texte pose aussi des principes éthiques. Il prévoit d'engager la responsabilité de ceux qui ne respectent pas leurs obligations de sécurité, quand cela crée un risque ou des conséquences graves. Un volet porte sur la coopération internationale.\n\nBeaucoup d'inconnues demeurent : la définition d'une IA « clé », le montant des sanctions, le sort des entreprises étrangères et la date d'application. La Chine disposait jusqu'ici de règles ciblées, sur l'IA générative depuis 2023 et sur l'étiquetage des contenus depuis 2025. Cette loi les coifferait.\n\nRien n'est adopté. La session se termine jeudi 31 décembre, et un projet passe en général par trois lectures. Au Maroc, le gouvernement prépare aussi un projet de loi pour 2027, avec des règles plus strictes pour la santé, l'éducation et la justice. Il dit s'inspirer surtout du modèle européen.",
+    "en": "The bill has six chapters. According to the official Xinhua agency, it aims to balance development and security. The state would set up an AI coordination mechanism and a risk prevention system that follows a tool throughout its life, from design to use.\n\nOversight would be organised by tiers and categories, and could change as the technology does. The text also sets out ethical principles. It provides for the liability of those who fail to meet their safety obligations, when this creates a risk or serious consequences. One section deals with international cooperation.\n\nMany unknowns remain: the definition of a \"key\" AI, the size of penalties, how foreign companies would be treated and the date of application. Until now, China has had targeted rules, on generative AI since 2023 and on content labelling since 2025. This law would sit above them.\n\nNothing has been adopted. The session ends on Thursday 31 December, and a bill usually goes through three readings. In Morocco, the government is also preparing a bill for 2027, with stricter rules for health, education and justice. It says it is drawing mainly on the European model.",
+    "ar": "يتكون المشروع من ستة فصول. وحسب وكالة الأنباء الرسمية شينخوا، فهو يسعى إلى التوفيق بين التنمية والأمن. وستُحدث الدولة آلية لتنسيق الذكاء الاصطناعي، ونظاماً للوقاية من المخاطر يواكب الأداة طوال حياتها، من التصميم إلى الاستعمال.\n\nوستُنظَّم المراقبة حسب المستويات والفئات، ويمكن أن تتطور مع التكنولوجيا. كما يضع النص مبادئ أخلاقية، وينص على مسؤولية من لا يحترمون التزاماتهم المتعلقة بالسلامة، عندما ينتج عن ذلك خطر أو عواقب جسيمة. ويخصص جزءاً للتعاون الدولي.\n\nوتبقى أمور كثيرة مجهولة: تعريف الذكاء الاصطناعي «الأساسي»، وقيمة العقوبات، ووضع الشركات الأجنبية، وتاريخ التطبيق. وكانت الصين تعتمد إلى الآن قواعد محددة، حول الذكاء الاصطناعي التوليدي منذ 2023، وحول وسم المحتويات منذ 2025. وسيأتي هذا القانون فوقها.\n\nولم يُعتمد أي شيء بعد. وتنتهي الدورة يوم الخميس 31 دجنبر، ويمر المشروع عادة بثلاث قراءات. وفي المغرب، تُعد الحكومة أيضاً مشروع قانون لسنة 2027، بقواعد أكثر صرامة في الصحة والتعليم والعدل، وتقول إنها تستلهم أساساً النموذج الأوروبي."
+   },
+   "k": {
+    "fr": [
+     "81 articles et six chapitres",
+     "Règles spéciales pour les IA jugées essentielles",
+     "Première lecture : rien n'est encore adopté"
+    ],
+    "en": [
+     "81 articles and six chapters",
+     "Special rules for AI systems deemed key",
+     "First reading: nothing adopted yet"
+    ],
+    "ar": [
+     "81 مادة وستة فصول",
+     "قواعد خاصة بالأنظمة التي تُعد أساسية",
+     "قراءة أولى: لم يُعتمد شيء بعد"
+    ]
+   }
+  },
+  {
+   "slug": "2026-12-28-cyberattaques-et-ia-les-banques-marocaines-sont-elles-pretes",
+   "type": "analyse",
+   "c": "maroc",
+   "d": "2026-12-28",
+   "tag": {
+    "fr": "Décryptage",
+    "en": "Analysis",
+    "ar": "تحليل"
+   },
+   "r": {
+    "fr": "",
+    "en": "",
+    "ar": ""
+   },
+   "t": {
+    "fr": "Cyberattaques et IA : les banques marocaines sont-elles prêtes ?",
+    "en": "Cyberattacks and AI: are Moroccan banks ready?",
+    "ar": "الهجمات السيبرانية والذكاء الاصطناعي: هل الأبناك المغربية مستعدة؟"
+   },
+   "s": {
+    "fr": "Bank Al-Maghrib vient de s'allier à la Défense nationale pour protéger les banques. Ce que prévoit l'accord, ce que l'IA change pour les fraudeurs, et ce que chaque client peut faire.",
+    "en": "Bank Al-Maghrib has just joined forces with the National Defence Administration to protect banks. What the agreement provides for, what AI changes for fraudsters, and what every customer can do.",
+    "ar": "تحالف بنك المغرب للتو مع إدارة الدفاع الوطني لحماية الأبناك. ماذا يتضمن الاتفاق، وما الذي يغيره الذكاء الاصطناعي لدى المحتالين، وما الذي يمكن لكل زبون أن يفعله."
+   },
+   "x": {
+    "fr": "Le 23 décembre, à Rabat, la banque centrale et l'Administration de la défense nationale ont signé une convention pour mieux protéger les banques. Le même mois, des établissements ont été attaqués au Bangladesh et des sociétés de paiement en Chine, avec l'aide de l'IA selon les médias. Le Maroc est-il prêt ? Les règles se mettent en place, mais les plus importantes ne s'appliqueront qu'en 2028.\n\n## Ce que prévoit l'accord du 23 décembre\n\nLa convention a été signée par Abdellatif Jouahri, wali de Bank Al-Maghrib, et Abdeltif Loudyi, ministre délégué chargé de la Défense nationale. Le directeur de la DGSSI, l'autorité qui veille sur la sécurité informatique du pays, était présent.\n\nElle repose sur trois idées :\n\n- **Partager l'alerte** : les informations sur les menaces qui visent les banques circuleront dans un cadre officiel.\n- **Réagir ensemble** : les mesures de prévention et de correction seront coordonnées.\n- **Former** : les employés des banques, mais aussi leurs clients, seront sensibilisés.\n\nLe texte, tel que présenté par la presse, ne parle pas d'intelligence artificielle. Mais il arrive au moment où elle change le travail des fraudeurs.\n\n## Ce que l'IA change pour les fraudeurs\n\nUn faux message bien écrit prenait du temps. Ce n'est plus le cas. Des chercheurs de Berlin, de Bochum et de l'Inria ont envoyé de faux e-mails à environ 7 700 personnes, dans le cadre d'une expérience. Quand une IA adaptait le message à chaque destinataire, 10 % ont cliqué sur le lien, contre environ 4 % pour un message identique pour tous.\n\nLe coût est de l'ordre de 0,03 dollar par e-mail. Les messages personnalisés par des humains marchaient encore mieux, mais ils sont trop longs à écrire pour viser des milliers de personnes. C'est donc surtout la quantité qui change.\n\nLes banques craignent aussi des agents IA, c'est-à-dire des programmes qui enchaînent des actions seuls. Un dirigeant bancaire marocain, cité par Médias24, redoute qu'ils s'installent dans un système sans être repérés. L'IA sert aussi à se défendre : elle peut signaler un virement inhabituel avant qu'il parte.\n\n## La fraude au Maroc en chiffres\n\nLe bilan 2026 de la DGSN donne la mesure du problème :\n\n- **995 affaires** de fraude bancaire et numérique traitées dans l'année ;\n- **17 835 affaires** de cybercriminalité et de chantage en ligne, soit 28 % de plus qu'en 2025 ;\n- **27,7 millions de dirhams** volés sur des comptes piratés, mais sur quatre ans.\n\nLa police cite surtout le hameçonnage, par message ou par téléphone : on se fait passer pour une banque ou un service connu afin d'obtenir des codes. Elle ne précise pas dans combien de cas l'IA a été utilisée. Il serait donc faux d'attribuer toute la hausse à cette technologie.\n\n## Des règles plus strictes, mais en 2028\n\nLe 5 novembre, Bank Al-Maghrib a adopté une directive sur la « résilience opérationnelle numérique », c'est-à-dire la capacité à continuer de fonctionner malgré une panne ou une attaque. Elle demande notamment :\n\n- de signaler un incident majeur dans les quatre heures après l'avoir classé comme tel, et au plus tard 24 heures après l'avoir détecté ;\n- d'organiser un exercice de crise chaque année ;\n- de prévoir une solution de remplacement pour les fournisseurs essentiels.\n\nLes banques ont jusqu'à mai 2028 pour s'y conformer. L'Europe a pris environ trois ans d'avance avec des exigences proches, note Alyaoum24.\n\nTout ne part pas de zéro. Les banques doivent tester leurs défenses contre les intrusions depuis 2016. Et le système qui traite les gros paiements entre banques a été disponible 99,73 % du temps en 2025, un peu moins qu'en 2024. Mais la banque centrale a aussi sanctionné dix établissements en 2025, dont six banques, pour des manquements qui comprenaient des failles dans la gestion de la cybersécurité.\n\nL'enjeu dépasse les banques. À partir de janvier 2027, les aides sociales directes doivent être versées à plus de 4 millions de ménages. Une panne au mauvais moment toucherait d'abord ceux qui ont le moins d'épargne.\n\n## Que peut faire un client ?\n\nLa convention promet de la sensibilisation. En attendant, quelques réflexes limitent déjà les risques :\n\n- **Ne donnez jamais un code** reçu par SMS, même à quelqu'un qui dit appeler de votre banque.\n- **Raccrochez et rappelez** le numéro imprimé sur votre carte ou affiché en agence. Une voix familière ne prouve plus rien.\n- **Méfiez-vous d'un message très précis** : citer votre nom, votre ville ou votre employeur est devenu facile.\n- **Activez les alertes** de votre application bancaire et contrôlez vos opérations.\n- **En cas de doute, prévenez vite** votre banque. La plateforme E-Blagh de la police permet de signaler un contenu illicite en ligne ; elle a reçu 9 862 signalements en 2026.\n\nMédias24 conseille aussi de garder chez soi 500 à 1 000 dirhams en espèces, pour tenir en cas de panne des paiements.\n\n## Prêt, ou presque\n\nLe Maroc a désormais un cadre, un calendrier et une coopération officielle entre la banque centrale et la défense. Il lui manque encore des chiffres publics sur le rôle de l'IA dans les fraudes, et des règles déjà en vigueur. D'ici 2028, la meilleure protection restera un mélange de technique et de prudence : des banques qui s'entraînent, et des clients qui prennent le temps de vérifier.",
+    "en": "On 23 December, in Rabat, the central bank and the National Defence Administration signed an agreement to better protect banks. In the same month, banks were attacked in Bangladesh and payment firms in China, with the help of AI according to the media. Is Morocco ready? The rules are being put in place, but the most important ones will only apply in 2028.\n\n## What the 23 December agreement provides for\n\nThe agreement was signed by Abdellatif Jouahri, governor of Bank Al-Maghrib, and Abdeltif Loudyi, minister delegate in charge of National Defence. The head of the DGSSI, the authority that oversees the country's IT security, was present.\n\nIt rests on three ideas:\n\n- **Share the alert**: information on threats targeting banks will circulate within an official framework.\n- **React together**: preventive and corrective measures will be coordinated.\n- **Train**: bank employees, but also their customers, will be made more aware.\n\nThe text, as presented by the press, does not mention artificial intelligence. But it comes at a time when AI is changing how fraudsters work.\n\n## What AI changes for fraudsters\n\nA well-written fake message used to take time. That is no longer the case. Researchers from Berlin, Bochum and Inria sent fake emails to about 7,700 people as part of an experiment. When an AI adapted the message to each recipient, 10% clicked the link, against about 4% for a message that was the same for everyone.\n\nThe cost is around 0.03 dollars per email. Messages personalised by humans worked even better, but they take too long to write to target thousands of people. So it is mainly the quantity that changes.\n\nBanks also fear AI agents, meaning programs that carry out a series of actions on their own. A Moroccan bank executive quoted by Médias24 worries that they could settle into a system without being spotted. AI is also used for defence: it can flag an unusual transfer before it goes out.\n\n## Fraud in Morocco in figures\n\nThe DGSN's 2026 review shows the scale of the problem:\n\n- **995 cases** of banking and digital fraud handled during the year;\n- **17,835 cases** of cybercrime and online blackmail, 28% more than in 2025;\n- **27.7 million dirhams** stolen from hacked accounts, but over four years.\n\nThe police mainly mention phishing, by message or by phone: someone poses as a bank or a well-known service to obtain codes. They do not say in how many cases AI was used. It would therefore be wrong to attribute the whole rise to this technology.\n\n## Stricter rules, but in 2028\n\nOn 5 November, Bank Al-Maghrib adopted a directive on \"digital operational resilience\", meaning the ability to keep working despite an outage or an attack. Among other things, it requires banks:\n\n- to report a major incident within four hours of classifying it as such, and no later than 24 hours after detecting it;\n- to hold a crisis exercise every year;\n- to plan a replacement solution for essential suppliers.\n\nBanks have until May 2028 to comply. Europe is about three years ahead with similar requirements, notes Alyaoum24.\n\nThey are not starting from scratch. Banks have had to test their defences against intrusions since 2016. And the system that handles large payments between banks was available 99.73% of the time in 2025, slightly less than in 2024. But the central bank also sanctioned ten institutions in 2025, including six banks, for breaches that included flaws in how cybersecurity was managed.\n\nThe stakes go beyond banks. From January 2027, direct social aid is due to be paid to more than 4 million households. An outage at the wrong time would first hit those with the least savings.\n\n## What can a customer do?\n\nThe agreement promises awareness campaigns. In the meantime, a few habits already limit the risks:\n\n- **Never give out a code** received by text message, even to someone who says they are calling from your bank.\n- **Hang up and call back** the number printed on your card or displayed at your branch. A familiar voice no longer proves anything.\n- **Be wary of a very precise message**: quoting your name, your city or your employer has become easy.\n- **Turn on alerts** in your banking app and check your transactions.\n- **If in doubt, quickly tell** your bank. The police platform E-Blagh lets you report illegal content online; it received 9,862 reports in 2026.\n\nMédias24 also advises keeping 500 to 1,000 dirhams in cash at home, to get by if payments go down.\n\n## Ready, or almost\n\nMorocco now has a framework, a timetable and official cooperation between the central bank and the defence administration. It still lacks public figures on the role of AI in fraud, and rules that are already in force. Until 2028, the best protection will remain a mix of technology and caution: banks that train, and customers who take the time to check.",
+    "ar": "يوم 23 دجنبر بالرباط، وقع البنك المركزي وإدارة الدفاع الوطني اتفاقية لحماية الأبناك بشكل أفضل. وفي الشهر نفسه، تعرضت أبناك في بنغلاديش وشركات أداء في الصين لهجمات استُعمل فيها الذكاء الاصطناعي حسب وسائل الإعلام. فهل المغرب مستعد؟ القواعد في طور الإرساء، لكن أهمها لن يُطبق إلا في 2028.\n\n## ماذا يتضمن اتفاق 23 دجنبر؟\n\nوقع الاتفاقية عبد اللطيف الجواهري، والي بنك المغرب، وعبد اللطيف لوديي، الوزير المنتدب المكلف بإدارة الدفاع الوطني. وحضر التوقيع المدير العام لمديرية DGSSI، وهي السلطة التي تسهر على أمن نظم المعلومات في البلاد.\n\nوتقوم الاتفاقية على ثلاث أفكار:\n\n- **تقاسم الإنذار**: ستُتداول المعلومات حول التهديدات التي تستهدف الأبناك في إطار رسمي.\n- **التحرك المشترك**: سيتم تنسيق التدابير الوقائية والتصحيحية.\n- **التكوين**: ستشمل التوعية موظفي الأبناك وزبائنها أيضاً.\n\nولا يذكر النص، كما قدمته الصحافة، الذكاء الاصطناعي. لكنه يأتي في وقت يغير فيه هذا الأخير طريقة عمل المحتالين.\n\n## ما الذي يغيره الذكاء الاصطناعي لدى المحتالين؟\n\nكانت كتابة رسالة احتيالية متقنة تتطلب وقتاً. ولم يعد الأمر كذلك. فقد أرسل باحثون من برلين وبوخوم ومعهد Inria رسائل إلكترونية مزيفة إلى نحو 7700 شخص في إطار تجربة. وعندما كان الذكاء الاصطناعي يكيّف الرسالة مع كل متلقٍّ، نقر 10% على الرابط، مقابل نحو 4% عندما كانت الرسالة واحدة للجميع.\n\nوتبلغ الكلفة نحو 0,03 دولار لكل رسالة. وكانت الرسائل التي خصصها البشر أكثر فعالية، لكن كتابتها تستغرق وقتاً طويلاً لا يسمح باستهداف آلاف الأشخاص. فالذي يتغير إذن هو الكمية أساساً.\n\nوتخشى الأبناك أيضاً وكلاء الذكاء الاصطناعي، أي برامج تنفذ سلسلة من الأعمال بمفردها. ويتخوف مسؤول بنكي مغربي، نقلت عنه Médias24، من أن تستقر داخل نظام دون أن تُرصد. ويُستعمل الذكاء الاصطناعي في الدفاع أيضاً: إذ يمكنه التنبيه إلى تحويل غير معتاد قبل تنفيذه.\n\n## الاحتيال في المغرب بالأرقام\n\nتعطي حصيلة المديرية العامة للأمن الوطني لسنة 2026 فكرة عن حجم المشكلة:\n\n- **995 قضية** احتيال بنكي ورقمي عولجت خلال السنة؛\n- **17 835 قضية** تتعلق بالجريمة السيبرانية والابتزاز عبر الإنترنت، أي بزيادة 28% مقارنة بسنة 2025؛\n- **27,7 مليون درهم** سُرقت من حسابات مخترقة، لكن على مدى أربع سنوات.\n\nوتشير الشرطة أساساً إلى التصيد الاحتيالي، عبر الرسائل أو الهاتف: ينتحل المحتال صفة بنك أو خدمة معروفة للحصول على الرموز. ولا توضح في كم حالة استُعمل الذكاء الاصطناعي. وسيكون من الخطأ إذن نسب الارتفاع كله إلى هذه التكنولوجيا.\n\n## قواعد أكثر صرامة، لكن في 2028\n\nيوم 5 نونبر، اعتمد بنك المغرب توجيهاً حول «الصمود التشغيلي الرقمي»، أي القدرة على مواصلة العمل رغم عطل أو هجوم. ويطلب التوجيه خصوصاً:\n\n- التصريح بأي حادث كبير خلال أربع ساعات من تصنيفه كذلك، وفي أجل أقصاه 24 ساعة بعد اكتشافه؛\n- تنظيم تمرين على تدبير الأزمات كل سنة؛\n- توفير حل بديل عن المزودين الأساسيين.\n\nوأمام الأبناك مهلة إلى غاية ماي 2028 للامتثال. ويشير موقع Alyaoum24 إلى أن أوروبا سبقت إلى تطبيق متطلبات قريبة من هذه بنحو ثلاث سنوات.\n\nولا تنطلق الأبناك من الصفر. فهي ملزمة باختبار دفاعاتها ضد الاختراق منذ 2016. وكان النظام الذي يعالج الأداءات الكبيرة بين الأبناك متاحاً بنسبة 99,73% من الوقت سنة 2025، أي أقل بقليل من 2024. لكن البنك المركزي عاقب أيضاً عشر مؤسسات سنة 2025، منها ستة أبناك، بسبب مخالفات شملت نقائص في تدبير الأمن السيبراني.\n\nوالرهان يتجاوز الأبناك. فابتداءً من يناير 2027، يُنتظر أن يُصرف الدعم الاجتماعي المباشر لأكثر من 4 ملايين أسرة. وأي عطل في وقت غير مناسب سيمس أولاً من يملكون أقل قدر من المدخرات.\n\n## ماذا يمكن للزبون أن يفعل؟\n\nتعد الاتفاقية بحملات توعية. وفي انتظار ذلك، هناك عادات بسيطة تحد من المخاطر:\n\n- **لا تعطِ أبداً رمزاً** توصلت به عبر رسالة قصيرة، حتى لمن يقول إنه يتصل من بنكك.\n- **أنهِ المكالمة واتصل بنفسك** بالرقم المطبوع على بطاقتك أو المعلن في وكالتك. فالصوت المألوف لم يعد يثبت شيئاً.\n- **احذر من رسالة دقيقة جداً**: ذكر اسمك أو مدينتك أو مشغلك صار سهلاً.\n- **فعّل التنبيهات** في تطبيقك البنكي وراقب عملياتك.\n- **عند الشك، أخبر بنكك بسرعة**. وتتيح منصة «إبلاغ» التابعة للشرطة التبليغ عن محتوى غير قانوني على الإنترنت، وقد توصلت بـ9862 تبليغاً في 2026.\n\nوتنصح Médias24 أيضاً بالاحتفاظ في المنزل بمبلغ بين 500 و1000 درهم نقداً، لتدبير الأمور في حالة تعطل الأداءات.\n\n## مستعد، أو يكاد\n\nصار للمغرب إطار وجدول زمني وتعاون رسمي بين البنك المركزي وإدارة الدفاع الوطني. وما زالت تنقصه أرقام عمومية حول دور الذكاء الاصطناعي في الاحتيال، وقواعد دخلت فعلاً حيز التنفيذ. وإلى غاية 2028، ستبقى أفضل حماية مزيجاً من التقنية والحذر: أبناك تتدرب، وزبائن يأخذون الوقت الكافي للتحقق."
+   },
+   "u": [
+    [
+     "Médias24",
+     "https://medias24.com/2026/12/27/le-maroc-est-il-pret-a-faire-face-a-une-cyberattaque-majeure-1807462"
+    ],
+    [
+     "TelQuel",
+     "https://telquel.ma/instant-t/2026/12/23/bank-al-maghrib-et-ladministration-de-la-defense-sallient-pour-proteger-les-banques-des-cyberattaques_2024303"
+    ],
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/12/352604/bank-al-maghrib-national-defense-administration-sign-cybersecurity-agreement/"
+    ],
+    [
+     "Alyaoum24",
+     "https://fr.alyaoum24.com/accueil/68895.html"
+    ],
+    [
+     "Le Matin",
+     "https://lematin.ma/nation/criminalite-au-maroc-945-des-affaires-elucidees/382503"
+    ],
+    [
+     "Le7tv (bilan de la DGSN)",
+     "https://fr.le7tv.ma/2026/12/22/bilan-annuel-de-la-direction-generale-de-la-surete-nationale-au-titre-de-lannee-2026/"
+    ],
+    [
+     "TU Berlin / USENIX Security (étude)",
+     "https://mlsec.org/docs/2026-sec.pdf"
+    ],
+    [
+     "BIFOLD",
+     "https://www.bifold.berlin/news-events/news/view/news-detail/ai-goes-phishing"
+    ],
+    [
+     "Business Recorder / Reuters",
+     "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+    ],
+    [
+     "Business Standard",
+     "https://www.business-standard.com/world-news/bangladesh-banks-suspend-digital-services-after-ai-driven-cyberattacks-126122300662_1.html"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-27-puces-ia-donald-trump-ne-signera-pas-la-loi-mais-la-laisse-entrer-en-v",
+   "c": "monde",
+   "d": "2026-12-27",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "t": {
+    "fr": "Puces IA : Donald Trump ne signera pas la loi, mais la laisse entrer en vigueur",
+    "en": "AI chips: Trump will not sign the bill, but will let it become law",
+    "ar": "رقائق الذكاء الاصطناعي: ترامب لن يوقع القانون لكنه سيتركه يدخل حيز التنفيذ"
+   },
+   "s": {
+    "fr": "Nouveau revirement : trois jours après avoir promis de signer, le président américain y renonce. Il juge le texte inutile et mauvais pour les relations avec la Chine, mais ne le bloque pas. Les puces les plus avancées de Nvidia seraient interdites d'exportation vers ce pays.",
+    "en": "Another reversal: three days after promising to sign, the US president has backed out. He calls the bill unnecessary and bad for relations with China, but is not blocking it. Nvidia's most advanced chips would be barred from export to the country.",
+    "ar": "تراجع جديد: بعد ثلاثة أيام من وعده بالتوقيع، عدل الرئيس الأمريكي عن ذلك. ويعتبر النص غير ضروري ومضراً بالعلاقات مع الصين، لكنه لا يعرقله. وسيُمنع تصدير رقائق Nvidia الأكثر تقدماً إلى هذا البلد."
+   },
+   "u": [
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    ],
+    [
+     "AI Weekly",
+     "https://aiweekly.co/ai-news-today"
+    ]
+   ],
+   "x": {
+    "fr": "Donald Trump l'a annoncé dimanche sur un réseau social. Selon lui, les lois actuelles suffisent, et ce texte poussera Pékin à fabriquer plus vite ses propres puces, tout en pénalisant les agriculteurs américains. Aux États-Unis, un texte voté peut devenir une loi sans la signature du président. Selon AI Weekly, ce sera le cas le 2 janvier.\n\nLa loi range les puces en deux groupes. Pour les plus puissantes, comme la gamme Blackwell de Nvidia, le ministère du Commerce ne pourra plus accorder d'autorisation de vente aux entreprises chinoises. Pour des modèles plus anciens, comme le H200, il le pourra, à condition de prévenir le Congrès 15 jours avant.\n\nLe texte vise aussi les contournements. Il limite l'accès des sociétés chinoises à ces puces par le cloud, c'est-à-dire par la location à distance, et impose un suivi des puces expédiées à l'étranger. La Chambre l'avait approuvé par 331 voix contre 0, après un vote unanime du Sénat.\n\nPékin a promis des contre-mesures et étudierait des limites sur ses terres rares. Pour les pays qui projettent des centres de données, dont le Maroc, le suivi des puces exportées et une éventuelle riposte chinoise sont les deux points à surveiller.",
+    "en": "Donald Trump announced it on social media on Sunday. In his view, existing laws are enough, and this one will push Beijing to make its own chips faster while hurting American farmers. In the United States, a bill passed by Congress can become law without the president's signature. According to AI Weekly, that will happen on 2 January.\n\nThe law sorts chips into two groups. For the most powerful, such as Nvidia's Blackwell range, the Commerce Department will no longer be able to grant export licences for Chinese companies. For older models, such as the H200, it can, provided it gives Congress 15 days' notice.\n\nThe text also targets workarounds. It limits Chinese companies' access to these chips through the cloud, meaning remote rental, and requires chips shipped abroad to be tracked. The House had approved it by 331 votes to 0, after a unanimous vote in the Senate.\n\nBeijing has promised countermeasures and is said to be considering limits on its rare earths. For countries planning data centres, Morocco among them, the tracking of exported chips and a possible Chinese response are the two points to watch.",
+    "ar": "أعلن دونالد ترامب ذلك يوم الأحد على شبكة اجتماعية. وهو يرى أن القوانين الحالية كافية، وأن هذا النص سيدفع بكين إلى صنع رقائقها بوتيرة أسرع، وسيضر بالمزارعين الأمريكيين. وفي الولايات المتحدة، يمكن لنص صوّت عليه الكونغرس أن يصبح قانوناً دون توقيع الرئيس. وحسب AI Weekly، سيحدث ذلك يوم 2 يناير.\n\nويقسم القانون الرقائق إلى مجموعتين. فبالنسبة إلى الأقوى، مثل سلسلة Blackwell من Nvidia، لن تستطيع وزارة التجارة منح تراخيص بيعها للشركات الصينية. أما النماذج الأقدم، مثل H200، فيمكنها ذلك بشرط إخبار الكونغرس قبل 15 يوماً.\n\nويستهدف النص أيضاً طرق الالتفاف. فهو يحد من وصول الشركات الصينية إلى هذه الرقائق عبر السحابة، أي بالكراء عن بعد، ويفرض تتبع الرقائق المرسلة إلى الخارج. وكان مجلس النواب قد وافق عليه بـ331 صوتاً مقابل لا شيء، بعد تصويت مجلس الشيوخ بالإجماع.\n\nوقد وعدت بكين بتدابير مضادة، ويُقال إنها تدرس قيوداً على معادنها الأرضية النادرة. وبالنسبة إلى البلدان التي تخطط لمراكز بيانات، ومنها المغرب، هناك نقطتان ينبغي متابعتهما: تتبع الرقائق المصدَّرة، ورد صيني محتمل."
+   },
+   "k": {
+    "fr": [
+     "Pas de signature, mais pas de blocage non plus",
+     "Les puces Blackwell de Nvidia interdites de vente à la Chine",
+     "Entrée en vigueur attendue le 2 janvier"
+    ],
+    "en": [
+     "No signature, but no veto either",
+     "Nvidia's Blackwell chips barred from sale to China",
+     "Expected to become law on 2 January"
+    ],
+    "ar": [
+     "لا توقيع، لكن لا عرقلة أيضاً",
+     "منع بيع رقائق Blackwell من Nvidia للصين",
+     "يُرتقب أن يصبح قانوناً يوم 2 يناير"
+    ]
+   }
+  },
+  {
    "slug": "2026-12-27-ia-les-5-faits-marquants-de-la-semaine-de-rabat-a-pekin",
    "type": "analyse",
    "c": "maroc",
@@ -116,6 +301,58 @@
      "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html"
     ]
    ]
+  },
+  {
+   "slug": "2026-12-26-sondage-europeens-et-americains-se-mefient-des-entreprises-d-ia",
+   "c": "monde",
+   "d": "2026-12-26",
+   "r": {
+    "fr": "Europe et États-Unis",
+    "en": "Europe and United States",
+    "ar": "أوروبا والولايات المتحدة"
+   },
+   "t": {
+    "fr": "Sondage : Européens et Américains se méfient des entreprises d'IA",
+    "en": "Poll: Europeans and Americans distrust AI companies",
+    "ar": "استطلاع: الأوروبيون والأمريكيون لا يثقون في شركات الذكاء الاصطناعي"
+   },
+   "s": {
+    "fr": "Dans six pays occidentaux, 62 à 80 % des personnes interrogées ne font pas ou peu confiance aux entreprises d'IA pour agir de façon responsable. La plupart ne veulent pas arrêter l'IA, mais la ralentir, selon une enquête YouGov.",
+    "en": "In six Western countries, 62% to 80% of people surveyed have little or no confidence that AI companies will act responsibly. Most do not want to stop AI, but to slow it down, according to a YouGov survey.",
+    "ar": "في ستة بلدان غربية، لا يثق ما بين 62% و80% من المستجوبين، أو يثقون قليلاً فقط، في تصرف شركات الذكاء الاصطناعي بمسؤولية. ولا يريد معظمهم إيقاف الذكاء الاصطناعي بل إبطاءه، حسب استطلاع لـYouGov."
+   },
+   "u": [
+    [
+     "Startup Fortune",
+     "https://startupfortune.com/yougov-finds-deep-distrust-of-ai-companies-in-six-western-countries/"
+    ],
+    [
+     "Complete AI Training",
+     "https://completeaitraining.com/news/western-public-opinion-towards-ai-is-defined-by-distrust/"
+    ]
+   ],
+   "x": {
+    "fr": "L'enquête a été menée en décembre en France, en Allemagne, en Italie, au Danemark, au Royaume-Uni et aux États-Unis. Selon le pays, 39 à 53 % des habitants se disent pessimistes sur les effets de l'IA dans la société, contre 17 à 24 % d'optimistes. Les comptes rendus consultés ne donnent pas le nombre de personnes interrogées.\n\nL'option la plus choisie partout est de continuer à développer l'IA, mais plus lentement : 54 à 61 % des réponses. Les entreprises du secteur sont jugées trop peu réglementées par 49 % des Français et 71 % des Britanniques.\n\nLes inquiétudes sont surtout concrètes. Pour 57 à 62 % des sondés, l'IA évoque d'abord la vie quotidienne, le travail et la société. La peur d'une menace pour l'humanité vient loin derrière, avec 12 à 17 %. Seuls 4 à 12 % pensent qu'elle a de bonnes chances de renforcer la liberté et la démocratie.\n\nLe Maroc ne fait pas partie de l'enquête, et ses habitants utilisent encore moins l'IA que la moyenne mondiale. Mais ces opinions pèsent sur les règles européennes, dont Rabat dit s'inspirer pour sa future loi. Autre enseignement, tiré d'une enquête britannique de septembre : les utilisateurs quotidiens sont plus optimistes, mais demandent aussi plus de règles.",
+    "en": "The survey was carried out in December in France, Germany, Italy, Denmark, the United Kingdom and the United States. Depending on the country, 39% to 53% of people say they are pessimistic about AI's effects on society, against 17% to 24% who are optimistic. The reports consulted do not give the number of people surveyed.\n\nThe most popular option everywhere is to keep developing AI, but more slowly: 54% to 61% of answers. Companies in the sector are seen as too lightly regulated by 49% of French people and 71% of Britons.\n\nThe worries are mostly practical. For 57% to 62% of respondents, AI first brings to mind daily life, work and society. Fear of a threat to humanity comes far behind, at 12% to 17%. Only 4% to 12% think it is fairly likely to strengthen freedom and democracy.\n\nMorocco is not part of the survey, and its people still use AI less than the world average. But these opinions weigh on European rules, which Rabat says are a model for its future law. Another lesson, from a British survey in September: daily users are more optimistic, but also ask for more rules.",
+    "ar": "أُنجز الاستطلاع في دجنبر في فرنسا وألمانيا وإيطاليا والدنمارك والمملكة المتحدة والولايات المتحدة. وحسب البلد، يقول ما بين 39% و53% من السكان إنهم متشائمون بشأن آثار الذكاء الاصطناعي في المجتمع، مقابل 17% إلى 24% من المتفائلين. ولا تذكر التقارير التي اطلعنا عليها عدد المستجوبين.\n\nوالخيار الأكثر انتشاراً في كل البلدان هو مواصلة تطوير الذكاء الاصطناعي لكن بوتيرة أبطأ، بنسبة 54% إلى 61%. ويرى 49% من الفرنسيين و71% من البريطانيين أن شركات القطاع لا تخضع لما يكفي من القواعد.\n\nوالمخاوف ملموسة في الغالب. فبالنسبة إلى 57% إلى 62% من المستجوبين، يحيل الذكاء الاصطناعي أولاً على الحياة اليومية والعمل والمجتمع. أما الخوف من تهديد للبشرية فيأتي بعيداً، بنسبة 12% إلى 17%. ولا يعتقد سوى 4% إلى 12% أن من المرجح إلى حد ما أن يعزز الحرية والديمقراطية.\n\nوالمغرب غير مشمول بالاستطلاع، وما زال سكانه يستعملون الذكاء الاصطناعي أقل من المتوسط العالمي. لكن هذه الآراء تؤثر في القواعد الأوروبية، التي تقول الرباط إنها تستلهمها في قانونها المقبل. وهناك درس آخر من استطلاع بريطاني في شتنبر: المستعملون اليوميون أكثر تفاؤلاً، لكنهم يطالبون أيضاً بمزيد من القواعد."
+   },
+   "k": {
+    "fr": [
+     "62 à 80 % de méfiance envers les entreprises d'IA",
+     "Ralentir plutôt qu'arrêter : l'option préférée partout",
+     "Le travail et le quotidien inquiètent plus que l'apocalypse"
+    ],
+    "en": [
+     "62% to 80% distrust AI companies",
+     "Slow down rather than stop: the top choice everywhere",
+     "Work and daily life worry people more than the apocalypse"
+    ],
+    "ar": [
+     "62% إلى 80% لا يثقون في شركات الذكاء الاصطناعي",
+     "الإبطاء بدل الإيقاف: الخيار المفضل في كل البلدان",
+     "العمل والحياة اليومية يقلقان أكثر من نهاية العالم"
+    ]
+   }
   },
   {
    "slug": "2026-12-26-creer-sa-start-up-d-ia-au-maroc-quelles-aides-et-comment-postuler",
@@ -255,6 +492,58 @@
      "شركة في كل جهة، وفق مشروع وزارة الداخلية",
      "أربع جهات مذكورة، منها الدار البيضاء-سطات والرباط-سلا-القنيطرة",
      "لا ميزانية ولا تاريخ انطلاق معلنان"
+    ]
+   }
+  },
+  {
+   "slug": "2026-12-25-maths-openai-dit-avoir-resolu-en-entier-un-probleme-a-un-million-de-do",
+   "c": "monde",
+   "d": "2026-12-25",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "t": {
+    "fr": "Maths : OpenAI dit avoir résolu en entier un problème à un million de dollars",
+    "en": "Maths: OpenAI says it has fully solved a million-dollar problem",
+    "ar": "الرياضيات: OpenAI تقول إنها حلت بالكامل مسألة بمليون دولار"
+   },
+   "s": {
+    "fr": "L'entreprise a mis en ligne huit nouveaux textes produits par une IA interne. Ils prouveraient la version complète de la conjecture de Birch et Swinnerton-Dyer, l'un des problèmes du millénaire. Aucun mathématicien extérieur ne l'a encore confirmé.",
+    "en": "The company has posted eight new papers produced by an internal AI. They are said to prove the full version of the Birch and Swinnerton-Dyer conjecture, one of the Millennium Problems. No outside mathematician has confirmed this yet.",
+    "ar": "نشرت الشركة ثمانية نصوص جديدة أنتجها ذكاء اصطناعي داخلي. ويُفترض أنها تثبت الصيغة الكاملة لحدسية بيرش وسوينرتون-داير، إحدى مسائل الألفية. ولم يؤكد ذلك بعد أي عالم رياضيات من خارج الشركة."
+   },
+   "u": [
+    [
+     "MLQ.ai",
+     "https://mlq.ai/news/openai-claims-full-birch-and-swinnerton-dyer-proof-leading-term-included/"
+    ],
+    [
+     "JustProved",
+     "https://justproved.com/proofs/birch-swinnerton-dyer"
+    ]
+   ],
+   "x": {
+    "fr": "Cette conjecture porte sur les courbes elliptiques, des objets mathématiques. Elle fait partie des problèmes du millénaire de l'Institut Clay. OpenAI l'a attaquée en deux temps. Le 19 décembre, elle a publié une preuve de la première partie. Les textes datés du 25 décembre ajoutent la formule exacte qui manquait.\n\nLe niveau de vérification n'est pas le même. Pour la première partie, Andrew Sutherland, du MIT, a contrôlé la version écrite pour Lean, un logiciel qui vérifie les démonstrations pas à pas. L'Institut Clay a salué un événement important, en ajoutant que la compréhension humaine devait suivre. Pour la formule complète, aucun contrôle extérieur n'était connu le 27 décembre.\n\nOpenAI reste prudente. Elle présente ces milliers de pages comme des données de recherche brutes, avec des erreurs possibles. Environ 42 % des résultats principaux sont couverts par Lean. Et ce logiciel vérifie le raisonnement, pas que l'énoncé de départ soit le bon.\n\nPour les étudiants et les chercheurs, au Maroc comme ailleurs, le changement est là : produire une preuve devient rapide, la relire reste long. Le modèle utilisé n'est pas accessible au public, et la décision reviendra à la communauté des mathématiciens.",
+    "en": "This conjecture is about elliptic curves, which are mathematical objects. It is one of the Clay Institute's Millennium Problems. OpenAI tackled it in two stages. On 19 December, it published a proof of the first part. The papers dated 25 December add the exact formula that was missing.\n\nThe level of checking is not the same. For the first part, Andrew Sutherland of MIT checked the version written for Lean, software that verifies proofs step by step. The Clay Institute hailed an important event, adding that human understanding had to follow. For the full formula, no outside check was known as of 27 December.\n\nOpenAI remains cautious. It presents these thousands of pages as raw research data that may contain errors. About 42% of the main results are covered by Lean. And the software checks the reasoning, not whether the starting statement is the right one.\n\nFor students and researchers, in Morocco as elsewhere, this is the change: producing a proof is becoming fast, while reviewing it remains slow. The model used is not available to the public, and the verdict will belong to the community of mathematicians.",
+    "ar": "تتعلق هذه الحدسية بالمنحنيات الإهليلجية، وهي كائنات رياضية، وتُعد من مسائل الألفية التي حددها معهد كلاي. وقد عالجتها OpenAI على مرحلتين. ففي 19 دجنبر، نشرت برهاناً على الجزء الأول. وتضيف النصوص المؤرخة في 25 دجنبر الصيغة الدقيقة التي كانت ناقصة.\n\nلكن مستوى التحقق ليس واحداً. فبالنسبة إلى الجزء الأول، راجع أندرو ساذرلاند من معهد MIT النسخة المكتوبة لبرنامج Lean، الذي يتحقق من البراهين خطوة بخطوة. ورحب معهد كلاي بحدث مهم، مضيفاً أن الفهم البشري يجب أن يليه. أما الصيغة الكاملة، فلم يُعرف بشأنها أي تحقق خارجي إلى غاية 27 دجنبر.\n\nوتبقى OpenAI حذرة. فهي تقدم هذه الآلاف من الصفحات على أنها بيانات بحثية خام قد تتضمن أخطاء. ويغطي Lean نحو 42% من النتائج الرئيسية. وهذا البرنامج يتحقق من الاستدلال، لا من صحة صياغة المسألة في الأصل.\n\nوبالنسبة إلى الطلبة والباحثين، في المغرب كما في غيره، يكمن التغيير هنا: إنتاج البرهان صار سريعاً، أما مراجعته فتبقى طويلة. والنموذج المستعمل غير متاح للعموم، والكلمة الأخيرة ستكون لمجتمع علماء الرياضيات."
+   },
+   "k": {
+    "fr": [
+     "Huit textes ajoutés à ceux du 19 décembre",
+     "La formule complète n'a pas été vérifiée par des experts extérieurs",
+     "OpenAI parle de données brutes, avec des erreurs possibles"
+    ],
+    "en": [
+     "Eight papers added to those of 19 December",
+     "The full formula has not been checked by outside experts",
+     "OpenAI calls them raw data that may contain errors"
+    ],
+    "ar": [
+     "ثمانية نصوص أضيفت إلى نصوص 19 دجنبر",
+     "لم يتحقق خبراء خارجيون من الصيغة الكاملة",
+     "OpenAI تتحدث عن بيانات خام قد تتضمن أخطاء"
     ]
    }
   },
@@ -612,6 +901,58 @@
    }
   },
   {
+   "slug": "2026-12-24-sante-a-casablanca-une-ia-apprend-a-reperer-les-maladies-de-la-retine",
+   "c": "maroc",
+   "d": "2026-12-24",
+   "r": {
+    "fr": "Casablanca",
+    "en": "Casablanca",
+    "ar": "الدار البيضاء"
+   },
+   "t": {
+    "fr": "Santé : à Casablanca, une IA apprend à repérer les maladies de la rétine",
+    "en": "Health: in Casablanca, an AI learns to spot diseases of the retina",
+    "ar": "الصحة: في الدار البيضاء، ذكاء اصطناعي يتعلم رصد أمراض الشبكية"
+   },
+   "s": {
+    "fr": "Trois chercheurs de l'Université Hassan II ont conçu un modèle qui analyse des photos du fond de l'œil. Il classe correctement 96 à 98,5 % des images de test. Il n'a pas encore été essayé à l'hôpital.",
+    "en": "Three researchers at Hassan II University have designed a model that analyses photos of the back of the eye. It correctly classifies 96% to 98.5% of test images. It has not yet been tried in a hospital.",
+    "ar": "صمم ثلاثة باحثين من جامعة الحسن الثاني نموذجاً يحلل صور قاع العين. ويصنف النموذج بشكل صحيح ما بين 96% و98,5% من صور الاختبار. ولم يُجرَّب بعد في المستشفى."
+   },
+   "u": [
+    [
+     "Frontiers in Artificial Intelligence",
+     "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1960375/full"
+    ],
+    [
+     "Hespress",
+     "https://www.hespress.com/%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%8A%D8%B1%D8%B5%D8%AF-%D8%A7%D8%B9%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D9%8A%D8%A9-1862390.html"
+    ]
+   ],
+   "x": {
+    "fr": "Le modèle s'appelle CoAtt-SF. Il est signé Manal El Harti, Said Jai Andaloussi et Ouail Ouchetto, de la Faculté des sciences Aïn Chock, et décrit dans la revue Frontiers in Artificial Intelligence. Il combine deux techniques d'analyse d'image : l'une observe les petits détails, l'autre relie des zones éloignées de la photo.\n\nL'équipe l'a testé sur quatre bases publiques. Elles couvrent notamment la rétinopathie diabétique, le glaucome, la cataracte et une atteinte de la macula liée à la myopie, dont le modèle évalue aussi la gravité. Ses erreurs concernent surtout les signes discrets, par exemple un glaucome confondu avec un œil sain.\n\nCes scores demandent de la prudence. Deux des tests portaient sur 41 et 62 images seulement. Les auteurs citent aussi le coût de calcul élevé, l'absence de validation dans des hôpitaux et la protection des données, qui n'a pas été évaluée. Ils voient leur outil comme une aide à la décision, pas comme un remplaçant du médecin.\n\nL'intérêt serait d'aider les ophtalmologues à trier les patients et à repérer ceux qui doivent être vus en priorité. Prochaine étape souhaitée par l'équipe : des essais dans plusieurs centres, avec des images prises par des appareils différents.",
+    "en": "The model is called CoAtt-SF. It is the work of Manal El Harti, Said Jai Andaloussi and Ouail Ouchetto, of the Aïn Chock Faculty of Science, and is described in the journal Frontiers in Artificial Intelligence. It combines two image analysis techniques: one looks at small details, the other links distant areas of the photo.\n\nThe team tested it on four public datasets. They cover diabetic retinopathy, glaucoma, cataract and a macular condition linked to myopia, among others; for the last one, the model also grades severity. Its errors mainly involve subtle signs, for example glaucoma mistaken for a healthy eye.\n\nThese scores call for caution. Two of the tests used only 41 and 62 images. The authors also mention the high computing cost, the lack of validation in hospitals and data protection, which was not assessed. They see their tool as decision support, not as a replacement for the doctor.\n\nThe benefit would be to help ophthalmologists sort patients and spot those who need to be seen first. The next step the team hopes for: trials in several centres, with images taken by different devices.",
+    "ar": "يحمل النموذج اسم CoAtt-SF، وهو من إنجاز منال الحارتي وسعيد جاي الأندلسي ووائل أوشتو من كلية العلوم عين الشق، ونُشر وصفه في مجلة Frontiers in Artificial Intelligence. ويجمع بين تقنيتين لتحليل الصور: الأولى تفحص التفاصيل الصغيرة، والثانية تربط بين مناطق متباعدة من الصورة.\n\nواختبره الفريق على أربع قواعد بيانات عمومية، تشمل خصوصاً اعتلال الشبكية السكري والزرق وإعتام عدسة العين وإصابة في البقعة الصفراء مرتبطة بقصر النظر، يقيّم النموذج أيضاً درجة خطورتها. وتتعلق أخطاؤه أساساً بالعلامات الخفيفة، مثل الخلط بين الزرق وعين سليمة.\n\nوتستدعي هذه النتائج الحذر. فاختباران منها شملا 41 و62 صورة فقط. ويشير الباحثون أيضاً إلى ارتفاع كلفة الحوسبة، وغياب التحقق داخل المستشفيات، وعدم تقييم حماية البيانات. وهم يعتبرون أداتهم وسيلة للمساعدة على اتخاذ القرار، لا بديلاً عن الطبيب.\n\nوتكمن الفائدة المحتملة في مساعدة أطباء العيون على فرز المرضى ورصد من ينبغي فحصهم أولاً. أما الخطوة المقبلة التي يأملها الفريق فهي إجراء تجارب في مراكز متعددة، بصور ملتقطة بأجهزة مختلفة."
+   },
+   "k": {
+    "fr": [
+     "Un modèle conçu à la Faculté des sciences Aïn Chock",
+     "96 à 98,5 % d'images de test bien classées",
+     "Pas encore validé à l'hôpital"
+    ],
+    "en": [
+     "A model designed at the Aïn Chock Faculty of Science",
+     "96% to 98.5% of test images correctly classified",
+     "Not yet validated in hospitals"
+    ],
+    "ar": [
+     "نموذج صُمم في كلية العلوم عين الشق",
+     "تصنيف صحيح لما بين 96% و98,5% من صور الاختبار",
+     "لم يُتحقق منه بعد في المستشفيات"
+    ]
+   }
+  },
+  {
    "slug": "2026-12-24-puces-ia-donald-trump-dit-qu-il-signera-la-loi-contre-la-chine-pekin-p",
    "c": "monde",
    "d": "2026-12-24",
@@ -656,6 +997,62 @@
      "ترامب أعلن عزمه التوقيع، ولم يتأكد ذلك بعد",
      "بكين تدرس قيوداً على المعادن الأرضية النادرة",
      "تمديد الهدنة التجارية ستة أشهر"
+    ]
+   }
+  },
+  {
+   "slug": "2026-12-24-mistral-previent-des-utilisateurs-de-vibe-un-intrus-a-eu-acces-a-leurs",
+   "c": "monde",
+   "d": "2026-12-24",
+   "r": {
+    "fr": "Paris",
+    "en": "Paris",
+    "ar": "باريس"
+   },
+   "t": {
+    "fr": "Mistral prévient des utilisateurs de Vibe : un intrus a eu accès à leurs espaces",
+    "en": "Mistral warns Vibe users that an intruder accessed their workspaces",
+    "ar": "Mistral تحذر مستعملي Vibe: دخيل وصل إلى فضاءات عملهم"
+   },
+   "s": {
+    "fr": "L'intrusion touche des espaces de travail créés les 3 et 4 novembre dans l'assistant Vibe, l'ancien Le Chat. Du code, des fichiers et des mots de passe ont pu être vus. Les utilisateurs concernés ont reçu un e-mail le 24 décembre, 50 jours plus tard.",
+    "en": "The intrusion affects workspaces created on 3 and 4 November in the Vibe assistant, formerly Le Chat. Code, files and passwords may have been seen. The users concerned received an email on 24 December, 50 days later.",
+    "ar": "يهم الاختراق فضاءات عمل أُنشئت يومي 3 و4 نونبر في المساعد Vibe، المعروف سابقاً باسم Le Chat. وربما اطُّلع على شفرات وملفات وكلمات مرور. وتوصل المستعملون المعنيون برسالة إلكترونية يوم 24 دجنبر، أي بعد 50 يوماً."
+   },
+   "u": [
+    [
+     "ActuIA",
+     "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
+    ],
+    [
+     "AI Weekly",
+     "https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4"
+    ],
+    [
+     "Le Nouvelliste Maroc",
+     "https://www.lenouvelliste.ma/mistral-ai-cyberattaque/"
+    ]
+   ],
+   "x": {
+    "fr": "Il s'agit d'environnements isolés, où l'agent de Vibe écrit et teste du code à la place de l'utilisateur. Mistral parle d'un nombre limité d'espaces, sans donner de chiffre. L'entreprise dit ne pas pouvoir préciser ce que chacun contenait ni ce qui a été copié.\n\nElle affirme avoir coupé l'accès en quelques heures et sécurisé ses systèmes. Les espaces créés avant ou après ces deux jours ne seraient pas concernés. Mais elle n'a pas dit quand elle a découvert l'intrusion, ni comment l'intrus est entré. Selon ActuIA, sa page d'alertes de sécurité ne mentionnait pas l'incident au 27 décembre.\n\nLe point sensible est GitHub, le site où les développeurs rangent leur code. Chaque espace reçoit une clé qui permet de lire certains projets et d'y ajouter du code. Rien ne montre publiquement que cette clé a été utilisée.\n\nMistral est bien connue au Maroc, où elle a travaillé avec l'État sur des outils en darija. Si vous avez utilisé Vibe pour coder début novembre, changez les mots de passe et les clés que vous y aviez mis, puis surveillez vos comptes. Plus largement, mieux vaut ne jamais laisser un mot de passe dans un outil d'IA.",
+    "en": "These are isolated environments where Vibe's agent writes and tests code on the user's behalf. Mistral speaks of a limited number of workspaces, without giving a figure. The company says it cannot specify what each one contained or what was copied.\n\nIt says it cut off the access within hours and secured its systems. Workspaces created before or after those two days are reportedly not affected. But it has not said when it discovered the intrusion, or how the intruder got in. According to ActuIA, its security advisory page did not mention the incident as of 27 December.\n\nThe sensitive point is GitHub, the site where developers store their code. Each workspace receives a key that can read certain projects and add code to them. Nothing publicly shows that this key was used.\n\nMistral is well known in Morocco, where it has worked with the state on tools in Darija. If you used Vibe for coding in early November, change the passwords and keys you had put there, then watch your accounts. More broadly, it is best never to leave a password in an AI tool.",
+    "ar": "يتعلق الأمر ببيئات معزولة يكتب فيها وكيل Vibe الشفرة ويختبرها نيابة عن المستعمل. وتتحدث Mistral عن عدد محدود من الفضاءات دون تقديم رقم. وتقول الشركة إنها لا تستطيع تحديد ما كان يحتويه كل فضاء ولا ما تم نسخه.\n\nوتؤكد أنها أوقفت الوصول خلال ساعات وأمّنت أنظمتها، وأن الفضاءات المنشأة قبل هذين اليومين أو بعدهما غير معنية. لكنها لم تقل متى اكتشفت الاختراق، ولا كيف دخل الشخص المجهول. وحسب ActuIA، لم تكن صفحة التنبيهات الأمنية للشركة تشير إلى الحادث إلى غاية 27 دجنبر.\n\nوالنقطة الحساسة هي GitHub، الموقع الذي يحفظ فيه المطورون شفراتهم. فكل فضاء يتوصل بمفتاح يسمح بقراءة بعض المشاريع وإضافة شفرة إليها. ولا شيء يُظهر علناً أن هذا المفتاح قد استُعمل.\n\nوMistral معروفة جيداً في المغرب، حيث اشتغلت مع الدولة على أدوات بالدارجة. وإذا كنت قد استعملت Vibe للبرمجة في بداية نونبر، فغيّر كلمات المرور والمفاتيح التي وضعتها فيه، ثم راقب حساباتك. وبصفة عامة، من الأفضل ألا تترك أبداً كلمة مرور في أداة ذكاء اصطناعي."
+   },
+   "k": {
+    "fr": [
+     "Espaces créés les 3 et 4 novembre concernés",
+     "Code, fichiers et mots de passe peut-être exposés",
+     "Changer ses mots de passe et surveiller ses comptes"
+    ],
+    "en": [
+     "Workspaces created on 3 and 4 November affected",
+     "Code, files and passwords possibly exposed",
+     "Change your passwords and watch your accounts"
+    ],
+    "ar": [
+     "الفضاءات المنشأة يومي 3 و4 نونبر معنية",
+     "شفرات وملفات وكلمات مرور ربما انكشفت",
+     "تغيير كلمات المرور ومراقبة الحسابات"
     ]
    }
   },
@@ -756,6 +1153,58 @@
      "إدماج الأمن منذ تصميم الخدمات العمومية",
      "أدوات لإخفاء الهوية من أجل استعمال أكثر أماناً للذكاء الاصطناعي",
      "لا جدول زمني ولا ميزانية في التقرير المعتمد"
+    ]
+   }
+  },
+  {
+   "slug": "2026-12-24-chine-des-pirates-aides-par-l-ia-frappent-plus-de-50-societes-de-paiem",
+   "c": "monde",
+   "d": "2026-12-24",
+   "r": {
+    "fr": "Chine",
+    "en": "China",
+    "ar": "الصين"
+   },
+   "t": {
+    "fr": "Chine : des pirates aidés par l'IA frappent plus de 50 sociétés de paiement",
+    "en": "China: hackers using AI hit more than 50 payment firms",
+    "ar": "الصين: قراصنة يستعينون بالذكاء الاصطناعي يستهدفون أكثر من 50 شركة أداء"
+   },
+   "s": {
+    "fr": "Des pirates sont entrés dans les logiciels de gestion d'entreprises, puis ont envoyé de faux ordres de virement à leurs banques. Une société a perdu plusieurs millions de yuans, selon le média Caixin. Les autorités ont demandé au secteur de renforcer ses défenses.",
+    "en": "Hackers broke into companies' management software, then sent fake transfer orders to their banks. One firm lost several million yuan, according to the news outlet Caixin. Regulators have told the sector to strengthen its defences.",
+    "ar": "دخل قراصنة إلى برامج تدبير شركات، ثم أرسلوا أوامر تحويل مزيفة إلى أبناكها. وخسرت إحدى الشركات عدة ملايين يوان، حسب موقع Caixin. ودعت السلطات القطاع إلى تعزيز دفاعاته."
+   },
+   "u": [
+    [
+     "Business Recorder / Reuters",
+     "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+    ],
+    [
+     "MLQ.ai",
+     "https://mlq.ai/news/hackers-reportedly-used-ai-to-break-into-50-plus-chinese-payment-firms/"
+    ]
+   ],
+   "x": {
+    "fr": "La dernière vague a eu lieu dans la nuit du jeudi 24 décembre. Caixin, qui cite des sources du secteur, décrit la méthode : profiter de failles dans les logiciels internes, modifier leur code, puis utiliser la connexion directe entre l'entreprise et sa banque. Pour la banque, l'ordre semble venir du client.\n\nLa plupart de ces connexions passent par des logiciels de deux éditeurs chinois, Kingdee et Yonyou. Reuters n'a pas pu les joindre. Les outils d'IA utilisés ne sont pas précisés, et les victimes ne sont pas nommées. Les pertes connues, des centaines de milliers de dollars, concernent une seule société.\n\nD'après Caixin, c'est le premier cas de ce type en Chine continentale depuis la hausse mondiale des attaques aidées par l'IA contre la finance, commencée fin septembre. Au Bangladesh, au moins 34 banques ont dû limiter leurs services en ligne la même semaine.\n\nLa leçon vaut pour toute entreprise dont le logiciel de comptabilité envoie des virements automatiquement, y compris au Maroc : la banque peut être bien protégée et l'argent partir quand même. Une seconde validation humaine pour les montants élevés ou les nouveaux bénéficiaires réduit ce risque.",
+    "en": "The latest wave took place on the night of Thursday 24 December. Caixin, citing industry sources, describes the method: exploit flaws in internal software, alter its code, then use the direct connection between the company and its bank. To the bank, the order appears to come from the customer.\n\nMost of these connections run on software from two Chinese publishers, Kingdee and Yonyou. Reuters could not reach them. The AI tools used are not specified, and the victims are not named. The known losses, hundreds of thousands of dollars, concern a single company.\n\nAccording to Caixin, this is the first case of its kind in mainland China since the global rise in AI-assisted attacks on finance that began in late September. In Bangladesh, at least 34 banks had to limit their online services in the same week.\n\nThe lesson applies to any company whose accounting software sends transfers automatically, in Morocco too: the bank can be well protected and the money can still leave. A second human approval for large amounts or new payees reduces this risk.",
+    "ar": "وقعت الموجة الأخيرة ليلة الخميس 24 دجنبر. ويصف موقع Caixin، نقلاً عن مصادر في القطاع، الطريقة المتبعة: استغلال ثغرات في البرامج الداخلية، وتعديل شفرتها، ثم استعمال الربط المباشر بين الشركة وبنكها. وبالنسبة إلى البنك، يبدو الأمر صادراً عن الزبون.\n\nوتمر معظم هذه الروابط عبر برامج شركتين صينيتين هما Kingdee وYonyou. ولم تتمكن رويترز من الاتصال بهما. ولم تُحدَّد أدوات الذكاء الاصطناعي المستعملة، ولم تُذكر أسماء الضحايا. أما الخسائر المعروفة، وهي مئات آلاف الدولارات، فتخص شركة واحدة.\n\nوحسب Caixin، هذه أول حالة من نوعها في البر الرئيسي للصين منذ الارتفاع العالمي للهجمات المدعومة بالذكاء الاصطناعي على القطاع المالي، الذي بدأ أواخر شتنبر. وفي بنغلاديش، اضطر 34 بنكاً على الأقل إلى تقييد خدماتها الإلكترونية في الأسبوع نفسه.\n\nوالدرس يهم كل مقاولة يرسل برنامجها المحاسباتي التحويلات تلقائياً، بما في ذلك في المغرب: قد يكون البنك محمياً جيداً ومع ذلك يخرج المال. وتقلص موافقة بشرية ثانية على المبالغ الكبيرة أو المستفيدين الجدد هذا الخطر."
+   },
+   "k": {
+    "fr": [
+     "Plus de 50 sociétés de paiement touchées",
+     "De faux ordres de virement envoyés aux banques",
+     "Les outils d'IA utilisés ne sont pas connus"
+    ],
+    "en": [
+     "More than 50 payment firms hit",
+     "Fake transfer orders sent to banks",
+     "The AI tools used are not known"
+    ],
+    "ar": [
+     "أكثر من 50 شركة أداء مستهدفة",
+     "أوامر تحويل مزيفة أُرسلت إلى الأبناك",
+     "أدوات الذكاء الاصطناعي المستعملة غير معروفة"
     ]
    }
   },
@@ -883,6 +1332,58 @@
      "https://openai.com/index/pbc-impact-report-2026/"
     ]
    ]
+  },
+  {
+   "slug": "2026-12-23-recherche-l-ia-a-glisse-pres-de-130-000-fausses-references-en-un-an",
+   "c": "monde",
+   "d": "2026-12-23",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "t": {
+    "fr": "Recherche : l'IA a glissé près de 130 000 fausses références en un an",
+    "en": "Research: AI slipped nearly 130,000 fake references into papers in a year",
+    "ar": "البحث العلمي: الذكاء الاصطناعي دسّ نحو 130 ألف مرجع وهمي في سنة"
+   },
+   "s": {
+    "fr": "Une étude parue dans Nature a cherché les articles cités qui n'existent pas dans quatre grandes bases scientifiques. Elle en estime le nombre à 128 193 pour 2025. La relecture par des experts en laisse passer près de la moitié.",
+    "en": "A study in Nature looked for cited articles that do not exist in four major scientific databases. It puts the number at an estimated 128,193 for 2025. Review by experts lets nearly half of them through.",
+    "ar": "بحثت دراسة نُشرت في مجلة Nature عن المقالات المستشهد بها وغير الموجودة في أربع قواعد علمية كبرى. وتقدر عددها بـ128 193 في سنة 2025. وتمر نصفها تقريباً رغم مراجعة الخبراء."
+   },
+   "u": [
+    [
+     "Digital Information World / Berkeley Haas",
+     "https://www.digitalinformationworld.com/2026/12/fake-ai-generated-citations-are-contaminating-scientific-literature.html"
+    ],
+    [
+     "AI.info",
+     "https://ai.info/news/study-ai-hallucinated-citations-research-2025"
+    ]
+   ],
+   "x": {
+    "fr": "Des chercheurs de Berkeley et de Cornell ont vérifié des dizaines de millions de références, tirées d'articles publiés entre 2020 et 2025. Ils ont comparé les titres cités aux grandes bases et à Google Scholar. Les erreurs qui existaient avant ChatGPT ont servi de point de départ : seul le surplus est attribué à l'IA. Les auteurs jugent leur estimation prudente.\n\nLa hausse commence fin 2022 et s'accélère à partir de la mi-2024. Elle reste minoritaire : fin 2025, elle va de 0,16 % des références sur bioRxiv à 1,71 % sur SSRN. Sur 134 fausses références confirmées dans des articles de biologie, environ 46 % figuraient encore dans la version publiée par une revue.\n\nLe phénomène touche davantage les auteurs seuls, les petites équipes et les chercheurs moins expérimentés. Il peut s'entretenir lui-même : des titres inventés sont apparus sur Google Scholar, puis ont été cités par d'autres articles.\n\nPour les étudiants marocains qui préparent un mémoire avec un chatbot, la règle est simple : ouvrir chaque source avant de la citer. L'étude ne compte d'ailleurs que les titres inexistants, pas les vrais articles cités pour dire autre chose. Les auteurs appellent les revues à vérifier les références dès l'envoi du manuscrit.",
+    "en": "Researchers from Berkeley and Cornell checked tens of millions of references, taken from papers published between 2020 and 2025. They compared cited titles with the major databases and Google Scholar. Errors that existed before ChatGPT served as a baseline: only the excess is attributed to AI. The authors consider their estimate conservative.\n\nThe rise begins in late 2022 and speeds up from mid-2024. It remains a small share: in late 2025, it ranges from 0.16% of references on bioRxiv to 1.71% on SSRN. Of 134 confirmed fake references in biology papers, about 46% were still there in the version published by a journal.\n\nThe phenomenon is more common among solo authors, small teams and less experienced researchers. It can also feed itself: invented titles appeared on Google Scholar, then were cited by other papers.\n\nFor Moroccan students preparing a dissertation with a chatbot, the rule is simple: open every source before citing it. The study also counts only titles that do not exist, not real papers cited for something they do not say. The authors call on journals to check references as soon as a manuscript is submitted.",
+    "ar": "تحقق باحثون من جامعتي بيركلي وكورنيل من عشرات ملايين المراجع، مأخوذة من مقالات نُشرت بين 2020 و2025. وقارنوا العناوين المستشهد بها بالقواعد الكبرى وبموقع Google Scholar. واتُّخذت الأخطاء الموجودة قبل ChatGPT نقطة انطلاق، بحيث لا يُنسب إلى الذكاء الاصطناعي سوى الفائض. ويعتبر الباحثون تقديرهم حذراً.\n\nويبدأ الارتفاع أواخر 2022 ويتسارع منذ منتصف 2024. لكنه يبقى نسبة صغيرة: ففي أواخر 2025، تراوح بين 0,16% من المراجع في bioRxiv و1,71% في SSRN. ومن بين 134 مرجعاً وهمياً مؤكداً في مقالات بيولوجيا، بقي نحو 46% في النسخة التي نشرتها المجلة.\n\nوتمس الظاهرة أكثر المؤلفين المنفردين والفرق الصغيرة والباحثين الأقل تجربة. ويمكن أن تغذي نفسها: فقد ظهرت عناوين مختلقة في Google Scholar ثم استشهدت بها مقالات أخرى.\n\nوبالنسبة إلى الطلبة المغاربة الذين يعدون بحث تخرجهم بمساعدة روبوت محادثة، القاعدة بسيطة: افتح كل مصدر قبل الاستشهاد به. ولا تحسب الدراسة سوى العناوين غير الموجودة، لا المقالات الحقيقية التي نُسب إليها ما لم تقله. ويدعو الباحثون المجلات إلى التحقق من المراجع منذ إرسال المخطوط."
+   },
+   "k": {
+    "fr": [
+     "128 193 fausses références estimées pour 2025",
+     "46 % des cas confirmés survivent à la publication en revue",
+     "Ouvrir chaque source avant de la citer"
+    ],
+    "en": [
+     "An estimated 128,193 fake references in 2025",
+     "46% of confirmed cases survive publication in a journal",
+     "Open every source before citing it"
+    ],
+    "ar": [
+     "128 193 مرجعاً وهمياً حسب التقديرات سنة 2025",
+     "46% من الحالات المؤكدة تبقى بعد النشر في مجلة",
+     "افتح كل مصدر قبل الاستشهاد به"
+    ]
+   }
   },
   {
    "slug": "2026-12-23-qu-est-ce-qu-un-agent-ia-et-que-peut-on-vraiment-lui-confier",
