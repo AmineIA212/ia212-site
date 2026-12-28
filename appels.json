@@ -1,5 +1,5 @@
 {
- "verifie": "2026-12-27",
+ "verifie": "2026-12-28",
  "appels": [
   {
    "id": "flat6labs",
@@ -221,9 +221,14 @@
    "id": "renew",
    "org": "Renew Capital",
    "prog": "Renew Venture Lab Morocco",
-   "ouvre": "2026-06-19",
-   "limite": "2026-07-06",
-   "duree": null,
+   "ouvre": "2026-11-23",
+   "limite": "2026-12-31",
+   "strict": true,
+   "duree": {
+    "fr": "4 mois",
+    "en": "4 months",
+    "ar": "4 أشهر"
+   },
    "montant": {
     "fr": "Prêt d'honneur ou prêt d'amorçage, à rembourser",
     "en": "Honour loan or seed loan, to be repaid",
@@ -239,20 +244,39 @@
      "fr": "Produit déjà lancé, au-delà de la première version",
      "en": "Product already launched, beyond the first version",
      "ar": "منتج أُطلق فعلاً وتجاوز النسخة الأولى"
+    },
+    {
+     "fr": "Prêt d'honneur : autofinancer au moins 20 % du programme d'investissement",
+     "en": "Honour loan: self-fund at least 20% of the investment programme",
+     "ar": "قرض الشرف: تمويل ذاتي لا يقل عن 20 % من البرنامج الاستثماري"
+    },
+    {
+     "fr": "Prêt d'amorçage : accordé sous condition d'une levée de fonds auprès de l'organisme partenaire",
+     "en": "Seed loan: granted on condition of raising funds from the partner organisation",
+     "ar": "قرض الانطلاق: يُمنح بشرط جمع تمويل لدى الهيئة الشريكة"
     }
    ],
-   "note": null,
-   "lien": "https://www.renewcapital.com/",
+   "note": {
+    "fr": "Deuxième promotion. Le site demande de candidater avant le 31 décembre 2026 ; le règlement fixe la date limite au 31 décembre. Par prudence, déposez votre dossier au plus tard le 30 décembre.",
+    "en": "Second cohort. The site asks for applications before 31 December 2026; the rules set the deadline at 31 December. To be safe, apply by 30 December.",
+    "ar": "الفوج الثاني. يطلب الموقع إيداع الترشيحات قبل 31 دجنبر 2026، بينما يحدد النظام آخر أجل في 31 دجنبر. من باب الاحتياط، أودع ملفك في 30 دجنبر على أبعد تقدير."
+   },
+   "lien": "https://venturelab.renewcapital.com/morocco",
    "u": [
     [
-     "Maroc Entreprise",
-     "https://www.marocentreprise.com/renew-capital"
+     "Renew Capital",
+     "https://venturelab.renewcapital.com/morocco"
     ],
     [
-     "The Pulse",
-     "https://www.thepulse.africa/ressources"
+     "Renew Capital (règlement)",
+     "https://venturelab.renewcapital.com/hubfs/R%C3%A8glement_Appel_%C3%A0_projets_RENEW_CAPITAL_2nd_Cohort_v4%20(1).pdf"
+    ],
+    [
+     "Tamwilcom (appels en cours)",
+     "https://tamwilstartups.ma/projets_actuels.php"
     ]
-   ]
+   ],
+   "a_annoncer": "2026-12-28"
   },
   {
    "id": "500global",
@@ -260,7 +284,11 @@
    "prog": "Morocco Accelerator",
    "ouvre": null,
    "limite": null,
-   "duree": null,
+   "duree": {
+    "fr": "6 semaines",
+    "en": "6 weeks",
+    "ar": "6 أسابيع"
+   },
    "montant": null,
    "cond": [
     {
