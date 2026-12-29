@@ -307,12 +307,20 @@ footer .logo{font-size:26px;color:#fff}
 footer p{margin:0;max-width:70ch}
 </style>
 <style>
-#su{padding-block:0 clamp(28px,4vw,56px)}
-.sul{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;border-top:1px solid var(--rule);padding-top:24px;text-decoration:none;color:inherit}
-.sul b{margin-inline-end:8px}.sul .m{color:var(--mut)}.sul .lr{font-weight:700;color:var(--y);padding:8px 0}
-.sul:hover .lr{text-decoration:underline;text-underline-offset:4px}
+#su{padding-top:0}
+.sul{display:grid;gap:22px 40px;align-items:center;border:3px solid var(--y);border-radius:20px;background:#101200;padding:clamp(22px,3.4vw,40px);text-decoration:none;color:inherit;transition:background .2s}
+@media(min-width:900px){.sul{grid-template-columns:minmax(0,1fr) auto}}
+.sul:hover{background:#1c2000}
+.sul .k{display:inline-block;background:var(--y);color:#000;font-weight:700;font-size:16px;padding:4px 14px;border-radius:999px;margin-bottom:14px}
+.sul h2{font-size:clamp(28px,3.6vw,42px)}
+.sul p{margin:10px 0 0;font-size:19px;color:#ededed;max-width:56ch}
+.sul ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.sul li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:18px;border-inline-start:4px solid var(--y);padding-inline-start:14px}
+.sul li span{color:#dedede}
+.sul li i{font-style:normal;font-weight:700;font-size:15px;border:1.5px solid var(--y);color:var(--y);border-radius:999px;padding:2px 12px}
+.sul .btn{min-height:62px;padding:0 34px;font-size:20px;justify-self:stretch}
 </style>
-<section class="band zm" id="su"><div class="wrap"><a class="sul" id="apb" href="/appels.html"><span><b data-i="ap-q">Vous avez une start-up ?</b> <span class="m" id="apt" data-i="ap-t">Aides publiques et appels à candidatures au Maroc.</span></span><span class="lr" data-i="ap-g">Voir les appels →</span></a></div></section>
+<section class="band zm" id="su" aria-labelledby="h-su"><div class="wrap"><a class="sul" id="apb" href="/appels.html"><div><span class="k" id="apk" data-i="ap-k">Start-up au Maroc</span><h2 id="h-su" data-i="ap-q">Une start-up ? Des aides existent</h2><p data-i="ap-t"></p><ul id="apt" hidden></ul></div><span class="btn" data-i="ap-g">Voir les appels →</span></a></div></section>
 
 <footer class="band">
   <div class="wrap">
@@ -371,9 +379,11 @@ const I={
 "do-t":["Maroc IA 2030 : tout comprendre en 5 minutes","Morocco AI 2030: everything explained in 5 minutes","المغرب والذكاء الاصطناعي 2030: كل شيء في 5 دقائق"],
 "do-p":["Le plan du pays pour l'intelligence artificielle, expliqué simplement : objectifs, grandes étapes et centres Jazari.","The country's plan for artificial intelligence, simply explained: goals, key dates and the Jazari centres.","خطة البلاد للذكاء الاصطناعي بشرح بسيط: الأهداف والمحطات الكبرى ومراكز جزري."],
 "do-g":["Lire le dossier →","Read more →","اقرأ الملف ←"],
-"ap-q":["Vous avez une start-up ?","Do you run a startup?","هل لديك شركة ناشئة؟"],
-"ap-t":["Aides publiques et appels à candidatures au Maroc.","Public support and open calls in Morocco.","الدعم العمومي ونداءات الترشيح بالمغرب."],
+"ap-k":["Start-up au Maroc","Startups in Morocco","الشركات الناشئة بالمغرب"],
+"ap-q":["Une start-up ? Des aides existent","Launching a startup? Support is available","تطلق شركة ناشئة؟ هناك دعم متاح"],
+"ap-t":["Montants, conditions, dates limites : tous les appels à candidatures des programmes publics, réunis sur une seule page.","Amounts, conditions, deadlines: all the open calls from public programmes, on a single page.","المبالغ والشروط وآخر الآجال: كل نداءات الترشيح للبرامج العمومية في صفحة واحدة."],
 "ap-g":["Voir les appels →","See the calls →","عرض النداءات ←"],
+"ap-s":["Clôture bientôt","Closing soon","يُغلق قريباً"],
 "n1":["Actualités","News","الأخبار","L'akhbar"],
 "maj":["Mis à jour le ","Updated ","آخر تحديث: ","Tjaddad nhar "],
 "all":["Tout","All","الكل","Kolchi"],
@@ -482,8 +492,9 @@ fetch("lectures-accueil.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).th
 /* ---- Appels ouverts ---- */
 let AP=null;
 const apDraw=()=>{const t=new Date().toISOString().slice(0,10),O=(AP?.appels||[]).filter(x=>x.limite&&!(x.ouvre&&t<x.ouvre)&&(t<x.limite||(t===x.limite&&!x.strict))).sort((x,y)=>x.limite<y.limite?-1:1);
-  if(!O.length)return;const n=O.length,x=O[0],dt=fd(x.limite);
-  $("apt").textContent={fr:(n>1?n+" appels à candidatures ouverts":"1 appel à candidatures ouvert")+" au Maroc. Prochaine date limite : "+(x.strict?"avant le ":"")+dt+".",en:(n>1?n+" open calls":"1 open call")+" in Morocco. Next deadline: "+(x.strict?"before ":"")+dt+".",ar:(n>1?"نداءات ترشيح مفتوحة بالمغرب: "+n:"نداء ترشيح مفتوح بالمغرب")+". آخر أجل مقبل: "+(x.strict?"قبل ":"")+dt+"."}[lg]};
+  const n=O.length,U=$("apt");U.hidden=!n;if(!n)return;
+  $("apk").textContent={fr:n>1?n+" appels ouverts en ce moment":"1 appel ouvert en ce moment",en:n>1?n+" calls open right now":"1 call open right now",ar:n>1?"نداءات مفتوحة حالياً: "+n:"نداء مفتوح حالياً"}[lg];
+  U.replaceChildren(...O.slice(0,3).map(x=>{const l=el("li"),b=el("b","",x.org);b.dir="ltr";l.append(b,el("span","",{fr:x.strict?"avant le ":"jusqu'au ",en:x.strict?"before ":"until ",ar:x.strict?"قبل ":"إلى غاية "}[lg]+fd(x.limite)));if((pd(x.limite)-pd(t))/864e5<=7)l.append(el("i","",u("ap-s")));return l}))};
 fetch("appels.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{AP=d;apDraw()}).catch(()=>{});
 
 const swPos=()=>{const b=document.querySelector('.sw [aria-pressed=true]'),i=$("swi");i.style.left=b.offsetLeft+"px";i.style.width=b.offsetWidth+"px"};
