@@ -5,7 +5,7 @@ Usage : python3 tools/build.py   (depuis la racine du dépôt)
 Les pages déjà créées ne sont jamais supprimées : articles.json garde
 la liste de toutes les actus publiées, même après leur sortie du fil.
 """
-import html, json, os, re, unicodedata
+import html, json, os, re, subprocess, sys, unicodedata
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote
 
@@ -111,7 +111,7 @@ header{border-bottom:1px solid var(--rule)}header .w{display:flex;flex-wrap:wrap
 nav.bc{font-size:16px;color:var(--mut);margin:22px 0 10px}nav.bc a{color:var(--mut)}
 .meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:16px;color:var(--mut)}
 .tag{font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;background:var(--y);color:#000}.tag.monde{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-h1,h2,h3{text-wrap:balance}h1{font:700 clamp(32px,5vw,46px)/1.15 "Reem Kufi",Figtree,sans-serif;margin:14px 0 18px}[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
+h1,h2,h3{text-wrap:balance;word-spacing:.1em}[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{word-spacing:0}h1{font:700 clamp(32px,5vw,46px)/1.15 "Reem Kufi",Figtree,sans-serif;margin:14px 0 18px}[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
 .lead{font-size:21px;line-height:1.5;color:var(--txt);margin:0 0 22px}
 .body{font-size:20px;line-height:1.7;color:var(--txt)}.body h2{font:700 27px/1.25 "Reem Kufi",Figtree,sans-serif;color:var(--ink);margin:36px 0 10px}[dir=rtl] .body h2{font-family:"IBM Plex Sans Arabic",sans-serif}
 .body p{margin:0 0 18px}.body ul{margin:0 0 18px;padding-inline-start:22px}.body li{margin:8px 0}.body strong{color:var(--ink)}
@@ -134,7 +134,7 @@ LECT = {"z": {"fr": "Agrandir le texte", "en": "Larger text", "ar": "تكبير 
 def menu(lg, cur=""):
     p = PREFIX[lg]
     hr = {"actu": home_url(lg) + "#actu", "lect": p + "/comprendre.html", "ia2030": p + "/maroc-ia-2030.html", "arch": p + "/archives.html"}
-    return '<nav class="mn">' + "".join(f'<a href="{hr[k]}"{" aria-current=page" if k == cur else ""}>{E(MENU[k][lg])}</a>' for k in hr) + "</nav>"
+    return '<nav class="mn" aria-label="Menu">' + "".join(f'<a href="{hr[k]}"{" aria-current=page" if k == cur else ""}>{E(MENU[k][lg])}</a>' for k in hr) + "</nav>"
 
 
 def lect(lg):
@@ -153,7 +153,7 @@ def head(lg, title, desc, canon, alts, extra="", cur="", cls="", img="/og.png"):
 <html lang="{lg}" dir="{'rtl' if lg == 'ar' else 'ltr'}">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{E(title)} · IA212</title>
+<title>{E(title)}{" · IA212" if len(title) <= 60 else ""}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{SITE}{canon}">{altl}
 <meta property="og:type" content="article"><meta property="og:site_name" content="IA212">
@@ -161,10 +161,9 @@ def head(lg, title, desc, canon, alts, extra="", cur="", cls="", img="/og.png"):
 <meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{SITE}{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}{img}">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#000000">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&family=Figtree:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/polices/polices.css">
 <style>{CSS}</style>{extra}
-<script>try{{const h=document.documentElement;h.dataset.z=localStorage.getItem("ia212-z")||0;localStorage.getItem("ia212-c")==="1"&&h.classList.add("clair")}}catch(e){{}}</script>
+<script>try{{const h=document.documentElement;localStorage.setItem("iamine-lang",h.lang);h.dataset.z=localStorage.getItem("ia212-z")||0;localStorage.getItem("ia212-c")==="1"&&h.classList.add("clair")}}catch(e){{}}</script>
 </head>
 <body>
 <header><div class="w"><a class="logo" href="{home_url(lg)}"><b>IA</b>212</a>
@@ -189,7 +188,12 @@ def share(t, url):
 
 
 def home_url(lg):
-    return "/" if lg == "fr" else f"/?lang={lg}"
+    return "/" if lg == "fr" else f"/{lg}/"
+
+
+def partage(i, lg):
+    img = f"/partage/{i}-{lg}.png"
+    return img if os.path.exists(ROOT + img) else "/og.png"
 
 
 def article(a, lg, latest):
@@ -198,7 +202,7 @@ def article(a, lg, latest):
     ld = {
         "@context": "https://schema.org", "@type": "NewsArticle", "headline": t[:110], "description": s,
         "inLanguage": lg, "datePublished": a["d"], "dateModified": a["d"],
-        "mainEntityOfPage": SITE + path(a["slug"], lg), "image": [SITE + "/og.png"],
+        "mainEntityOfPage": SITE + path(a["slug"], lg), "image": [SITE + partage(a["slug"], lg)],
         "author": {"@type": "Organization", "name": "IA212", "url": SITE},
         "publisher": {"@type": "Organization", "name": "IA212", "logo": {"@type": "ImageObject", "url": SITE + "/icon-512.png"}},
         "isBasedOn": [u[1] for u in a.get("u", [])],
@@ -216,7 +220,7 @@ def article(a, lg, latest):
     more = "".join(
         f'<li><a href="{path(o["slug"], lg)}">{E(tx(o["t"], lg))}</a><time datetime="{o["d"]}">{fdate(o["d"], lg)}</time></li>'
         for o in latest if o["slug"] != a["slug"])[:]
-    return head(lg, t, s[:160], path(a["slug"], lg), alts, extra) + f"""
+    return head(lg, t, s[:160], path(a["slug"], lg), alts, extra, img=partage(a["slug"], lg)) + f"""
 <nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a> › <a href="{PREFIX[lg] or ''}/archives.html">{E(T['all'][lg])}</a></nav>
 <article>
 <div class="meta">{tagh}<time datetime="{a['d']}">{fdate(a['d'], lg)}</time></div>
@@ -375,8 +379,7 @@ def lectures(xs, lg):
 def lecture(x, xs, lg):
     alts = {l: f"{PREFIX[l]}/comprendre/{x['id']}.html" for l in LANGS}
     url, t = SITE + alts[lg], tx(x["t"], lg)
-    img = f"/partage/{x['id']}-{lg}.png"
-    img = img if os.path.exists(ROOT + img) else "/og.png"
+    img = partage(x["id"], lg)
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": t[:110], "description": tx(x["chapo"], lg), "inLanguage": lg, "datePublished": x["d"], "dateModified": x["maj"],
           "mainEntityOfPage": url, "image": [SITE + img], "author": {"@type": "Organization", "name": "IA212", "url": SITE},
           "publisher": {"@type": "Organization", "name": "IA212", "logo": {"@type": "ImageObject", "url": SITE + "/icon-512.png"}}, "isBasedOn": [u[1] for u in x["u"]]}
@@ -468,6 +471,89 @@ def dossier(data, arts, lg):
 """ + foot(lg)
 
 
+# ---- Accueil : contenu lisible sans script, versions /en/ et /ar/, données allégées ----
+HOME = {
+    "en": ("IA212 · AI news from Morocco and the world", "Artificial intelligence news from Morocco and around the world, every morning, in English, French and Arabic.", "en_GB"),
+    "ar": ("IA212 · أخبار الذكاء الاصطناعي في المغرب والعالم", "أخبار الذكاء الاصطناعي في المغرب والعالم، كل صباح، بالعربية والفرنسية والإنجليزية.", "ar_MA"),
+}
+
+
+def images():
+    """Images de partage manquantes ; jamais bloquant (og.png sert de secours)."""
+    cmd = [sys.executable, os.path.join(ROOT, "tools", "partage.py")]
+    for essai in (0, 1):
+        try:
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+        except Exception as e:
+            print("images de partage non créées :", e)
+            return
+        if r.returncode == 0:
+            print(r.stdout.strip() or "images de partage à jour")
+            return
+        if essai == 0 and "playwright" in r.stderr and "ModuleNotFoundError" in r.stderr:
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "playwright"], capture_output=True)
+            continue
+        print("images de partage non créées :", r.stderr.strip()[-300:])
+        return
+
+
+def accueil(news, les):
+    f = os.path.join(ROOT, "index.html")
+    src = open(f, encoding="utf-8").read()
+    I = {m[0]: json.loads("[" + m[1] + "]") for m in re.findall(r'^"([\w-]+)":\[(.*)\],?$', src, re.M)}
+    items = sorted(news["items"], key=lambda i: i["d"], reverse=True)
+    ma, mo = [i for i in items if i["c"] == "maroc"], [i for i in items if i["c"] != "maroc"]
+    mix = []
+    while ma or mo:
+        for q in (ma, mo):
+            if q:
+                mix.append(q.pop(0))
+    an = sorted(news.get("analyses", []), key=lambda a: a["d"], reverse=True)[0]
+    sd = lambda d, lg: " ".join(fdate(d, lg).split()[:2])
+    for n, lg in enumerate(LANGS):
+        u = lambda k: E(I[k][n])
+        pages = lambda c: "".join(f'<div class="pg{"" if k else " on"}"{" inert" if k else ""}>' + "".join(c[k:k + 3]) + "</div>" for k in range(0, len(c), 3))
+        cards = [f'<a class="fk" href="{path(slugify(i["d"], i["t"]["fr"]), lg)}"><span class="meta"><span class="tag {i["c"]}">{u(i["c"])}</span><time datetime="{i["d"]}">{sd(i["d"], lg)}</time></span><h3>{E(tx(i["t"], lg))}</h3><p>{E(tx(i["s"], lg))}</p><span class="lr">{u("read")}</span></a>' for i in mix[:15]]
+        lect = [f'<a class="cb" href="{PREFIX[lg]}/comprendre/{x["id"]}.html"><small>{lmin(x, "fr")} {u("min")}</small><h3>{E(tx(x["t"], lg))}</h3><p>{E(tx(x["chapo"], lg))}</p><span class="lr">{u("read")}</span></a>' for x in les[:15]]
+        Z = {"ed": u("maj") + fdate(news["maj"], lg), "stage": pages(cards), "lst": pages(lect), "at": E(tx(an["t"], lg)), "ac": E(tx(an["chapo"], lg))}
+        s = src
+        for k, v in Z.items():
+            s = re.sub(rf"<!--s:{k}-->.*?<!--/s-->", lambda m: f"<!--s:{k}-->{v}<!--/s-->", s, flags=re.S)
+        s = s.replace('<div id="lst">', f'<div id="lst" style="--c:{min(3, len(lect))}">')
+        s = re.sub(r'(id="artl" href=")[^"]*', lambda m: m.group(1) + path(slugify(an["d"], an["t"]["fr"]), lg), s)
+        if lg == "fr":
+            s = s.replace(f'<div id="lst" style="--c:{min(3, len(lect))}">', '<div id="lst">')
+            out = f
+        else:
+            t, d, loc = HOME[lg]
+            s = s.replace('<html lang="fr" dir="ltr">', f'<html lang="{lg}" dir="{"rtl" if lg == "ar" else "ltr"}" data-l="{lg}">')
+            s = re.sub(r"<title>.*?</title>", f"<title>{E(t)}</title>", s, count=1)
+            s = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + E(t), s)
+            s = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*', lambda m: m.group(1) + E(d), s)
+            s = s.replace('content="fr_FR"', f'content="{loc}"').replace('<link rel="canonical" href="https://ia212.news/">', f'<link rel="canonical" href="https://ia212.news/{lg}/">').replace('og:url" content="https://ia212.news/"', f'og:url" content="https://ia212.news/{lg}/"')
+            s = re.sub(r'<meta name="claude:search"[^>]*>\n', "", s)
+            s = re.sub(r'(data-i="([\w-]+)"[^>]*>)([^<]*)(?=<)', lambda m: m.group(1) + (E(I[m.group(2)][n]) if m.group(2) in I else m.group(3)), s)
+            for pg in ("comprendre", "maroc-ia-2030", "appels", "archives"):
+                s = s.replace(f'href="/{pg}.html"', f'href="/{lg}/{pg}.html"')
+            s = re.sub(r'((?:href|src)="|(?:fetch|GJ)\(")(?=[\w-]+(?:/[\w-]+)*\.(?:json|png|css)")', r"\1/", s)
+            out = os.path.join(ROOT, lg, "index.html")
+        open(out, "w", encoding="utf-8").write(s)
+    J = {k: v for k, v in news["jour"].items() if k in ("d", "chiffre", "mot", "prompt")}
+    leger = {"maj": news["maj"], "items": [{k: i[k] for k in ("c", "d", "r", "t", "s", "g") if k in i} for i in news["items"]], "jour": J,
+             "analyses": [{**{k: an[k] for k in ("d", "tag", "t", "chapo") if k in an}, "n": len(tx(an["body"], "fr").split())}]}
+    json.dump(leger, open(os.path.join(ROOT, "accueil.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+
+
+def erreur404():
+    h = head("fr", "Page introuvable", "Cette page n'existe pas ou a changé d'adresse.", "/404.html", {l: home_url(l) for l in LANGS}).replace("<title>", '<meta name="robots" content="noindex"><title>', 1)
+    return h + """
+<h1 style="margin-top:40px">Cette page n'existe pas</h1><p class="lead">Elle a peut-être changé d'adresse, ou le lien contient une erreur. Tout le reste est là :</p>
+<p><a class="go" href="/">Revenir à l'accueil</a></p>
+<ul class="list" style="margin-top:28px"><li><a href="/#actu">Les dernières actualités</a></li><li><a href="/comprendre.html">Comprendre l'IA</a></li><li><a href="/maroc-ia-2030.html">Maroc IA 2030</a></li><li><a href="/archives.html">Toutes les archives</a></li></ul>
+<p class="by" style="margin-top:28px"><span lang="en">This page does not exist. <a href="/en/">Go to the home page</a></span><br><span lang="ar" dir="rtl">هذه الصفحة غير موجودة. <a href="/ar/">العودة إلى الرئيسية</a></span></p>
+""" + foot("fr")
+
+
 def main():
     news = json.load(open(os.path.join(ROOT, "news.json"), encoding="utf-8"))
     ap = os.path.join(ROOT, "articles.json")
@@ -493,6 +579,7 @@ def main():
     arts = sorted(known.values(), key=lambda a: (a["d"], a["slug"]), reverse=True)
     json.dump({"articles": arts}, open(ap, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     latest = arts[:7]
+    images()
     for lg in LANGS:
         d = os.path.join(ROOT, PREFIX[lg].lstrip("/"), "a")
         os.makedirs(d, exist_ok=True)
@@ -521,6 +608,9 @@ def main():
                 open(os.path.join(base, "comprendre", x["id"] + ".html"), "w", encoding="utf-8").write(lecture(x, les, lg))
         # version légère lue par l'accueil
         json.dump([{"id": x["id"], "t": x["t"], "chapo": x["chapo"], "min": lmin(x, "fr")} for x in les[:15]], open(os.path.join(ROOT, "lectures-accueil.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    if les and news.get("analyses"):
+        accueil(news, les)
+    open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8").write(erreur404())
     # sitemap.xml
     def urlx(locs, lastmod=None):
         first = locs[0]
@@ -528,7 +618,8 @@ def main():
         lm = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
         return f"<url><loc>{SITE}{first}</loc>{lm}{alt}</url>"
     today = news.get("maj") or datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    rows = [f"<url><loc>{SITE}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
+    homes = [(l, home_url(l)) for l in LANGS]
+    rows = [urlx((p, homes), today) for l, p in homes]
     archalts = [(l, f"{PREFIX[l]}/archives.html") for l in LANGS]
     for l, p in archalts:
         rows.append(urlx((p, archalts), today))

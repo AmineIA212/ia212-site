@@ -6,6 +6,8 @@
 <title>IA212 · L'actualité de l'IA au Maroc et dans le monde</title>
 <meta name="description" content="L'actualité de l'intelligence artificielle au Maroc et dans le monde, chaque matin, en français, anglais et arabe.">
 <link rel="canonical" href="https://ia212.news/">
+<link rel="alternate" hreflang="fr" href="https://ia212.news/"><link rel="alternate" hreflang="en" href="https://ia212.news/en/"><link rel="alternate" hreflang="ar" href="https://ia212.news/ar/"><link rel="alternate" hreflang="x-default" href="https://ia212.news/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NewsMediaOrganization","@id":"https://ia212.news/#org","name":"IA212","url":"https://ia212.news/","logo":"https://ia212.news/icon-512.png","sameAs":["https://www.linkedin.com/company/ia212"]},{"@type":"WebSite","name":"IA212","url":"https://ia212.news/","inLanguage":["fr","en","ar"],"publisher":{"@id":"https://ia212.news/#org"}}]}</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IA212">
 <meta property="og:url" content="https://ia212.news/">
@@ -22,9 +24,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#000000">
 <meta name="claude:search" content="IA212 est un site d'actualité consacré à l'intelligence artificielle au Maroc et dans le monde, en français, anglais et arabe. On y lit la une, on filtre les brèves par rubrique (Maroc, International) ou par mot-clé, on lit l'article du jour et un dossier sur la stratégie Maroc IA 2030. Le site est sur fond noir, en blanc et jaune fluo. Genre : média en ligne multilingue, portail d'info tech ; le fil est mis à jour chaque jour.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Figtree:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="polices/polices.css">
 <style>
 :root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#000;--pan:#111;--card:#141414;--ink:#fff;--mut:#c4c4c4;--rule:#3a3a3a;--y:#eaff00}
 *{box-sizing:border-box;min-width:0}
@@ -32,9 +32,9 @@ html{scroll-padding-top:90px}
 html[data-z="1"] .zm{zoom:1.15}html[data-z="2"] .zm{zoom:1.32}html[data-z="1"] .gb{zoom:1.1}html[data-z="2"] .gb{zoom:1.2}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
 [dir=rtl] body{font-family:"IBM Plex Sans Arabic",Figtree,system-ui,sans-serif;line-height:1.7}
-h1,h2,h3{text-wrap:balance}
+h1,h2,h3{text-wrap:balance;word-spacing:.1em}[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{word-spacing:0}
 h1,h2,h3,.logo{font-family:"Reem Kufi",Figtree,sans-serif;line-height:1.08;margin:0}
-[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{line-height:1.35}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{line-height:1.35;font-family:"IBM Plex Sans Arabic",sans-serif}
 a{color:inherit}
 .band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
@@ -67,7 +67,7 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
 <header id="top">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="IA212" dir="ltr"><b>IA</b>212</a>
-    <span class="ed" id="ed"></span>
+    <span class="ed" id="ed"><!--s:ed-->Mis à jour le 28 déc. 2026<!--/s--></span>
     <nav aria-label="Menu">
       <a href="#actu" data-i="n1">Actualités</a>
       <a href="/comprendre.html" id="lem" data-i="n4">Comprendre</a>
@@ -83,6 +83,7 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
     </div>
   </div>
 </header>
+<main>
 
 <style>
 #globe{padding-top:clamp(20px,2.6vw,36px);padding-bottom:clamp(12px,2vw,24px)}
@@ -160,12 +161,12 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;justify-self:start;min-height:54px;padding:0 26px;border-radius:12px;background:var(--y);color:#000;font:700 18px Figtree,"IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:0;cursor:pointer}
 .artc:hover h2{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--y)}
 </style>
-<section class="band zm" id="art" aria-labelledby="h-art" hidden>
+<section class="band zm" id="art" aria-labelledby="h-art">
   <div class="wrap">
-    <a class="artc" id="artl" href="/archives.html">
+    <a class="artc" id="artl" href="/a/2026-12-28-cyberattaques-et-ia-les-banques-marocaines-sont-elles-pretes.html" data-s="art">
       <span class="k"><b data-i="art-k">L'article du jour</b><span id="art-d"></span></span>
-      <h2 id="h-art"></h2>
-      <p id="art-c"></p>
+      <h2 id="h-art"><!--s:at-->Cyberattaques et IA : les banques marocaines sont-elles prêtes ?<!--/s--></h2>
+      <p id="art-c"><!--s:ac-->Bank Al-Maghrib vient de s&#x27;allier à la Défense nationale pour protéger les banques. Ce que prévoit l&#x27;accord, ce que l&#x27;IA change pour les fraudeurs, et ce que chaque client peut faire.<!--/s--></p>
       <span class="btn" data-i="art-go">Lire l'article →</span>
     </a>
   </div>
@@ -227,7 +228,7 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
       </div>
     </div>
     <div id="feed">
-      <div id="stage"></div>
+      <div id="stage"><!--s:stage--><div class="pg on"><a class="fk" href="/a/2026-12-25-services-publics-des-regions-marocaines-creent-des-societes-pour-le-nu.html"><span class="meta"><span class="tag maroc">Maroc</span><time datetime="2026-12-25">25 déc.</time></span><h3>Services publics : des régions marocaines créent des sociétés pour le numérique et l&#x27;IA</h3><p>Rabat-Salé-Kénitra a donné son accord le 25 décembre, au lendemain de Casablanca-Settat et de Fès-Meknès. Le ministère de l&#x27;Intérieur veut une société de ce type par région, pour numériser les services et y développer des outils d&#x27;IA.</p><span class="lr">Lire l&#x27;article →</span></a><a class="fk" href="/a/2026-12-28-loi-sur-l-ia-la-chine-devoile-les-grandes-lignes-de-son-projet-en-81-a.html"><span class="meta"><span class="tag monde">International</span><time datetime="2026-12-28">28 déc.</time></span><h3>Loi sur l&#x27;IA : la Chine dévoile les grandes lignes de son projet en 81 articles</h3><p>Le texte est arrivé ce 28 décembre devant le Comité permanent du Parlement, pour une première lecture. Il prévoit un contrôle par niveaux, des règles spéciales pour les IA jugées essentielles et des responsabilités en cas de manquement. Le texte complet n&#x27;est pas public.</p><span class="lr">Lire l&#x27;article →</span></a><a class="fk" href="/a/2026-12-25-agadir-la-police-deploie-ses-voitures-a-cameras-ia-et-reconnaissance-f.html"><span class="meta"><span class="tag maroc">Maroc</span><time datetime="2026-12-25">25 déc.</time></span><h3>Agadir : la police déploie ses voitures à caméras IA et reconnaissance faciale</h3><p>Après Rabat, la ville reçoit les patrouilles « Amane » et « Madar » de la DGSN, à partir du week-end des 26 et 27 décembre. Elles lisent les plaques et comparent les visages aux bases de données de la police.</p><span class="lr">Lire l&#x27;article →</span></a></div><div class="pg" inert><a class="fk" href="/a/2026-12-27-puces-ia-donald-trump-ne-signera-pas-la-loi-mais-la-laisse-entrer-en-v.html"><span class="meta"><span class="tag monde">International</span><time datetime="2026-12-27">27 déc.</time></span><h3>Puces IA : Donald Trump ne signera pas la loi, mais la laisse entrer en vigueur</h3><p>Nouveau revirement : trois jours après avoir promis de signer, le président américain y renonce. Il juge le texte inutile et mauvais pour les relations avec la Chine, mais ne le bloque pas. Les puces les plus avancées de Nvidia seraient interdites d&#x27;exportation vers ce pays.</p><span class="lr">Lire l&#x27;article →</span></a><a class="fk" href="/a/2026-12-24-sante-a-casablanca-une-ia-apprend-a-reperer-les-maladies-de-la-retine.html"><span class="meta"><span class="tag maroc">Maroc</span><time datetime="2026-12-24">24 déc.</time></span><h3>Santé : à Casablanca, une IA apprend à repérer les maladies de la rétine</h3><p>Trois chercheurs de l&#x27;Université Hassan II ont conçu un modèle qui analyse des photos du fond de l&#x27;œil. Il classe correctement 96 à 98,5 % des images de test. Il n&#x27;a pas encore été essayé à l&#x27;hôpital.</p><span class="lr">Lire l&#x27;article →</span></a><a class="fk" href="/a/2026-12-26-sondage-europeens-et-americains-se-mefient-des-entreprises-d-ia.html"><span class="meta"><span class="tag monde">International</span><time datetime="2026-12-26">26 déc.</time></span><h3>Sondage : Européens et Américains se méfient des entreprises d&#x27;IA</h3><p>Dans six pays occidentaux, 62 à 80 % des personnes interrogées ne font pas ou peu confiance aux entreprises d&#x27;IA pour agir de façon responsable. La plupart ne veulent pas arrêter l&#x27;IA, mais la ralentir, selon une enquête YouGov.</p><span class="lr">Lire l&#x27;article →</span></a></div><div class="pg" inert><a class="fk" href="/a/2026-12-24-donnees-des-citoyens-le-maroc-prepare-un-bouclier-securitaire-avec-la.html"><span class="meta"><span class="tag maroc">Maroc</span><time datetime="2026-12-24">24 déc.</time></span><h3>Données des citoyens : le Maroc prépare un « bouclier sécuritaire » avec la DGSSI</h3><p>Interrogé à la Chambre des conseillers, le ministre Ahmed Rahhou a détaillé ses mesures pour protéger les données et les applications publiques. Il prévoit aussi des outils pour masquer ou anonymiser les données avant de les confier à une IA.</p><span class="lr">Lire l&#x27;article →</span></a><a class="fk" href="/a/2026-12-25-maths-openai-dit-avoir-resolu-en-entier-un-probleme-a-un-million-de-do.html"><span class="meta"><span class="tag monde">International</span><time datetime="2026-12-25">25 déc.</time></span><h3>Maths : OpenAI dit avoir résolu en entier un problème à un million de dollars</h3><p>L&#x27;entreprise a mis en ligne huit nouveaux textes produits par une IA interne. Ils prouveraient la version complète de la conjecture de Birch et Swinnerton-Dyer, l&#x27;un des problèmes du millénaire. Aucun mathématicien extérieur ne l&#x27;a encore confirmé.</p><span class="lr">Lire l&#x27;article →</span></a><a class="fk" href="/a/2026-12-22-ia-et-donnees-personnelles-la-cndp-cherche-des-experts-pour-preparer-s.html"><span class="meta"><span class="tag maroc">Maroc</span><time datetime="2026-12-22">22 déc.</time></span><h3>IA et données personnelles : la CNDP cherche des experts pour préparer ses règles</h3><p>La commission marocaine de protection des données ouvre un appel aux éditeurs, organismes et experts. Objectif : étudier les garde-fous à imposer aux IA, dont les agents, quand elles traitent des données personnelles. Candidatures jusqu&#x27;au 31 janvier 2027.</p><span class="lr">Lire l&#x27;article →</span></a></div><div class="pg" inert><a class="fk" href="/a/2026-12-25-coree-du-sud-les-donnees-de-860-000-voyageurs-exposees-une-attaque-a-l.html"><span class="meta"><span class="tag monde">International</span><time datetime="2026-12-25">25 déc.</time></span><h3>Corée du Sud : les données de 860 000 voyageurs exposées, une attaque à l&#x27;IA suspectée</h3><p>Les douanes ont détecté un accès non autorisé à leur service de déclaration en ligne. Noms, dates de naissance et début des numéros de passeport sont concernés. L&#x27;usage de l&#x27;IA par les pirates est soupçonné, mais aucune preuve n&#x27;a été publiée.</p><span class="lr">Lire l&#x27;article →</span></a><a class="fk" href="/a/2026-12-22-start-up-le-maroc-veut-leur-reserver-2-de-la-commande-publique.html"><span class="meta"><span class="tag maroc">Maroc</span><time datetime="2026-12-22">22 déc.</time></span><h3>Start-up : le Maroc veut leur réserver 2 % de la commande publique</h3><p>Devant les conseillers, le ministre Ahmed Rahhou a fait le point sur le soutien aux jeunes entreprises innovantes : 640 start-up à accompagner en trois ans, une centaine déjà retenues et un objectif de 2,5 milliards de dirhams d&#x27;investissements à mobiliser.</p><span class="lr">Lire l&#x27;article →</span></a><a class="fk" href="/a/2026-12-25-justice-l-ukraine-va-tester-une-ia-qui-prepare-les-jugements-d-infract.html"><span class="meta"><span class="tag monde">International</span><time datetime="2026-12-25">25 déc.</time></span><h3>Justice : l&#x27;Ukraine va tester une IA qui prépare les jugements d&#x27;infractions routières</h3><p>Le gouvernement a approuvé un projet pilote pour les dossiers simples. L&#x27;IA vérifie les pièces, cherche les textes applicables et rédige un projet. Le juge peut le signer, le modifier ou le rejeter. La date de lancement n&#x27;est pas connue.</p><span class="lr">Lire l&#x27;article →</span></a></div><div class="pg" inert><a class="fk" href="/a/2026-12-22-acces-a-l-ia-12-des-marocains-l-utilisent-8-peuvent-payer-un-abonnemen.html"><span class="meta"><span class="tag maroc">Maroc</span><time datetime="2026-12-22">22 déc.</time></span><h3>Accès à l&#x27;IA : 12 % des Marocains l&#x27;utilisent, 8 % peuvent payer un abonnement</h3><p>L&#x27;AI Access Atlas compare l&#x27;accès à l&#x27;IA dans le monde. Au Maroc, 12 % des 15-64 ans ont utilisé un outil d&#x27;IA en juin 2026, contre 18,8 % en moyenne mondiale. Le prix, l&#x27;accès à Internet et la darija expliquent une partie du retard.</p><span class="lr">Lire l&#x27;article →</span></a><a class="fk" href="/a/2026-12-25-bbva-va-interdire-a-ses-clients-de-confier-leur-mot-de-passe-a-une-ia.html"><span class="meta"><span class="tag monde">International</span><time datetime="2026-12-25">25 déc.</time></span><h3>BBVA va interdire à ses clients de confier leur mot de passe à une IA</h3><p>La banque espagnole modifie son contrat pour les particuliers. À partir du 24 février 2027, un client qui donne ses identifiants à un assistant IA extérieur devra assumer les opérations effectuées avec.</p><span class="lr">Lire l&#x27;article →</span></a><a class="fk" href="/a/2026-12-22-medecins-juges-enseignants-augmentes-le-maroc-prepare-un-programme-nat.html"><span class="meta"><span class="tag maroc">Maroc</span><time datetime="2026-12-22">22 déc.</time></span><h3>Médecins, juges, enseignants « augmentés » : le Maroc prépare un programme national d&#x27;IA</h3><p>Devant la Chambre des conseillers, le ministre Ahmed Rahhou a présenté un programme destiné aux professionnels de la santé, de l&#x27;éducation, de la justice et de l&#x27;administration. L&#x27;IA y servirait d&#x27;assistant, sans prendre la décision finale. La formation de 5 000 formateurs en IA est aussi prévue.</p><span class="lr">Lire l&#x27;article →</span></a></div><!--/s--></div>
       <div class="fc"><button type="button" class="ar" id="stage-v" data-a="v">←</button><button type="button" id="stage-p" class="ps"></button><button type="button" class="ar" id="stage-x" data-a="x">→</button><span id="stage-n" class="nm" dir="ltr"></span><button type="button" class="all" id="fall" data-i="f-all">Voir toutes les actualités</button></div>
     </div>
     <div id="full" hidden>
@@ -255,7 +256,7 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
 .dm{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:16px}
 .dm .hu{font:700 clamp(58px,12vw,132px)/1 "Reem Kufi",Figtree,sans-serif;color:var(--y);overflow-wrap:anywhere}
 .dm .hu.w{font-size:clamp(40px,8vw,88px)}.dm .hu.p{font-size:clamp(30px,4.6vw,50px);line-height:1.15;color:#fff}
-[dir=rtl] .dm .hu{line-height:1.3}
+[dir=rtl] .dm .hu{line-height:1.3;font-family:Figtree,"IBM Plex Sans Arabic",sans-serif}
 .dm .qs{margin:0;font-size:21px;color:#ededed;max-width:44ch}
 .dm.r .hu{font-size:clamp(38px,6vw,64px)}.dm.r .hu.p{font-size:clamp(24px,3vw,32px)}
 .dm .an{margin:0;font-size:clamp(20px,2.3vw,25px);line-height:1.5;max-width:40ch}
@@ -292,13 +293,15 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
 <section class="band zm" id="comp" aria-labelledby="h-comp">
   <div class="wrap">
     <div class="ch"><div><h2 id="h-comp" data-i="h-comp">Comprendre l'IA</h2><p class="int" data-i="p-comp">Prenez le temps : des lectures plus longues, sans jargon.</p></div><a class="lr" id="lea" href="/comprendre.html" data-i="le-all">Toutes les lectures →</a></div>
-    <div id="lst"></div>
+    <div id="lst"><!--s:lst--><div class="pg on"><a class="cb" href="/comprendre/reconnaitre-arnaques-ia.html"><small>5 min de lecture</small><h3>Fausse voix, fausse vidéo : reconnaître les arnaques à l&#x27;IA</h3><p>Un proche qui appelle à l&#x27;aide, une star qui promet la fortune, un message de la banque : les trois pièges les plus courants, et les réflexes qui protègent toute la famille.</p><span class="lr">Lire l&#x27;article →</span></a><a class="cb" href="/comprendre/ia-expliquee-simplement.html"><small>5 min de lecture</small><h3>L&#x27;IA expliquée simplement, à ceux qui n&#x27;osent plus demander</h3><p>Ce que c&#x27;est, comment ça marche, ce qu&#x27;elle fait bien et ce qu&#x27;il ne faut pas lui confier. Et un premier essai à faire en cinq minutes, sans rien y connaître.</p><span class="lr">Lire l&#x27;article →</span></a></div><!--/s--></div>
     <div class="fc"><button type="button" class="ar" id="lst-v" data-a="v" hidden>←</button><button type="button" id="lst-p" class="ps" hidden></button><button type="button" class="ar" id="lst-x" data-a="x" hidden>→</button><span id="lst-n" class="nm" dir="ltr" hidden></span></div>
   </div>
 </section>
 <section class="band zm" id="m30">
   <div class="wrap"><a class="cb big" id="dol" href="/maroc-ia-2030.html"><span class="kk" data-i="do-k">Le dossier</span><h3 data-i="do-t">Maroc IA 2030 : tout comprendre en 5 minutes</h3><p data-i="do-p"></p><span class="btn" data-i="do-g">Lire le dossier →</span></a></div>
 </section>
+
+</main>
 
 <style>
 footer{background:var(--bg);color:#cfcfcf;font-size:17px;border-top:1px solid var(--rule)}
@@ -411,9 +414,11 @@ const I={
 const MO={fr:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],ar:["يناير","فبراير","مارس","أبريل","ماي","يونيو","يوليوز","غشت","شتنبر","أكتوبر","نونبر","دجنبر"],da:["yennayer","fbrayer","mars","abril","may","yunyu","yulyuz","ghucht","chutanbir","ktobr","nuwanbir","dujanbir"]};
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let lg="fr";
+const HL=document.documentElement.dataset.l||"",SITEH=/(^|\.)ia212\.news$|^localhost$/.test(location.hostname),KEEP=l=>{try{localStorage.setItem("iamine-lang",l)}catch(e){}};
+let lg=HL||"fr";if(!HL){
 try{const s=localStorage.getItem("iamine-lang");if(LG.includes(s))lg=s}catch(e){}
-try{const q=new URLSearchParams(location.search).get("lang");if(LG.includes(q))lg=q}catch(e){}
+try{const q=new URLSearchParams(location.search).get("lang");if(LG.includes(q)){lg=q;KEEP(q)}}catch(e){}
+if(SITEH&&lg!=="fr")location.replace("/"+lg+"/"+location.hash)}else KEEP(HL);
 const li=()=>LG.indexOf(lg);
 const u=k=>I[k][li()];
 const nb=s=>lg==="fr"?s.replace(/ ([:;?!%»])/g,"\u00a0$1").replace(/« /g,"«\u00a0"):s;
@@ -450,7 +455,7 @@ const mkFeed=(id,dur)=>{const F={i:0,n:0,paused:RM,hold:false,vis:false,t:0},st=
     st.innerHTML=Array.from({length:F.n},(_,k)=>`<div class="pg${k?"":" on"}"${k?" inert":""}>${H.slice(k*3,k*3+3).join("")}</div>`).join("");
     nu.textContent="1 / "+F.n;for(const k of["-v","-p","-x","-n"])$(id+k).hidden=F.n<2;btn()}};
 const fSet=mkFeed("stage",14000),lSet=mkFeed("lst",18000);
-const fDraw=()=>{if(!D){$("stage").innerHTML=`<p class="empty">${u(st)}</p>`;return}fSet((cat==="all"?mix(S):S.filter(n=>n.c===cat)).slice(0,15).map(card))};
+const fDraw=()=>{if(!D){if(st==="err"&&!$("stage").querySelector("a"))$("stage").innerHTML=`<p class="empty">${u(st)}</p>`;return}fSet((cat==="all"?mix(S):S.filter(n=>n.c===cat)).slice(0,15).map(card))};
 
 /* ---- Liste complète avec recherche ---- */
 let full=false;
@@ -462,7 +467,7 @@ $("fall").addEventListener("click",()=>{full=true;$("feed").hidden=true;$("full"
 /* ---- Article du jour ---- */
 const hero=()=>{if(!D)return;if(D.maj)$("ed").textContent=u("maj")+fd(D.maj);
   const A=(D.analyses||[]).slice().sort((a,b)=>b.d.localeCompare(a.d))[0];
-  if(A){$("art").hidden=false;$("h-art").textContent=tx(A.t);$("art-c").textContent=tx(A.chapo);const w=tx(A.body).split(/\s+/).length;
+  if(A){$("art").hidden=false;$("h-art").textContent=tx(A.t);$("art-c").textContent=tx(A.chapo);const w=A.n||tx(A.body).split(/\s+/).length;
     $("art-d").textContent=(A.tag?tx(A.tag)+" · ":"")+sd(A.d)+(w>99?" · "+Math.max(2,Math.round(w/200))+" "+u("min"):"");$("artl").href=pre()+"/a/"+slug(A)+".html"}
   trio()};
 
@@ -486,7 +491,7 @@ document.querySelectorAll(".dt button").forEach(b=>b.addEventListener("click",()
 
 /* ---- Comprendre l'IA ---- */
 let LE=null;
-const leDraw=()=>{$("comp").hidden=!LE;if(LE)lSet(LE.map(x=>`<a class="cb" href="${pre()}/comprendre/${esc(x.id)}.html"><small>${x.min} ${u("min")}</small><h3>${esc(tx(x.t))}</h3><p>${esc(tx(x.chapo))}</p><span class="lr">${u("read")}</span></a>`))};
+const leDraw=()=>{if(LE)lSet(LE.map(x=>`<a class="cb" href="${pre()}/comprendre/${esc(x.id)}.html"><small>${x.min} ${u("min")}</small><h3>${esc(tx(x.t))}</h3><p>${esc(tx(x.chapo))}</p><span class="lr">${u("read")}</span></a>`))};
 fetch("lectures-accueil.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{LE=d;leDraw()}).catch(()=>{});
 
 /* ---- Appels ouverts ---- */
@@ -499,7 +504,7 @@ fetch("appels.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{AP=
 
 const swPos=()=>{const b=document.querySelector('.sw [aria-pressed=true]'),i=$("swi");i.style.left=b.offsetLeft+"px";i.style.width=b.offsetWidth+"px"};
 const statics=()=>{const i=li(),doc=document.documentElement;doc.lang=lg;doc.dir=lg==="ar"?"rtl":"ltr";
-  document.querySelectorAll("[data-i]").forEach(e=>{if(I[e.dataset.i])e.textContent=I[e.dataset.i][i]});
+  document.querySelectorAll("[data-i]").forEach(e=>{if(I[e.dataset.i])e.textContent=nb(I[e.dataset.i][i])});
   document.querySelectorAll("[data-ia]").forEach(e=>{e.setAttribute("aria-label",I[e.dataset.ia][i]);if(e.title)e.title=I[e.dataset.ia][i]});
   document.querySelectorAll("[data-ip]").forEach(e=>{e.placeholder=I[e.dataset.ip][i];e.setAttribute("aria-label",I[e.dataset.ip][i])});
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lg?"true":"false"));
@@ -574,7 +579,7 @@ const doc=document.documentElement;try{doc.dataset.z=localStorage.getItem("ia212
 $("az").addEventListener("click",()=>{doc.dataset.z=((+doc.dataset.z||0)+1)%3;try{localStorage.setItem("ia212-z",doc.dataset.z)}catch(e){}});
 
 const render=()=>{statics();gBtn();hero();draw();if(GL.run&&GL.dots)gReset()};
-document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{lg=b.dataset.l;try{localStorage.setItem("iamine-lang",lg)}catch(e){}X.r=false;render()}));
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.l===lg)return;KEEP(b.dataset.l);if(SITEH){location.href=(b.dataset.l==="fr"?"/":"/"+b.dataset.l+"/");return}lg=b.dataset.l;X.r=false;render()}));
 document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{cat=b.dataset.c;lim=9;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));draw()}));
 $("q").addEventListener("input",e=>{q=e.target.value;lim=9;draw()});
 $("more").addEventListener("click",()=>{lim+=9;draw()});
@@ -582,7 +587,8 @@ $("more").addEventListener("click",()=>{lim+=9;draw()});
 const old=()=>{const h=location.hash;if(["#chiffres","#annee","#jazari"].includes(h))location.replace(pre()+"/maroc-ia-2030.html"+h);if(h==="#newsletter")location.hash="#abonnement"};old();addEventListener("hashchange",old);
 
 render();
-fetch("news.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+const GJ=f=>fetch(f,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+(SITEH?GJ("accueil.json").catch(()=>GJ("news.json")):GJ("news.json"))
   .then(d=>{D=d;S=[...(d.items||[])].sort((a,b)=>b.d.localeCompare(a.d));hero();draw();gInit();if(location.hash==="#actu")$("actu").scrollIntoView()})
   .catch(()=>{st="err";draw()});
 
