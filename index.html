@@ -532,7 +532,7 @@ const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
 const gNext=()=>{if(!GL.tour.length)return;GL.ti=(GL.ti+1)%GL.tour.length;const o=GL.tour[GL.ti];GL.fr=[GL.c,GL.t];GL.to=[((o.lo-GL.c+540)%360)-180,Math.max(-35,Math.min(62,o.la+(GL.w<480||o.d?25:17)))];GL.mv=500+Math.min(900,Math.abs(GL.to[0])*9);GL.ph="move";GL.pt=0;GL.nx=o};
 const gStep=dt=>{if(GL.drag||GL.man||performance.now()<GL.hold)return;
   if(GL.ph==="move"){GL.pt+=RM?1e6:dt;const k=Math.min(1,GL.pt/GL.mv),e=ease(k);GL.c=((GL.fr[0]+GL.to[0]*e+540)%360)-180;GL.t=GL.fr[1]+(GL.to[1]-GL.fr[1])*e;if(k===1){GL.ph="show";GL.pt=0;gShow(GL.nx)}return}
-  if(GL.paused||GL.over)return;GL.pt+=dt;const T=GL.mode==="n"?4500:6500;if(GL.ph==="show")gBar(GL.pt/T);
+  if(GL.paused||GL.over)return;GL.pt+=dt;const T=GL.mode==="n"?6000:6500;if(GL.ph==="show")gBar(GL.pt/T);
   if(GL.ph==="show"&&GL.pt>T){gHide();GL.ph="rest";GL.pt=0}
   else if(GL.ph==="rest"&&GL.pt>200)gNext()};
 const gLoop=t=>{const dt=Math.min(60,t-GL.last);GL.last=t;if(GL.vis){gStep(dt);gDraw()}requestAnimationFrame(gLoop)};
