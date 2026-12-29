@@ -520,7 +520,7 @@ def main():
             for x in les:
                 open(os.path.join(base, "comprendre", x["id"] + ".html"), "w", encoding="utf-8").write(lecture(x, les, lg))
         # version légère lue par l'accueil
-        json.dump([{"id": x["id"], "t": x["t"], "chapo": x["chapo"], "min": lmin(x, "fr")} for x in les[:3]], open(os.path.join(ROOT, "lectures-accueil.json"), "w", encoding="utf-8"), ensure_ascii=False)
+        json.dump([{"id": x["id"], "t": x["t"], "chapo": x["chapo"], "min": lmin(x, "fr")} for x in les[:15]], open(os.path.join(ROOT, "lectures-accueil.json"), "w", encoding="utf-8"), ensure_ascii=False)
     # sitemap.xml
     def urlx(locs, lastmod=None):
         first = locs[0]
