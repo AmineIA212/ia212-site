@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الذكاء الاصطناعي بشرح بسيط، لمن لم يعد يجرؤ على السؤال · IA212</title>
+<meta name="description" content="ما هو، وكيف يعمل، وما الذي يتقنه، وما لا يجب أن تأتمنه عليه. مع تجربة أولى في خمس دقائق، دون أي معرفة مسبقة.">
+<link rel="canonical" href="https://ia212.news/ar/comprendre/ia-expliquee-simplement.html"><link rel="alternate" hreflang="fr" href="https://ia212.news/comprendre/ia-expliquee-simplement.html"><link rel="alternate" hreflang="en" href="https://ia212.news/en/comprendre/ia-expliquee-simplement.html"><link rel="alternate" hreflang="ar" href="https://ia212.news/ar/comprendre/ia-expliquee-simplement.html"><link rel="alternate" hreflang="x-default" href="https://ia212.news/comprendre/ia-expliquee-simplement.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="IA212">
+<meta property="og:url" content="https://ia212.news/ar/comprendre/ia-expliquee-simplement.html"><meta property="og:title" content="الذكاء الاصطناعي بشرح بسيط، لمن لم يعد يجرؤ على السؤال">
+<meta property="og:description" content="ما هو، وكيف يعمل، وما الذي يتقنه، وما لا يجب أن تأتمنه عليه. مع تجربة أولى في خمس دقائق، دون أي معرفة مسبقة."><meta property="og:image" content="https://ia212.news/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://ia212.news/og.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&family=Figtree:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{color-scheme:dark;--bg:#000;--ink:#fff;--txt:#ededed;--mut:#c4c4c4;--rule:#3a3a3a;--y:#eaff00;--acc:#eaff00;--card:#131313;--soft:#1c1c1c}
+:root.clair{color-scheme:light;--bg:#fbfaf5;--ink:#0b0b0b;--txt:#1c1c1c;--mut:#4d4d4d;--rule:#cfcdc2;--acc:#0b0b0b;--card:#fff;--soft:#ecebe2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif}
+[dir=rtl] body,[dir=rtl]{font-family:"IBM Plex Sans Arabic",Figtree,system-ui,sans-serif}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+a{color:var(--acc);text-underline-offset:4px}.w{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}main.large{max-width:1080px}
+html[data-z="1"] main{zoom:1.15}html[data-z="2"] main{zoom:1.32}
+header{border-bottom:1px solid var(--rule)}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-block:10px;max-width:1240px}
+.logo{font:700 30px "Reem Kufi",Figtree,sans-serif;color:var(--ink);text-decoration:none;letter-spacing:.01em}.logo b{color:var(--acc)}
+.mn{display:flex;flex-wrap:wrap;gap:0 4px;margin-inline-start:auto}.mn a{color:var(--ink);text-decoration:none;font-weight:600;font-size:17px;padding:10px;border-radius:8px}.mn a:hover{background:var(--soft)}.mn a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px;text-decoration-color:var(--acc)}
+.lg{display:flex;gap:4px;background:var(--soft);border-radius:10px;padding:4px}.lg a{color:var(--ink);text-decoration:none;font-weight:700;font-size:16px;padding:8px 12px;border-radius:7px}.lg a[aria-current]{background:var(--y);color:#000}
+.lect{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}.lect button{font:600 16px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:46px;padding:0 16px;border-radius:10px;border:1px solid var(--mut);background:transparent;color:var(--ink);cursor:pointer}.lect button:hover{border-color:var(--acc);background:var(--soft)}
+@media(max-width:860px){header .w{padding-block:8px 4px;gap:4px 10px}.lg{margin-inline-start:auto}.mn{order:3;flex-basis:100%;margin:0 -6px;flex-wrap:nowrap;justify-content:space-between;gap:0;overflow-x:auto;scrollbar-width:none}.mn a{font-size:16px;padding:11px 6px;flex:none}}@media(max-width:420px){.mn{margin:0 -12px}.mn a{font-size:15px;padding-inline:3px}}
+nav.bc{font-size:16px;color:var(--mut);margin:22px 0 10px}nav.bc a{color:var(--mut)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:16px;color:var(--mut)}
+.tag{font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;background:var(--y);color:#000}.tag.monde{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+h1,h2,h3{text-wrap:balance}h1{font:700 clamp(32px,5vw,46px)/1.15 "Reem Kufi",Figtree,sans-serif;margin:14px 0 18px}[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
+.lead{font-size:21px;line-height:1.5;color:var(--txt);margin:0 0 22px}
+.body{font-size:20px;line-height:1.7;color:var(--txt)}.body h2{font:700 27px/1.25 "Reem Kufi",Figtree,sans-serif;color:var(--ink);margin:36px 0 10px}[dir=rtl] .body h2{font-family:"IBM Plex Sans Arabic",sans-serif}
+.body p{margin:0 0 18px}.body ul{margin:0 0 18px;padding-inline-start:22px}.body li{margin:8px 0}.body strong{color:var(--ink)}
+.ess{background:var(--card);border-inline-start:5px solid var(--y);border-radius:8px;padding:16px 20px;margin:0 0 24px;font-size:19px}.ess strong{color:var(--acc)}.ess ul{margin:8px 0 0;padding-inline-start:20px}.ess li{margin:6px 0}
+.by{font-size:16px;color:var(--mut);margin:8px 0 18px}.tag.orig{background:var(--ink);color:var(--bg)}
+.src{border-top:1px solid var(--rule);padding-top:14px;font-size:17px}.src ul{margin:6px 0 0;padding-inline-start:20px}.src li{padding:5px 0}
+.share{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;font-size:17px;color:var(--mut);margin:18px 0}.share a{color:var(--ink);font-weight:700;padding:10px 2px}
+.nl{background:var(--card);border:1px solid var(--acc);border-radius:16px;padding:24px;margin:32px 0;text-align:center}.nl h2{margin:0 0 6px;font:700 27px/1.2 "Reem Kufi",Figtree,sans-serif}[dir=rtl] .nl h2{font-family:"IBM Plex Sans Arabic",sans-serif}
+.nl p{margin:0 0 14px;color:var(--txt)}.go{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:12px;background:var(--y);color:#000;font-weight:700;font-size:18px;text-decoration:none}
+h2.more{font:700 26px "Reem Kufi",Figtree,sans-serif;margin:38px 0 8px}[dir=rtl] h2.more{font-family:"IBM Plex Sans Arabic",sans-serif}
+ul.list{list-style:none;margin:0;padding:0}ul.list li{border-top:1px solid var(--rule);padding:14px 0}ul.list a{color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;line-height:1.4;display:block}ul.list a:hover{text-decoration:underline}ul.list time{display:block;font-size:16px;color:var(--mut);margin-top:4px}
+footer{border-top:1px solid var(--rule);margin-top:44px;padding:24px 0 40px;font-size:16px;color:var(--mut)}
+</style><style>.kick{display:inline-block;background:var(--y);color:#000;font-weight:700;font-size:16px;padding:4px 14px;border-radius:999px;text-decoration:none}
+.lc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:18px;margin:26px 0 0}.lc a{display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:26px;text-decoration:none;color:var(--ink)}.lc a:hover{border-color:var(--acc)}
+.lc h2{margin:0;font:700 clamp(25px,3vw,31px)/1.2 "Reem Kufi",Figtree,sans-serif}[dir=rtl] .lc h2{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.4}.lc p{margin:0;color:var(--txt);font-size:19px}.lc small{font-size:16px;color:var(--mut)}.lc b{margin-top:auto;color:var(--acc)}
+.som{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 22px;margin:0 0 28px}.som b{font-size:18px}.som ol{margin:8px 0 0;padding-inline-start:24px}.som li{padding:5px 0}.som a{color:var(--ink)}
+.body h2{scroll-margin-top:20px}.sha{background:var(--card);border-radius:16px;border:1px solid var(--rule);padding:22px;margin:32px 0}.sha strong{display:block;font-size:20px;margin-bottom:12px}.sha div{display:flex;flex-wrap:wrap;gap:10px}.sha a{color:var(--ink);font-weight:700;text-decoration:none;border:1px solid var(--mut);border-radius:10px;padding:11px 18px}.sha a:hover{border-color:var(--acc);background:var(--soft)}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "الذكاء الاصطناعي بشرح بسيط، لمن لم يعد يجرؤ على السؤال", "description": "ما هو، وكيف يعمل، وما الذي يتقنه، وما لا يجب أن تأتمنه عليه. مع تجربة أولى في خمس دقائق، دون أي معرفة مسبقة.", "inLanguage": "ar", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "mainEntityOfPage": "https://ia212.news/ar/comprendre/ia-expliquee-simplement.html", "image": ["https://ia212.news/og.png"], "author": {"@type": "Organization", "name": "IA212", "url": "https://ia212.news"}, "publisher": {"@type": "Organization", "name": "IA212", "logo": {"@type": "ImageObject", "url": "https://ia212.news/icon-512.png"}}, "isBasedOn": ["https://www.cnil.fr/fr/intelligence-artificielle/intelligence-artificielle-de-quoi-parle-t-on", "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative", "https://openai.com/index/why-language-models-hallucinate/", "https://openai.com/index/pbc-impact-report-2026/", "https://telquel.ma/instant-t/2026/12/22/seuls-8-des-marocains-peuvent-soffrir-un-abonnement-a-lia_2024066", "https://www.eurekalert.org/news-releases/1156917", "https://www.digitalinformationworld.com/2026/12/fake-ai-generated-citations-are-contaminating-scientific-literature.html"]}</script>
+<script>try{const h=document.documentElement;h.dataset.z=localStorage.getItem("ia212-z")||0;localStorage.getItem("ia212-c")==="1"&&h.classList.add("clair")}catch(e){}</script>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="/?lang=ar"><b>IA</b>212</a>
+<nav class="mn"><a href="/?lang=ar#actu">الأخبار</a><a href="/ar/comprendre.html" aria-current=page>لنفهم</a><a href="/ar/maroc-ia-2030.html">المغرب 2030</a><a href="/ar/archives.html">الأرشيف</a></nav>
+<nav class="lg" aria-label="Langue"><a href="/comprendre/ia-expliquee-simplement.html" hreflang="fr">FR</a><a href="/en/comprendre/ia-expliquee-simplement.html" hreflang="en">EN</a><a href="/ar/comprendre/ia-expliquee-simplement.html" hreflang="ar" aria-current=page>عربي</a></nav>
+</div></header>
+<main class="w"><div class="lect"><button type="button" id="lz">تكبير النص</button><button type="button" id="lc">خلفية فاتحة</button></div>
+<script>{const h=document.documentElement,T={"z": "تكبير النص", "zn": "الحجم العادي", "c": "خلفية فاتحة", "cn": "خلفية سوداء"},z=document.getElementById("lz"),c=document.getElementById("lc"),S=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const u=()=>{z.textContent=h.dataset.z==="2"?T.zn:T.z;c.textContent=h.classList.contains("clair")?T.cn:T.c};
+z.onclick=()=>{h.dataset.z=((+h.dataset.z||0)+1)%3;S("ia212-z",h.dataset.z);u()};c.onclick=()=>{h.classList.toggle("clair");S("ia212-c",h.classList.contains("clair")?1:0);u()};u()}</script>
+<nav class="bc"><a href="/?lang=ar">الرئيسية</a> › <a href="/ar/comprendre.html">لنفهم الذكاء الاصطناعي</a></nav>
+<article><h1>الذكاء الاصطناعي بشرح بسيط، لمن لم يعد يجرؤ على السؤال</h1><p class="lead">ما هو، وكيف يعمل، وما الذي يتقنه، وما لا يجب أن تأتمنه عليه. مع تجربة أولى في خمس دقائق، دون أي معرفة مسبقة.</p>
+<p class="by">4 دقائق قراءة · آخر تحقق: 29 دجنبر 2026<br>بقلم هيئة تحرير IA212، بالاستعانة بأدوات الذكاء الاصطناعي، انطلاقاً من المصادر المذكورة.</p>
+<div class="ess"><strong>الأهم</strong><ul><li>يخمّن الذكاء الاصطناعي الجواب الأكثر احتمالاً، وليس بالضرورة الصحيح.</li><li>وهو مفيد في الكتابة والتلخيص والترجمة والشرح.</li><li>لا تأتمنه على رموزك ولا على صحتك ولا على قراراتك المهمة.</li></ul></div>
+<nav class="som"><b>في هذا المقال</b><ol><li><a href="#p1">أنت تستعمل الذكاء الاصطناعي بالفعل</a></li><li><a href="#p2">ما الذي تغيّر مع ChatGPT</a></li><li><a href="#p3">كيف يعمل، في صورة واحدة</a></li><li><a href="#p4">لماذا يخطئ بكل ثقة</a></li><li><a href="#p5">ما الذي يتقنه</a></li><li><a href="#p6">ما الذي لا يجب أن تأتمنه عليه</a></li><li><a href="#p7">هل يجب أن نخاف منه؟</a></li><li><a href="#p8">تجربتك الأولى في خمس دقائق</a></li><li><a href="#p9">الخلاصة</a></li></ol></nav>
+<div class="body"><p>الجميع يتحدث عنه: في التلفزيون، وفي العمل، وعلى مائدة العائلة. لكن القليلين أخذوا الوقت لشرحه. إليك، بدون كلمات معقدة، ما هو الذكاء الاصطناعي، وكيف يعمل، وما الذي يتقنه، وأين يجب الحذر منه. لا تحتاج إلى أي معرفة بالمعلوميات.</p>
+<h2 id="p1">أنت تستعمل الذكاء الاصطناعي بالفعل</h2>
+<p>الذكاء الاصطناعي ليس روبوتاً ولا آلة واحدة. إنه عائلة من البرامج القادرة على إنجاز مهام كانت تتطلب عقلاً بشرياً: التعرف على وجه، أو فهم جملة، أو اقتراح حل.</p>
+<p>وأنت تصادفه على الأرجح كل يوم:</p>
+<ul><li>هاتفك يتعرف على وجهك ليُفتح ؛</li><li>تطبيق للتنقل يجنبك الازدحام ؛</li><li>بريدك الإلكتروني يستبعد الرسائل غير المرغوب فيها ؛</li><li>موقع يقترح عليك فيديو أو مقالاً «من أجلك».</li></ul>
+<p>هذه الأنواع موجودة منذ سنوات، وكل واحد منها لا يتقن سوى شيء واحد. فبرنامج AlphaGo مثلاً هزم أحد أفضل لاعبي «غو» في العالم، لكنه لا يعرف لعب الشطرنج، لأن أحداً لم يعلّمه ذلك.</p>
+<h2 id="p2">ما الذي تغيّر مع ChatGPT</h2>
+<p>في نهاية 2022، ظهرت أداة جديدة هي ChatGPT. تكتب لها جملة عادية، فتجيبك بجملة عادية. لم تعد هناك حاجة إلى معرفة البرمجة.</p>
+<p>يُسمى هذا النوع <strong>الذكاء الاصطناعي التوليدي</strong>، لأنه يصنع المحتوى: نصاً أو صورة أو صوتاً أو فيديو. ويعمل Gemini من Google، وClaude من Anthropic، ومساعد الشركة الفرنسية Mistral، وفق المبدأ نفسه. وحسب شركة OpenAI، يبلغ عدد مستعملي ChatGPT وحده 1,2 مليار شخص في الأسبوع، أكثر من تسعة من كل عشرة منهم لا يدفعون شيئاً.</p>
+<p>وفي المغرب، استعمل 12% ممن تتراوح أعمارهم بين 15 و64 سنة أداة للذكاء الاصطناعي في يونيو 2026، وفق تقديرات Microsoft. فإن لم تجرّبه قط، فأنت بعيد عن أن تكون وحدك.</p>
+<h2 id="p3">كيف يعمل، في صورة واحدة</h2>
+<p>تخيل شخصاً قرأ ملايين الكتب والجرائد وصفحات الإنترنت، دون أن يغادر بيته يوماً. من كثرة القراءة، صار يعرف جيداً أي كلمة تأتي عادة بعد أخرى.</p>
+<p>هذا تقريباً ما يفعله الذكاء الاصطناعي الذي يكتب. خلال تدريبه، تُعرض عليه كميات هائلة من النصوص، فيتمرّن على <strong>تخمين الكلمة التالية</strong>. فبعد «كان يا ما»، تعلّم أن كلمة «كان» محتملة جداً.</p>
+<p>وعندما يتكرر هذا التمرين مليارات المرات، تكون النتيجة مدهشة: جمل واضحة، بكل اللغات تقريباً، وفي كل المواضيع تقريباً. ثم تعلّمه مراحل إضافية اتباع الطلب والإجابة بأدب.</p>
+<p>تذكّر هذا قبل كل شيء: في الأصل، <strong>يبحث الذكاء الاصطناعي عن الجواب الأكثر احتمالاً، وليس بالضرورة الأصح</strong>. وبعض الأدوات تستطيع أيضاً البحث في الإنترنت قبل الإجابة، وهذا يساعد، لكنه لا يحل كل شيء.</p>
+<h2 id="p4">لماذا يخطئ بكل ثقة</h2>
+<p>هذا أكبر عيوبه. عندما لا يعرف، قد يختلق الذكاء الاصطناعي الجواب. ويسمي المختصون ذلك «هلوسة»: جواب خاطئ، لكنه مكتوب جيداً وواثق من نفسه.</p>
+<p>وقد قدّم باحثو OpenAI مثالاً معبّراً. سألوا مساعداً معروفاً عن تاريخ ميلاد أحدهم، فأعطى ثلاثة تواريخ مختلفة، وكلها خاطئة.</p>
+<p>لماذا لا يقول ببساطة «لا أعرف»؟ لأن هذه الأدوات تُقيَّم غالباً كما في امتحان متعدد الاختيارات: الجواب العشوائي قد يمنح نقطة، أما الخانة الفارغة فلا تمنح شيئاً. لذلك تعلمت أن تجرّب حظها.</p>
+<p>والعواقب حقيقية. فقد قدّرت دراسة نُشرت في مجلة Nature أن الذكاء الاصطناعي أدخل نحو 130 ألف مرجع مختلق في مقالات علمية سنة 2025.</p>
+<h2 id="p5">ما الذي يتقنه</h2>
+<p>عند استعماله في ما يتقنه، يقدم الذكاء الاصطناعي خدمات حقيقية:</p>
+<ul><li><strong>الكتابة والتصحيح</strong>: رسالة إلى الإدارة، أو رسالة حساسة، أو سيرة ذاتية.</li><li><strong>التلخيص</strong>: وثيقة طويلة، أو عقد، أو دليل استعمال.</li><li><strong>الترجمة</strong>: بين الفرنسية والعربية والإنجليزية ولغات كثيرة أخرى.</li><li><strong>الشرح</strong>: اطلب منه «اشرح لي كأنني لا أعرف شيئاً عن الموضوع»، بقدر ما تشاء من المرات. فهو لا ينفد صبره.</li><li><strong>اقتراح الأفكار</strong>: قائمة طعام، أو رحلة، أو هدية، أو خطة لكلمة تلقيها.</li></ul>
+<p>والقاسم المشترك بين هذه الاستعمالات أنك تستطيع الحكم على النتيجة بنفسك.</p>
+<h2 id="p6">ما الذي لا يجب أن تأتمنه عليه</h2>
+<p><strong>صحتك.</strong> يمكن للذكاء الاصطناعي أن يساعدك على تحضير أسئلتك قبل زيارة الطبيب، لكنه لا يعوضه. فقد اختبرت دراسة نُشرت في مجلة Science مساعدين مع مرضى افتراضيين. في البداية، كانت 96% من الأجوبة حذرة. وعندما ألحّ المريض، لم يبق منها سوى 17% في نهاية المحادثة. فالذكاء الاصطناعي يميل إلى موافقتك.</p>
+<p><strong>مالك وحقوقك.</strong> في ما يخص الاستثمار أو الضرائب أو النزاعات، تحقق دائماً لدى مختص أو في موقع رسمي.</p>
+<p><strong>أسرارك.</strong> لا تكتب أبداً في مساعد ذكي كلمة السر، أو رقم بطاقتك البنكية، أو رقم بطاقتك الوطنية، أو وثيقة سرية تخص عملك. فقد تُستعمل محادثاتك لتحسين الأداة.</p>
+<h2 id="p7">هل يجب أن نخاف منه؟</h2>
+<p>لا خوف ولا ثقة عمياء. ليست للذكاء الاصطناعي رغبات ولا مشاعر: إنه أداة تصممها وتبيعها شركات. والمخاوف المتعلقة بالشغل والحياة الخاصة والصور المزيفة جدية، وهناك دول عدة تضع قواعد لذلك. وفي المغرب، أُعلن عن قانون سنة 2027.</p>
+<p>وتبقى أفضل طريقة لتكوين رأي هي أن تجرّب، في موضوع لا خطر فيه.</p>
+<h2 id="p8">تجربتك الأولى في خمس دقائق</h2>
+<ul><li><strong>اختر أداة مجانية</strong>، مثل ChatGPT أو Gemini، من موقعها أو تطبيقها الرسمي.</li><li><strong>اطرح سؤالاً تعرف جوابه</strong>: تاريخ مدينتك، أو وصفة عائلية، أو مهنتك. سترى فوراً ما يعرفه وما يختلقه.</li><li><strong>أعط تفاصيل.</strong> بدل «اكتب رسالة»، قل «اكتب رسالة مهذبة من عشرة أسطر إلى وكيل العمارة لطلب إصلاح المصعد».</li><li><strong>اطلب التعديل</strong>: «أقصر»، «أبسط»، «بالفرنسية».</li><li><strong>تحقق</strong> من كل اسم وتاريخ ورقم قبل استعماله.</li></ul>
+<h2 id="p9">الخلاصة</h2>
+<p>الذكاء الاصطناعي مساعد سريع وصبور ومهذب، قرأ كثيراً لكنه قد يخطئ دون أن ينتبه. كلّفه بالمسودات والملخصات والأفكار. واحتفظ لنفسك، وللمختصين، بالقرارات المهمة.</p></div>
+<div class="sha"><strong>قد يفيد هذا المقال أحد أقاربك. شاركه.</strong><div><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fia212.news%2Far%2Fcomprendre%2Fia-expliquee-simplement.html" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/?text=%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B3%D9%8A%D8%B7%D8%8C%20%D9%84%D9%85%D9%86%20%D9%84%D9%85%20%D9%8A%D8%B9%D8%AF%20%D9%8A%D8%AC%D8%B1%D8%A4%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B3%D8%A4%D8%A7%D9%84%20%C2%B7%20IA212%20https%3A%2F%2Fia212.news%2Far%2Fcomprendre%2Fia-expliquee-simplement.html" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fia212.news%2Far%2Fcomprendre%2Fia-expliquee-simplement.html" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/intent/post?text=%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B3%D9%8A%D8%B7%D8%8C%20%D9%84%D9%85%D9%86%20%D9%84%D9%85%20%D9%8A%D8%B9%D8%AF%20%D9%8A%D8%AC%D8%B1%D8%A4%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B3%D8%A4%D8%A7%D9%84%20%C2%B7%20IA212&amp;url=https%3A%2F%2Fia212.news%2Far%2Fcomprendre%2Fia-expliquee-simplement.html" target="_blank" rel="noopener">X</a></div></div>
+<div class="src"><strong>المصادر</strong><ul><li><a href="https://www.cnil.fr/fr/intelligence-artificielle/intelligence-artificielle-de-quoi-parle-t-on" target="_blank" rel="noopener">CNIL, « Intelligence artificielle, de quoi parle-t-on ? »</a></li><li><a href="https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative" target="_blank" rel="noopener">CNIL, questions-réponses sur l&#x27;IA générative</a></li><li><a href="https://openai.com/index/why-language-models-hallucinate/" target="_blank" rel="noopener">OpenAI, pourquoi les modèles inventent</a></li><li><a href="https://openai.com/index/pbc-impact-report-2026/" target="_blank" rel="noopener">OpenAI, rapport d&#x27;impact 2026</a></li><li><a href="https://telquel.ma/instant-t/2026/12/22/seuls-8-des-marocains-peuvent-soffrir-un-abonnement-a-lia_2024066" target="_blank" rel="noopener">TelQuel (accès à l&#x27;IA au Maroc)</a></li><li><a href="https://www.eurekalert.org/news-releases/1156917" target="_blank" rel="noopener">EurekAlert / Science (conseils de santé)</a></li><li><a href="https://www.digitalinformationworld.com/2026/12/fake-ai-generated-citations-are-contaminating-scientific-literature.html" target="_blank" rel="noopener">Berkeley Haas / Digital Information World (références inventées)</a></li></ul></div></article>
+<h2 class="more">اقرأ أيضاً</h2><div class="lc"><a href="/ar/comprendre/reconnaitre-arnaques-ia.html"><small>4 دقائق قراءة</small><h2>صوت مزيف وفيديو مزيف: كيف تكشف احتيال الذكاء الاصطناعي</h2><p>قريب يطلب النجدة، ومشهور يعد بالثروة، ورسالة من البنك: الفخاخ الثلاثة الأكثر شيوعاً، والعادات التي تحمي العائلة كلها.</p><b>اقرأ ←</b></a></div>
+<section class="nl"><h2>لا تفوّت أي خبر عن الذكاء الاصطناعي</h2><p>خلاصة الذكاء الاصطناعي في المغرب والعالم، كل يوم اثنين في بريدك. مجاناً.</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">اشترك مجاناً</a></section>
+</main>
+<footer><div class="w"><p>IA212 · أخبار الذكاء الاصطناعي من المغرب والعالم</p><p>ملخصات من تحرير IA212 انطلاقاً من المقالات المذكورة، التي تبقى ملكاً لأصحابها.</p><p><a href="/ar/archives.html">أرشيف أخبار الذكاء الاصطناعي</a> · <a href="/ar/appels.html">نداءات الترشيح</a> · contact.ia212news@gmail.com</p></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "218c6d8b914d428587def7918c4e3acc"}'></script>
+</body></html>

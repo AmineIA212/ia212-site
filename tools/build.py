@@ -7,6 +7,7 @@ la liste de toutes les actus publiées, même après leur sortie du fil.
 """
 import html, json, os, re, unicodedata
 from datetime import datetime, timedelta, timezone
+from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://ia212.news"
@@ -106,7 +107,7 @@ header{border-bottom:1px solid var(--rule)}header .w{display:flex;flex-wrap:wrap
 .mn{display:flex;flex-wrap:wrap;gap:0 4px;margin-inline-start:auto}.mn a{color:var(--ink);text-decoration:none;font-weight:600;font-size:17px;padding:10px;border-radius:8px}.mn a:hover{background:var(--soft)}.mn a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px;text-decoration-color:var(--acc)}
 .lg{display:flex;gap:4px;background:var(--soft);border-radius:10px;padding:4px}.lg a{color:var(--ink);text-decoration:none;font-weight:700;font-size:16px;padding:8px 12px;border-radius:7px}.lg a[aria-current]{background:var(--y);color:#000}
 .lect{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}.lect button{font:600 16px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:46px;padding:0 16px;border-radius:10px;border:1px solid var(--mut);background:transparent;color:var(--ink);cursor:pointer}.lect button:hover{border-color:var(--acc);background:var(--soft)}
-@media(max-width:860px){header .w{padding-block:8px 4px;gap:4px 10px}.lg{margin-inline-start:auto}.mn{order:3;flex-basis:100%;margin:0 -6px;flex-wrap:nowrap;justify-content:space-between;gap:0;overflow-x:auto;scrollbar-width:none}.mn a{font-size:16px;padding:11px 6px;flex:none}}@media(max-width:420px){.mn{margin:0 -4px}.mn a{font-size:15px;padding-inline:4px}}
+@media(max-width:860px){header .w{padding-block:8px 4px;gap:4px 10px}.lg{margin-inline-start:auto}.mn{order:3;flex-basis:100%;margin:0 -6px;flex-wrap:nowrap;justify-content:space-between;gap:0;overflow-x:auto;scrollbar-width:none}.mn a{font-size:16px;padding:11px 6px;flex:none}}@media(max-width:420px){.mn{margin:0 -12px}.mn a{font-size:15px;padding-inline:3px}}
 nav.bc{font-size:16px;color:var(--mut);margin:22px 0 10px}nav.bc a{color:var(--mut)}
 .meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:16px;color:var(--mut)}
 .tag{font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;background:var(--y);color:#000}.tag.monde{background:transparent;color:var(--ink);border:1px solid var(--ink)}
@@ -124,7 +125,7 @@ h2.more{font:700 26px "Reem Kufi",Figtree,sans-serif;margin:38px 0 8px}[dir=rtl]
 ul.list{list-style:none;margin:0;padding:0}ul.list li{border-top:1px solid var(--rule);padding:14px 0}ul.list a{color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;line-height:1.4;display:block}ul.list a:hover{text-decoration:underline}ul.list time{display:block;font-size:16px;color:var(--mut);margin-top:4px}
 footer{border-top:1px solid var(--rule);margin-top:44px;padding:24px 0 40px;font-size:16px;color:var(--mut)}
 """
-MENU = {"actu": {"fr": "Actualités", "en": "News", "ar": "الأخبار"}, "ia2030": {"fr": "Maroc IA 2030", "en": "Morocco AI 2030", "ar": "المغرب 2030"},
+MENU = {"actu": {"fr": "Actualités", "en": "News", "ar": "الأخبار"}, "lect": {"fr": "Comprendre", "en": "Understand", "ar": "لنفهم"}, "ia2030": {"fr": "Maroc IA 2030", "en": "Morocco AI 2030", "ar": "المغرب 2030"},
         "arch": {"fr": "Archives", "en": "Archive", "ar": "الأرشيف"}}
 LECT = {"z": {"fr": "Agrandir le texte", "en": "Larger text", "ar": "تكبير النص"}, "zn": {"fr": "Taille normale", "en": "Normal size", "ar": "الحجم العادي"},
         "c": {"fr": "Lire sur fond clair", "en": "Light background", "ar": "خلفية فاتحة"}, "cn": {"fr": "Lire sur fond noir", "en": "Black background", "ar": "خلفية سوداء"}}
@@ -132,7 +133,7 @@ LECT = {"z": {"fr": "Agrandir le texte", "en": "Larger text", "ar": "تكبير 
 
 def menu(lg, cur=""):
     p = PREFIX[lg]
-    hr = {"actu": home_url(lg) + "#actu", "ia2030": p + "/maroc-ia-2030.html", "arch": p + "/archives.html"}
+    hr = {"actu": home_url(lg) + "#actu", "lect": p + "/comprendre.html", "ia2030": p + "/maroc-ia-2030.html", "arch": p + "/archives.html"}
     return '<nav class="mn">' + "".join(f'<a href="{hr[k]}"{" aria-current=page" if k == cur else ""}>{E(MENU[k][lg])}</a>' for k in hr) + "</nav>"
 
 
@@ -144,7 +145,7 @@ const u=()=>{{z.textContent=h.dataset.z==="2"?T.zn:T.z;c.textContent=h.classList
 z.onclick=()=>{{h.dataset.z=((+h.dataset.z||0)+1)%3;S("ia212-z",h.dataset.z);u()}};c.onclick=()=>{{h.classList.toggle("clair");S("ia212-c",h.classList.contains("clair")?1:0);u()}};u()}}</script>"""
 
 
-def head(lg, title, desc, canon, alts, extra="", cur="", cls=""):
+def head(lg, title, desc, canon, alts, extra="", cur="", cls="", img="/og.png"):
     altl = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{alts[l]}">' for l in LANGS if l in alts)
     if "fr" in alts:
         altl += f'<link rel="alternate" hreflang="x-default" href="{SITE}{alts["fr"]}">'
@@ -157,8 +158,8 @@ def head(lg, title, desc, canon, alts, extra="", cur="", cls=""):
 <link rel="canonical" href="{SITE}{canon}">{altl}
 <meta property="og:type" content="article"><meta property="og:site_name" content="IA212">
 <meta property="og:url" content="{SITE}{canon}"><meta property="og:title" content="{E(title)}">
-<meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{SITE}/og.png">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/og.png">
+<meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{SITE}{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}{img}">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&family=Figtree:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
@@ -179,6 +180,12 @@ def foot(lg):
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "218c6d8b914d428587def7918c4e3acc"}}'></script>
 </body></html>
 """
+
+
+def share(t, url):
+    q = lambda x: quote(x, safe="")
+    return (f'<a href="https://www.facebook.com/sharer/sharer.php?u={q(url)}" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/?text={q(t + " · IA212 " + url)}" target="_blank" rel="noopener">WhatsApp</a>'
+            f'<a href="https://www.linkedin.com/sharing/share-offsite/?url={q(url)}" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/intent/post?text={q(t + " · IA212")}&amp;url={q(url)}" target="_blank" rel="noopener">X</a>')
 
 
 def home_url(lg):
@@ -205,7 +212,6 @@ def article(a, lg, latest):
     bodyh = ("<div class=\"body\">" + md(body) + "</div>") if body else ""
     tagh = ("<span class=\"tag orig\">" + E(tx(a.get("tag"), lg) or T["orig"][lg]) + "</span>") if orig else ("<span class=\"tag " + cat + "\">" + E(T[cat][lg]) + "</span><span>" + E(tx(a["r"], lg)) + "</span>")
     url = SITE + path(a["slug"], lg)
-    q = lambda x: __import__("urllib.parse").parse.quote(x, safe="")
     srcs = "".join(f'<li><a href="{E(u[1])}" target="_blank" rel="noopener">{E(u[0])}</a></li>' for u in a.get("u", []))
     more = "".join(
         f'<li><a href="{path(o["slug"], lg)}">{E(tx(o["t"], lg))}</a><time datetime="{o["d"]}">{fdate(o["d"], lg)}</time></li>'
@@ -219,7 +225,7 @@ def article(a, lg, latest):
 <p class="by">{E(T['by'][lg])}</p>
 {ess}{bodyh}
 <div class="src"><strong>{E(T['src'][lg])}</strong><ul>{srcs}</ul></div>
-<div class="share"><span>{E(T['share'][lg])}</span><a href="https://wa.me/?text={q(t + ' · IA212 ' + url)}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/sharing/share-offsite/?url={q(url)}" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/intent/post?text={q(t + ' · IA212')}&url={q(url)}" target="_blank" rel="noopener">X</a></div>
+<div class="share"><span>{E(T['share'][lg])}</span>{share(t, url)}</div>
 </article>
 <section class="nl"><h2>{E(T['nl_t'][lg])}</h2><p>{E(T['nl_p'][lg])}</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">{E(T['nl_b'][lg])}</a></section>
 <h2 class="more">{E(T['more'][lg])}</h2><ul class="list">{more}</ul>
@@ -321,6 +327,79 @@ def appels(data, lg, today):
 {''.join(out)}
 <section class="nl"><h2>{f('nl_t')}</h2><p>{f('nl_p')}</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">{E(T['nl_b'][lg])}</a></section>
 <p class="by">{f('warn')}</p>
+""" + foot(lg)
+
+
+# ---- Rubrique Comprendre l'IA (lectures.json) ----
+LE = {
+    "t": {"fr": "Comprendre l'IA", "en": "Understanding AI", "ar": "لنفهم الذكاء الاصطناعي"},
+    "d": {"fr": "Des lectures plus longues, sans jargon, pour comprendre l'intelligence artificielle et bien s'en servir.",
+          "en": "Longer reads, free of jargon, to understand artificial intelligence and use it well.",
+          "ar": "قراءات أطول وبدون مصطلحات معقدة، لفهم الذكاء الاصطناعي وحسن استعماله."},
+    "min": {"fr": "{} min de lecture", "en": "{} min read", "ar": "{} دقائق قراءة"},
+    "maj": {"fr": "Vérifié le {}", "en": "Checked on {}", "ar": "آخر تحقق: {}"},
+    "som": {"fr": "Dans cet article", "en": "In this article", "ar": "في هذا المقال"},
+    "ret": {"fr": "À retenir", "en": "Key points", "ar": "الأهم"},
+    "sh": {"fr": "Cet article peut aider un proche. Partagez-le.", "en": "This article could help someone close to you. Share it.", "ar": "قد يفيد هذا المقال أحد أقاربك. شاركه."},
+    "oth": {"fr": "À lire aussi", "en": "Read next", "ar": "اقرأ أيضاً"},
+    "go": {"fr": "Lire →", "en": "Read →", "ar": "اقرأ ←"},
+    "m30": {"fr": "Maroc IA 2030 : le plan du pays en 5 minutes", "en": "Morocco AI 2030: the country's plan in 5 minutes", "ar": "المغرب والذكاء الاصطناعي 2030: خطة البلاد في 5 دقائق"},
+}
+LECSS = """.kick{display:inline-block;background:var(--y);color:#000;font-weight:700;font-size:16px;padding:4px 14px;border-radius:999px;text-decoration:none}
+.lc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:18px;margin:26px 0 0}.lc a{display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:26px;text-decoration:none;color:var(--ink)}.lc a:hover{border-color:var(--acc)}
+.lc h2{margin:0;font:700 clamp(25px,3vw,31px)/1.2 "Reem Kufi",Figtree,sans-serif}[dir=rtl] .lc h2{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.4}.lc p{margin:0;color:var(--txt);font-size:19px}.lc small{font-size:16px;color:var(--mut)}.lc b{margin-top:auto;color:var(--acc)}
+.som{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 22px;margin:0 0 28px}.som b{font-size:18px}.som ol{margin:8px 0 0;padding-inline-start:24px}.som li{padding:5px 0}.som a{color:var(--ink)}
+.body h2{scroll-margin-top:20px}.sha{background:var(--card);border-radius:16px;border:1px solid var(--rule);padding:22px;margin:32px 0}.sha strong{display:block;font-size:20px;margin-bottom:12px}.sha div{display:flex;flex-wrap:wrap;gap:10px}.sha a{color:var(--ink);font-weight:700;text-decoration:none;border:1px solid var(--mut);border-radius:10px;padding:11px 18px}.sha a:hover{border-color:var(--acc);background:var(--soft)}
+"""
+
+
+def lmin(x, lg):
+    return max(2, round(len(tx(x["body"], lg).split()) / 200))
+
+
+def lcards(xs, lg):
+    return '<div class="lc">' + "".join(f'<a href="{PREFIX[lg]}/comprendre/{x["id"]}.html"><small>{E(LE["min"][lg].format(lmin(x, lg)))}</small><h2>{E(tx(x["t"], lg))}</h2><p>{E(tx(x["chapo"], lg))}</p><b>{E(LE["go"][lg])}</b></a>' for x in xs) + "</div>"
+
+
+def lectures(xs, lg):
+    alts = {l: f"{PREFIX[l]}/comprendre.html" for l in LANGS}
+    return head(lg, LE["t"][lg], LE["d"][lg], alts[lg], alts, f"<style>{LECSS}</style>", cur="lect", cls=" large").replace('content="article"', 'content="website"') + f"""
+<nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a></nav>
+<h1>{E(LE['t'][lg])}</h1><p class="lead">{E(LE['d'][lg])}</p>
+{lcards(xs, lg)}
+<ul class="list" style="margin-top:36px"><li><a href="{PREFIX[lg]}/maroc-ia-2030.html">{E(LE['m30'][lg])}</a></li></ul>
+<section class="nl"><h2>{E(T['nl_t'][lg])}</h2><p>{E(T['nl_p'][lg])}</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">{E(T['nl_b'][lg])}</a></section>
+""" + foot(lg)
+
+
+def lecture(x, xs, lg):
+    alts = {l: f"{PREFIX[l]}/comprendre/{x['id']}.html" for l in LANGS}
+    url, t = SITE + alts[lg], tx(x["t"], lg)
+    img = f"/partage/{x['id']}-{lg}.png"
+    img = img if os.path.exists(ROOT + img) else "/og.png"
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": t[:110], "description": tx(x["chapo"], lg), "inLanguage": lg, "datePublished": x["d"], "dateModified": x["maj"],
+          "mainEntityOfPage": url, "image": [SITE + img], "author": {"@type": "Organization", "name": "IA212", "url": SITE},
+          "publisher": {"@type": "Organization", "name": "IA212", "logo": {"@type": "ImageObject", "url": SITE + "/icon-512.png"}}, "isBasedOn": [u[1] for u in x["u"]]}
+    heads, n = [], [0]
+    def num(m):
+        n[0] += 1
+        heads.append((n[0], m.group(1)))
+        return f'<h2 id="p{n[0]}">{m.group(1)}</h2>'
+    body = re.sub(r"<h2>(.*?)</h2>", num, md(tx(x["body"], lg)))
+    som = "".join(f'<li><a href="#p{i}">{h}</a></li>' for i, h in heads)
+    src = "".join(f'<li><a href="{E(u[1])}" target="_blank" rel="noopener">{E(u[0])}</a></li>' for u in x["u"])
+    extra = f"<style>{LECSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    return head(lg, t, tx(x["chapo"], lg), alts[lg], alts, extra, cur="lect", img=img) + f"""
+<nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a> › <a href="{PREFIX[lg]}/comprendre.html">{E(LE['t'][lg])}</a></nav>
+<article><h1>{E(t)}</h1><p class="lead">{E(tx(x['chapo'], lg))}</p>
+<p class="by">{E(LE['min'][lg].format(lmin(x, lg)))} · {E(LE['maj'][lg].format(fdate(x['maj'], lg)))}<br>{E(T['by'][lg])}</p>
+<div class="ess"><strong>{E(LE['ret'][lg])}</strong><ul>{''.join('<li>' + E(k) + '</li>' for k in x['k'][lg])}</ul></div>
+<nav class="som"><b>{E(LE['som'][lg])}</b><ol>{som}</ol></nav>
+<div class="body">{body}</div>
+<div class="sha"><strong>{E(LE['sh'][lg])}</strong><div>{share(t, url)}</div></div>
+<div class="src"><strong>{E(T['src'][lg])}</strong><ul>{src}</ul></div></article>
+<h2 class="more">{E(LE['oth'][lg])}</h2>{lcards([o for o in xs if o['id'] != x['id']][:2], lg)}
+<section class="nl"><h2>{E(T['nl_t'][lg])}</h2><p>{E(T['nl_p'][lg])}</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">{E(T['nl_b'][lg])}</a></section>
 """ + foot(lg)
 
 
@@ -431,6 +510,17 @@ def main():
     if dod:
         for lg in LANGS:
             open(os.path.join(ROOT, PREFIX[lg].lstrip("/"), "maroc-ia-2030.html"), "w", encoding="utf-8").write(dossier(dod, arts, lg))
+    lef = os.path.join(ROOT, "lectures.json")
+    les = json.load(open(lef, encoding="utf-8"))["lectures"] if os.path.exists(lef) else []
+    if les:
+        for lg in LANGS:
+            base = os.path.join(ROOT, PREFIX[lg].lstrip("/"))
+            os.makedirs(os.path.join(base, "comprendre"), exist_ok=True)
+            open(os.path.join(base, "comprendre.html"), "w", encoding="utf-8").write(lectures(les, lg))
+            for x in les:
+                open(os.path.join(base, "comprendre", x["id"] + ".html"), "w", encoding="utf-8").write(lecture(x, les, lg))
+        # version légère lue par l'accueil
+        json.dump([{"id": x["id"], "t": x["t"], "chapo": x["chapo"], "min": lmin(x, "fr")} for x in les[:3]], open(os.path.join(ROOT, "lectures-accueil.json"), "w", encoding="utf-8"), ensure_ascii=False)
     # sitemap.xml
     def urlx(locs, lastmod=None):
         first = locs[0]
@@ -446,6 +536,10 @@ def main():
         apalts = [(l, f"{PREFIX[l]}/appels.html") for l in LANGS]
         for l, p in apalts:
             rows.append(urlx((p, apalts), apd["verifie"]))
+    if les:
+        for pth, dt in [("/comprendre.html", max(x["maj"] for x in les))] + [(f"/comprendre/{x['id']}.html", x["maj"]) for x in les]:
+            la = [(l, PREFIX[l] + pth) for l in LANGS]
+            rows.extend(urlx((p, la), dt) for l, p in la)
     if dod:
         doalts = [(l, f"{PREFIX[l]}/maroc-ia-2030.html") for l in LANGS]
         for l, p in doalts:

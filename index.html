@@ -70,6 +70,7 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
     <span class="ed" id="ed"></span>
     <nav aria-label="Menu">
       <a href="#actu" data-i="n1">Actualités</a>
+      <a href="/comprendre.html" id="lem" data-i="n4">Comprendre</a>
       <a href="/maroc-ia-2030.html" id="dom" data-i="n2">Maroc IA 2030</a>
       <a href="/archives.html" id="archl" data-i="n7">Archives</a>
       <a class="ab" href="#abonnement" data-i="n5">Newsletter</a>
@@ -113,7 +114,7 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
 .gb .gn{margin:0 0 4px;font-weight:700;font-size:19px;line-height:1.3}
 .gb .gf{margin:0 0 8px;font-size:17px;line-height:1.45;color:#e2e2e2}
 .gb a.gs{font-size:16px;color:var(--mut);text-decoration:underline;text-underline-offset:3px}
-@media(max-width:420px){header nav a{font-size:15px;padding-inline:4px}header nav{margin:0 -4px}}
+@media(max-width:420px){header nav a{font-size:15px;padding-inline:3px}header nav{margin:0 -4px}}
 @media(max-width:600px){.gb .gf{font-size:16px}.gb a.gt,.gb .gn{font-size:18px}}
 </style>
 <section class="band" id="globe" aria-labelledby="h-gl">
@@ -275,7 +276,9 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
 </section>
 
 <style>
-#comp h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:20px}
+#comp h2{font-size:clamp(30px,3.6vw,42px)}
+.ch{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}.ch .int{margin:6px 0 0;color:var(--mut);font-size:19px}.ch .lr{font-weight:700;color:var(--y);padding:8px 0;text-underline-offset:4px}
+.cb small{font-size:16px;color:var(--mut)}#m30{padding-top:0}.cb.big{border:0;background:var(--y);color:#000}.cb.big .kk{color:#000}.cb.big p{color:#000;max-width:62ch}.cb.big .btn{background:#000;color:#fff;margin-top:8px}.cb.big:hover h3{text-decoration:underline;text-underline-offset:5px}
 .cg{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
 .cb{display:flex;flex-direction:column;gap:12px;align-items:flex-start;background:var(--card);border:1px solid #4a4a4a;border-radius:20px;padding:clamp(20px,3vw,34px);text-decoration:none;color:inherit}
 .cb:hover{border-color:var(--y)}
@@ -286,11 +289,12 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
 </style>
 <section class="band zm" id="comp" aria-labelledby="h-comp">
   <div class="wrap">
-    <h2 id="h-comp" data-i="h-comp">Pour mieux comprendre</h2>
-    <div class="cg">
-      <a class="cb" id="dol" href="/maroc-ia-2030.html"><span class="kk" data-i="do-k">Dossier</span><h3 data-i="do-t">Maroc IA 2030 : tout comprendre en 5 minutes</h3><p data-i="do-p">Le plan du pays pour l'intelligence artificielle, expliqué simplement : objectifs, grandes étapes et centres Jazari.</p><span class="lr" data-i="do-g">Lire le dossier →</span></a>
-    </div>
+    <div class="ch"><div><h2 id="h-comp" data-i="h-comp">Comprendre l'IA</h2><p class="int" data-i="p-comp">Prenez le temps : des lectures plus longues, sans jargon.</p></div><a class="lr" id="lea" href="/comprendre.html" data-i="le-all">Toutes les lectures →</a></div>
+    <div class="cg" id="leg"></div>
   </div>
+</section>
+<section class="band zm" id="m30">
+  <div class="wrap"><a class="cb big" id="dol" href="/maroc-ia-2030.html"><span class="kk" data-i="do-k">Le dossier</span><h3 data-i="do-t">Maroc IA 2030 : tout comprendre en 5 minutes</h3><p data-i="do-p"></p><span class="btn" data-i="do-g">Lire le dossier →</span></a></div>
 </section>
 
 <style>
@@ -365,8 +369,11 @@ const I={
 "x0":["Suivant : le mot →","Next: the word →","التالي: الكلمة ←"],
 "x1":["Suivant : l'astuce →","Next: the tip →","التالي: النصيحة ←"],
 "x2":["Revenir au début","Start again","العودة إلى البداية"],
-"h-comp":["Pour mieux comprendre","To understand better","لفهم أفضل"],
-"do-k":["Dossier","In depth","ملف"],
+"n4":["Comprendre","Understand","لنفهم"],
+"h-comp":["Comprendre l'IA","Understanding AI","لنفهم الذكاء الاصطناعي"],
+"p-comp":["Prenez le temps : des lectures plus longues, sans jargon.","Take your time: longer reads, free of jargon.","خذ وقتك: قراءات أطول وبدون مصطلحات معقدة."],
+"le-all":["Toutes les lectures →","All the long reads →","كل القراءات ←"],
+"do-k":["Le grand dossier","The big file","الملف الكبير"],
 "do-t":["Maroc IA 2030 : tout comprendre en 5 minutes","Morocco AI 2030: everything explained in 5 minutes","المغرب والذكاء الاصطناعي 2030: كل شيء في 5 دقائق"],
 "do-p":["Le plan du pays pour l'intelligence artificielle, expliqué simplement : objectifs, grandes étapes et centres Jazari.","The country's plan for artificial intelligence, simply explained: goals, key dates and the Jazari centres.","خطة البلاد للذكاء الاصطناعي بشرح بسيط: الأهداف والمحطات الكبرى ومراكز جزري."],
 "do-g":["Lire le dossier →","Read more →","اقرأ الملف ←"],
@@ -475,6 +482,11 @@ const dGo=(k,r)=>{const c=$("dc"),cl=k===X.k?"fl":"go",foc=c.contains(document.a
   if(RM)put();else{c.classList.add(cl);setTimeout(put,230)}};
 document.querySelectorAll(".dt button").forEach(b=>b.addEventListener("click",()=>{if(+b.dataset.k!==X.k||X.r)dGo(+b.dataset.k,false)}));
 
+/* ---- Comprendre l'IA ---- */
+let LE=null;
+const leDraw=()=>{$("comp").hidden=!LE;if(LE)$("leg").innerHTML=LE.map(x=>`<a class="cb" href="${pre()}/comprendre/${esc(x.id)}.html"><small>${x.min} ${u("min")}</small><h3>${esc(tx(x.t))}</h3><p>${esc(tx(x.chapo))}</p><span class="lr">${u("read")}</span></a>`).join("")};
+fetch("lectures-accueil.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{LE=d;leDraw()}).catch(()=>{});
+
 /* ---- Appels ouverts ---- */
 let AP=null;
 const apDraw=()=>{const t=new Date().toISOString().slice(0,10),O=(AP?.appels||[]).filter(x=>x.limite&&!(x.ouvre&&t<x.ouvre)&&(t<x.limite||(t===x.limite&&!x.strict))).sort((x,y)=>x.limite<y.limite?-1:1);
@@ -488,9 +500,9 @@ const statics=()=>{const i=li(),doc=document.documentElement;doc.lang=lg;doc.dir
   document.querySelectorAll("[data-ia]").forEach(e=>{e.setAttribute("aria-label",I[e.dataset.ia][i]);if(e.title)e.title=I[e.dataset.ia][i]});
   document.querySelectorAll("[data-ip]").forEach(e=>{e.placeholder=I[e.dataset.ip][i];e.setAttribute("aria-label",I[e.dataset.ip][i])});
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lg?"true":"false"));
-  $("dom").href=$("dol").href=pre()+"/maroc-ia-2030.html";$("apb").href=pre()+"/appels.html";$("archl").href=pre()+"/archives.html";
+  $("lem").href=$("lea").href=pre()+"/comprendre.html";$("dom").href=$("dol").href=pre()+"/maroc-ia-2030.html";$("apb").href=pre()+"/appels.html";$("archl").href=pre()+"/archives.html";
   $("fprev").setAttribute("aria-label",u("prev"));$("fnext").setAttribute("aria-label",u("next"));$("fprev").textContent=lg==="ar"?"→":"←";$("fnext").textContent=lg==="ar"?"←":"→";
-  apDraw();swPos()};
+  apDraw();leDraw();swPos()};
 
 /* ---- Globe ---- */
 const GL={mode:"n",dc:[],dots:null,mk:[],tour:[],ti:-1,ph:"rest",pt:0,c:-7,t:30,run:false,vis:true,man:null,cur:null,paused:RM,over:false,drag:null,hold:0,pl:0,w:0,h:0,R:0,ctx:null,last:0};
