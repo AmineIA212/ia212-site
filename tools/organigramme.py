@@ -23,11 +23,11 @@ section{{display:flex;align-items:center;position:relative}}
 .br{{width:176px;flex:none;position:relative}} .br span{{display:flex;align-items:center;justify-content:center;text-align:center;min-height:86px;background:#eaff00;color:#000;font:700 26px/1.12 F;border-radius:14px;padding:10px 12px}}
 .br:before{{content:"";position:absolute;left:-30px;width:30px;top:50%;height:4px;margin-top:-2px;background:#eaff00}}
 .lv{{flex:1;margin-left:56px;position:relative}} .lv:before{{content:"";position:absolute;left:-56px;width:26px;top:50%;height:3px;margin-top:-1px;background:#777}}
-.o{{position:relative;padding:7px 0;display:flex;align-items:center}}
+.o{{position:relative;padding:calc(7px*var(--z,1)*var(--z,1)*var(--z,1)) 0;display:flex;align-items:center}}
 .o:before{{content:"";position:absolute;left:-30px;width:30px;top:50%;height:3px;margin-top:-1px;background:#777}}
 .o:after{{content:"";position:absolute;left:-30px;width:3px;top:0;bottom:0;background:#777}} .o:first-child:after{{top:50%}} .o:last-child:after{{bottom:50%}}
 .o i{{width:24px;height:24px;border-radius:50%;flex:none;margin-right:20px;border:4px solid #eaff00;position:relative;z-index:1;background:#000}} .o i.on,.lg i.on{{background:#eaff00}}
-h2{{font:700 35px/1.12 F}} .o p{{font-size:27px;line-height:1.22;text-wrap:balance;color:#d2d2d2;margin-top:3px}}
+h2{{font:700 calc(35px*var(--z,1))/1.12 F}} .o p{{font-size:calc(27px*var(--z,1));line-height:1.22;text-wrap:balance;color:#d2d2d2;margin-top:3px}}
 .lg[hidden]{{display:none!important}} .lg{{display:flex;gap:44px;font-size:25px;align-items:center}} .lg span{{display:flex;align-items:center;gap:12px}} .lg i{{width:20px;height:20px;border-radius:50%;border:4px solid #eaff00}}
 .src{{font-size:21px;line-height:1.35;color:#a8a8a8;margin:14px 0 18px}} .bot{{display:flex;justify-content:space-between;border-top:3px solid #fff;padding-top:20px;font-weight:700;font-size:27px}}
 </style><div class=top><div class=logo><b>IA</b>212</div><div>{E(d['date'])}</div></div><h1>{t}</h1><div class=sous>{E(d['sous'])}</div><main><s></s>{B}</main>
@@ -36,7 +36,7 @@ async def go():
   async with async_playwright() as p:
     b=await p.chromium.launch(); g=await b.new_page(viewport={'width':1080,'height':1350})
     await g.set_content(H); await g.evaluate("document.fonts.ready")
-    o=await g.evaluate("""()=>{const m=document.querySelector('main'),r=[...document.querySelectorAll('.br')].map(e=>{const q=e.getBoundingClientRect();return q.top+q.height/2-m.getBoundingClientRect().top}),s=m.querySelector('s');s.style.top=r[0]-2+'px';s.style.height=r[r.length-1]-r[0]+4+'px';return [m.scrollHeight-m.clientHeight,document.documentElement.scrollHeight-1350,document.documentElement.scrollWidth-1080]}""")
+    o=await g.evaluate("""()=>{const m=document.querySelector('main');let z=1.5;const R=document.documentElement.style;R.setProperty('--z',z);const over=()=>[...m.children].reduce((a,e)=>e.tagName=='SECTION'?a+e.offsetHeight+22:a,0)>m.clientHeight||[...document.querySelectorAll('.o p')].some(e=>e.scrollWidth>e.clientWidth);while(over()&&z>1){z=Math.max(1,z-.02);R.setProperty('--z',z)} const r=[...document.querySelectorAll('.br')].map(e=>{const q=e.getBoundingClientRect();return q.top+q.height/2-m.getBoundingClientRect().top}),s=m.querySelector('s');s.style.top=r[0]-2+'px';s.style.height=r[r.length-1]-r[0]+4+'px';return [m.scrollHeight-m.clientHeight,document.documentElement.scrollHeight-1350,document.documentElement.scrollWidth-1080]}""")
     await g.screenshot(path=sys.argv[2]); print(o); await b.close()
     if max(o)>0: sys.exit("texte trop long, raccourcis-le")
 asyncio.run(go())
