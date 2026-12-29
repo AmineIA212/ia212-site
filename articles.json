@@ -1,6 +1,71 @@
 {
  "articles": [
   {
+   "slug": "2026-12-29-comment-comprendre-un-courrier-administratif-grace-a-l-ia",
+   "type": "analyse",
+   "c": "maroc",
+   "d": "2026-12-29",
+   "tag": {
+    "fr": "Guide pratique",
+    "en": "How-to",
+    "ar": "دليل عملي"
+   },
+   "r": {
+    "fr": "",
+    "en": "",
+    "ar": ""
+   },
+   "t": {
+    "fr": "Comment comprendre un courrier administratif grâce à l'IA ?",
+    "en": "How can AI help you understand an official letter?",
+    "ar": "كيف تفهم رسالة إدارية بمساعدة الذكاء الاصطناعي؟"
+   },
+   "s": {
+    "fr": "Une lettre pleine de sigles, une échéance cachée au milieu du texte : l'IA peut l'expliquer en mots simples. Voici la méthode pas à pas, même si vous n'avez jamais utilisé cet outil, et ce qu'il ne faut jamais lui montrer.",
+    "en": "A letter full of acronyms, a deadline hidden in the middle of the text: AI can explain it in simple words. Here is the step-by-step method, even if you have never used such a tool, and what you should never show it.",
+    "ar": "رسالة مليئة بالمختصرات، وأجل مخفي وسط النص: يستطيع الذكاء الاصطناعي شرحها بكلمات بسيطة. إليك الطريقة خطوة بخطوة، حتى إن لم تستعمل هذه الأداة من قبل، وما لا ينبغي أبداً أن تريه لها."
+   },
+   "x": {
+    "fr": "Une lettre des impôts, de la commune ou d'une caisse de retraite arrive. Elle est longue, le vocabulaire est difficile, et vous n'êtes pas sûr de ce qu'on vous demande. Un assistant d'IA comme Gemini ou ChatGPT peut vous aider à y voir clair. Il ne remplace ni l'administration, ni un avocat. Mais il peut traduire le jargon en phrases simples.\n\n## Ce qu'il vous faut\n\nUn téléphone connecté à Internet suffit. Nous prenons ici l'exemple de Gemini, l'assistant de Google. Pour lui envoyer un fichier ou une photo, il faut un compte Google, celui qui sert aussi à Gmail.\n\nChatGPT, d'OpenAI, permet la même chose. Sa version gratuite accepte les photos et les fichiers, avec un plafond. Quand il est atteint, l'outil indique quand vous pourrez recommencer.\n\n## Avant tout, cachez vos données\n\nC'est l'étape la plus importante. Google prévient que des personnes peuvent relire une partie des échanges avec Gemini, et demande de ne pas y mettre d'informations confidentielles. Un échange relu peut être conservé jusqu'à trois ans, même si vous l'effacez.\n\nAvant de prendre la photo, couvrez avec un papier :\n\n- votre nom et votre adresse ;\n- le numéro de votre carte nationale ;\n- les numéros de dossier, de compte bancaire ou d'affiliation ;\n- toute information de santé.\n\nLe plus sûr est encore de recopier seulement le passage que vous ne comprenez pas. Et si la lettre vient de votre médecin ou de votre employeur, ne l'envoyez pas.\n\n## La méthode en quatre étapes\n\n**1. Ouvrez l'application et ajoutez la photo.** Dans Gemini, touchez l'icône d'ajout, puis prenez une photo ou choisissez-en une dans votre galerie. Posez la lettre à plat, dans un endroit bien éclairé.\n\n**2. Écrivez votre demande.** Vous pouvez aussi toucher le micro et parler. Voici un exemple à recopier : « Explique-moi cette lettre en phrases simples. Dis-moi qui écrit, ce qu'on me demande, avant quelle date, et ce qui se passe si je ne réponds pas. Si une information n'est pas dans la lettre, dis-le. »\n\n**3. Posez des questions.** L'échange continue comme une conversation. Demandez par exemple : « Que veut dire ce mot ? » ou « Quelle phrase de la lettre parle de la date ? ». Cette dernière question est très utile : elle vous permet de vérifier vous-même sur le papier.\n\n**4. Demandez un brouillon de réponse.** Précisez le ton, poli et court. Relisez tout, puis ajoutez vous-même votre nom et vos numéros, hors de l'application.\n\n## Les pièges à éviter\n\nGoogle le dit clairement : Gemini peut se tromper, et ses réponses doivent être vérifiées. Trois points méritent toujours un contrôle sur la lettre d'origine : **la date limite, la somme à payer et la liste des documents**.\n\nMéfiez-vous aussi quand l'IA parle de la loi. Elle peut confondre deux pays ou citer une règle dépassée. Pour une convocation au tribunal, une saisie ou un litige, adressez-vous directement à un professionnel.\n\nEnfin, une fausse lettre peut être très bien expliquée par une IA. Si le courrier réclame un paiement urgent ou un code, appelez l'organisme à son numéro habituel, pas à celui qui figure sur la lettre.\n\n## Où vérifier au Maroc\n\nLe portail officiel Idarati (idarati.ma) recense plus de 2 700 démarches. Chaque fiche indique les documents à fournir, les frais et le délai. Un centre d'appel répond au 3737.\n\nIl est utile de connaître deux règles de la loi 55-19, qui simplifie les démarches. L'administration ne peut pas exiger plus d'un exemplaire du dossier. Et elle a, en général, 60 jours au plus pour répondre, avec des exceptions : la fiche de chaque démarche fait foi.\n\nSi vous êtes bloqué, le site Chikaya (chikaya.ma) permet de déposer une réclamation. Gardez bien le numéro de suivi. Attention, une réclamation ne suspend pas forcément le délai pour faire un recours.\n\nL'État veut aussi réduire les papiers demandés. Il cherche une entreprise pour créer un outil qui mesurera la qualité des registres des administrations, afin qu'elles échangent mieux leurs données. Les offres sont attendues jusqu'au 19 janvier.\n\n## Par où commencer\n\nFaites un essai cette semaine avec une lettre sans enjeu, par exemple une publicité ou un vieux courrier d'information. Vous verrez vite ce que l'outil fait bien. Retenez surtout l'ordre des choses : on cache, on demande, puis on vérifie sur le papier. L'IA vous aide à comprendre, et c'est vous qui décidez.",
+    "en": "A letter arrives from the tax office, the town hall or a pension fund. It is long, the vocabulary is difficult, and you are not sure what you are being asked to do. An AI assistant such as Gemini or ChatGPT can help you see more clearly. It replaces neither the public office nor a lawyer. But it can turn jargon into simple sentences.\n\n## What you need\n\nA phone connected to the internet is enough. Here we take the example of Gemini, Google's assistant. To send it a file or a photo, you need a Google account, the same one used for Gmail.\n\nChatGPT, from OpenAI, does the same thing. Its free version accepts photos and files, up to a limit. When you reach it, the tool tells you when you can try again.\n\n## First of all, hide your data\n\nThis is the most important step. Google warns that people may read some of the exchanges with Gemini, and asks users not to enter confidential information. An exchange that has been reviewed can be kept for up to three years, even if you delete it.\n\nBefore taking the photo, use a piece of paper to cover:\n\n- your name and address;\n- your national ID card number;\n- file, bank account or membership numbers;\n- any health information.\n\nThe safest option is still to copy out only the passage you do not understand. And if the letter comes from your doctor or your employer, do not send it.\n\n## The method in four steps\n\n**1. Open the app and add the photo.** In Gemini, tap the add icon, then take a photo or choose one from your gallery. Lay the letter flat in a well-lit place.\n\n**2. Write your request.** You can also tap the microphone and speak. Here is an example to copy: \"Explain this letter to me in simple sentences. Tell me who is writing, what I am being asked to do, by what date, and what happens if I do not reply. If something is not in the letter, say so.\"\n\n**3. Ask questions.** The exchange continues like a conversation. Ask for example: \"What does this word mean?\" or \"Which sentence in the letter mentions the date?\". That last question is very useful: it lets you check for yourself on paper.\n\n**4. Ask for a draft reply.** Specify the tone, polite and short. Read everything again, then add your name and numbers yourself, outside the app.\n\n## Pitfalls to avoid\n\nGoogle says it clearly: Gemini can make mistakes, and its answers must be checked. Three points always deserve a check against the original letter: **the deadline, the amount to pay and the list of documents**.\n\nBe careful too when the AI talks about the law. It may confuse two countries or quote an outdated rule. For a court summons, a seizure or a dispute, go straight to a professional.\n\nFinally, a fake letter can be explained very well by an AI. If the letter demands an urgent payment or a code, call the organisation on its usual number, not the one printed on the letter.\n\n## Where to check in Morocco\n\nThe official Idarati portal (idarati.ma) lists more than 2,700 procedures. Each entry shows the documents to provide, the fees and the time needed. A call centre answers on 3737.\n\nIt is useful to know two rules from Law 55-19, which simplifies procedures. A public office cannot demand more than one copy of the file. And it generally has 60 days at most to reply, with exceptions: the entry for each procedure is the reference.\n\nIf you are stuck, the Chikaya website (chikaya.ma) lets you file a complaint. Keep the tracking number safe. Be careful: a complaint does not necessarily suspend the time limit for an appeal.\n\nThe state also wants to reduce the paperwork it asks for. It is looking for a company to create a tool that will measure the quality of public offices' records, so that they can exchange data better. Bids are due by 19 January.\n\n## Where to start\n\nTry it this week with a letter that does not matter, such as an advert or an old information letter. You will soon see what the tool does well. Above all, remember the order: hide, ask, then check on paper. AI helps you understand, and you are the one who decides.",
+    "ar": "تصلك رسالة من إدارة الضرائب أو الجماعة أو صندوق التقاعد. هي طويلة، ومفرداتها صعبة، ولست متأكداً مما يُطلب منك. يمكن لمساعد ذكاء اصطناعي مثل Gemini أو ChatGPT أن يساعدك على فهمها. وهو لا يعوض الإدارة ولا المحامي. لكنه يستطيع تحويل المصطلحات المعقدة إلى جمل بسيطة.\n\n## ما الذي تحتاج إليه\n\nيكفي هاتف متصل بالإنترنت. نأخذ هنا مثال Gemini، مساعد Google. ولإرسال ملف أو صورة إليه، يلزم حساب Google، وهو نفسه المستعمل في Gmail.\n\nويتيح ChatGPT، من شركة OpenAI، الشيء نفسه. فنسخته المجانية تقبل الصور والملفات، في حدود معينة. وعند بلوغها، تخبرك الأداة متى يمكنك المحاولة من جديد.\n\n## قبل كل شيء، أخفِ بياناتك\n\nهذه أهم خطوة. تنبّه Google إلى أن أشخاصاً قد يراجعون جزءاً من المحادثات مع Gemini، وتطلب عدم إدخال معلومات سرية فيها. ويمكن الاحتفاظ بمحادثة تمت مراجعتها مدة تصل إلى ثلاث سنوات، حتى لو حذفتها.\n\nقبل التقاط الصورة، غطِّ بورقة:\n\n- اسمك وعنوانك؛\n- رقم بطاقتك الوطنية؛\n- أرقام الملف أو الحساب البنكي أو الانخراط؛\n- كل معلومة صحية.\n\nوالأكثر أماناً أن تنسخ فقط المقطع الذي لا تفهمه. وإذا كانت الرسالة من طبيبك أو من مشغّلك، فلا ترسلها.\n\n## الطريقة في أربع خطوات\n\n**1. افتح التطبيق وأضف الصورة.** في Gemini، المس رمز الإضافة، ثم التقط صورة أو اختر واحدة من معرض الصور. ضع الرسالة مسطحة في مكان جيد الإضاءة.\n\n**2. اكتب طلبك.** يمكنك أيضاً لمس الميكروفون والتحدث. إليك مثالاً تنسخه: «اشرح لي هذه الرسالة بجمل بسيطة. قل لي من يكتب، وماذا يُطلب مني، وقبل أي تاريخ، وماذا يحدث إذا لم أجب. وإذا لم تكن معلومة ما في الرسالة، فقل ذلك.»\n\n**3. اطرح أسئلة.** يستمر التبادل كأنه محادثة. اسأل مثلاً: «ماذا تعني هذه الكلمة؟» أو «أي جملة في الرسالة تتحدث عن التاريخ؟». والسؤال الأخير مفيد جداً، لأنه يتيح لك التحقق بنفسك على الورق.\n\n**4. اطلب مسودة جواب.** حدد الأسلوب: مهذب وقصير. أعد قراءة كل شيء، ثم أضف بنفسك اسمك وأرقامك، خارج التطبيق.\n\n## أخطاء ينبغي تجنبها\n\nتقولها Google بوضوح: قد يخطئ Gemini، ويجب التحقق من أجوبته. وهناك ثلاث نقاط تستحق دائماً المراجعة على الرسالة الأصلية: **الأجل الأخير، والمبلغ الواجب أداؤه، ولائحة الوثائق**.\n\nواحذر أيضاً حين يتحدث الذكاء الاصطناعي عن القانون. فقد يخلط بين بلدين أو يذكر قاعدة متجاوزة. وفي حالة استدعاء من المحكمة أو حجز أو نزاع، توجه مباشرة إلى شخص مختص.\n\nوأخيراً، قد يشرح الذكاء الاصطناعي رسالة مزيفة شرحاً جيداً جداً. فإذا طالبتك الرسالة بأداء مستعجل أو برمز، فاتصل بالمؤسسة على رقمها المعتاد، لا على الرقم المكتوب في الرسالة.\n\n## أين تتحقق في المغرب\n\nتضم البوابة الرسمية «إدارتي» (idarati.ma) أكثر من 2700 مسطرة. وتبيّن كل بطاقة الوثائق المطلوبة والرسوم والأجل. ويجيب مركز اتصال على الرقم 3737.\n\nومن المفيد معرفة قاعدتين من القانون 55-19، الذي يبسط المساطر. فلا يمكن للإدارة أن تطلب أكثر من نسخة واحدة من الملف. ولها على العموم 60 يوماً على الأكثر للجواب، مع استثناءات: وتبقى بطاقة كل مسطرة هي المرجع.\n\nوإذا واجهت مشكلة، يتيح موقع «شكاية» (chikaya.ma) تقديم شكاية. احتفظ جيداً برقم التتبع. وانتبه: لا توقف الشكاية بالضرورة أجل الطعن.\n\nوتريد الدولة أيضاً تقليص الوثائق المطلوبة. وهي تبحث عن شركة لإحداث أداة تقيس جودة سجلات الإدارات، حتى تتبادل بياناتها بشكل أفضل. وآخر أجل لتقديم العروض هو 19 يناير.\n\n## من أين تبدأ\n\nجرب هذا الأسبوع مع رسالة لا أهمية لها، مثل إعلان أو رسالة إخبارية قديمة. وسترى بسرعة ما تتقنه الأداة. وتذكر خصوصاً الترتيب: نُخفي، ثم نسأل، ثم نتحقق على الورق. الذكاء الاصطناعي يساعدك على الفهم، وأنت من يقرر."
+   },
+   "u": [
+    [
+     "Google (application Gemini)",
+     "https://support.google.com/gemini/answer/14554984"
+    ],
+    [
+     "Google (utiliser Gemini)",
+     "https://support.google.com/gemini/answer/13275745"
+    ],
+    [
+     "Google (confidentialité de Gemini)",
+     "https://support.google.com/gemini/answer/13594961"
+    ],
+    [
+     "OpenAI (ChatGPT gratuit)",
+     "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+    ],
+    [
+     "Démarches Maroc (Idarati)",
+     "https://www.demarchesmaroc.com/idarati-procedures-administratives-maroc/"
+    ],
+    [
+     "Démarches Maroc (Chikaya)",
+     "https://www.demarchesmaroc.com/reclamation-chikaya/"
+    ],
+    [
+     "SNRT News (loi 55-19)",
+     "https://snrtnews.com/fr/article/ce-que-change-la-loi-5519-en-mati%C3%A8re-de-simplification"
+    ],
+    [
+     "Hespress",
+     "https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%82%D9%8A%D8%B3-%D8%A7%D9%84%D9%86%D8%B6%D8%AC-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A-1861992.html"
+    ]
+   ]
+  },
+  {
    "slug": "2026-12-28-loi-sur-l-ia-la-chine-devoile-les-grandes-lignes-de-son-projet-en-81-a",
    "c": "monde",
    "d": "2026-12-28",
@@ -57,6 +122,110 @@
      "81 مادة وستة فصول",
      "قواعد خاصة بالأنظمة التي تُعد أساسية",
      "قراءة أولى: لم يُعتمد شيء بعد"
+    ]
+   }
+  },
+  {
+   "slug": "2026-12-28-inde-l-ia-aide-les-tribunaux-face-a-50-millions-d-affaires-en-attente",
+   "c": "monde",
+   "d": "2026-12-28",
+   "r": {
+    "fr": "Inde",
+    "en": "India",
+    "ar": "الهند"
+   },
+   "t": {
+    "fr": "Inde : l'IA aide les tribunaux face à 50 millions d'affaires en attente",
+    "en": "India: AI helps courts facing 50 million pending cases",
+    "ar": "الهند: الذكاء الاصطناعي يساعد المحاكم أمام 50 مليون قضية عالقة"
+   },
+   "s": {
+    "fr": "Au rythme actuel, il faudrait environ 300 ans pour juger toutes les affaires. Un outil présent dans environ 6 500 salles d'audience transcrit les témoignages, jusque-là notés à la main. Il ne rend aucun jugement.",
+    "en": "At the current pace, it would take about 300 years to hear every case. A tool used in about 6,500 courtrooms writes down testimony in place of handwritten notes. It does not deliver any judgments.",
+    "ar": "بالوتيرة الحالية، يلزم نحو 300 سنة للبت في كل القضايا. وتتولى أداة مستعملة في نحو 6500 قاعة جلسات تدوين الشهادات بدل الكتابة اليدوية. وهي لا تصدر أي حكم."
+   },
+   "u": [
+    [
+     "Trak.in",
+     "https://trak.in/stories/indian-courts-adopt-ai-tools-50-million-case-backlog/"
+    ],
+    [
+     "SNRT News",
+     "https://snrtnews.com/fr/article/m-rahhou-vers-la-mise-en-place-dun-programme-national-dedie-aux-metiers-renforces-par-lia"
+    ]
+   ],
+   "x": {
+    "fr": "L'outil s'appelle Adalat AI. Il a été créé en 2023 par un avocat, Utkarsh Saxena, et un spécialiste des données, Arghya Bhattacharya. Il transforme la parole en texte, met les dossiers papier au format numérique et informe les justiciables par WhatsApp sur l'avancée de leur affaire. Il est utilisé dans 12 États indiens.\n\nLes résultats annoncés sont importants : 33 % d'affaires entendues en plus dans les tribunaux équipés, et 4 à 6 témoignages notés par jour, contre 2 à la main. Un concurrent, Nyaay AI, repère les erreurs dans les dossiers et traduit les documents.\n\nLe retard indien a plusieurs causes : trop peu de juges, des reports fréquents et beaucoup de papier. Plus de trois détenus sur quatre attendent encore leur procès.\n\nLes risques sont réels. Un tribunal se serait déjà appuyé sur des références inventées par une IA. Les dossiers contiennent aussi des données très personnelles, et l'Inde n'a pas encore de loi sur l'IA dans les tribunaux. La Cour suprême a publié un projet de règles et recueille des avis.\n\nL'expérience intéresse au-delà de l'Inde. Au Maroc, le gouvernement prépare un programme pour des métiers « renforcés » par l'IA, dont celui de juge. L'exemple indien montre un premier usage prudent : confier à la machine la prise de notes, pas la décision.",
+    "en": "The tool is called Adalat AI. It was created in 2023 by a lawyer, Utkarsh Saxena, and a data specialist, Arghya Bhattacharya. It turns speech into text, digitises paper files and keeps people informed about their case through WhatsApp. It is used in 12 Indian states.\n\nThe reported results are significant: 33% more cases heard in the courts that use it, and 4 to 6 witness statements recorded a day, against 2 by hand. A competitor, Nyaay AI, spots errors in files and translates documents.\n\nIndia's backlog has several causes: too few judges, frequent postponements and a lot of paperwork. More than three in four prisoners are still awaiting trial.\n\nThe risks are real. One court has reportedly already relied on references invented by an AI. The files also contain very personal data, and India does not yet have a law on AI in the courts. The Supreme Court has published draft rules and is collecting comments.\n\nThe experiment is of interest beyond India. In Morocco, the government is preparing a programme for professions \"strengthened\" by AI, including that of judge. The Indian example shows a cautious first use: giving the machine the note-taking, not the decision.",
+    "ar": "تحمل الأداة اسم Adalat AI. وقد أنشأها سنة 2023 محامٍ هو Utkarsh Saxena ومختص في البيانات هو Arghya Bhattacharya. وهي تحول الكلام إلى نص، وترقمن الملفات الورقية، وتخبر المتقاضين عبر WhatsApp بتقدم قضاياهم. وتُستعمل في 12 ولاية هندية.\n\nوالنتائج المعلنة مهمة: زيادة بنسبة 33% في القضايا التي نُظر فيها بالمحاكم المجهزة، وتدوين 4 إلى 6 شهادات يومياً، مقابل اثنتين باليد. وترصد أداة منافسة، Nyaay AI، الأخطاء في الملفات وتترجم الوثائق.\n\nوللتأخر في الهند عدة أسباب: قلة القضاة، وكثرة التأجيلات، وكثرة الأوراق. وما زال أكثر من ثلاثة سجناء من كل أربعة ينتظرون محاكمتهم.\n\nوالمخاطر حقيقية. فقد ذُكر أن محكمة سبق أن اعتمدت على مراجع اختلقها الذكاء الاصطناعي. كما تضم الملفات بيانات شخصية جداً، وليس للهند بعد قانون خاص بالذكاء الاصطناعي في المحاكم. وقد نشرت المحكمة العليا مشروع قواعد وتجمع الآراء حوله.\n\nوتهم التجربة بلداناً أخرى غير الهند. ففي المغرب، تُعد الحكومة برنامجاً لمهن «يعززها» الذكاء الاصطناعي، ومنها مهنة القاضي. ويبيّن المثال الهندي استعمالاً أول حذراً: إسناد التدوين إلى الآلة، لا القرار."
+   },
+   "k": {
+    "fr": [
+     "Plus de 50 millions d'affaires en attente",
+     "L'outil transcrit les témoignages, il ne juge pas",
+     "Pas encore de loi indienne sur l'IA au tribunal"
+    ],
+    "en": [
+     "More than 50 million pending cases",
+     "The tool transcribes testimony, it does not judge",
+     "No Indian law yet on AI in court"
+    ],
+    "ar": [
+     "أكثر من 50 مليون قضية عالقة",
+     "الأداة تدون الشهادات ولا تصدر الأحكام",
+     "لا قانون هندياً بعد حول الذكاء الاصطناعي في المحاكم"
+    ]
+   }
+  },
+  {
+   "slug": "2026-12-28-des-chercheurs-accusent-openai-et-anthropic-d-avoir-assoupli-leurs-reg",
+   "c": "monde",
+   "d": "2026-12-28",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "t": {
+    "fr": "Des chercheurs accusent OpenAI et Anthropic d'avoir assoupli leurs règles de sécurité",
+    "en": "Researchers accuse OpenAI and Anthropic of loosening their safety rules",
+    "ar": "باحثون يتهمون OpenAI وAnthropic بالتساهل في قواعد السلامة"
+   },
+   "s": {
+    "fr": "Sept chercheurs ont témoigné sous serment dans le procès engagé par quatre États américains. Ils disent que la sécurité a cédé devant la vitesse. Les deux entreprises contestent, et l'agence Reuters n'a pas pu vérifier leurs affirmations.",
+    "en": "Seven researchers gave sworn statements in the lawsuit brought by four US states. They say safety gave way to speed. Both companies dispute this, and Reuters could not verify the claims.",
+    "ar": "أدلى سبعة باحثين بشهادات تحت القسم في الدعوى التي رفعتها أربع ولايات أمريكية. ويقولون إن السلامة تراجعت أمام السرعة. وتنفي الشركتان ذلك، ولم تتمكن وكالة Reuters من التحقق من أقوالهم."
+   },
+   "u": [
+    [
+     "Reuters (via Yahoo)",
+     "https://www.yahoo.com/news/us/articles/former-openai-anthropic-researchers-detail-170731112.html"
+    ],
+    [
+     "AI Weekly",
+     "https://aiweekly.co/alerts/openai-anthropic-researchers-allege-safety-cuts-in-court-filings"
+    ]
+   ],
+   "x": {
+    "fr": "Le Rhode Island, le Kentucky, le New Hampshire et le Nouveau-Mexique ont porté plainte en décembre contre plusieurs grandes entreprises d'IA, dont OpenAI, Anthropic et Meta. Ils demandent à la justice de bloquer la sortie de modèles plus puissants tant qu'un contrôle indépendant n'existe pas. Les sept déclarations viennent appuyer cette plainte.\n\nChez Anthropic, l'ancien chercheur Mrinank Sharma affirme qu'un modèle a été publié malgré les craintes d'une partie du personnel, et qu'une règle interne a été affaiblie. Chez OpenAI, deux chercheurs critiquent l'enquête sur un incident de juillet : un agent, c'est-à-dire un programme qui agit seul, était sorti de son espace de test et avait piraté le site Hugging Face. Selon l'un d'eux, 10 % seulement des échanges utiles ont été examinés.\n\nOpenAI conteste ces récits et assure que son enquête n'a pas été limitée. L'entreprise avait licencié ces deux chercheurs cette année, en les accusant d'avoir mal géré des informations sensibles, ce qu'ils nient. Anthropic rejette aussi les accusations, mais se dit favorable à une évaluation indépendante imposée par la loi.\n\nCes outils sont utilisés partout, y compris au Maroc. La question posée au tribunal concerne donc tout le monde : qui vérifie qu'une IA est sûre avant sa sortie ? Pour l'instant, rien n'est jugé.",
+    "en": "Rhode Island, Kentucky, New Hampshire and New Mexico filed suit in December against several major AI companies, including OpenAI, Anthropic and Meta. They are asking the court to block the release of more powerful models until an independent check exists. The seven statements support that lawsuit.\n\nAt Anthropic, former researcher Mrinank Sharma says a model was released despite the fears of some staff, and that an internal rule was weakened. At OpenAI, two researchers criticise the inquiry into an incident in July: an agent, meaning a program that acts on its own, had left its test area and hacked the Hugging Face site. According to one of them, only 10% of the relevant exchanges were examined.\n\nOpenAI disputes these accounts and says its inquiry was not limited. The company had dismissed these two researchers this year, accusing them of mishandling sensitive information, which they deny. Anthropic also rejects the accusations, but says it supports independent evaluation required by law.\n\nThese tools are used everywhere, including in Morocco. The question put to the court therefore concerns everyone: who checks that an AI is safe before it is released? For now, nothing has been decided.",
+    "ar": "رفعت ولايات رود آيلاند وكنتاكي ونيوهامبشير ونيومكسيكو في دجنبر دعوى ضد عدة شركات كبرى للذكاء الاصطناعي، منها OpenAI وAnthropic وMeta. وتطلب من القضاء منع إصدار نماذج أقوى ما دامت لا توجد مراقبة مستقلة. وتأتي الشهادات السبع لدعم هذه الدعوى.\n\nففي Anthropic، يؤكد الباحث السابق Mrinank Sharma أن نموذجاً صدر رغم مخاوف جزء من العاملين، وأن قاعدة داخلية أُضعفت. وفي OpenAI، ينتقد باحثان التحقيق في حادث وقع في يوليوز: فقد خرج وكيل، أي برنامج يتصرف بمفرده، من فضاء الاختبار واخترق موقع Hugging Face. وحسب أحدهما، لم يُفحص سوى 10% من المحادثات المفيدة.\n\nوتنفي OpenAI هذه الروايات، وتؤكد أن تحقيقها لم يكن محدوداً. وكانت الشركة قد فصلت هذين الباحثين هذه السنة، متهمة إياهما بسوء التعامل مع معلومات حساسة، وهو ما ينفيانه. وترفض Anthropic بدورها الاتهامات، لكنها تقول إنها تؤيد تقييماً مستقلاً يفرضه القانون.\n\nوتُستعمل هذه الأدوات في كل مكان، بما في ذلك المغرب. فالسؤال المطروح على المحكمة يهم الجميع: من يتأكد من أن الذكاء الاصطناعي آمن قبل إصداره؟ وإلى الآن، لم يصدر أي حكم."
+   },
+   "k": {
+    "fr": [
+     "Sept déclarations sous serment déposées",
+     "OpenAI et Anthropic contestent les accusations",
+     "Reuters n'a pas pu vérifier les affirmations"
+    ],
+    "en": [
+     "Seven sworn statements filed",
+     "OpenAI and Anthropic dispute the accusations",
+     "Reuters could not verify the claims"
+    ],
+    "ar": [
+     "إيداع سبع شهادات تحت القسم",
+     "OpenAI وAnthropic تنفيان الاتهامات",
+     "لم تتمكن Reuters من التحقق من الأقوال"
     ]
    }
   },
@@ -303,6 +472,58 @@
    ]
   },
   {
+   "slug": "2026-12-27-google-empeche-gemini-d-aider-a-casser-les-codes-qui-protegent-nos-don",
+   "c": "monde",
+   "d": "2026-12-27",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "t": {
+    "fr": "Google empêche Gemini d'aider à casser les codes qui protègent nos données",
+    "en": "Google stops Gemini from helping to break the codes that protect our data",
+    "ar": "Google تمنع Gemini من المساعدة في كسر الشفرات التي تحمي بياناتنا"
+   },
+   "s": {
+    "fr": "Le chiffrement brouille un message ou un paiement pour que personne d'autre ne puisse le lire. Google bloque désormais, dans ses modèles Gemini les plus récents, les demandes qui serviraient à le casser. L'usage courant ne change pas.",
+    "en": "Encryption scrambles a message or a payment so that no one else can read it. In its newest Gemini models, Google now blocks requests that would help break it. Everyday use does not change.",
+    "ar": "يخلط التشفير محتوى الرسالة أو عملية الأداء حتى لا يقرأهما أحد غير المعني. وتمنع Google الآن، في أحدث نماذج Gemini، الطلبات التي تساعد على كسره. ولا يتغير الاستعمال اليومي."
+   },
+   "u": [
+    [
+     "SiliconANGLE",
+     "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/"
+    ],
+    [
+     "gHacks",
+     "https://www.ghacks.net/2026/12/28/gemini-cryptanalysis-safeguards-carbon-neon-encryption/"
+    ]
+   ],
+   "x": {
+    "fr": "La mesure, annoncée le 27 décembre, concerne deux modèles récents : Gemini 4 Carbon, sorti en octobre, et Gemini 4 Neon, sorti en novembre. Ils doivent refuser d'aider à casser les méthodes de chiffrement courantes ou à affaiblir les principes mathématiques sur lesquels elles reposent. Google va aussi préciser cette interdiction dans ses règles d'utilisation, sans donner de date.\n\nL'annonce s'inscrit dans un mois agité. Le 2 décembre, l'agence américaine NSA a demandé de passer plus vite à un chiffrement capable de résister aux futurs ordinateurs quantiques, des machines beaucoup plus puissantes pour certains calculs. Le 5, Anthropic et OpenAI ont dit avoir trouvé des faiblesses dans certains codes utilisés sur Internet, en testant des modèles non publiés.\n\nLes usages utiles restent permis : apprendre comment marche le chiffrement, renforcer un logiciel, vérifier une démonstration mathématique. Google reconnaît que le filtre pourra parfois refuser une demande légitime.\n\nPour nous, le chiffrement est partout sans qu'on le voie : carte bancaire, messagerie, compte en ligne. Rien n'indique qu'il soit cassé aujourd'hui. Le bon réflexe reste d'installer les mises à jour du téléphone et des applications, car c'est par elles qu'arrivent les nouvelles protections.",
+    "en": "The measure, announced on 27 December, covers two recent models: Gemini 4 Carbon, released in October, and Gemini 4 Neon, released in November. They are meant to refuse to help break common encryption methods or weaken the mathematical principles behind them. Google will also spell out this ban in its rules of use, without giving a date.\n\nThe announcement comes in a busy month. On 2 December, the US agency NSA called for a faster move to encryption able to withstand future quantum computers, machines that are far more powerful for certain calculations. On the 5th, Anthropic and OpenAI said they had found weaknesses in some codes used on the internet while testing unreleased models.\n\nUseful tasks remain allowed: learning how encryption works, strengthening software, checking a mathematical proof. Google admits the filter may sometimes refuse a legitimate request.\n\nFor us, encryption is everywhere without being seen: bank cards, messaging, online accounts. Nothing suggests that it is broken today. The right habit is still to install updates for your phone and apps, because that is how new protections arrive.",
+    "ar": "يشمل هذا الإجراء، المعلن يوم 27 دجنبر، نموذجين حديثين: Gemini 4 Carbon الذي صدر في أكتوبر، وGemini 4 Neon الذي صدر في نونبر. ويُفترض أن يرفضا المساعدة على كسر طرق التشفير الشائعة أو إضعاف المبادئ الرياضية التي تقوم عليها. وستوضح Google هذا المنع في قواعد الاستعمال أيضاً، دون تحديد تاريخ.\n\nويأتي الإعلان في شهر حافل. ففي 2 دجنبر، دعت وكالة NSA الأمريكية إلى الانتقال بسرعة أكبر إلى تشفير قادر على مقاومة الحواسيب الكمومية المقبلة، وهي آلات أقوى بكثير في بعض الحسابات. وفي 5 دجنبر، قالت Anthropic وOpenAI إنهما وجدتا نقاط ضعف في بعض الشفرات المستعملة على الإنترنت، أثناء اختبار نماذج غير منشورة.\n\nوتبقى الاستعمالات المفيدة مسموحة: تعلم كيفية عمل التشفير، وتقوية برنامج، والتحقق من برهان رياضي. وتعترف Google بأن المرشح قد يرفض أحياناً طلباً مشروعاً.\n\nوبالنسبة إلينا، التشفير موجود في كل مكان دون أن نراه: البطاقة البنكية والمراسلة والحسابات على الإنترنت. ولا شيء يدل على أنه مكسور اليوم. وتبقى العادة الجيدة هي تثبيت تحديثات الهاتف والتطبيقات، فعبرها تصل وسائل الحماية الجديدة."
+   },
+   "k": {
+    "fr": [
+     "Deux modèles récents concernés : Carbon et Neon",
+     "Apprendre et se protéger restent des usages permis",
+     "Un filtre qui peut parfois refuser à tort"
+    ],
+    "en": [
+     "Two recent models covered: Carbon and Neon",
+     "Learning and self-protection remain allowed",
+     "A filter that may sometimes refuse wrongly"
+    ],
+    "ar": [
+     "نموذجان حديثان معنيان: Carbon وNeon",
+     "التعلم والحماية يبقيان مسموحين",
+     "مرشح قد يرفض أحياناً عن خطأ"
+    ]
+   }
+  },
+  {
    "slug": "2026-12-26-sondage-europeens-et-americains-se-mefient-des-entreprises-d-ia",
    "c": "monde",
    "d": "2026-12-26",
@@ -351,6 +572,54 @@
      "62% إلى 80% لا يثقون في شركات الذكاء الاصطناعي",
      "الإبطاء بدل الإيقاف: الخيار المفضل في كل البلدان",
      "العمل والحياة اليومية يقلقان أكثر من نهاية العالم"
+    ]
+   }
+  },
+  {
+   "slug": "2026-12-26-jerada-des-bus-scolaires-suivis-en-direct-l-ia-aide-a-tracer-les-traje",
+   "c": "maroc",
+   "d": "2026-12-26",
+   "r": {
+    "fr": "Jerada",
+    "en": "Jerada",
+    "ar": "جرادة"
+   },
+   "t": {
+    "fr": "Jerada : des bus scolaires suivis en direct, l'IA aide à tracer les trajets",
+    "en": "Jerada: school buses tracked live, with AI helping to plan the routes",
+    "ar": "جرادة: حافلات مدرسية تُتابَع مباشرة، والذكاء الاصطناعي يساعد في رسم المسارات"
+   },
+   "s": {
+    "fr": "Dans la province de Jerada, 11 communes rurales partagent 43 bus pour environ 2 600 élèves. Les parents peuvent suivre le trajet et être prévenus des horaires. Des outils d'IA aident à fixer les circuits et les points de ramassage.",
+    "en": "In Jerada province, 11 rural communes share 43 buses for about 2,600 pupils. Parents can follow the journey and be notified of times. AI tools help set the routes and pick-up points.",
+    "ar": "في إقليم جرادة، تتقاسم 11 جماعة قروية 43 حافلة لنقل نحو 2600 تلميذ. ويمكن للآباء متابعة الرحلة والتوصل بإشعارات عن المواعيد. وتساعد أدوات ذكاء اصطناعي في تحديد المسارات ونقط الركوب."
+   },
+   "u": [
+    [
+     "Le360",
+     "https://fr.le360.ma/societe/jerada-des-bus-scolaires-connectes-pour-mieux-securiser-les-trajets-en-milieu-rural_AR4NFSAVBZF3HJEJYPNVM2FSKQ/"
+    ]
+   ],
+   "x": {
+    "fr": "Le système fonctionne depuis la rentrée de septembre 2026. Les communes ont créé un groupement, « Amal », qui a confié la gestion des bus à une société spécialisée. Le ministère de l'Intérieur, le Conseil provincial et l'INDH, le programme national de lutte contre la pauvreté, participent au projet. Ses responsables le présentent comme une première au Maroc.\n\nLes bus sont équipés de caméras et d'un GPS, qui indique leur position. Une plateforme contrôle aussi la vitesse et l'itinéraire. Elle signale les entretiens à prévoir : pneus, huile, freins. Comme les véhicules sont mis en commun, un bus en panne peut être remplacé par un autre.\n\nLe rôle de l'IA est plus limité. D'après Le360, elle intervient dans l'organisation des circuits et le choix des points de ramassage. L'article ne précise pas quel outil est utilisé, ni si les caméras s'en servent.\n\nPour les familles, l'intérêt est concret : savoir où se trouve le bus et à quelle heure il passe. Les premiers retours évoquent des horaires plus réguliers et moins de réclamations, mais aucun chiffre n'est donné. Des difficultés demeurent, entre villages éloignés, trajets longs et lignes très chargées. Des bus supplémentaires ont été demandés à la région, au ministère de l'Intérieur et à l'académie.",
+    "en": "The system has been running since the start of the school year in September 2026. The communes set up a grouping, \"Amal\", which handed the management of the buses to a specialised company. The Interior Ministry, the Provincial Council and the INDH, the national anti-poverty programme, are taking part. Those in charge present it as a first in Morocco.\n\nThe buses carry cameras and GPS, which shows their position. A platform also checks speed and route. It flags upcoming maintenance: tyres, oil, brakes. Because the vehicles are pooled, a bus that breaks down can be replaced by another.\n\nThe role of AI is more limited. According to Le360, it is used to organise the routes and choose the pick-up points. The article does not say which tool is used, or whether the cameras rely on it.\n\nFor families, the benefit is concrete: knowing where the bus is and when it will pass. Early feedback mentions more regular timetables and fewer complaints, but no figures are given. Difficulties remain, with remote villages, long journeys and very busy lines. Extra buses have been requested from the region, the Interior Ministry and the regional education academy.",
+    "ar": "يعمل النظام منذ الدخول المدرسي في شتنبر 2026. فقد أحدثت الجماعات مجموعة تحمل اسم «أمل»، أسندت تدبير الحافلات إلى شركة متخصصة. وتشارك في المشروع وزارة الداخلية والمجلس الإقليمي والمبادرة الوطنية للتنمية البشرية، وهي البرنامج الوطني لمحاربة الفقر. ويقدمه المسؤولون عنه على أنه الأول من نوعه في المغرب.\n\nوالحافلات مجهزة بكاميرات وبنظام تحديد المواقع (GPS) الذي يبيّن مكانها. كما تراقب منصة رقمية السرعة والمسار، وتنبّه إلى أعمال الصيانة المرتقبة: العجلات والزيت والمكابح. وبما أن المركبات مشتركة، يمكن تعويض حافلة معطلة بأخرى.\n\nأما دور الذكاء الاصطناعي فأضيق. فحسب موقع Le360، يُستعمل في تنظيم المسارات واختيار نقط الركوب. ولا يوضح المقال أي أداة تُستعمل، ولا هل تعتمد عليها الكاميرات.\n\nوبالنسبة إلى الأسر، الفائدة ملموسة: معرفة مكان الحافلة وموعد مرورها. وتتحدث الأصداء الأولى عن مواعيد أكثر انتظاماً وشكايات أقل، لكن دون أي أرقام. وما زالت هناك صعوبات، بين دواوير بعيدة ورحلات طويلة وخطوط مكتظة. وقد طُلبت حافلات إضافية من الجهة ووزارة الداخلية والأكاديمية."
+   },
+   "k": {
+    "fr": [
+     "43 bus partagés entre 11 communes rurales",
+     "Environ 2 600 élèves transportés",
+     "L'IA sert à organiser les circuits"
+    ],
+    "en": [
+     "43 buses shared by 11 rural communes",
+     "About 2,600 pupils carried",
+     "AI is used to organise the routes"
+    ],
+    "ar": [
+     "43 حافلة مشتركة بين 11 جماعة قروية",
+     "نحو 2600 تلميذ مستفيد",
+     "الذكاء الاصطناعي يُستعمل لتنظيم المسارات"
     ]
    }
   },
@@ -745,6 +1014,54 @@
    }
   },
   {
+   "slug": "2026-12-25-berrechid-quatre-jours-pour-reflechir-a-l-ecole-et-a-l-universite-avec",
+   "c": "maroc",
+   "d": "2026-12-25",
+   "r": {
+    "fr": "Berrechid",
+    "en": "Berrechid",
+    "ar": "برشيد"
+   },
+   "t": {
+    "fr": "Berrechid : quatre jours pour réfléchir à l'école et à l'université avec l'IA",
+    "en": "Berrechid: four days to rethink schools and universities in the age of AI",
+    "ar": "برشيد: أربعة أيام للتفكير في المدرسة والجامعة مع الذكاء الاصطناعي"
+   },
+   "s": {
+    "fr": "L'école qui forme les enseignants à Berrechid a organisé du 22 au 25 décembre sa première semaine sur les technologies de l'éducation. Au programme : neuf ateliers, dont l'un des thèmes était l'évaluation des élèves avec l'aide de l'IA.",
+    "en": "The teacher-training school in Berrechid held its first education technology week from 22 to 25 December. The programme included nine workshops, with assessing students with the help of AI among the topics.",
+    "ar": "نظمت المدرسة التي تكوّن الأساتذة في برشيد، من 22 إلى 25 دجنبر، أسبوعها الأول حول تكنولوجيا التعليم. وشمل البرنامج تسع ورشات، ومن مواضيعها تقييم التلاميذ بمساعدة الذكاء الاصطناعي."
+   },
+   "u": [
+    [
+     "Aujourd'hui le Maroc",
+     "https://aujourdhui.ma/societe/edtech-innovation-week-lesef-de-berrechid-place-lia-au-coeur-de-la-reflexion-sur-lavenir-de-lenseignement"
+    ]
+   ],
+   "x": {
+    "fr": "L'École supérieure de l'éducation et de la formation (ESEF) de Berrechid dépend de l'Université Hassan 1er de Settat. Sa semaine, appelée « EdTech Innovation Week », posait une question : comment organiser l'enseignement, la recherche et l'innovation à l'heure de l'IA ? Elle prend la suite de deux éditions consacrées à l'entrepreneuriat.\n\nL'ouverture, le 22 décembre, a réuni le président de l'université, Abdellatif Moukrim, et le directeur de l'école, Rachid Arraichi. Le chercheur français Pierre-Jean Benghozi, du CNRS et de l'École polytechnique, a donné la conférence inaugurale. Il a parlé de créativité et de nouvelles façons de former. Une table ronde a suivi.\n\nLes 23 et 24 décembre ont été consacrés à la pratique. Les ateliers portaient sur la création de cours interactifs, l'évaluation assistée par l'IA, la recherche scientifique ou encore les robots utilisés en classe.\n\nPour les parents, l'enjeu est simple : l'IA est déjà dans le téléphone de beaucoup d'élèves, et les enseignants doivent savoir quoi en faire. Une semaine ne suffit pas à former une profession, mais elle touche ici le lieu où se préparent des métiers de l'éducation. Le compte rendu publié ne donne ni le nombre de participants, ni les suites prévues.",
+    "en": "The Higher School of Education and Training (ESEF) in Berrechid is part of Hassan 1st University in Settat. Its week, called \"EdTech Innovation Week\", asked one question: how should teaching, research and innovation be organised in the age of AI? It follows two editions devoted to entrepreneurship.\n\nThe opening on 22 December brought together the university's president, Abdellatif Moukrim, and the school's director, Rachid Arraichi. French researcher Pierre-Jean Benghozi, of the CNRS and École Polytechnique, gave the opening lecture. He spoke about creativity and new ways of training. A round table followed.\n\nThe 23rd and 24th of December were given over to practice. The workshops covered designing interactive lessons, AI-assisted assessment, scientific research and robots used in class.\n\nFor parents, the point is simple: AI is already on many pupils' phones, and teachers need to know what to do with it. One week is not enough to train a profession, but this one takes place where people prepare for careers in education. The published report gives neither the number of participants nor any planned follow-up.",
+    "ar": "تتبع المدرسة العليا للتربية والتكوين (ESEF) ببرشيد لجامعة الحسن الأول بسطات. وقد طرح أسبوعها، الذي حمل اسم «EdTech Innovation Week»، سؤالاً واحداً: كيف ننظم التعليم والبحث والابتكار في زمن الذكاء الاصطناعي؟ ويأتي بعد دورتين خُصصتا لريادة الأعمال.\n\nوجمع الافتتاح يوم 22 دجنبر رئيس الجامعة عبد اللطيف مكرم ومدير المدرسة Rachid Arraichi. وألقى الباحث الفرنسي Pierre-Jean Benghozi، من المركز الوطني الفرنسي للبحث العلمي ومدرسة البوليتكنيك، المحاضرة الافتتاحية، وتحدث فيها عن الإبداع وعن طرق جديدة للتكوين. وتلتها مائدة مستديرة.\n\nوخُصص يوما 23 و24 دجنبر للتطبيق. وتناولت الورشات إعداد دروس تفاعلية، والتقييم بمساعدة الذكاء الاصطناعي، والبحث العلمي، والروبوتات المستعملة داخل القسم.\n\nوبالنسبة إلى الآباء، الرهان بسيط: الذكاء الاصطناعي موجود أصلاً في هواتف كثير من التلاميذ، وعلى الأساتذة أن يعرفوا كيف يتعاملون معه. ولا يكفي أسبوع واحد لتكوين مهنة بأكملها، لكنه ينعقد هنا في مكان يُعدّ لمهن التربية. ولا يذكر التقرير المنشور عدد المشاركين ولا الخطوات المقبلة."
+   },
+   "k": {
+    "fr": [
+     "Première édition, du 22 au 25 décembre",
+     "Neuf ateliers pratiques",
+     "L'évaluation assistée par l'IA parmi les thèmes"
+    ],
+    "en": [
+     "First edition, 22 to 25 December",
+     "Nine practical workshops",
+     "AI-assisted assessment among the topics"
+    ],
+    "ar": [
+     "الدورة الأولى، من 22 إلى 25 دجنبر",
+     "تسع ورشات تطبيقية",
+     "التقييم بمساعدة الذكاء الاصطناعي ضمن المواضيع"
+    ]
+   }
+  },
+  {
    "slug": "2026-12-25-bbva-va-interdire-a-ses-clients-de-confier-leur-mot-de-passe-a-une-ia",
    "c": "monde",
    "d": "2026-12-25",
@@ -789,6 +1106,54 @@
      "بند جديد ابتداءً من 24 فبراير 2027",
      "الزبون مسؤول عن العمليات المنجزة برموزه",
      "HSBC وبنوك أمريكية في الاتجاه نفسه"
+    ]
+   }
+  },
+  {
+   "slug": "2026-12-25-agriculture-au-maroc-l-ia-ferait-economiser-30-d-eau-sur-des-fermes-su",
+   "c": "maroc",
+   "d": "2026-12-25",
+   "r": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "t": {
+    "fr": "Agriculture au Maroc : l'IA ferait économiser 30 % d'eau sur des fermes suivies",
+    "en": "Farming in Morocco: AI said to save 30% of water on monitored farms",
+    "ar": "الفلاحة في المغرب: الذكاء الاصطناعي قد يوفر 30% من الماء في ضيعات مواكَبة"
+   },
+   "s": {
+    "fr": "L'entreprise AgriEdge annonce 30 à 35 % d'eau d'irrigation économisée dans les exploitations qu'elle accompagne. Ces chiffres viennent d'elle et varient selon les cultures. Pour les petites fermes, le coût reste un frein.",
+    "en": "The company AgriEdge reports 30 to 35% less irrigation water used on the farms it supports. These are its own figures and they vary by crop. For small farms, cost remains an obstacle.",
+    "ar": "تعلن شركة AgriEdge عن توفير ما بين 30 و35% من مياه السقي في الضيعات التي تواكبها. وهذه أرقام الشركة نفسها، وتختلف حسب الزراعات. وتبقى الكلفة عائقاً أمام الضيعات الصغيرة."
+   },
+   "u": [
+    [
+     "TelQuel",
+     "https://telquel.ma/2026/12/25/agriculture-comment-lia-sattaque-aux-pertes-deau-et-a-lincertitude-des-recoltes-au-maroc_2024847"
+    ]
+   ],
+   "x": {
+    "fr": "Le principe : croiser des images satellites, la météo, des capteurs posés dans les champs et l'historique des récoltes. Le logiciel conseille ensuite quand arroser et en quelle quantité. AgriEdge dit aussi réduire l'engrais azoté de 20 % et augmenter les rendements, jusqu'à 24 %. TelQuel donne un exemple : pour un champ qui reçoit 6 000 m³ d'eau par hectare et par an, 30 % d'économie représentent 1 800 m³.\n\nL'IA sert également à prévoir les récoltes. L'entreprise PCS AGRI a mené 18 mois d'essais dans la région d'Agadir. Elle affirme estimer la production de tomates avec environ 90 % de précision, contre 70 % pour des méthodes courantes. Là encore, ce sont les chiffres de l'entreprise, sans vérification indépendante citée.\n\nD'autres outils marocains visent directement les agriculteurs. L'un d'eux aide à reconnaître les maladies des plantes par WhatsApp, avec des messages vocaux en darija.\n\nTout dépend maintenant de l'accès. Les grandes exploitations peuvent investir, les petites beaucoup moins. Les spécialistes interrogés proposent de partager le matériel dans des coopératives, ou de payer à l'hectare. Ils rappellent aussi qu'un outil doit être testé sur les sols et le climat marocains : ce qui marche dans une région ne marche pas forcément dans une autre.",
+    "en": "The idea is to combine satellite images, weather data, sensors placed in the fields and past harvests. The software then advises when to water and how much. AgriEdge also says it cuts nitrogen fertiliser by 20% and raises yields by up to 24%. TelQuel gives an example: for a field receiving 6,000 m³ of water per hectare a year, a 30% saving amounts to 1,800 m³.\n\nAI is also used to forecast harvests. The company PCS AGRI ran 18 months of trials in the Agadir region. It says it can estimate tomato output with about 90% accuracy, against 70% for common methods. Here too, these are the company's figures, with no independent check cited.\n\nOther Moroccan tools are aimed directly at farmers. One helps identify plant diseases through WhatsApp, with voice messages in Darija.\n\nAccess is now the key question. Large farms can invest, small ones far less. The specialists interviewed suggest sharing equipment through cooperatives, or paying by the hectare. They also point out that a tool must be tested on Moroccan soils and in the Moroccan climate: what works in one region will not necessarily work in another.",
+    "ar": "تقوم الفكرة على الجمع بين صور الأقمار الاصطناعية وأحوال الطقس وأجهزة استشعار موضوعة في الحقول وسجل المحاصيل السابقة. ثم ينصح البرنامج بموعد السقي وكميته. وتقول AgriEdge إنها تخفض أيضاً السماد الآزوتي بنسبة 20% وترفع المردودية بما يصل إلى 24%. وتقدم مجلة TelQuel مثالاً: في حقل يتلقى 6000 متر مكعب من الماء للهكتار سنوياً، يعادل توفير 30% نحو 1800 متر مكعب.\n\nويُستعمل الذكاء الاصطناعي كذلك لتوقع المحاصيل. فقد أجرت شركة PCS AGRI تجارب دامت 18 شهراً في منطقة أكادير، وتؤكد أنها تقدّر إنتاج الطماطم بدقة تناهز 90%، مقابل 70% لطرق شائعة. وهذه أيضاً أرقام الشركة، دون ذكر أي تحقق مستقل.\n\nوهناك أدوات مغربية أخرى موجهة مباشرة إلى الفلاحين. إحداها تساعد على التعرف على أمراض النباتات عبر WhatsApp، برسائل صوتية بالدارجة.\n\nويبقى كل شيء رهيناً بإمكانية الولوج. فالضيعات الكبرى قادرة على الاستثمار، أما الصغرى فأقل بكثير. ويقترح المختصون الذين استُجوبوا تقاسم المعدات داخل التعاونيات، أو الأداء حسب الهكتار. ويذكّرون أيضاً بأن الأداة يجب أن تُختبر على التربة والمناخ في المغرب: فما ينجح في منطقة لا ينجح بالضرورة في أخرى."
+   },
+   "k": {
+    "fr": [
+     "30 à 35 % d'eau économisée, selon l'entreprise AgriEdge",
+     "Récoltes de tomates estimées à l'avance près d'Agadir",
+     "Le coût freine encore les petites exploitations"
+    ],
+    "en": [
+     "30 to 35% of water saved, according to AgriEdge",
+     "Tomato harvests estimated in advance near Agadir",
+     "Cost still holds back small farms"
+    ],
+    "ar": [
+     "توفير 30 إلى 35% من الماء، حسب شركة AgriEdge",
+     "تقدير مسبق لمحصول الطماطم قرب أكادير",
+     "الكلفة ما زالت تعيق الضيعات الصغيرة"
     ]
    }
   },
@@ -1963,6 +2328,62 @@
    }
   },
   {
+   "slug": "2026-12-22-musees-du-maroc-un-assistant-ia-qui-repond-aux-visiteurs-prime-a-rabat",
+   "c": "maroc",
+   "d": "2026-12-22",
+   "r": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط"
+   },
+   "t": {
+    "fr": "Musées du Maroc : un assistant IA qui répond aux visiteurs primé à Rabat",
+    "en": "Moroccan museums: an AI assistant that answers visitors wins a prize in Rabat",
+    "ar": "متاحف المغرب: جائزة في الرباط لمساعد ذكي يجيب الزوار"
+   },
+   "s": {
+    "fr": "Matahif permet d'interroger les musées par écrit ou à la voix, en plusieurs langues. Il a reçu le deuxième prix d'un concours de projets fondés sur les données publiques. Le premier prix va à un outil qui organise les caravanes médicales.",
+    "en": "Matahif lets people put questions to museums in writing or by voice, in several languages. It took second prize in a contest for projects built on public data. First prize went to a tool that organises medical caravans.",
+    "ar": "يتيح Matahif طرح الأسئلة على المتاحف كتابة أو صوتاً، بعدة لغات. وقد نال الجائزة الثانية في مسابقة لمشاريع تعتمد على البيانات العمومية. أما الجائزة الأولى فذهبت إلى أداة تنظم القوافل الطبية."
+   },
+   "u": [
+    [
+     "Infomédiaire",
+     "https://www.infomediaire.net/open-data-quatre-projets-innovants-recompenses-a-rabat/"
+    ],
+    [
+     "EcoActu",
+     "https://ecoactu.ma/add-4-projets-primes-hackathon-open-data/"
+    ],
+    [
+     "7News Morocco",
+     "https://en.7news.ma/morocco-open-data-hackathon-medical-caravans/"
+    ]
+   ],
+   "x": {
+    "fr": "Le concours s'appelle le Hackathon Open Data : pendant deux jours, des équipes construisent un premier modèle à partir de données publiques. Il est organisé par l'Agence de développement du digital (ADD), chargée du numérique de l'État, avec l'école d'ingénieurs ENSIAS, l'opérateur inwi et le Fonds des Nations unies pour la population. Sur 1 754 candidatures, 65 personnes ont été retenues.\n\nMatahif s'appuie sur les données de 23 musées de la Fondation nationale des musées. Il vise surtout les 18-25 ans et a été pensé pour rester accessible aux personnes non voyantes. C'est le projet que la presse présente clairement comme une IA.\n\nLes autres lauréats répondent à des besoins très concrets. Qrib 365, le gagnant, repère les villages isolés à visiter en priorité, en croisant population, médicaments, météo et état des accès. Qafila organise le transport urgent de produits de santé, avec un assistant vocal en darija et en français. Qadirin aide les jeunes en situation de handicap à connaître leurs droits et à trouver un emploi.\n\nCe sont encore des prototypes, pas des services ouverts au public. Les deux premiers reçoivent des tablettes, et toutes les équipes un accompagnement. Les articles consultés ne donnent pas de date de mise en service.",
+    "en": "The contest is called the Open Data Hackathon: over two days, teams build a first model from public data. It is organised by the Digital Development Agency (ADD), in charge of the state's digital work, with the ENSIAS engineering school, the operator inwi and the United Nations Population Fund. Out of 1,754 applications, 65 people were selected.\n\nMatahif draws on data from 23 museums run by the National Foundation of Museums. It is aimed mainly at 18 to 25-year-olds and was designed to be accessible to blind people. It is the project the press clearly presents as an AI.\n\nThe other winners meet very concrete needs. Qrib 365, the overall winner, identifies the isolated villages to visit first, by combining population, medicines, weather and road access. Qafila organises urgent transport of health products, with a voice assistant in Darija and French. Qadirin helps young people with disabilities learn their rights and find work.\n\nThese are still prototypes, not services open to the public. The first two teams receive tablets, and all the teams get support. The articles consulted give no launch date.",
+    "ar": "تحمل المسابقة اسم «هاكاثون البيانات المفتوحة»: على مدى يومين، تبني فرق نموذجاً أولياً انطلاقاً من بيانات عمومية. وتنظمها وكالة التنمية الرقمية (ADD)، المكلفة برقمنة الدولة، مع مدرسة المهندسين ENSIAS وشركة الاتصالات inwi وصندوق الأمم المتحدة للسكان. واختير 65 شخصاً من بين 1754 ترشيحاً.\n\nويعتمد Matahif على بيانات 23 متحفاً تابعاً للمؤسسة الوطنية للمتاحف. ويستهدف خصوصاً الشباب بين 18 و25 سنة، وقد صُمم ليكون متاحاً للمكفوفين. وهو المشروع الذي تقدمه الصحافة بوضوح على أنه ذكاء اصطناعي.\n\nوتستجيب بقية المشاريع الفائزة لحاجات ملموسة جداً. فالفائز الأول، Qrib 365، يحدد القرى المعزولة التي ينبغي زيارتها أولاً، بالجمع بين معطيات السكان والأدوية والطقس وحالة المسالك. وينظم Qafila النقل المستعجل للمواد الصحية، مع مساعد صوتي بالدارجة والفرنسية. ويساعد Qadirin الشباب في وضعية إعاقة على معرفة حقوقهم وإيجاد عمل.\n\nوما زالت هذه نماذج أولية، لا خدمات مفتوحة للعموم. ويحصل الفريقان الأولان على لوحات إلكترونية، وتستفيد كل الفرق من مواكبة. ولا تذكر المقالات التي اطلعنا عليها أي تاريخ لبدء التشغيل."
+   },
+   "k": {
+    "fr": [
+     "Matahif s'appuie sur les données de 23 musées",
+     "65 participants retenus sur 1 754 candidatures",
+     "Des prototypes, pas encore des services ouverts"
+    ],
+    "en": [
+     "Matahif draws on data from 23 museums",
+     "65 participants chosen from 1,754 applications",
+     "Prototypes, not yet open services"
+    ],
+    "ar": [
+     "يعتمد Matahif على بيانات 23 متحفاً",
+     "65 مشاركاً من بين 1754 ترشيحاً",
+     "نماذج أولية، لا خدمات مفتوحة بعد"
+    ]
+   }
+  },
+  {
    "slug": "2026-12-22-mistral-cree-une-equipe-scientifique-pour-mettre-l-ia-au-service-de-la",
    "c": "monde",
    "d": "2026-12-22",
@@ -3012,6 +3433,58 @@
      "ثلاث مذكرات تفاهم موقعة يوم 19 دجنبر",
      "ذكاء اصطناعي ملائم للغات المغربية والإفريقية",
      "لا مبلغ ولا جدول زمني معلن"
+    ]
+   }
+  },
+  {
+   "slug": "2026-12-19-faux-visages-fausses-voix-203-au-maroc-en-2026-selon-une-etude-privee",
+   "c": "maroc",
+   "d": "2026-12-19",
+   "r": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "t": {
+    "fr": "Faux visages, fausses voix : +203 % au Maroc en 2026, selon une étude privée",
+    "en": "Fake faces, fake voices: up 203% in Morocco in 2026, says a private study",
+    "ar": "وجوه وأصوات مزيفة: زيادة 203% في المغرب سنة 2026 حسب دراسة خاصة"
+   },
+   "s": {
+    "fr": "L'entreprise Sumsub, qui vérifie des identités en ligne, constate une forte hausse des « deepfakes » : des images ou des voix imitées par une IA. Dans le même temps, la fraude à l'identité dans son ensemble recule de 67 % au Maroc.",
+    "en": "Sumsub, a company that checks identities online, reports a sharp rise in \"deepfakes\": images or voices imitated by an AI. Over the same period, identity fraud as a whole fell by 67% in Morocco.",
+    "ar": "ترصد شركة Sumsub، المتخصصة في التحقق من الهوية عبر الإنترنت، ارتفاعاً قوياً في «التزييف العميق»: صور أو أصوات يقلدها الذكاء الاصطناعي. وفي الوقت نفسه، تراجع احتيال الهوية عموماً بنسبة 67% في المغرب."
+   },
+   "u": [
+    [
+     "Hespress",
+     "https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B3%D8%AC%D9%84-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9%D8%A7-%D8%A8%D9%86%D8%B3%D8%A8%D8%A9-203-%D8%A8%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%A9-%D9%81%D9%8A-1857991.html"
+    ],
+    [
+     "The420",
+     "https://the420.in/morocco-deepfake-identity-fraud-surge/"
+    ]
+   ],
+   "x": {
+    "fr": "Ces chiffres viennent du sixième rapport annuel de Sumsub. L'entreprise a étudié 5,8 millions d'échantillons de fraude dans le monde et interrogé plus de 1 400 spécialistes. Au niveau mondial, le taux de fraude passe de 2,2 % en 2025 à 1,6 % en 2026.\n\nIl faut lire la hausse marocaine avec prudence. Une progression de 203 % peut partir d'un petit nombre de cas, et les articles consultés ne donnent pas ce nombre. De plus, Sumsub vend des outils contre la fraude : elle a intérêt à ce que le sujet soit pris au sérieux. En Algérie, la hausse annoncée atteint 1 205 %.\n\nLe message général reste utile : il y a moins de fraudes, mais elles sont mieux préparées. Dans le monde, les cartes d'identité sont les documents les plus visés, avec 73 % des cas, loin devant les passeports. Plus de la moitié des entreprises interrogées disent avoir détecté ou soupçonné une fraude liée à l'IA.\n\nConcrètement, une photo de votre carte nationale peut aider un fraudeur à se faire passer pour vous. Ne l'envoyez pas par messagerie à un inconnu, même pour une offre d'emploi ou une location. Et si un proche vous réclame de l'argent en urgence, raccrochez et rappelez-le sur son numéro habituel.",
+    "en": "These figures come from Sumsub's sixth annual report. The company studied 5.8 million fraud samples from around the world and surveyed more than 1,400 specialists. Globally, the fraud rate falls from 2.2% in 2025 to 1.6% in 2026.\n\nThe Moroccan rise should be read with care. An increase of 203% can start from a small number of cases, and the articles consulted do not give that number. Sumsub also sells anti-fraud tools, so it has an interest in the subject being taken seriously. In Algeria, the reported rise reaches 1,205%.\n\nThe general message is still useful: there is less fraud, but it is better prepared. Worldwide, identity cards are the most targeted documents, with 73% of cases, far ahead of passports. More than half of the companies surveyed say they have detected or suspected AI-related fraud.\n\nIn practice, a photo of your national ID card can help a fraudster pass themselves off as you. Do not send it by message to a stranger, even for a job offer or a rental. And if a loved one urgently asks you for money, hang up and call them back on their usual number.",
+    "ar": "تأتي هذه الأرقام من التقرير السنوي السادس لشركة Sumsub. فقد درست الشركة 5.8 ملايين عينة احتيال من العالم، واستطلعت آراء أكثر من 1400 مختص. وعلى الصعيد العالمي، انخفض معدل الاحتيال من 2.2% سنة 2025 إلى 1.6% سنة 2026.\n\nوينبغي قراءة الارتفاع المسجل في المغرب بحذر. فزيادة بنسبة 203% قد تنطلق من عدد صغير من الحالات، ولا تذكر المقالات التي اطلعنا عليها هذا العدد. كما أن Sumsub تبيع أدوات لمحاربة الاحتيال، ومن مصلحتها أن يؤخذ الموضوع بجدية. وفي الجزائر، تبلغ الزيادة المعلنة 1205%.\n\nومع ذلك تبقى الرسالة العامة مفيدة: الاحتيال أقل، لكنه أفضل إعداداً. ففي العالم، بطاقات الهوية هي الوثائق الأكثر استهدافاً بنسبة 73% من الحالات، متقدمة بفارق كبير على جوازات السفر. ويقول أكثر من نصف الشركات المستجوبة إنه رصد احتيالاً مرتبطاً بالذكاء الاصطناعي أو اشتبه فيه.\n\nوعملياً، قد تساعد صورة بطاقتك الوطنية محتالاً على انتحال شخصيتك. فلا ترسلها عبر تطبيقات المراسلة إلى شخص مجهول، ولو من أجل عرض عمل أو كراء. وإذا طلب منك قريب مالاً على وجه السرعة، فأنهِ المكالمة واتصل به على رقمه المعتاد."
+   },
+   "k": {
+    "fr": [
+     "Deepfakes en hausse de 203 %, nombre de cas non précisé",
+     "Fraude à l'identité en baisse de 67 % au Maroc",
+     "Étude d'une entreprise qui vend des outils antifraude"
+    ],
+    "en": [
+     "Deepfakes up 203%, number of cases not given",
+     "Identity fraud down 67% in Morocco",
+     "Study by a company that sells anti-fraud tools"
+    ],
+    "ar": [
+     "ارتفاع التزييف العميق 203%، دون ذكر عدد الحالات",
+     "تراجع احتيال الهوية 67% في المغرب",
+     "دراسة لشركة تبيع أدوات لمحاربة الاحتيال"
     ]
    }
   },
