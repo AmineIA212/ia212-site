@@ -1,0 +1,116 @@
+{
+ "linkedin": [
+  {
+   "nom": "OCP Group",
+   "id": "165281",
+   "page": "ocpgroup"
+  },
+  {
+   "nom": "OCP Maintenance Solutions",
+   "id": "26552546",
+   "page": "ocpms"
+  },
+  {
+   "nom": "Royal Air Maroc",
+   "id": "11906",
+   "page": "royal-air-maroc"
+  },
+  {
+   "nom": "Groupe COSUMAR",
+   "id": "5013707",
+   "page": "groupe-cosumar"
+  },
+  {
+   "nom": "AgriEdge",
+   "id": "28858814",
+   "page": "agriedge"
+  },
+  {
+   "nom": "MARJANE GROUP",
+   "id": "24784005",
+   "page": "marjane-group"
+  },
+  {
+   "nom": "Attijariwafa bank",
+   "id": "16970",
+   "page": "attijariwafa-bank"
+  },
+  {
+   "nom": "LabelVie",
+   "id": "1308301",
+   "page": "label'vie"
+  },
+  {
+   "nom": "Banque Centrale Populaire - BCP",
+   "id": "18347653",
+   "page": "bcp-bank"
+  },
+  {
+   "nom": "ONCF",
+   "id": "1406338",
+   "page": "oncf"
+  },
+  {
+   "nom": "Maroc Telecom",
+   "id": "164858",
+   "page": "maroc-telecom"
+  },
+  {
+   "nom": "inwi",
+   "id": "815855",
+   "page": "inwi"
+  },
+  {
+   "nom": "Orange Maroc",
+   "id": "12800",
+   "page": "orange-maroc"
+  },
+  {
+   "nom": "CIH BANK",
+   "id": "72867",
+   "page": "cihbank"
+  },
+  {
+   "nom": "Bank Al-Maghrib",
+   "id": "17998983",
+   "page": "bank-al-maghrib"
+  },
+  {
+   "nom": "Autorité Marocaine du Marché des Capitaux (AMMC)",
+   "id": "18283870",
+   "page": "ammc"
+  },
+  {
+   "nom": "AKDITAL",
+   "id": "30633615",
+   "page": "akditalmorocco"
+  },
+  {
+   "nom": "Technopark Morocco",
+   "id": "33276236",
+   "page": "technopark-morocco"
+  },
+  {
+   "nom": "UM6P - University Mohammed VI Polytechnic",
+   "id": "11745425",
+   "page": "um6p"
+  }
+ ],
+ "posts": [
+  {
+   "d": "2026-12-29",
+   "format": "secteur",
+   "sujet": "8 entreprises et leur usage concret de l'IA",
+   "orgs": [
+    "OCP Maintenance Solutions",
+    "Royal Air Maroc",
+    "Groupe COSUMAR",
+    "AgriEdge",
+    "MARJANE GROUP",
+    "Attijariwafa bank",
+    "LabelVie",
+    "Banque Centrale Populaire - BCP"
+   ]
+  }
+ ]
+}

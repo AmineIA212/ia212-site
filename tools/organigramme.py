@@ -1,13 +1,13 @@
 """Crée un organigramme IA212 (1080 x 1350) : 2 à 4 branches, 2 à 3 organisations par branche (8 à 9 au total).
 Usage : python3 tools/organigramme.py donnees.json sortie.png
-donnees.json : {"titre","jaune":"mots du titre en jaune","sous","date","branches":[{"nom","orgs":[{"n","u","s":1 (en service) ou 0 (en test ou en déploiement)}]}],"sources"}"""
+donnees.json : {"titre","jaune":"mots du titre en jaune","sous","date","branches":[{"nom","orgs":[{"n","u","s":1 (en service) ou 0 (en test ou en déploiement)}]}],"sources","statut":false (facultatif : masque la légende en service / en test)}"""
 import json,sys,html,asyncio,base64,os
 from playwright.async_api import async_playwright
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 f=lambda p:base64.b64encode(open(ROOT+'/tools/fonts/'+p,'rb').read()).decode()
 d=json.load(open(sys.argv[1],encoding='utf-8')); E=html.escape
 t=E(d['titre']).replace(E(d.get('jaune','')) or '\0',f"<b>{E(d.get('jaune',''))}</b>",1)
-B=''.join(f"<section><div class=br><span>{E(b['nom'])}</span></div><div class=lv>"+''.join(f"<div class=o><i class={'on' if o['s'] else 'off'}></i><div><h2>{E(o['n'])}</h2><p>{E(o['u'])}</p></div></div>" for o in b['orgs'])+"</div></section>" for b in d['branches'])
+B=''.join(f"<section><div class=br><span>{E(b['nom'])}</span></div><div class=lv>"+''.join(f"<div class=o><i class={'on' if o.get('s',1) else 'off'}></i><div><h2>{E(o['n'])}</h2><p>{E(o['u'])}</p></div></div>" for o in b['orgs'])+"</div></section>" for b in d['branches'])
 H=f"""<!doctype html><meta charset=utf-8><style>
 @font-face{{font-family:K;src:url(data:font/woff2;base64,{f('reem-kufi-latin-700-normal.woff2')})}}
 @font-face{{font-family:F;font-weight:500;src:url(data:font/woff2;base64,{f('figtree-latin-500-normal.woff2')})}}
@@ -28,10 +28,10 @@ section{{display:flex;align-items:center;position:relative}}
 .o:after{{content:"";position:absolute;left:-30px;width:3px;top:0;bottom:0;background:#777}} .o:first-child:after{{top:50%}} .o:last-child:after{{bottom:50%}}
 .o i{{width:24px;height:24px;border-radius:50%;flex:none;margin-right:20px;border:4px solid #eaff00;position:relative;z-index:1;background:#000}} .o i.on,.lg i.on{{background:#eaff00}}
 h2{{font:700 35px/1.12 F}} .o p{{font-size:27px;line-height:1.22;text-wrap:balance;color:#d2d2d2;margin-top:3px}}
-.lg{{display:flex;gap:44px;font-size:25px;align-items:center}} .lg span{{display:flex;align-items:center;gap:12px}} .lg i{{width:20px;height:20px;border-radius:50%;border:4px solid #eaff00}}
+.lg[hidden]{{display:none!important}} .lg{{display:flex;gap:44px;font-size:25px;align-items:center}} .lg span{{display:flex;align-items:center;gap:12px}} .lg i{{width:20px;height:20px;border-radius:50%;border:4px solid #eaff00}}
 .src{{font-size:21px;line-height:1.35;color:#a8a8a8;margin:14px 0 18px}} .bot{{display:flex;justify-content:space-between;border-top:3px solid #fff;padding-top:20px;font-weight:700;font-size:27px}}
 </style><div class=top><div class=logo><b>IA</b>212</div><div>{E(d['date'])}</div></div><h1>{t}</h1><div class=sous>{E(d['sous'])}</div><main><s></s>{B}</main>
-<div class=lg><span><i class=on></i>En service</span><span><i></i>En test ou en déploiement</span></div><div class=src>{E(d['sources'])}</div><div class=bot><span>L'IA au Maroc et dans le monde</span><span>ia212.news</span></div>"""
+<div class=lg{'' if d.get('statut',True) else ' hidden'}><span><i class=on></i>En service</span><span><i></i>En test ou en déploiement</span></div><div class=src>{E(d['sources'])}</div><div class=bot><span>L'IA au Maroc et dans le monde</span><span>ia212.news</span></div>"""
 async def go():
   async with async_playwright() as p:
     b=await p.chromium.launch(); g=await b.new_page(viewport={'width':1080,'height':1350})
