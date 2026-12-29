@@ -21,16 +21,18 @@
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#000000">
-<meta name="claude:search" content="IA212 est un site d'actualité consacré à l'intelligence artificielle au Maroc et dans le monde, en français, anglais et arabe. On y lit la une, on filtre les brèves par rubrique (Maroc, International) ou par mot-clé, on consulte les chiffres de la stratégie Maroc IA 2030, une chronologie de l'année et le réseau des instituts Jazari. Le site est sur fond noir, en blanc et jaune fluo. Genre : média en ligne multilingue, portail d'info tech ; le fil est mis à jour chaque jour.">
+<meta name="claude:search" content="IA212 est un site d'actualité consacré à l'intelligence artificielle au Maroc et dans le monde, en français, anglais et arabe. On y lit la une, on filtre les brèves par rubrique (Maroc, International) ou par mot-clé, on lit l'article du jour et un dossier sur la stratégie Maroc IA 2030. Le site est sur fond noir, en blanc et jaune fluo. Genre : média en ligne multilingue, portail d'info tech ; le fil est mis à jour chaque jour.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Figtree:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#000;--pan:#111;--card:#181818;--ink:#fff;--mut:#a9a9a9;--rule:#2a2a2a;--y:#eaff00}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#000;--pan:#111;--card:#141414;--ink:#fff;--mut:#c4c4c4;--rule:#3a3a3a;--y:#eaff00}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:110px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:90px}
+html[data-z="1"] .zm{zoom:1.15}html[data-z="2"] .zm{zoom:1.32}html[data-z="1"] .gb{zoom:1.1}html[data-z="2"] .gb{zoom:1.2}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
 [dir=rtl] body{font-family:"IBM Plex Sans Arabic",Figtree,system-ui,sans-serif;line-height:1.7}
+h1,h2,h3{text-wrap:balance}
 h1,h2,h3,.logo{font-family:"Reem Kufi",Figtree,sans-serif;line-height:1.08;margin:0}
 [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{line-height:1.35}
 a{color:inherit}
@@ -46,33 +48,34 @@ a{color:inherit}
 
 <style>
 header{background:var(--bg);color:#fff;border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:5}
-header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:8px max(5vw,16px);max-width:none}
-.logo{font-size:30px;font-weight:700;text-decoration:none;letter-spacing:.5px;flex:none}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px max(3vw,16px);max-width:none}
+.logo{font-size:32px;font-weight:700;text-decoration:none;letter-spacing:.5px;flex:none}
 .logo b{color:var(--y);font-weight:700}
 header nav{display:flex;gap:2px;margin-inline-start:auto}
-header nav a{flex:none;text-decoration:none;padding:10px 11px;border-radius:8px;font-weight:600;font-size:15px}
-header nav a:hover{background:rgba(255,255,255,.12)}
-.ed{font-size:14px;opacity:.8;flex:none}
-.lang{display:flex;gap:2px;background:rgba(255,255,255,.1);border-radius:10px;padding:3px;flex:none}
-.lang button{font:600 14px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:38px;min-width:44px;padding:0 10px;border:0;border-radius:8px;background:transparent;color:#fff;cursor:pointer}
+header nav a{flex:none;text-decoration:none;padding:11px 12px;border-radius:8px;font-weight:600;font-size:17px}
+header nav a:hover{background:#262626}
+header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
+.ed{font-size:16px;color:var(--mut);flex:none}
+.az{flex:none;min-width:48px;min-height:46px;border-radius:10px;border:1px solid #6b6b6b;background:transparent;color:#fff;font:700 19px Figtree,sans-serif;cursor:pointer}
+.az:hover{border-color:var(--y);color:var(--y)}
+.lang{display:flex;gap:2px;background:#262626;border-radius:10px;padding:3px;flex:none}
+.lang button{font:600 16px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:40px;min-width:46px;padding:0 10px;border:0;border-radius:8px;background:transparent;color:#fff;cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--y);color:#000}
-@media(max-width:860px){header{position:relative}html{scroll-padding-top:12px}header nav{margin-inline-start:0;order:3;width:calc(100% + 2*max(5vw,16px));margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px) 24px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);scrollbar-width:none}header nav::-webkit-scrollbar{display:none}[dir=rtl] header nav{-webkit-mask-image:linear-gradient(270deg,#000 85%,transparent);mask-image:linear-gradient(270deg,#000 85%,transparent)}.lang{margin-inline-start:auto}}
-@media(max-width:600px){.ed{display:none}.logo{font-size:26px}header .wrap{gap:2px 12px;padding-block:6px 2px}header nav a{padding:9px 10px;font-size:14px}.lang button{min-height:36px;min-width:42px;padding:0 8px}}
+@media(max-width:1240px){.ed{display:none}}
+@media(max-width:980px){header{position:relative}html{scroll-padding-top:12px}header .wrap{gap:4px 10px;padding-bottom:4px}header nav{order:3;flex-basis:100%;margin:0 -6px;justify-content:space-between;gap:0;overflow-x:auto;scrollbar-width:none}header nav a{padding:11px 6px;font-size:16px}header nav a.ab{display:none}.az{margin-inline-start:auto}}
 </style>
-<header>
+<header id="top">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="IA212" dir="ltr"><b>IA</b>212</a>
-    <span class="ed" id="ed">Mis à jour le 21 déc. 2026</span>
-    <nav class="scroll" aria-label="Rubriques">
+    <span class="ed" id="ed"></span>
+    <nav aria-label="Menu">
       <a href="#actu" data-i="n1">Actualités</a>
-      <a href="#chiffres" data-i="n2">Chiffres</a>
-      <a href="#annee">2026</a>
-      <a href="#jazari">Jazari</a>
-      <a href="#newsletter" data-i="n5">Newsletter</a>
-      <a href="/appels.html" id="apl">Appels start-up</a>
+      <a href="/maroc-ia-2030.html" id="dom" data-i="n2">Maroc IA 2030</a>
+      <a href="/appels.html" id="apl" data-i="n3">Start-up</a>
       <a href="/archives.html" id="archl" data-i="n7">Archives</a>
-      <a href="#apropos" data-i="n6">À propos</a>
+      <a class="ab" href="#abonnement" data-i="n5">Newsletter</a>
     </nav>
+    <button type="button" class="az" id="az" data-ia="az" aria-label="Agrandir le texte" title="Agrandir le texte" dir="ltr">A+</button>
     <div class="lang" role="group" aria-label="Langue / Language / اللغة">
       <button type="button" data-l="fr" aria-pressed="true" lang="fr">FR</button>
       <button type="button" data-l="en" aria-pressed="false" lang="en">EN</button>
@@ -82,346 +85,227 @@ header nav a:hover{background:rgba(255,255,255,.12)}
 </header>
 
 <style>
-.tick{background:var(--y);color:#000;display:flex;align-items:center;font-size:15px}
-.tick strong{flex:none;padding-block:9px;padding-inline:max(5vw,16px) 14px;background:#000;color:var(--y);font-weight:700}
-.tick{position:relative}
-.tick .rail{overflow:hidden;flex:1;position:relative;height:42px;cursor:pointer}
-.tkb{position:absolute;top:100%;inset-inline:max(5vw,16px);z-index:6;margin-top:8px;background:#111;color:#fff;border:1px solid var(--y);border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.6);font-weight:600;line-height:1.45}
-[dir=rtl] .tkb{padding:14px 16px 14px 44px}
-.tkb::before{content:"";position:absolute;top:-7px;inset-inline-start:24px;width:12px;height:12px;background:#111;border-left:1px solid var(--y);border-top:1px solid var(--y);transform:rotate(45deg)}
-.tkb p{margin:0}
-.tkb button{position:absolute;top:8px;inset-inline-end:8px;width:32px;height:32px;border:0;border-radius:8px;background:transparent;color:var(--y);font-size:16px;cursor:pointer}
-.tick .run{position:absolute;inset:0;display:flex;align-items:center;padding-inline:16px}
-.tick .run span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
-.tick .run span::before{content:"◆";margin-inline-end:10px;opacity:.6;font-size:10px;vertical-align:2px}
-.tick .run span.in{animation:tkin .55s cubic-bezier(.2,.8,.2,1) both}
-.tick .run span.out{animation:tkout .45s ease-in both}
-@keyframes tkin{from{transform:translateY(-110%);opacity:0}to{transform:none;opacity:1}}
-@keyframes tkout{from{transform:none;opacity:1}to{transform:translateY(-110%);opacity:0}}
-@keyframes run{to{transform:translateX(-50%)}}
-@keyframes runr{to{transform:translateX(50%)}}
-
-</style>
-<div class="tick" id="top"><strong data-i="tick">En bref</strong><div class="rail" id="tkr" role="button" tabindex="0" aria-expanded="false" aria-controls="tkb"><div class="run" id="tk"></div></div><div class="tkb" id="tkb" role="dialog" hidden><p id="tkt"></p><button type="button" id="tkx" aria-label="Fermer">✕</button></div></div>
-
-<style>
-#globe{padding-bottom:clamp(16px,3vw,36px)}
-#globe .wrap{display:grid;gap:10px;justify-items:center;text-align:center}
-#globe h2{font-size:clamp(26px,3vw,36px)}
-#globe .gsub{color:var(--mut);margin:0;max-width:52ch}
-.gwrap{position:relative;width:100%;max-width:560px;margin-top:6px}
-#gc{display:block;width:100%;aspect-ratio:1/1;touch-action:pan-y;cursor:grab;-webkit-tap-highlight-color:transparent}
+#globe{padding-top:clamp(20px,2.6vw,36px);padding-bottom:clamp(12px,2vw,24px)}
+#globe .wrap{display:grid;gap:14px;justify-items:center;text-align:center}
+#globe h2{font-size:clamp(28px,3.4vw,40px)}
+.sw{display:inline-flex;background:#1c1c1c;border:1px solid #4a4a4a;border-radius:999px;padding:5px;position:relative}
+.sw button{position:relative;z-index:1;font:700 17px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:48px;min-width:138px;padding:0 20px;border:0;border-radius:999px;background:transparent;color:#fff;cursor:pointer;transition:color .25s}
+.sw button[aria-pressed=true]{color:#000}
+.sw i{position:absolute;top:5px;bottom:5px;left:0;width:0;border-radius:999px;background:var(--y);transition:left .3s cubic-bezier(.3,.8,.3,1),width .3s}
+.gwrap{position:relative;width:100%;max-width:600px}
+#gc{display:block;width:100%;touch-action:pan-y;cursor:grab;-webkit-tap-highlight-color:transparent}
 #gc:active{cursor:grabbing}
-.gcnt{margin:4px 0 0;font-weight:700;color:var(--y);font-size:15px}
-.glg{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:4px}
-.glg button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #3a3a3a;background:transparent;color:#fff;font:600 14px Figtree,"IBM Plex Sans Arabic",sans-serif;cursor:pointer}
-.glg button[aria-pressed=false]{opacity:.45}
-.glg .dot{width:10px;height:10px;border-radius:50%;background:var(--y)}
-.glg .dia{width:9px;height:9px;background:#fff;transform:rotate(45deg)}
-.gb .gn{margin:0 0 4px;font-weight:700;font-size:15px}
-.gb .gf{margin:0 0 8px;font-size:14px;line-height:1.45;color:#ddd}
-.gb .gs{font-size:13px;font-weight:600;color:var(--y)}
-.gb{position:absolute;z-index:3;width:min(300px,88%);background:#111;border:1px solid var(--y);border-radius:12px;padding:12px 14px;text-align:start;box-shadow:0 12px 30px rgba(0,0,0,.7);transform:translate(-50%,calc(-100% - 14px))}
-.gb.below{transform:translate(-50%,14px)}
-.gb .gp{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
-.gb .gp b{color:var(--y);font-size:14px}
-.gb .gx{border:0;background:transparent;color:var(--y);font-size:15px;width:30px;height:30px;border-radius:8px;cursor:pointer;flex:none}
-.gb ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
-.gb li button{all:unset;display:block;cursor:pointer;font-weight:600;font-size:14px;line-height:1.35;padding:6px 0;color:#fff}
-.gb li button:hover,.gb li button:focus-visible{color:var(--y)}
-.gb li button::after{content:" →";color:var(--y)}
-[dir=rtl] .gb li button::after{content:" ←"}
-.gb .gm{all:unset;cursor:pointer;display:block;font-size:13px;font-weight:600;color:var(--y);margin-top:6px;text-decoration:underline;text-underline-offset:3px}
-.card.flash{animation:flash 1.6s ease-out}
-@keyframes flash{0%{box-shadow:0 0 0 3px var(--y)}100%{box-shadow:0 0 0 0 transparent}}
+.gpz{position:absolute;bottom:4px;inset-inline-end:0;width:48px;height:48px;border-radius:50%;border:1px solid #6b6b6b;background:#000;color:#fff;cursor:pointer;display:grid;place-items:center}
+.gpz:hover{border-color:var(--y);color:var(--y)}
+.gb{position:absolute;z-index:3;width:min(350px,94%);background:#111;border:2px solid var(--y);border-radius:16px;padding:14px 18px 16px;text-align:start;box-shadow:0 14px 34px rgba(0,0,0,.8)}
+.gb::after{content:"";position:absolute;left:var(--ax,50%);bottom:-9px;width:14px;height:14px;margin-left:-7px;background:#111;border-right:2px solid var(--y);border-bottom:2px solid var(--y);transform:rotate(45deg)}
+.gb.noa::after{display:none}
+.gb.pop{animation:pop .45s cubic-bezier(.2,1.2,.4,1) both}
+.gb.bye{animation:bye .35s ease-in both}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes bye{to{opacity:0;transform:translateY(8px) scale(.96)}}
+.gb .gp{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;font-size:16px;color:var(--y);font-weight:700;min-height:28px}
+.gb .gx{border:0;background:transparent;color:#fff;font-size:18px;width:44px;height:44px;margin:-8px;border-radius:8px;cursor:pointer;flex:none}
+.gb a{color:#fff;text-decoration:none}
+.gb a.gt{display:block;font-weight:700;font-size:19px;line-height:1.35}
+.gb a.gt:hover{text-decoration:underline;text-underline-offset:4px}
+.gb a.gt span{display:block;color:var(--y);font-size:17px;margin-top:8px}
+.gb a.gt+a.gt{border-top:1px solid var(--rule);margin-top:10px;padding-top:10px}
+.gb .gn{margin:0 0 4px;font-weight:700;font-size:19px;line-height:1.3}
+.gb .gf{margin:0 0 8px;font-size:17px;line-height:1.45;color:#e2e2e2}
+.gb a.gs{font-size:16px;color:var(--mut);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:420px){header nav a{font-size:15px;padding-inline:4px}header nav{margin:0 -4px}}
+@media(max-width:600px){.gb .gf{font-size:16px}.gb a.gt,.gb .gn{font-size:18px}}
 </style>
 <section class="band" id="globe" aria-labelledby="h-gl">
   <div class="wrap">
     <h2 id="h-gl" data-i="h-gl">Le monde de l'IA aujourd'hui</h2>
-    <p class="gsub" data-i="p-gl">Les points jaunes sont les actus du jour, les losanges les plus grands data centers du monde. Touchez-les pour en savoir plus.</p>
-    <div class="gwrap" id="gw"><canvas id="gc" role="img" aria-label="Globe des actualités IA"></canvas><div class="gb" id="gb" role="dialog" hidden></div></div>
-    <div class="glg"><button type="button" id="gtn" aria-pressed="true"><i class="dot"></i><span data-i="g-l1">Actus</span></button><button type="button" id="gtd" aria-pressed="true"><i class="dia"></i><span data-i="g-l2">Data centers géants</span></button></div>
-    <p class="gcnt" id="gcnt"></p>
+    <div class="sw" id="sw" role="group" aria-labelledby="h-gl"><i id="swi"></i><button type="button" data-m="n" data-i="g-l1" aria-pressed="true">Actualités</button><button type="button" data-m="d" data-i="g-l2" aria-pressed="false">Data centers</button></div>
+    <div class="gwrap" id="gw"><canvas id="gc" role="img" data-ia="h-gl" aria-label="Le monde de l'IA aujourd'hui"></canvas><div class="gb" id="gb" hidden></div><button type="button" class="gpz" id="gpz"></button></div>
   </div>
 </section>
 
 <style>
 .cta{background:var(--bg);text-align:center;border-bottom:1px solid var(--rule)}
 .cta .wrap{display:flex;flex-direction:column;align-items:center;gap:18px}
-.cta .kick{display:inline-block;border:1px solid var(--y);color:var(--y);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
-[dir=rtl] .cta .kick{letter-spacing:0}
-.cta h1{font-size:clamp(36px,6vw,72px);font-weight:700;max-width:18ch}
+.cta .kick{display:inline-block;border:1px solid var(--y);color:var(--y);font-weight:700;font-size:16px;padding:6px 16px;border-radius:999px}
+.cta h1{font-size:clamp(36px,6vw,68px);font-weight:700;max-width:18ch}
 .cta h1 em{font-style:normal;color:var(--y)}
-.cta .sub{font-size:clamp(17px,1.6vw,20px);color:#d6d6d6;max-width:56ch;margin:0}
-.cta .go{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 34px;border-radius:12px;background:var(--y);color:#000;font-weight:700;font-size:18px;text-decoration:none;transition:transform .15s}
-.cta .go:hover{transform:translateY(-2px)}
 .cta .bh{width:100%;max-width:560px;min-height:56px;display:flex;justify-content:center}
 .cta .bh iframe{max-width:100%;color-scheme:light;background:transparent}
-@media(max-width:600px){.cta .kick{font-size:11.5px;letter-spacing:.03em;white-space:nowrap}.cta .wrap{gap:14px}.cta h1{font-size:34px}.cta .srcs{margin-top:6px;padding-top:16px}#trio .tc{padding:18px}#trio .big{font-size:40px}}
-.cta .note{font-size:14px;color:var(--mut);margin:0}
-.cta .srcs{margin-top:14px;padding-top:20px;border-top:1px solid var(--rule);width:100%;display:flex;flex-direction:column;align-items:center;gap:10px}
-.cta .srcs>span{font-size:15px;color:#cfcfcf;font-weight:600}
-.cta .mq{width:100%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.cta .srcs ul{list-style:none;margin:0;padding:0;display:flex;width:max-content;animation:run 40s linear infinite}
-.cta .srcs li{padding-inline:22px}
-.cta .mq:hover ul{animation-play-state:paused}
-.cta .srcs li{font:600 17px/1.4 "Reem Kufi",Figtree,sans-serif;color:#cfcfcf}
+.cta .note{font-size:17px;color:var(--mut);margin:0}
+@media(max-width:600px){.cta .wrap{gap:14px}}
 </style>
-<section class="cta band" id="abonnement" aria-labelledby="h-cta">
+<section class="cta band zm" id="abonnement" aria-labelledby="h-cta">
   <div class="wrap">
     <span class="kick" data-i="cta-k">Newsletter gratuite · chaque lundi</span>
     <h1 id="h-cta"><span data-i="cta-h1">Ne ratez plus aucune</span> <em data-i="cta-h2">actualité de l'IA</em></h1>
-    <p class="sub" data-i="cta-s">L'essentiel de l'intelligence artificielle au Maroc et dans le monde, résumé en 5 minutes et livré dans votre boîte mail.</p>
     <div class="bh"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="aff283dd-2e0c-4ea5-b263-2cce7af10f25"></script></div>
     <p class="note" data-i="cta-n">Gratuit. Désinscription en un clic.</p>
-    <div class="srcs">
-      <span data-i="cta-src">Nos sources</span>
-      <div class="mq" dir="ltr"><ul>
-        <li>Reuters</li><li>TechCrunch</li><li>The Rundown AI</li><li>ActuIA</li><li>Le360</li><li>TelQuel</li><li>Hespress</li><li>Le Matin</li><li>Médias24</li><li>MAP</li>
-        <li aria-hidden="true">Reuters</li><li aria-hidden="true">TechCrunch</li><li aria-hidden="true">The Rundown AI</li><li aria-hidden="true">ActuIA</li><li aria-hidden="true">Le360</li><li aria-hidden="true">TelQuel</li><li aria-hidden="true">Hespress</li><li aria-hidden="true">Le Matin</li><li aria-hidden="true">Médias24</li><li aria-hidden="true">MAP</li>
-      </ul></div>
-    </div>
-  </div>
-</section>
-
-
-<style>
-.hero{background:var(--bg);color:#fff}
-.hero .wrap{display:grid;gap:clamp(20px,4vw,56px);align-items:center}
-.hero .lab{display:inline-block;background:var(--y);color:#000;font-weight:700;font-size:14px;padding:4px 10px;border-radius:999px;margin-bottom:18px}
-.hero h2{font-size:clamp(34px,5vw,58px);font-weight:700;max-width:22ch}
-.hero .deck{font-size:18px;line-height:1.5;margin:18px 0 0;max-width:60ch;opacity:.95}
-[dir=rtl] .hero .deck{line-height:1.75}
-.hero .fig{display:flex;gap:16px;align-items:center;margin:24px 0;padding:16px 0;border-block:1px solid rgba(255,255,255,.25)}
-.hero .fig b{font:700 clamp(44px,6vw,64px)/1 "Reem Kufi",sans-serif;color:var(--y);flex:none}
-.hero .fig span{font-size:15px;max-width:34ch}
-.hero .who{font-size:15px;opacity:.85;margin:0}
-.hero .srcs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.hero .srcs a{font-size:14px;font-weight:600;padding:9px 14px;border-radius:8px;background:var(--card);border:1px solid var(--rule);text-decoration:none}
-.hero .srcs a:hover{border-color:var(--y);color:var(--y)}
-</style>
-<section class="hero band" aria-labelledby="une">
-  <div class="wrap">
-    <div>
-      <span class="lab" id="une-lab">À la une · Maroc · 16 déc. 2026</span>
-      <h2 id="une">AI:Casablanca : le Maroc veut faire de l'IA une filière industrielle</h2>
-      <p class="deck" id="une-s">Pour sa deuxième édition, le 16 décembre, la conférence a réuni trois ministres et le patron de la CDG autour d'une question : comment passer de l'usage de l'IA importée à une production marocaine, des services publics aux startups. Ahmed Rahhou, ministre de l'Intelligence artificielle, a insisté sur une capacité nationale de calcul et de stockage pour protéger les données du pays.</p>
-      <div class="fig" id="une-fig"><b id="une-fv" dir="ltr">49 %</b><span id="une-fl">de gains de compétitivité possibles dans les usines équipées d'IA, selon le ministre de l'Industrie Ryad Mezzour.</span></div>
-      <p class="who" id="une-w">Avec aussi Jalal Charaf (Tourisme) et Khalid Safir (CDG). Dix startups marocaines ont pitché devant le fonds Mighty Capital.</p>
-      <div class="srcs" id="une-u">
-        <a href="https://fr.le360.ma/economie/aicasablanca-le-maroc-face-aux-defis-de-lintelligence-artificielle-et-de-lavenir-du-travail_ZBLN3J4LQ5EPNER7WBTJAPCS7E/" target="_blank" rel="noopener">Le360</a>
-        <a href="https://lematin.ma/economie/aicasablanca-met-le-cap-sur-les-usages-et-le-financement-de-lia-au-maroc/381673/amp" target="_blank" rel="noopener">Le Matin</a>
-        <a href="https://www.moroccoworldnews.com/2026/12/351609/morocco-pushes-to-strengthen-local-ai-industry-ahead-of-2030/" target="_blank" rel="noopener">Morocco World News</a>
-      </div>
-    </div>
   </div>
 </section>
 
 <style>
-#trio .wrap{display:grid;gap:18px}
-#trio h2{font-size:clamp(26px,3vw,36px)}
-#trio .tg{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-#trio .tc{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
-#trio .tl{font-size:13px;font-weight:700;color:#000;background:var(--y);align-self:flex-start;padding:3px 10px;border-radius:999px}
-#trio .big{font:700 clamp(40px,5vw,56px)/1 "Reem Kufi",Figtree,sans-serif;color:var(--y)}
-#trio .word{font:700 clamp(28px,3vw,36px)/1.1 "Reem Kufi",Figtree,sans-serif;color:var(--y)}
-#trio p{margin:0;color:#d6d6d6}
-#trio .ts a{font-size:14px;font-weight:600;color:var(--y)}
-#trio .ts a::after{content:" ↗"}
-#trio h3{font-size:18px;font-family:Figtree,"IBM Plex Sans Arabic",sans-serif}
-#trio pre{margin:0;white-space:pre-wrap;font:15px/1.5 Figtree,"IBM Plex Sans Arabic",sans-serif;background:#0b0b0b;border:1px dashed #3a3a3a;border-radius:10px;padding:14px;color:#eee}
-#trio .cp{align-self:flex-start;font:700 14px Figtree,"IBM Plex Sans Arabic",sans-serif;background:transparent;color:var(--y);border:1px solid var(--y);border-radius:8px;padding:8px 14px;cursor:pointer}
-#trio .cp:hover{background:var(--y);color:#000}
+#art{padding-bottom:clamp(8px,1.5vw,20px)}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+.artc{display:grid;gap:14px;border:3px solid transparent;border-radius:22px;padding:clamp(22px,4vw,44px);text-decoration:none;color:inherit;background:linear-gradient(#101010,#101010) padding-box,conic-gradient(from var(--ang),#eaff00 0 8%,#6d7700 28%,#6d7700 50%,#fff 58%,#eaff00 66%,#6d7700 84%,#eaff00) border-box;animation:tour 7s linear infinite,halo 3.5s ease-in-out infinite alternate}
+@keyframes tour{to{--ang:360deg}}
+@keyframes halo{from{box-shadow:0 0 14px rgba(234,255,0,.12)}to{box-shadow:0 0 38px rgba(234,255,0,.32)}}
+.artc .k{display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap;font-size:17px;color:var(--mut)}
+.artc .k b{background:var(--y);color:#000;border-radius:999px;padding:5px 16px;font-size:17px}
+.artc h2{font-size:clamp(29px,4vw,48px);line-height:1.15;max-width:26ch}
+.artc p{margin:0;color:#ededed;font-size:20px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;justify-self:start;min-height:54px;padding:0 26px;border-radius:12px;background:var(--y);color:#000;font:700 18px Figtree,"IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.artc:hover h2{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--y)}
 </style>
-<section class="band" id="trio" aria-labelledby="h-trio" hidden>
-  <div class="wrap">
-    <h2 id="h-trio" data-i="h-trio">Le trio du jour</h2>
-    <div class="tg">
-      <article class="tc"><span class="tl" data-i="t-ch">Le chiffre du jour</span><b class="big" id="tr-v" dir="auto"></b><p id="tr-l"></p><div class="ts" id="tr-u"></div></article>
-      <article class="tc"><span class="tl" data-i="t-mo">Le mot du jour</span><b class="word" id="tr-w"></b><p id="tr-d"></p></article>
-      <article class="tc"><span class="tl" data-i="t-pr">Le prompt du jour</span><h3 id="tr-t"></h3><pre id="tr-p"></pre><button type="button" class="cp" id="tr-c" data-i="copy">Copier le prompt</button></article>
-    </div>
-  </div>
-</section>
-
-<style>
-#art .wrap{display:grid}
-.artc{display:grid;gap:12px;background:linear-gradient(135deg,#141414,#0b0b0b);border:1px solid var(--y);border-radius:18px;padding:clamp(20px,4vw,36px);text-decoration:none;color:inherit}
-.artc .k{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mut)}
-.artc .k b{background:var(--y);color:#000;border-radius:999px;padding:3px 10px;font-size:13px}
-.artc h2{font-size:clamp(26px,3.4vw,40px);margin:0;line-height:1.15}
-.artc p{margin:0;color:#d6d6d6;font-size:17px;max-width:70ch}
-.artc .go2{font-weight:700;color:var(--y)}
-.artc:hover h2{color:var(--y)}
-</style>
-<section class="band" id="art" aria-labelledby="h-art" hidden>
+<section class="band zm" id="art" aria-labelledby="h-art" hidden>
   <div class="wrap">
     <a class="artc" id="artl" href="/archives.html">
       <span class="k"><b data-i="art-k">L'article du jour</b><span id="art-d"></span></span>
       <h2 id="h-art"></h2>
       <p id="art-c"></p>
-      <span class="go2" data-i="art-go">Lire l'article →</span>
+      <span class="btn" data-i="art-go">Lire l'article →</span>
     </a>
   </div>
 </section>
 
-
-
 <style>
-#appels{padding-block:0 8px}
-.apb{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:space-between;border:1px solid var(--rule);border-radius:14px;padding:16px 20px;text-decoration:none;color:inherit;background:var(--card)}
-.apb:hover{border-color:var(--y)}.apb b{color:var(--y)}.apb .go2{font-weight:700;color:var(--y)}
-</style>
-<section class="band" id="appels" hidden>
-  <div class="wrap"><a class="apb" id="apb" href="/appels.html"><span id="apt"></span><span class="go2" id="apg"></span></a></div>
-</section>
-
-<style>
-#actu .top{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;margin-bottom:22px}
+#actu .top{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;margin-bottom:22px}
 #actu h2{font-size:clamp(30px,3.6vw,42px)}
-#actu .sub{margin:6px 0 0;color:var(--mut)}
-.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.tabs{display:flex;gap:6px;flex-wrap:wrap}
-.tabs button{font:600 15px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button,.fc button{font:600 17px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:48px;padding:0 18px;border-radius:999px;border:1.5px solid #6b6b6b;background:transparent;color:var(--ink);cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:#000}
-#q{font:16px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--rule);background:var(--pan);color:var(--ink);width:min(280px,100%)}
-#cnt{color:var(--mut);font-size:14px;margin:0 0 6px}
-#grid{display:grid;gap:0 32px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
-.card{padding:20px 0 22px;border-top:2px solid var(--ink)}
-.card .meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mut);margin-bottom:10px}
-.tag{font-weight:700;padding:2px 9px;border-radius:999px;color:#fff;font-size:13px}
-.tag.maroc{background:var(--y);color:#000}.tag.monde{background:transparent;box-shadow:inset 0 0 0 1.5px #fff}
-.card h3{font-size:22px;font-weight:700;margin-bottom:8px}
-.card p{margin:0 0 12px;font-size:16px}
-.card .src{display:flex;flex-wrap:wrap;gap:4px 14px}
-.card .src a{font-size:14px;font-weight:600;color:var(--y);text-underline-offset:3px;padding:6px 0}
-.card .src a::after{content:" ↗"}
-.share{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;margin-top:8px;padding-top:4px;border-top:1px solid var(--rule);font-size:13px;color:var(--mut)}
-.share a{color:var(--ink);font-weight:600;text-decoration:none;padding:10px 4px}
-.share a:hover{color:var(--y)}
+.fc button:hover,.tabs button:hover{border-color:var(--y)}
+#stage{display:grid;overflow:hidden;margin-inline:-4px;padding:4px}
+.pg{grid-area:1/1;display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr));visibility:hidden}
+.pg.on{visibility:visible}
+.pg.out{visibility:visible;pointer-events:none}
+.fk{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:22px;text-decoration:none;color:inherit}
+.fk:hover{border-color:var(--y)}
+.fk .meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:16px;color:var(--mut)}
+.fk h3{font-size:24px;line-height:1.22}
+.fk p{margin:0;font-size:18px;line-height:1.5;color:#dedede;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.fk .lr{margin-top:auto;padding-top:4px;font-weight:700;color:var(--y);font-size:17px}
+.pg.on.mv .fk{animation:fin .7s cubic-bezier(.2,.8,.2,1) both}
+.pg.out .fk{animation:fout .4s ease-in both}
+.pg .fk:nth-child(1){animation-delay:.24s!important}.pg .fk:nth-child(2){animation-delay:.12s!important}.pg .fk:nth-child(3){animation-delay:0s!important}
+.pg.on.mv .fk:nth-child(1){animation-delay:.66s!important}.pg.on.mv .fk:nth-child(2){animation-delay:.54s!important}.pg.on.mv .fk:nth-child(3){animation-delay:.42s!important}
+@keyframes fin{from{transform:translateY(-70px);opacity:0}to{transform:none;opacity:1}}
+@keyframes fout{to{transform:translateY(110px);opacity:0}}
+.fc{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:18px}
+.fc .ar{width:52px;padding:0;font-size:22px}
+.fc #fn{min-width:64px;text-align:center;color:var(--mut);font-size:17px}
+.fc #fp{position:relative;overflow:hidden;min-width:132px}
+.fc #fp::after{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:var(--y);transform:scaleX(0);transform-origin:left}
+[dir=rtl] .fc #fp::after{transform-origin:right}
+.fc #fp.run::after{animation:bar var(--dur,14s) linear both}
+@keyframes bar{to{transform:scaleX(1)}}
+.fc .all{border-color:var(--y);color:var(--y);font-weight:700}
+.fc .all:hover{background:var(--y);color:#000}
+@media(max-width:820px){.pg{grid-template-columns:1fr;gap:12px}.fk{padding:18px}.fk p{display:none}.fk h3{font-size:22px}.fc .all{flex-basis:100%;margin-top:6px}}
+#q{font:18px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:52px;padding:0 16px;border-radius:12px;border:1.5px solid #6b6b6b;background:var(--card);color:var(--ink);width:min(440px,100%)}
+#q::placeholder{color:#b5b5b5;opacity:1}
+.lh{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-bottom:18px}
+#cnt{color:var(--mut);margin:0}
+#grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.tag{font-weight:700;padding:3px 12px;border-radius:999px;font-size:15px}
+.tag.maroc{background:var(--y);color:#000}.tag.monde{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
 .empty{color:var(--mut);padding:24px 0}
-.card h3 a.al{color:inherit;text-decoration:none}.card h3 a.al:hover{color:var(--y);text-decoration:underline;text-underline-offset:4px}
-.more{display:block;margin:24px auto 0;min-height:48px;padding:0 26px;border-radius:12px;border:1px solid var(--y);background:transparent;color:var(--y);font:700 16px Figtree,"IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.more{display:block;margin:24px auto 0;min-height:54px;padding:0 28px;border-radius:12px;border:1.5px solid var(--y);background:transparent;color:var(--y);font:700 18px Figtree,"IBM Plex Sans Arabic",sans-serif;cursor:pointer}
 .more:hover{background:var(--y);color:#000}
 </style>
-<section class="band" id="actu" aria-labelledby="h-actu">
+<section class="band zm" id="actu" aria-labelledby="h-actu">
   <div class="wrap">
     <div class="top">
-      <div>
-        <h2 id="h-actu" data-i="h-actu">Le fil de l'IA</h2>
-        <p class="sub" data-i="sub-actu">Maroc et international, du plus récent au plus ancien.</p>
-      </div>
-      <div class="ctl">
-        <div class="tabs" role="group" aria-label="Rubrique">
-          <button type="button" data-c="all" data-i="all" aria-pressed="true">Tout</button>
-          <button type="button" data-c="maroc" data-i="maroc" aria-pressed="false">Maroc</button>
-          <button type="button" data-c="monde" data-i="monde" aria-pressed="false">International</button>
-        </div>
-        <input id="q" type="search" data-ip="q" placeholder="Rechercher (Mistral, darija, puces…)" aria-label="Rechercher">
+      <h2 id="h-actu" data-i="h-actu">Les dernières actualités</h2>
+      <div class="tabs" role="group" aria-labelledby="h-actu">
+        <button type="button" data-c="all" data-i="all" aria-pressed="true">Tout</button>
+        <button type="button" data-c="maroc" data-i="maroc" aria-pressed="false">Maroc</button>
+        <button type="button" data-c="monde" data-i="monde" aria-pressed="false">International</button>
       </div>
     </div>
-    <p id="cnt"></p>
-    <div id="grid"></div>
-    <button type="button" id="more" class="more" data-i="more" hidden>Voir plus d'actualités</button>
-  </div>
-</section>
-
-<style>
-#chiffres{background:var(--pan);color:#fff}
-#chiffres h2{font-size:clamp(30px,3.8vw,44px);max-width:24ch}
-#chiffres .sub{margin:10px 0 28px;max-width:62ch;opacity:.92}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 36px}
-.kpi{padding:18px 0;border-top:1px solid var(--rule)}
-.kpi b{display:block;color:var(--y);font:700 clamp(40px,5vw,58px)/1.1 "Reem Kufi",sans-serif}
-.kpi span{display:block;margin-top:8px;font-size:16px}
-.kpi a{display:inline-block;margin-top:6px;font-size:13px;opacity:.85;padding:4px 0}
-</style>
-<section class="band" id="chiffres" aria-labelledby="h-ch">
-  <div class="wrap">
-    <h2 id="h-ch" data-i="h-ch">Maroc IA 2030 vise 100 milliards de dirhams de PIB en plus</h2>
-    <p class="sub" data-i="sub-ch">Les objectifs de la feuille de route nationale et les moyens annoncés pour 2027. Le budget 2027 figure dans le projet de loi de finances, que le Parlement doit encore voter.</p>
-    <div class="kpis" id="kpis"></div>
-  </div>
-</section>
-
-<style>
-#annee h2{font-size:clamp(30px,3.6vw,42px);max-width:26ch}
-#annee .sub{color:var(--mut);margin:10px 0 26px;max-width:62ch}
-.yr{position:relative;height:64px;margin:0 8px 8px}
-.yr .ln{position:absolute;inset-inline:0;top:30px;height:4px;background:var(--rule);border-radius:2px}
-.yr .h2s{position:absolute;inset-inline:50% 0;top:30px;height:4px;background:var(--y);border-radius:2px}
-.yr i{position:absolute;top:22px;width:20px;height:20px;margin-inline-start:-10px;border-radius:50%;background:#fff;border:3px solid var(--bg)}
-.yr .m{position:absolute;top:46px;font-size:13px;color:var(--mut);transform:translateX(-50%)}
-[dir=rtl] .yr .m{transform:translateX(50%)}
-.yr .m:first-of-type{transform:none!important}
-.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:0 32px}
-.steps li{padding:14px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px}
-.steps time{font-weight:700;color:var(--y);font-size:15px}
-.steps span{font-size:16px}
-</style>
-<section class="band" id="annee" aria-labelledby="h-an">
-  <div class="wrap">
-    <h2 id="h-an" data-i="h-an">2026, l'année où la stratégie IA est passée aux actes</h2>
-    <p class="sub" data-i="sub-an">Les grandes étapes marocaines de l'année. La plupart se concentrent au second semestre (en rouge sur la frise).</p>
-    <div class="yr" id="yr" aria-hidden="true"></div>
-    <ol class="steps" id="steps"></ol>
-  </div>
-</section>
-
-<style>
-#jazari{background:var(--pan);color:#fff}
-#jazari h2{font-size:clamp(30px,3.6vw,42px);max-width:26ch}
-#jazari .sub{margin:10px 0 26px;max-width:64ch;opacity:.9}
-.jz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
-.jz div{background:var(--card);border-radius:14px;padding:18px}
-.jz h3{font-size:21px;margin-bottom:4px}
-.jz .city{font-weight:700;color:var(--y);font-size:15px;margin:0 0 8px}
-.jz p{margin:0;font-size:15px;opacity:.92}
-.jz .st{display:inline-block;margin-top:12px;font-size:13px;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.14)}
-#jazari .note{font-size:14px;opacity:.8;margin:18px 0 0}
-#jazari .note a{padding:4px 0;display:inline-block}
-</style>
-<section class="band" id="jazari" aria-labelledby="h-jz">
-  <div class="wrap">
-    <h2 id="h-jz" data-i="h-jz">Le réseau Jazari, colonne vertébrale de l'IA marocaine</h2>
-    <p class="sub" data-i="sub-jz">Des centres d'excellence qui associent universités, laboratoires, entreprises, startups et institutions publiques, coordonnés depuis Rabat.</p>
-    <div class="jz" id="jz"></div>
-    <p class="note"><span data-i="jz-note">D'après TelQuel et Morocco World News ; certains instituts sont encore en cours de structuration.</span> <a href="https://telquel.ma/2026/10/12/jazari-des-laboratoires-aux-besoins-du-terrain_2012679" target="_blank" rel="noopener">TelQuel ↗</a> · <a href="https://www.moroccoworldnews.com/2026/08/334868/morocco-establishes-four-institutes-to-drive-ai-industry-and-smart-cities/" target="_blank" rel="noopener">MWN ↗</a></p>
-  </div>
-</section>
-
-<style>
-#newsletter .wrap{display:grid;gap:24px;align-items:center}
-@media(min-width:880px){#newsletter .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-#newsletter h2{font-size:clamp(30px,3.6vw,42px)}
-#newsletter p{color:var(--mut);margin:10px 0 0;max-width:56ch}
-.nlb{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:10px;background:var(--y);color:#000;font:700 17px Figtree,"IBM Plex Sans Arabic",sans-serif;text-decoration:none}
-.nlb:hover{filter:brightness(.92)}
-#newsletter .nln{font-size:14px;margin-top:12px}
-</style>
-<section class="band" id="newsletter" aria-labelledby="h-nl">
-  <div class="wrap">
-    <div>
-      <h2 id="h-nl" data-i="h-nl">L'essentiel de l'IA, chaque lundi</h2>
-      <p data-i="p-nl">Cinq infos marocaines, cinq infos internationales, et ce qu'elles changent pour les entreprises et les talents du Royaume.</p>
+    <div id="feed">
+      <div id="stage"></div>
+      <div class="fc"><button type="button" class="ar" id="fprev">←</button><button type="button" id="fp"></button><button type="button" class="ar" id="fnext">→</button><span id="fn" dir="ltr"></span><button type="button" class="all" id="fall" data-i="f-all">Voir toutes les actualités</button></div>
     </div>
-    <div id="nl">
-      <a class="nlb" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener" data-i="nl-btn">S'abonner gratuitement</a>
-      <p class="nln" data-i="nl-note">Inscription via Beehiiv, notre outil d'envoi. Désinscription en un clic.</p>
+    <div id="full" hidden>
+      <div class="lh"><input id="q" type="search" data-ip="q" placeholder="Rechercher un sujet" aria-label="Rechercher un sujet"><p id="cnt" aria-live="polite"></p></div>
+      <div id="grid"></div>
+      <button type="button" id="more" class="more" data-i="more" hidden>Voir plus d'actualités</button>
     </div>
   </div>
 </section>
 
 <style>
-footer{background:var(--bg);color:#bdbdbd;font-size:14px;border-top:1px solid var(--rule)}
+#trio h2{font-size:clamp(30px,3.6vw,42px)}
+#trio .int{color:var(--mut);margin:8px 0 22px;font-size:19px}
+.dk{position:relative;max-width:980px;margin:0 auto 34px}
+.dk::before,.dk::after{content:"";position:absolute;inset:0;border-radius:24px;border:1px solid #4a4a4a;background:#0d0d0d}
+.dk::before,.dk::after{transform-origin:50% 100%}.dk::before{transform:translateY(26px) scale(.92)}.dk::after{transform:translateY(13px) scale(.96);background:#181818}
+.dk[data-k="1"]::before,.dk[data-k="2"]::before,.dk[data-k="2"]::after{opacity:0}
+.dc{position:relative;z-index:1;min-height:430px;display:flex;flex-direction:column;border-radius:24px;border:2px solid var(--y);background:#141414;padding:clamp(20px,3.6vw,40px);transform-origin:50% 50%}
+.dk .dc{transition:transform .22s ease-in,opacity .22s}
+.dc.fl{transform:perspective(1400px) rotateY(80deg);opacity:.2}
+.dc.go{transform:translateX(-60px) rotate(-3deg);opacity:0}
+.dt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.dt button{font:700 17px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:46px;padding:0 16px;border-radius:999px;border:1.5px solid #6b6b6b;background:transparent;color:#fff;cursor:pointer}
+.dt button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:#000}
+.dm{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:16px}
+.dm .hu{font:700 clamp(58px,12vw,132px)/1 "Reem Kufi",Figtree,sans-serif;color:var(--y);overflow-wrap:anywhere}
+.dm .hu.w{font-size:clamp(40px,8vw,88px)}.dm .hu.p{font-size:clamp(30px,4.6vw,50px);line-height:1.15;color:#fff}
+[dir=rtl] .dm .hu{line-height:1.3}
+.dm .qs{margin:0;font-size:21px;color:#ededed;max-width:44ch}
+.dm.r .hu{font-size:clamp(38px,6vw,64px)}.dm.r .hu.p{font-size:clamp(24px,3vw,32px)}
+.dm .an{margin:0;font-size:clamp(20px,2.3vw,25px);line-height:1.5;max-width:40ch}
+.dm .so{font-size:16px;color:var(--mut)}
+.dm pre{margin:0;white-space:pre-wrap;text-align:start;font:18px/1.55 Figtree,"IBM Plex Sans Arabic",sans-serif;background:#000;border:1px dashed #6b6b6b;border-radius:14px;padding:18px;color:#fff;width:100%}
+.db{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.btn.o{background:transparent;color:var(--y);border:1.5px solid var(--y)}
+@media(max-width:600px){.dc{min-height:400px}.dt{flex-wrap:nowrap;gap:6px}.dt button{flex:1;padding:0 6px;font-size:16px}.btn{width:100%}}
+</style>
+<section class="band zm" id="trio" aria-labelledby="h-trio" hidden>
+  <div class="wrap">
+    <h2 id="h-trio" data-i="h-trio">Le trio du jour</h2>
+    <p class="int" data-i="p-trio">Un chiffre, un mot et une astuce. Une minute pour apprendre quelque chose sur l'IA.</p>
+    <div class="dk" id="dk" data-k="0"><div class="dc" id="dc">
+      <div class="dt" role="group" aria-labelledby="h-trio"><button type="button" data-k="0" data-i="t-ch">Le chiffre</button><button type="button" data-k="1" data-i="t-mo">Le mot</button><button type="button" data-k="2" data-i="t-pr">L'astuce</button></div>
+      <div class="dm" id="dm" aria-live="polite"></div>
+      <div class="db" id="db"></div>
+    </div></div>
+  </div>
+</section>
+
+<style>
+#comp h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:20px}
+.cg{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+.cb{display:flex;flex-direction:column;gap:12px;align-items:flex-start;background:var(--card);border:1px solid #4a4a4a;border-radius:20px;padding:clamp(20px,3vw,34px);text-decoration:none;color:inherit}
+.cb:hover{border-color:var(--y)}
+.cb .kk{font-weight:700;color:var(--y);font-size:17px}
+.cb h3{font-size:clamp(26px,3vw,34px);line-height:1.15}
+.cb p{margin:0;font-size:19px;color:#dedede}
+.cb .lr{margin-top:auto;padding-top:6px;font-weight:700;color:var(--y);font-size:18px}
+</style>
+<section class="band zm" id="comp" aria-labelledby="h-comp">
+  <div class="wrap">
+    <h2 id="h-comp" data-i="h-comp">Pour mieux comprendre</h2>
+    <div class="cg">
+      <a class="cb" id="dol" href="/maroc-ia-2030.html"><span class="kk" data-i="do-k">Dossier</span><h3 data-i="do-t">Maroc IA 2030 : tout comprendre en 5 minutes</h3><p data-i="do-p">Le plan du pays pour l'intelligence artificielle, expliqué simplement : objectifs, grandes étapes et centres Jazari.</p><span class="lr" data-i="do-g">Lire le dossier →</span></a>
+      <a class="cb" id="apb" href="/appels.html"><span class="kk" data-i="ap-k">Start-up</span><h3 id="apt" data-i="ap-t">Aides et appels à candidatures</h3><p id="app" data-i="ap-p">Les programmes publics pour les start-up au Maroc, avec leurs dates limites et leurs conditions.</p><span class="lr" data-i="ap-g">Voir les appels →</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--bg);color:#cfcfcf;font-size:17px;border-top:1px solid var(--rule)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
 footer .logo{font-size:26px;color:#fff}
 footer p{margin:0;max-width:70ch}
 </style>
-<section class="band" id="apropos" aria-labelledby="h-ab" style="border-top:1px solid var(--rule)">
+<section class="band zm" id="apropos" aria-labelledby="h-ab" style="border-top:1px solid var(--rule)">
   <div class="wrap">
     <h2 id="h-ab" data-i="h-ab" style="font-size:clamp(24px,3vw,34px);margin-bottom:14px">À propos d'IA212</h2>
-    <p data-i="p-ab" style="margin:0;max-width:70ch;color:#d6d6d6;font-size:17px">IA212 suit l'actualité de l'intelligence artificielle au Maroc et dans le monde.</p>
+    <p data-i="p-ab" style="margin:0;max-width:70ch;color:#d6d6d6;font-size:19px">IA212 suit l'actualité de l'intelligence artificielle au Maroc et dans le monde.</p>
+    <p style="margin:18px 0 0;color:var(--mut);max-width:70ch"><span data-i="cta-src">Nos sources</span> <span dir="ltr">Reuters, TechCrunch, The Rundown AI, ActuIA, Le360, TelQuel, Hespress, Le Matin, Médias24, MAP.</span></p>
   </div>
 </section>
 
@@ -429,8 +313,8 @@ footer p{margin:0;max-width:70ch}
   <div class="wrap">
     <span class="logo" dir="ltr"><b style="color:var(--y)">IA</b>212</span>
     <p data-i="foot">L'actualité de l'intelligence artificielle au Maroc et dans le monde. Résumés rédigés par IA212 à partir des articles liés. Le fil est mis à jour automatiquement chaque matin.</p>
-    <details class="ml" style="flex-basis:100%;font-size:13px;color:#9a9a9a">
-      <summary style="cursor:pointer;color:#bdbdbd" data-i="ml">Mentions légales</summary>
+    <details class="ml" style="flex-basis:100%;font-size:16px;color:#c4c4c4">
+      <summary style="cursor:pointer;color:#cfcfcf;padding:8px 0" data-i="ml">Mentions légales</summary>
       <div lang="fr" style="margin-top:10px;max-width:70ch;display:grid;gap:8px">
         <p><b>Éditeur et directeur de la publication :</b> Amine H., éditeur non professionnel. Contact : contact.ia212news@gmail.com</p>
         <p><b>Hébergeur :</b> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (GitHub Pages).</p>
@@ -446,95 +330,72 @@ footer p{margin:0;max-width:70ch}
 {
 const LG=["fr","en","ar"];
 const I={
+"n2":["Maroc IA 2030","Morocco AI 2030","المغرب 2030"],
+"n3":["Start-up","Startups","الشركات الناشئة"],
+"n5":["Newsletter","Newsletter","النشرة"],
+"az":["Agrandir le texte","Larger text","تكبير النص"],
+"q":["Rechercher un sujet","Search a topic","ابحث عن موضوع"],
+"h-actu":["Les dernières actualités","Latest news","آخر الأخبار"],
+"err":["Les actualités n'ont pas pu être chargées. Réessayez dans un instant.","News could not be loaded. Please try again shortly.","تعذّر تحميل الأخبار. حاول مرة أخرى بعد قليل."],
+"cta-src":["Nos sources :","Our sources:","مصادرنا:"],
+"g-l1":["Actualités","News","الأخبار"],
+"g-l2":["Data centers","Data centres","مراكز البيانات"],
+"read":["Lire l'article →","Read the story →","اقرأ المقال ←"],
+"close":["Fermer","Close","إغلاق"],
+"pause":["Pause","Pause","إيقاف"],
+"play":["Reprendre","Resume","متابعة"],
+"prev":["Actualités précédentes","Previous stories","الأخبار السابقة"],
+"next":["Actualités suivantes","Next stories","الأخبار التالية"],
+"f-all":["Voir toutes les actualités","See all the news","عرض كل الأخبار"],
+"min":["min de lecture","min read","دقائق قراءة"],
+"p-trio":["Un chiffre, un mot et une astuce. Une minute pour apprendre quelque chose sur l'IA.","A figure, a word and a tip. One minute to learn something about AI.","رقم وكلمة ونصيحة. دقيقة واحدة لتتعلم شيئاً عن الذكاء الاصطناعي."],
+"t-ch":["Le chiffre","The figure","الرقم"],
+"t-mo":["Le mot","The word","الكلمة"],
+"t-pr":["L'astuce","The tip","النصيحة"],
+"q0":["À votre avis, à quoi correspond ce chiffre ?","What do you think this figure stands for?","في رأيك، على ماذا يدل هذا الرقم؟"],
+"q1":["Savez-vous ce que ce mot veut dire ?","Do you know what this word means?","هل تعرف معنى هذه الكلمة؟"],
+"q2":["Un texte tout prêt, à copier dans ChatGPT ou un autre assistant IA.","A ready-made text to copy into ChatGPT or another AI assistant.","نص جاهز لنسخه في ChatGPT أو أي مساعد ذكاء اصطناعي آخر."],
+"r0":["Voir la réponse","See the answer","عرض الجواب"],
+"r2":["Voir le texte à copier","See the text to copy","عرض النص"],
+"x0":["Suivant : le mot →","Next: the word →","التالي: الكلمة ←"],
+"x1":["Suivant : l'astuce →","Next: the tip →","التالي: النصيحة ←"],
+"x2":["Revenir au début","Start again","العودة إلى البداية"],
+"h-comp":["Pour mieux comprendre","To understand better","لفهم أفضل"],
+"do-k":["Dossier","In depth","ملف"],
+"do-t":["Maroc IA 2030 : tout comprendre en 5 minutes","Morocco AI 2030: everything explained in 5 minutes","المغرب والذكاء الاصطناعي 2030: كل شيء في 5 دقائق"],
+"do-p":["Le plan du pays pour l'intelligence artificielle, expliqué simplement : objectifs, grandes étapes et centres Jazari.","The country's plan for artificial intelligence, simply explained: goals, key dates and the Jazari centres.","خطة البلاد للذكاء الاصطناعي بشرح بسيط: الأهداف والمحطات الكبرى ومراكز جزري."],
+"do-g":["Lire le dossier →","Read more →","اقرأ الملف ←"],
+"ap-k":["Start-up","Startups","الشركات الناشئة"],
+"ap-t":["Aides et appels à candidatures","Support and open calls","الدعم ونداءات الترشيح"],
+"ap-p":["Les programmes publics pour les start-up au Maroc, avec leurs dates limites et leurs conditions.","Public programmes for startups in Morocco, with their deadlines and conditions.","البرامج العمومية للشركات الناشئة بالمغرب، بآجالها وشروطها."],
+"ap-g":["Voir les appels →","See the calls →","عرض النداءات ←"],
 "n1":["Actualités","News","الأخبار","L'akhbar"],
-"n2":["Chiffres","Figures","أرقام","L'ar9am"],
-"n5":["Newsletter","Newsletter","النشرة","Newsletter"],
-"tick":["En bref","In brief","باختصار","Bikhtisar"],
-"une":["À la une","Top story","الحدث","Lkhbar lkbir"],
 "maj":["Mis à jour le ","Updated ","آخر تحديث: ","Tjaddad nhar "],
-"h-actu":["Le fil de l'IA","The AI feed","آخر أخبار الذكاء الاصطناعي","Akhir l'akhbar dyal l'IA"],
-"sub-actu":["Maroc et international, du plus récent au plus ancien.","Morocco and the world, newest first.","المغرب والعالم، من الأحدث إلى الأقدم.","Lmaghrib w l3alam, mn ljdid l l9dim."],
 "all":["Tout","All","الكل","Kolchi"],
 "maroc":["Maroc","Morocco","المغرب","Lmaghrib"],
 "monde":["International","International","دولي","L3alam"],
-"q":["Rechercher (Mistral, darija, puces…)","Search (Mistral, Darija, chips…)","ابحث (ميسترال، الدارجة، الرقائق…)","9elleb (Mistral, darija, puces…)"],
 "empty":["Aucun article ne correspond à cette recherche.","No article matches this search.","لا يوجد مقال يطابق هذا البحث.","Ma kayn hta khbar b had lbahth."],
 "load":["Chargement des actualités…","Loading news…","جارٍ تحميل الأخبار…","Kan7ammlo l'akhbar…"],
-"err":["Les actualités n'ont pas pu être chargées. Réessaie dans un instant.","News could not be loaded. Please try again shortly.","تعذّر تحميل الأخبار. حاول مرة أخرى بعد قليل.","Ma9dernach n7ammlo l'akhbar. 3awed jerreb mn ba3d chwiya."],
 "ml":["Mentions légales","Legal notice","إشعار قانوني","Mentions légales"],
 "cta-k":["Newsletter gratuite · chaque lundi","Free newsletter · every Monday","نشرة مجانية · كل يوم اثنين"],
 "cta-h1":["Ne ratez plus aucune","Never miss another","لا تفوّت بعد اليوم أي"],
 "cta-h2":["actualité de l'IA","AI story","خبر عن الذكاء الاصطناعي"],
-"cta-s":["L'essentiel de l'intelligence artificielle au Maroc et dans le monde, résumé en 5 minutes et livré dans votre boîte mail.","The essentials of artificial intelligence in Morocco and around the world, summed up in 5 minutes and delivered to your inbox.","خلاصة أخبار الذكاء الاصطناعي في المغرب والعالم، تُقرأ في 5 دقائق وتصلك إلى بريدك الإلكتروني."],
 "cta-n":["Gratuit. Désinscription en un clic.","Free. Unsubscribe in one click.","مجانية. يمكنك إلغاء الاشتراك بنقرة واحدة."],
-"cta-src":["Nos sources","Our sources","مصادرنا"],
 "h-trio":["Le trio du jour","Today's trio","ثلاثية اليوم"],
-"t-ch":["Le chiffre du jour","Figure of the day","رقم اليوم"],
-"t-mo":["Le mot du jour","Word of the day","مصطلح اليوم"],
-"t-pr":["Le prompt du jour","Prompt of the day","أمر اليوم (Prompt)"],
-"copy":["Copier le prompt","Copy the prompt","انسخ الأمر"],
+"copy":["Copier le texte","Copy the text","انسخ النص"],
 "copied":["Copié !","Copied!","تم النسخ!"],
 "more":["Voir plus d'actualités","Show more news","عرض المزيد من الأخبار"],
 "h-gl":["Le monde de l'IA aujourd'hui","The world of AI today","عالم الذكاء الاصطناعي اليوم"],
-"p-gl":["Les points jaunes sont les actus du jour, les losanges les plus grands data centers du monde. Touchez-les pour en savoir plus.","Yellow dots are today's stories, diamonds the world's biggest data centres. Tap them to learn more.","النقاط الصفراء هي أخبار اليوم، والمعيّنات أكبر مراكز البيانات في العالم. المسها لمعرفة المزيد."],
-"g-n":["actu(s)","stor(ies)","خبر"],
-"g-dc":["data centers","data centres","مراكز بيانات"],
-"g-dc1":["Data center","Data centre","مركز بيانات"],
-"g-l1":["Actus","News","الأخبار"],
-"g-l2":["Data centers géants","Giant data centres","مراكز البيانات العملاقة"],
-"g-more":["Voir toutes dans le fil","See all in the feed","عرض الكل في الأخبار"],
 "art-k":["L'article du jour","Today's article","مقال اليوم"],
 "art-go":["Lire l'article →","Read the article →","اقرأ المقال ←"],
 "n7":["Archives","Archive","الأرشيف"],
 "contact":["Contact :","Contact:","للتواصل:","Twasel:"],
-"share":["Partager :","Share:","شارك:","Partagi:"],
-"n6":["À propos","About","من نحن","3lina"],
 "h-ab":["À propos d'IA212","About IA212","عن IA212","3la IA212"],
 "p-ab":["IA212 suit l'actualité de l'intelligence artificielle au Maroc et dans le monde. Chaque matin, nous sélectionnons les annonces qui comptent et les résumons en trois langues : français, anglais et arabe. Chaque résumé renvoie vers les articles d'origine.","IA212 follows artificial intelligence news in Morocco and around the world. Every morning, we pick the announcements that matter and summarise them in three languages: French, English and Arabic. Every summary links to the original articles.","يتابع IA212 أخبار الذكاء الاصطناعي في المغرب والعالم. كل صباح، نختار الإعلانات المهمة ونلخّصها بثلاث لغات: الفرنسية والإنجليزية والعربية. ويحيل كل ملخص إلى المقالات الأصلية.","IA212 kaytba3 l'akhbar dyal l'intelligence artificielle f Lmaghrib w f l3alam. Kol sbah, kankhtaro l'i3lanat lli mohimma w kanlkhsoha b rb3a d lloghat: français, anglais, l3arbiya w darija. Kol molakhas fih liens l l'articles l'asliyin."],
 "src":["Source : ","Source: ","المصدر: ","Lmasdar: "],
-"h-ch":["Maroc IA 2030 vise 100 milliards de dirhams de PIB en plus","Morocco AI 2030 targets an extra MAD 100 billion of GDP","«المغرب الذكاء الاصطناعي 2030» يستهدف 100 مليار درهم إضافية من الناتج الداخلي الخام","Maroc IA 2030 bghat tzid 100 milyar dirham f l'PIB"],
-"sub-ch":["Les objectifs de la feuille de route nationale et les moyens annoncés pour 2027. Le budget 2027 figure dans le projet de loi de finances, que le Parlement doit encore voter.","The national roadmap's targets and the resources announced for 2027. The 2027 budget is part of the draft finance bill, which Parliament has yet to vote on.","أهداف خارطة الطريق الوطنية والموارد المعلنة لسنة 2027. ميزانية 2027 واردة في مشروع قانون المالية الذي لم يصوّت عليه البرلمان بعد.","L'ahdaf dyal lkharita lwataniya w lflous li t3elno l 2027. Mizaniyat 2027 kayna f machrou3 9anoun lmaliya, w lparlman mazal ma swwet 3lih."],
-"h-an":["2026, l'année où la stratégie IA est passée aux actes","2026, the year Morocco's AI strategy turned into action","2026، السنة التي انتقلت فيها استراتيجية الذكاء الاصطناعي إلى التنفيذ","2026, l3am li stratijiyat l'IA wllat fih khdma f lmidan"],
-"sub-an":["Les grandes étapes marocaines de l'année. La plupart se concentrent au second semestre (en rouge sur la frise).","Morocco's key milestones of the year. Most fall in the second half (in red on the timeline).","أبرز المحطات المغربية خلال السنة. معظمها في النصف الثاني (بالأحمر على الخط الزمني).","Ahamm lmara7il f lMaghrib had l3am. Ktar mnhom f nnoss tani (b l7mer f lfrise)."],
-"h-jz":["Le réseau Jazari, colonne vertébrale de l'IA marocaine","The Jazari network, the backbone of Moroccan AI","شبكة الجزري، العمود الفقري للذكاء الاصطناعي المغربي","Chabakat Jazari, l3mod lfi9ri dyal l'IA lmaghribiya"],
-"sub-jz":["Des centres d'excellence qui associent universités, laboratoires, entreprises, startups et institutions publiques, coordonnés depuis Rabat.","Centres of excellence bringing together universities, labs, companies, startups and public institutions, coordinated from Rabat.","مراكز تميّز تجمع الجامعات والمختبرات والشركات والمقاولات الناشئة والمؤسسات العمومية، بتنسيق من الرباط.","Marakiz tamayyuz kayjm3o ljami3at, lmokhtabarat, charikat, startups w lmo2assasat l3omoumiya, w ttansi9 kaykoun mn Rbat."],
-"jz-note":["D'après TelQuel et Morocco World News ; certains instituts sont encore en cours de structuration.","Based on TelQuel and Morocco World News; some institutes are still being set up.","حسب «تيل كيل» و«موروكو وورلد نيوز»؛ بعض المعاهد ما تزال في طور الهيكلة.","3la 7sab TelQuel w Morocco World News; chi ma3ahid mazal kaytwjjdo."],
-"h-nl":["L'essentiel de l'IA, chaque lundi","The AI essentials, every Monday","خلاصة الذكاء الاصطناعي، كل يوم اثنين","Lmohim f l'IA, kol nhar tnin"],
-"p-nl":["Cinq infos marocaines, cinq infos internationales, et ce qu'elles changent pour les entreprises et les talents du Royaume.","Five Moroccan stories, five international ones, and what they mean for the Kingdom's businesses and talent.","خمسة أخبار مغربية وخمسة دولية، وما تغيّره بالنسبة للمقاولات والكفاءات في المملكة.","Khamsa d l'akhbar mn lMaghrib, khamsa mn l3alam, w chnou kaybeddlo l charikat w lkafa2at f lMaghrib."],
-"nl-btn":["S'abonner gratuitement","Subscribe for free","اشترك مجاناً","Tsjjel b fabor"],
-"nl-note":["Inscription via Beehiiv, notre outil d'envoi. Désinscription en un clic.","Sign-up is handled by Beehiiv, our sending tool. The newsletter is in French for now; unsubscribe in one click.","يتم التسجيل عبر Beehiiv، أداة الإرسال لدينا. النشرة بالفرنسية حالياً، ويمكن إلغاء الاشتراك بنقرة واحدة.","Ttasjil kaydouz 3la Beehiiv. Newsletter daba b lfransawiya, w t9der tlghi b click wa7d."],
-"nl-ok":["Merci ! L'envoi de la newsletter n'est pas encore branché : ton adresse n'a pas été enregistrée.","Thanks! The newsletter isn't connected yet: your address was not saved.","شكراً! النشرة غير مفعّلة بعد: لم يتم حفظ عنوانك.","Choukran! Newsletter mazal ma khddama: l'adresse dyalek ma tsjjlatch."],
-"nl-bad":["Saisis une adresse e-mail valide.","Enter a valid email address.","أدخل عنوان بريد إلكتروني صالحاً.","Kteb chi adresse email s7i7a."],
 "foot":["L'actualité de l'intelligence artificielle au Maroc et dans le monde. Résumés rédigés par IA212 à partir des articles liés. Le fil est mis à jour automatiquement chaque matin.","Artificial intelligence news from Morocco and the world. Summaries written by IA212 from the linked articles. The feed updates automatically every morning.","أخبار الذكاء الاصطناعي في المغرب والعالم. ملخصات تحرّرها IA212 انطلاقاً من المقالات المرفقة. يتم تحديث الأخبار تلقائياً كل صباح.","L'akhbar dyal l'IA f lMaghrib w f l3alam. IA212 kat3awed tkteb lmolakhkhasat mn lma9alat li m7ttin. L'akhbar kaytjaddo w7dhom kol sba7."]
 };
 const MO={fr:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],ar:["يناير","فبراير","مارس","أبريل","ماي","يونيو","يوليوز","غشت","شتنبر","أكتوبر","نونبر","دجنبر"],da:["yennayer","fbrayer","mars","abril","may","yunyu","yulyuz","ghucht","chutanbir","ktobr","nuwanbir","dujanbir"]};
-const K=[
-[["100 Md DH","MAD 100bn","100 مليار درهم","100 milyar DH"],["de valeur ajoutée au PIB visée d'ici 2030","added to GDP, targeted by 2030","قيمة مضافة للناتج الداخلي الخام في أفق 2030","zyada f l'PIB l 2030"],"TelQuel","https://telquel.ma/instant-t/2026/09/09/maroc-ia-2030-100-milliards-de-dh-50-000-emplois-et-200-000-talents-au-programme_2006438/"],
-[["50 000","50,000","50.000","50 000"],["emplois directs et indirects à créer","direct and indirect jobs to create","منصب شغل مباشر وغير مباشر","khedma directe w indirecte"],"TelQuel","https://telquel.ma/instant-t/2026/09/09/maroc-ia-2030-100-milliards-de-dh-50-000-emplois-et-200-000-talents-au-programme_2006438/"],
-[["200 000","200,000","200.000","200 000"],["talents formés et certifiés en IA d'ici 2030","people trained and certified in AI by 2030","كفاءة مكوَّنة ومعتمدة في الذكاء الاصطناعي في أفق 2030","talents mkwwnin w 3ndhom chahada f l'IA f 2030"],"MWN","https://www.moroccoworldnews.com/2026/12/351609/morocco-pushes-to-strengthen-local-ai-industry-ahead-of-2030/"],
-[["1,34 Md DH","MAD 1.34bn","1,34 مليار درهم","1,34 milyar DH"],["budget 2027 du ministère de l'IA, dont 1,08 Md d'investissement (projet de loi)","2027 budget of the AI ministry, incl. MAD 1.08bn of investment (draft bill)","ميزانية وزارة الذكاء الاصطناعي لسنة 2027، منها 1,08 مليار للاستثمار (مشروع قانون)","mizaniyat wizarat l'IA f 2027, fiha 1,08 milyar l l'istithmar (machrou3 9anoun)"],"TelQuel","https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"],
-[["2,5 Md DH","MAD 2.5bn","2,5 مليار درهم","2,5 milyar DH"],["à mobiliser pour les startups","to be raised for startups","لتعبئتها لفائدة المقاولات الناشئة","bach ytjm3o l startups"],"Osiris","https://osiris.sn/de-l-hebergement-des-donnees-a-la-conception-le-maroc-vise-toute-la-chaine-de-l.html"],
-[["50 MW","50 MW","50 ميغاواط","50 MW"],["pour le data center souverain Jazari Root, prévu 2027-2029","for the sovereign Jazari Root data centre, planned for 2027-2029","لمركز البيانات السيادي «جزري روت»، المرتقب بين 2027 و2029","l data center siyadi Jazari Root, mbrmej bin 2027 w 2029"],"TelQuel","https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"]
-];
-const T=[
-["2026-01-12",["Lancement de Maroc IA 2030 et ouverture de Jazari Root à Rabat","Launch of Morocco AI 2030 and opening of Jazari Root in Rabat","إطلاق «المغرب الذكاء الاصطناعي 2030» وافتتاح «جزري روت» بالرباط","Tla9 Maroc IA 2030 w t7al Jazari Root f Rbat"]],
-["2026-03-10",["Convention Jazari Industrie X.0 signée à l'Université euro-méditerranéenne de Fès","Jazari Industry X.0 agreement signed at the Euro-Mediterranean University of Fez","توقيع اتفاقية «جزري للصناعة X.0» بالجامعة الأورومتوسطية بفاس","Tsinyat l'ittifa9iya dyal Jazari Industrie X.0 f ljami3a l'euro-méditerranéenne f Fes"]],
-["2026-08-16",["Quatre instituts Jazari officiellement constitués","Four Jazari institutes formally established","التأسيس الرسمي لأربعة معاهد جزري","Rb3a d ma3ahid Jazari tkwwno b chkel rasmi"]],
-["2026-09-08",["Première version de la plateforme nationale de solutions d'IA","First version of the national AI solutions platform","النسخة الأولى من المنصة الوطنية لحلول الذكاء الاصطناعي","Lversion lwla dyal lmanassa lwataniya dyal 7lol l'IA"]],
-["2026-09-29",["Premiers outils open source en darija avec Mistral AI","First open-source Darija tools with Mistral AI","أولى الأدوات مفتوحة المصدر بالدارجة مع ميسترال","Awwal adawat open source b darija m3a Mistral AI"]],
-["2026-11-05",["Le PLF 2027 réserve 1,34 Md DH au ministère de l'IA","The 2027 draft budget sets aside MAD 1.34bn for the AI ministry","مشروع قانون مالية 2027 يخصّص 1,34 مليار درهم لوزارة الذكاء الاصطناعي","Machrou3 lmaliya 2027 khella 1,34 milyar DH l wizarat l'IA"]],
-["2026-12-03",["Le Maroc à Adopt AI, à Paris","Morocco at Adopt AI in Paris","المغرب في قمة Adopt AI بباريس","Lmaghrib f Adopt AI f Paris"]],
-["2026-12-10",["Guide de sécurité IA de la DGSSI","DGSSI AI security guide","دليل المديرية العامة لأمن نظم المعلومات حول أمن الذكاء الاصطناعي","Guide dyal DGSSI 3la l'aman f l'IA"]],
-["2026-12-16",["2e édition d'AI:Casablanca","Second AI:Casablanca conference","الدورة الثانية من AI:Casablanca","Ttab3a tanya dyal AI:Casablanca"]]
-];
-const J=[
-[["Jazari Root","Jazari Root","جزري روت","Jazari Root"],["Rabat","Rabat","الرباط","Rbat"],["Noyau du réseau : coordination stratégique et technologique, data factory nationale, e-administration, zones rurales et de montagne, grands événements sportifs.","Network hub: strategic and technology coordination, national data factory, e-government, rural and mountain areas, major sporting events.","نواة الشبكة: التنسيق الاستراتيجي والتكنولوجي، مصنع وطني للبيانات، الإدارة الإلكترونية، المناطق القروية والجبلية، والتظاهرات الرياضية الكبرى.","Lqalb dyal chabaka: ttansi9 strateji w tiknoloji, data factory wataniya, l'idara l'iliktroniya, l3roubiya w ljbal, w tadahorat riyadiya lkbira."],["Ouvert en janvier 2026","Opened January 2026","افتُتح في يناير 2026","T7al f yennayer 2026"]],
-[["Jazari Industrie X.0","Jazari Industry X.0","جزري للصناعة X.0","Jazari Industrie X.0"],["Fès","Fez","فاس","Fes"],["Mettre la recherche universitaire au service des industriels et former des compétences spécialisées.","Putting university research to work for industry and training specialised skills.","وضع البحث الجامعي في خدمة الصناعيين وتكوين كفاءات متخصصة.","Ykhdem lbahth jami3i l sina3iyin w ykwwen kafa2at mtkhassisa."],["Convention du 10 mars 2026","Agreement of 10 March 2026","اتفاقية 10 مارس 2026","Ittifa9iya dyal 10 mars 2026"]],
-[["Jazari Smart City","Jazari Smart City","جزري للمدينة الذكية","Jazari Smart City"],["Marrakech","Marrakesh","مراكش","Mrrakech"],["IA appliquée à la ville intelligente.","AI applied to the smart city.","الذكاء الاصطناعي في خدمة المدينة الذكية.","L'IA f lkhdma dyal lmdina dkiya."],["Constitué en août 2026","Established August 2026","تأسّس في غشت 2026","Tkwwen f ghucht 2026"]],
-[["Jazari Éducation et innovation technologique","Jazari Education and Technological Innovation","جزري للتربية والابتكار التكنولوجي","Jazari Éducation w l'ibtikar tiknoloji"],["Lieu non précisé","Location not specified","المكان غير محدد","Lblasa ma m3rofach"],["IA pour l'éducation et l'innovation technologique.","AI for education and technological innovation.","الذكاء الاصطناعي للتربية والابتكار التكنولوجي.","L'IA l tta3lim w l'ibtikar tiknoloji."],["Constitué en août 2026","Established August 2026","تأسّس في غشت 2026","Tkwwen f ghucht 2026"]],
-[["Jazari Énergies renouvelables","Jazari Renewable Energy","جزري للطاقات المتجددة","Jazari Énergies renouvelables"],["Dakhla","Dakhla","الداخلة","Dakhla"],["IA et transition énergétique.","AI and the energy transition.","الذكاء الاصطناعي والانتقال الطاقي.","L'IA w l'inti9al ta9i."],["Annoncé","Announced","معلن عنه","Mt3len"]]
-];
-
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let lg="fr";
@@ -542,174 +403,167 @@ try{const s=localStorage.getItem("iamine-lang");if(LG.includes(s))lg=s}catch(e){
 try{const q=new URLSearchParams(location.search).get("lang");if(LG.includes(q))lg=q}catch(e){}
 const li=()=>LG.indexOf(lg);
 const u=k=>I[k][li()];
-const tx=x=>x==null?"":typeof x==="string"?x:(x[lg]||x.fr||"");
+const nb=s=>lg==="fr"?s.replace(/ ([:;?!%»])/g,"\u00a0$1").replace(/« /g,"«\u00a0"):s;
+const tx=x=>x==null?"":nb(typeof x==="string"?x:(x[lg]||x.fr||""));
 const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const fd=s=>{const x=pd(s);return x.getDate()+" "+MO[lg][x.getMonth()]+" "+x.getFullYear()};
 const sd=s=>{const x=pd(s);return x.getDate()+" "+MO[lg][x.getMonth()]};
 const cntTxt=n=>lg==="fr"?n+" article"+(n>1?"s":""):lg==="en"?n+" article"+(n===1?"":"s"):lg==="ar"?"عدد المقالات: "+n:(n===1?"khbar wa7d":n+" d l'akhbar");
-const links=a=>(a||[]).map(([n,h])=>`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("");
-const SITE="https://ia212.news/";
-const share=(t,p)=>{const m=encodeURIComponent(t+" · IA212"),url=encodeURIComponent(p?"https://ia212.news"+p:SITE);return `<div class="share"><span>${u("share")}</span><a href="https://wa.me/?text=${m}%20${url}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=${url}" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/intent/post?text=${m}&url=${url}" target="_blank" rel="noopener">X</a></div>`};
+const pre=()=>lg==="fr"?"":"/"+lg;
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 
-let D=null,S=[],cat="all",q="",st="load",lim=8;
+let D=null,S=[],cat="all",q="",st="load",lim=9;
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const slug=n=>n.d+"-"+((n.t&&n.t.fr)||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,70).replace(/-+$/,"");
-const aUrl=n=>(lg==="fr"?"":"/"+lg)+"/a/"+slug(n)+".html";
-const card=n=>`<article class="card" id="n-${S.indexOf(n)}"><div class="meta"><span class="tag ${n.c}">${u(n.c==="maroc"?"maroc":"monde")}</span><span>${esc(tx(n.r))}</span><time datetime="${esc(n.d)}">${fd(n.d)}</time></div><h3><a class="al" href="${esc(aUrl(n))}">${esc(tx(n.t))}</a></h3><p>${esc(tx(n.s))}</p><div class="src">${links(n.u)}</div>${share(tx(n.t),aUrl(n))}</article>`;
-const draw=()=>{
-  if(!D){$("grid").innerHTML=`<p class="empty">${u(st)}</p>`;$("cnt").textContent="";return}
-  const k=norm(q.trim());
+const aUrl=n=>pre()+"/a/"+slug(n)+".html";
+const card=n=>`<a class="fk" href="${esc(aUrl(n))}"><span class="meta"><span class="tag ${n.c==="maroc"?"maroc":"monde"}">${u(n.c==="maroc"?"maroc":"monde")}</span><time datetime="${esc(n.d)}">${sd(n.d)}</time></span><h3>${esc(tx(n.t))}</h3><p>${esc(tx(n.s))}</p><span class="lr">${u("read")}</span></a>`;
+/* Alterne Maroc et international, chacun du plus récent au plus ancien */
+const mix=L=>{const a=L.filter(n=>n.c==="maroc"),b=L.filter(n=>n.c!=="maroc"),o=[];while(a.length||b.length){if(a.length)o.push(a.shift());if(b.length)o.push(b.shift())}return o};
+
+/* ---- Fil : 3 actualités à la fois ---- */
+const F={i:0,n:0,paused:RM,hold:false,vis:false,t:0,left:0,dur:14000};
+const fBtn=()=>{const b=$("fp");b.textContent=(F.paused?"▶ ":"❚❚ ")+u(F.paused?"play":"pause");const run=!F.paused&&!F.hold&&F.vis&&!document.hidden&&F.n>1;b.classList.remove("run");clearTimeout(F.t);
+  if(run){void b.offsetWidth;b.style.setProperty("--dur",F.dur+"ms");b.classList.add("run");F.t=setTimeout(()=>fGo(1),F.dur)}};
+const fDraw=()=>{const s=$("stage");if(!D){s.innerHTML=`<p class="empty">${u(st)}</p>`;return}
+  const L=(cat==="all"?mix(S):S.filter(n=>n.c===cat)).slice(0,15);F.n=Math.ceil(L.length/3);F.i=0;
+  s.innerHTML=Array.from({length:F.n},(_,k)=>`<div class="pg${k?"":" on"}"${k?" inert":""}>${L.slice(k*3,k*3+3).map(card).join("")}</div>`).join("");
+  $("fn").textContent="1 / "+F.n;fBtn()};
+const fGo=d=>{if(F.n<2)return;const P=[...$("stage").children],o=P[F.i];F.i=(F.i+d+F.n)%F.n;const p=P[F.i];
+  P.forEach(x=>{x.className="pg";x.inert=true});if(!RM){o.className="pg out";setTimeout(()=>{if(P[F.i]!==o)o.className="pg"},820)}
+  p.inert=false;p.className="pg on"+(RM?"":" mv");$("fn").textContent=(F.i+1)+" / "+F.n;fBtn()};
+const fHold=v=>{if(F.hold===v)return;F.hold=v;fBtn()};
+$("stage").addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")fHold(true)});$("stage").addEventListener("pointerleave",()=>fHold(false));
+$("stage").addEventListener("focusin",()=>fHold(true));$("stage").addEventListener("focusout",()=>fHold(false));
+$("fp").addEventListener("click",()=>{F.paused=!F.paused;fBtn()});
+$("fnext").addEventListener("click",()=>{F.paused=true;fGo(1)});$("fprev").addEventListener("click",()=>{F.paused=true;fGo(-1)});
+new IntersectionObserver(e=>{F.vis=e[0].isIntersecting;fBtn()},{threshold:.35}).observe($("stage"));
+document.addEventListener("visibilitychange",()=>fBtn());
+
+/* ---- Liste complète avec recherche ---- */
+let full=false;
+const draw=()=>{fDraw();if(!full||!D)return;const k=norm(q.trim());
   const L=S.filter(n=>(cat==="all"||n.c===cat)&&(!k||norm([tx(n.t),tx(n.s),tx(n.r),n.t?.fr||"",n.s?.fr||""].join(" ")).includes(k)));
-  $("grid").innerHTML=L.slice(0,lim).map(card).join("")||`<p class="empty">${u("empty")}</p>`;
-  $("cnt").textContent=cntTxt(L.length);
-  $("more").hidden=L.length<=lim;
-};
-const hero=()=>{
-  if(!D)return;
-  if(D.maj)$("ed").textContent=u("maj")+fd(D.maj);
-  const tk=S.slice(0,9).map(n=>`<span>${esc(tx(n.t))}</span>`).join("");
-  const J=D.jour;
-  if(J&&J.chiffre&&J.mot&&J.prompt){
-    $("trio").hidden=false;
-    $("tr-v").textContent=tx(J.chiffre.v);$("tr-l").textContent=tx(J.chiffre.l);
-    $("tr-u").innerHTML=J.chiffre.u?`<a href="${esc(J.chiffre.u[1])}" target="_blank" rel="noopener">${u("src")}${esc(J.chiffre.u[0])}</a>`:"";
-    $("tr-w").textContent=tx(J.mot.w);$("tr-d").textContent=tx(J.mot.def);
-    $("tr-t").textContent=tx(J.prompt.titre);$("tr-p").textContent=tx(J.prompt.p);
-  }
+  $("grid").innerHTML=L.slice(0,lim).map(card).join("")||`<p class="empty">${u("empty")}</p>`;$("cnt").textContent=cntTxt(L.length);$("more").hidden=L.length<=lim};
+$("fall").addEventListener("click",()=>{full=true;$("feed").hidden=true;$("full").hidden=false;draw();$("actu").scrollIntoView({behavior:RM?"auto":"smooth"})});
+
+/* ---- Article du jour ---- */
+const hero=()=>{if(!D)return;if(D.maj)$("ed").textContent=u("maj")+fd(D.maj);
   const A=(D.analyses||[]).slice().sort((a,b)=>b.d.localeCompare(a.d))[0];
-  if(A){$("art").hidden=false;$("h-art").textContent=tx(A.t);$("art-c").textContent=tx(A.chapo);$("art-d").textContent=(A.tag?tx(A.tag)+" · ":"")+fd(A.d);$("artl").href=(lg==="fr"?"":"/"+lg)+"/a/"+slug(A)+".html"}
-  window.__tk=S.slice(0,9).map(n=>tx(n.t));window.__tkStart&&window.__tkStart();
-  const U=D.une;
-  if(!U)return;
-  $("une-lab").textContent=u("une")+" · "+u(U.c==="maroc"?"maroc":"monde")+(U.d?" · "+fd(U.d):"");
-  $("une").textContent=tx(U.t);
-  $("une-s").textContent=tx(U.s);
-  $("une-fig").hidden=!U.fig;
-  $("une-fv").textContent=tx(U.fig);
-  $("une-fl").textContent=tx(U.figl);
-  $("une-w").hidden=!tx(U.who);
-  $("une-w").textContent=tx(U.who);
-  $("une-u").innerHTML=links(U.u);
-};
+  if(A){$("art").hidden=false;$("h-art").textContent=tx(A.t);$("art-c").textContent=tx(A.chapo);const w=tx(A.body).split(/\s+/).length;
+    $("art-d").textContent=(A.tag?tx(A.tag)+" · ":"")+sd(A.d)+(w>99?" · "+Math.max(2,Math.round(w/200))+" "+u("min"):"");$("artl").href=pre()+"/a/"+slug(A)+".html"}
+  trio()};
+
+/* ---- Trio du jour : on devine, puis on retourne la carte ---- */
+const X={k:0,r:false};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const btn=(x,f,o)=>{const b=el("button","btn"+(o?" o":""),x);b.type="button";b.onclick=f;return b};
+const trio=()=>{const J=D&&D.jour;if(!(J&&J.chiffre&&J.mot&&J.prompt))return;$("trio").hidden=false;$("dk").dataset.k=X.k;
+  document.querySelectorAll(".dt button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.k===X.k?"true":"false"));
+  const m=$("dm"),a=$("db"),k=X.k;m.className="dm"+(X.r?" r":"");
+  const h=el("div","hu"+["",tx(J.mot.w).length>12?" w":" w"," p"][k],tx([J.chiffre.v,J.mot.w,J.prompt.titre][k]));h.dir="auto";m.replaceChildren(h);a.replaceChildren();
+  if(!X.r){m.append(el("p","qs",u("q"+k)));a.append(btn(u(k===2?"r2":"r0"),()=>dGo(k,true)));return}
+  if(k===0){m.append(el("p","an",tx(J.chiffre.l)));if(J.chiffre.u){const s=el("a","so",u("src")+J.chiffre.u[0]);s.href=J.chiffre.u[1];s.target="_blank";s.rel="noopener";m.append(s)}}
+  if(k===1)m.append(el("p","an",tx(J.mot.def)));
+  if(k===2){const p=el("pre","",tx(J.prompt.p));p.dir="auto";m.append(p);const c=btn(u("copy"),()=>{const ok=()=>{c.textContent=u("copied");setTimeout(()=>{c.textContent=u("copy")},1800)};
+    (navigator.clipboard?navigator.clipboard.writeText(p.textContent):Promise.reject()).then(ok).catch(()=>{const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r)})});a.append(c)}
+  a.append(btn(u("x"+k),()=>dGo((k+1)%3,false),k===2))};
+const dGo=(k,r)=>{const c=$("dc"),cl=k===X.k?"fl":"go",foc=c.contains(document.activeElement);const put=()=>{X.k=k;X.r=r;trio();c.classList.remove("fl","go");if(foc&&$("db").firstChild)$("db").firstChild.focus({preventScroll:true})};
+  if(RM)put();else{c.classList.add(cl);setTimeout(put,230)}};
+document.querySelectorAll(".dt button").forEach(b=>b.addEventListener("click",()=>{if(+b.dataset.k!==X.k||X.r)dGo(+b.dataset.k,false)}));
+
+/* ---- Appels ouverts ---- */
 let AP=null;
-const apDraw=()=>{const h=(lg==="fr"?"":"/"+lg)+"/appels.html",a=$("apl");if(a){a.href=h;a.textContent={fr:"Appels start-up",en:"Startup calls",ar:"نداءات الترشيح"}[lg]}
-  const t=new Date().toISOString().slice(0,10),O=(AP?.appels||[]).filter(x=>x.limite&&!(x.ouvre&&t<x.ouvre)&&(t<x.limite||(t===x.limite&&!x.strict))).sort((x,y)=>x.limite<y.limite?-1:1);
-  $("appels").hidden=!O.length;if(!O.length)return;$("apb").href=h;
-  const n=O.length,x=O[0],[y,m,d]=x.limite.split("-").map(Number),dt=d+" "+MO[lg][m-1]+" "+y;
-  const w={fr:[n>1?n+" appels à candidatures ouverts":"1 appel à candidatures ouvert"," pour les start-up au Maroc · "+x.org+" : "+(x.strict?"avant le ":"jusqu'au ")+dt,"Voir les appels →"],
-    en:[n>1?n+" open calls":"1 open call"," for startups in Morocco · "+x.org+": "+(x.strict?"before ":"until ")+dt,"See the calls →"],
-    ar:[n>1?"نداءات ترشيح مفتوحة: "+n:"نداء ترشيح مفتوح"," للشركات الناشئة بالمغرب · "+x.org+": "+(x.strict?"قبل ":"إلى غاية ")+dt,"عرض النداءات ←"]}[lg];
-  const b=document.createElement("b");b.textContent=w[0];$("apt").replaceChildren(b,document.createTextNode(w[1]));$("apg").textContent=w[2]};
+const apDraw=()=>{const t=new Date().toISOString().slice(0,10),O=(AP?.appels||[]).filter(x=>x.limite&&!(x.ouvre&&t<x.ouvre)&&(t<x.limite||(t===x.limite&&!x.strict))).sort((x,y)=>x.limite<y.limite?-1:1);
+  if(!O.length)return;const n=O.length,x=O[0],dt=fd(x.limite);
+  $("apt").textContent={fr:n>1?n+" appels à candidatures ouverts":"1 appel à candidatures ouvert",en:n>1?n+" open calls for startups":"1 open call for startups",ar:n>1?"نداءات ترشيح مفتوحة: "+n:"نداء ترشيح مفتوح"}[lg];
+  $("app").textContent={fr:"À saisir en premier : "+x.org+", "+(x.strict?"avant le ":"jusqu'au ")+dt+".",en:"First deadline: "+x.org+", "+(x.strict?"before ":"until ")+dt+".",ar:"الأقرب أجلاً: "+x.org+"، "+(x.strict?"قبل ":"إلى غاية ")+dt+"."}[lg]};
 fetch("appels.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{AP=d;apDraw()}).catch(()=>{});
-const statics=()=>{{const a=$("archl");if(a)a.href=(lg==="fr"?"":"/"+lg)+"/archives.html";}apDraw();
-  const i=li(),doc=document.documentElement;
-  doc.lang=lg==="da"?"ary-Latn":lg;doc.dir=lg==="ar"?"rtl":"ltr";
+
+const swPos=()=>{const b=document.querySelector('.sw [aria-pressed=true]'),i=$("swi");i.style.left=b.offsetLeft+"px";i.style.width=b.offsetWidth+"px"};
+const statics=()=>{const i=li(),doc=document.documentElement;doc.lang=lg;doc.dir=lg==="ar"?"rtl":"ltr";
   document.querySelectorAll("[data-i]").forEach(e=>{if(I[e.dataset.i])e.textContent=I[e.dataset.i][i]});
-  document.querySelectorAll("[data-ip]").forEach(e=>e.placeholder=I[e.dataset.ip][i]);
+  document.querySelectorAll("[data-ia]").forEach(e=>{e.setAttribute("aria-label",I[e.dataset.ia][i]);if(e.title)e.title=I[e.dataset.ia][i]});
+  document.querySelectorAll("[data-ip]").forEach(e=>{e.placeholder=I[e.dataset.ip][i];e.setAttribute("aria-label",I[e.dataset.ip][i])});
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lg?"true":"false"));
-  $("kpis").innerHTML=K.map(([v,l,s,h])=>`<div class="kpi"><b>${esc(v[i])}</b><span>${esc(l[i])}</span><a href="${esc(h)}" target="_blank" rel="noopener">${u("src")}${esc(s)} ↗</a></div>`).join("");
-  const doy=s=>{const x=pd(s);return (x-new Date(x.getFullYear(),0,1))/864e5};
-  $("yr").innerHTML='<div class="ln"></div><div class="h2s"></div>'+T.map(([d])=>`<i style="inset-inline-start:${(doy(d)/365*100).toFixed(1)}%"></i>`).join("")+
-    [[0,0],[6,49.6],[11,91.5]].map(([m,p])=>`<span class="m" style="inset-inline-start:${p}%">${MO[lg][m]}</span>`).join("");
-  $("steps").innerHTML=T.map(([d,t])=>`<li><time datetime="${d}">${sd(d)}</time><span>${esc(t[i])}</span></li>`).join("");
-  $("jz").innerHTML=J.map(([n,c,p,s])=>`<div><h3>${esc(n[i])}</h3><p class="city">${esc(c[i])}</p><p>${esc(p[i])}</p><span class="st">${esc(s[i])}</span></div>`).join("");
-};
-const GL={dc:[],showN:true,showD:true,dots:null,mk:[],c:-7,t:28,run:false,vis:true,open:null,drag:null,ph:0,w:0,h:0,R:0,dpr:1,ctx:null};
-window.__GL=GL;const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  $("dom").href=$("dol").href=pre()+"/maroc-ia-2030.html";$("apl").href=$("apb").href=pre()+"/appels.html";$("archl").href=pre()+"/archives.html";
+  $("fprev").setAttribute("aria-label",u("prev"));$("fnext").setAttribute("aria-label",u("next"));$("fprev").textContent=lg==="ar"?"→":"←";$("fnext").textContent=lg==="ar"?"←":"→";
+  apDraw();swPos()};
+
+/* ---- Globe ---- */
+const GL={mode:"n",dc:[],dots:null,mk:[],tour:[],ti:-1,ph:"rest",pt:0,c:-7,t:30,run:false,vis:true,man:null,cur:null,paused:RM,over:false,drag:null,hold:0,pl:0,w:0,h:0,R:0,ctx:null,last:0};
 const gProj=(la,lo)=>{const p=la*Math.PI/180,l=(lo-GL.c)*Math.PI/180,t=GL.t*Math.PI/180;
   const x=Math.cos(p)*Math.sin(l),y=Math.cos(t)*Math.sin(p)-Math.sin(t)*Math.cos(p)*Math.cos(l),z=Math.sin(t)*Math.sin(p)+Math.cos(t)*Math.cos(p)*Math.cos(l);
   return [GL.w/2+GL.R*x,GL.h/2-GL.R*y,z]};
-const gGroups=()=>{const G=[];for(const n of S){for(const [la,lo] of (n.g||[])){let g=G.find(g=>Math.abs(g.la-la)<2.6&&Math.abs(g.lo-lo)<2.6);if(!g){g={la,lo,items:[]};G.push(g)}if(!g.items.includes(n))g.items.push(n)}}
-  for(const g of G)g.ma=g.la>20&&g.la<36.5&&g.lo>-18&&g.lo<-0.8;return G};
-const gSize=()=>{const cv=$("gc"),w=$("gw").clientWidth;GL.dpr=Math.min(2,devicePixelRatio||1);GL.w=w;GL.h=Math.min(w,560);GL.R=Math.min(GL.w,GL.h)/2*0.9;
-  cv.width=Math.round(GL.w*GL.dpr);cv.height=Math.round(GL.h*GL.dpr);cv.style.height=GL.h+"px";GL.ctx=cv.getContext("2d");GL.ctx.setTransform(GL.dpr,0,0,GL.dpr,0,0)};
+const gGroups=()=>{const G=[];for(const n of S){for(const [la,lo] of (n.g||[])){let g=G.find(g=>Math.abs(g.la-la)<2.6&&Math.abs(g.lo-lo)<2.6);if(!g){g={la,lo,items:[]};G.push(g)}if(!g.items.includes(n))g.items.push(n)}}return G};
+const gSize=()=>{const cv=$("gc"),w=$("gw").clientWidth,dpr=Math.min(2,devicePixelRatio||1);GL.w=w;GL.h=Math.min(w,Math.max(360,Math.min(600,innerHeight*.66)));if(w<GL.h)GL.h=w;GL.R=Math.min(GL.w,GL.h)/2*.93;
+  cv.width=Math.round(GL.w*dpr);cv.height=Math.round(GL.h*dpr);cv.style.height=GL.h+"px";GL.ctx=cv.getContext("2d");GL.ctx.setTransform(dpr,0,0,dpr,0,0)};
 const gDraw=()=>{const c=GL.ctx;if(!c||!GL.dots)return;const{w,h,R}=GL;c.clearRect(0,0,w,h);
   const gr=c.createRadialGradient(w/2,h/2,R*.75,w/2,h/2,R*1.12);gr.addColorStop(0,"rgba(234,255,0,0)");gr.addColorStop(.7,"rgba(234,255,0,.07)");gr.addColorStop(1,"rgba(234,255,0,0)");
-  c.fillStyle=gr;c.fillRect(0,0,w,h);
-  c.beginPath();c.arc(w/2,h/2,R,0,7);c.fillStyle="#060606";c.fill();c.strokeStyle="rgba(234,255,0,.22)";c.lineWidth=1;c.stroke();
+  c.fillStyle=gr;c.fillRect(0,0,w,h);c.beginPath();c.arc(w/2,h/2,R,0,7);c.fillStyle="#060606";c.fill();c.strokeStyle="rgba(234,255,0,.22)";c.lineWidth=1;c.stroke();
   const D=GL.dots;for(let i=0;i<D.length;i+=3){const[x,y,z]=gProj(D[i]/10,D[i+1]/10);if(z<=0)continue;const m=D[i+2],s=(.7+1.3*z)*R/260;
-    if(m){c.fillStyle=`rgba(234,255,0,${.6+.4*z})`;c.beginPath();c.arc(x,y,s*.62,0,7);c.fill()}else{c.fillStyle=`rgba(255,255,255,${.08+.32*z})`;c.fillRect(x-s/2,y-s/2,s,s)}}
-  GL.ph=(GL.ph+0.012)%1;
-  for(const g of GL.mk){const[x,y,z]=gProj(g.la,g.lo);g.x=x;g.y=y;g.z=z;if(z<=0.04||!GL.showN)continue;const r=(3.5+2.2*Math.sqrt(g.items.length))*R/240;
-    for(const k of[0,.5]){const q=(GL.ph+k)%1;c.beginPath();c.arc(x,y,r*(1+q*2.2),0,7);c.strokeStyle=`rgba(234,255,0,${(1-q)*.7*z})`;c.lineWidth=1.5;c.stroke()}
-    if(g.ma){c.beginPath();c.arc(x,y,r*3,0,7);const hg=c.createRadialGradient(x,y,0,x,y,r*3);hg.addColorStop(0,"rgba(234,255,0,.35)");hg.addColorStop(1,"rgba(234,255,0,0)");c.fillStyle=hg;c.fill()}
-    c.beginPath();c.arc(x,y,r,0,7);c.fillStyle="#eaff00";c.fill();c.strokeStyle="#000";c.lineWidth=1.5;c.stroke()}
-  if(GL.showD)for(const d of GL.dc){const[x,y,z]=gProj(d.g[0],d.g[1]);d.x=x;d.y=y;d.z=z;if(z<=0.04)continue;const k=(5+1.5*z)*R/240;
-    c.save();c.translate(x,y);c.rotate(Math.PI/4);c.globalAlpha=.55+.45*z;c.fillStyle="#fff";c.fillRect(-k,-k,2*k,2*k);c.strokeStyle="#000";c.lineWidth=1.5;c.strokeRect(-k,-k,2*k,2*k);c.restore()}};
-const gLoop=()=>{if(!GL.run)return;if(GL.vis){if(!GL.drag&&!GL.open&&!RM)GL.c=(GL.c+0.07+540)%360-180;gDraw()}requestAnimationFrame(gLoop)};
-const gClose=()=>{GL.open=null;$("gb").hidden=true};
-const gGo=n=>{gClose();cat="all";q="";$("q").value="";document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c==="all"?"true":"false"));
-  const i=S.indexOf(n);lim=Math.max(lim,Math.ceil((i+1)/8)*8);draw();const el=$("n-"+i);if(el){el.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")}};
-const gOpen=g=>{GL.open=g;const b=$("gb");b.replaceChildren();
-  const hd=document.createElement("div");hd.className="gp";const t=document.createElement("b");t.textContent=(g.ma?u("maroc"):tx(g.items[0].r))+" · "+g.items.length+" "+u("g-n");
-  const x=document.createElement("button");x.type="button";x.className="gx";x.textContent="✕";x.setAttribute("aria-label","Fermer");x.onclick=e=>{e.stopPropagation();gClose()};hd.append(t,x);
-  const ul=document.createElement("ul");for(const n of g.items.slice(0,3)){const li=document.createElement("li"),bt=document.createElement("button");bt.type="button";bt.textContent=tx(n.t);bt.onclick=e=>{e.stopPropagation();gGo(n)};li.append(bt);ul.append(li)}
-  b.append(hd,ul);if(g.items.length>3){const m=document.createElement("button");m.type="button";m.className="gm";m.textContent="+ "+(g.items.length-3)+" · "+u("g-more");
-    m.onclick=e=>{e.stopPropagation();gClose();cat=g.ma?"maroc":"all";q="";$("q").value="";lim=40;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===cat?"true":"false"));draw();$("actu").scrollIntoView({behavior:RM?"auto":"smooth"})};b.append(m)}
-  b.style.left=Math.min(Math.max(g.x,150),GL.w-150)+"px";b.style.top=g.y+"px";b.classList.toggle("below",g.y<GL.h*.45);b.hidden=false};
-const gOpenDc=d=>{GL.open=d;const b=$("gb");b.replaceChildren();
-  const hd=document.createElement("div");hd.className="gp";const t=document.createElement("b");t.textContent="◆ "+u("g-dc1")+" · "+tx(d.p);
-  const x=document.createElement("button");x.type="button";x.className="gx";x.textContent="✕";x.setAttribute("aria-label","Fermer");x.onclick=e=>{e.stopPropagation();gClose()};hd.append(t,x);
-  const h=document.createElement("p");h.className="gn";h.textContent=d.n+" · "+d.o;const f=document.createElement("p");f.className="gf";f.textContent=tx(d.f);
-  const a=document.createElement("a");a.className="gs";a.href=d.s[1];a.target="_blank";a.rel="noopener";a.textContent=u("src")+d.s[0]+" ↗";
-  b.append(hd,h,f,a);b.style.left=Math.min(Math.max(d.x,150),GL.w-150)+"px";b.style.top=d.y+"px";b.classList.toggle("below",d.y<GL.h*.45);b.hidden=false};
-const gCount=()=>{$("gcnt").textContent=S.length+" "+u("g-n")+" · "+GL.mk.length+(lg==="ar"?" موقعاً":lg==="en"?" places":" lieux")+(GL.dc.length?" · "+GL.dc.length+" "+u("g-dc"):"")};
-const gInit=()=>{if(GL.run||!D)return;GL.mk=gGroups();if(!GL.mk.length)return;$("globe").hidden=false;
-  gCount();
-  fetch("datacenters.json").then(r=>r.json()).then(d=>{GL.dc=d;gCount()}).catch(()=>{});
-  fetch("globe-dots.json").then(r=>r.json()).then(d=>{GL.dots=d;gSize();GL.run=true;gLoop();
-    new ResizeObserver(()=>{gSize();gClose()}).observe($("gw"));
-    if("IntersectionObserver" in window)new IntersectionObserver(e=>{GL.vis=e[0].isIntersecting},{rootMargin:"100px"}).observe($("gc"));
-    const cv=$("gc");
+    if(m){c.fillStyle=`rgba(234,255,0,${.6+.4*z})`;c.beginPath();c.arc(x,y,s*.62,0,7);c.fill()}else{c.fillStyle=`rgba(255,255,255,${.1+.36*z})`;c.fillRect(x-s/2,y-s/2,s,s)}}
+  if(!RM)GL.pl=(GL.pl+.012)%1;const cu=GL.cur;
+  const ring=(x,y,r,z)=>{for(const k of[0,.5]){const q=(GL.pl+k)%1;c.beginPath();c.arc(x,y,r*(1+q*2.6),0,7);c.strokeStyle=`rgba(234,255,0,${(1-q)*.85*z})`;c.lineWidth=2;c.stroke()}};
+  if(GL.mode==="n")for(const g of GL.mk){const[x,y,z]=gProj(g.la,g.lo);g.x=x;g.y=y;g.z=z;if(z<=.04)continue;const on=cu&&cu.g===g,r=(4+1.6*Math.sqrt(g.items.length))*R/240*(on?1.35:1);if(on)ring(x,y,r,z);
+    c.globalAlpha=on||!cu?1:.6;c.beginPath();c.arc(x,y,r,0,7);c.fillStyle="#eaff00";c.fill();c.strokeStyle="#000";c.lineWidth=1.5;c.stroke();c.globalAlpha=1}
+  else for(const d of GL.dc){const[x,y,z]=gProj(d.g[0],d.g[1]);d.x=x;d.y=y;d.z=z;if(z<=.04)continue;const on=cu&&cu.g===d,k=(6+1.5*z)*R/240*(on?1.4:1);if(on)ring(x,y,k*1.3,z);
+    c.save();c.translate(x,y);c.rotate(Math.PI/4);c.globalAlpha=.6+.4*z;c.fillStyle=on?"#eaff00":"#fff";c.fillRect(-k,-k,2*k,2*k);c.strokeStyle="#000";c.lineWidth=1.5;c.strokeRect(-k,-k,2*k,2*k);c.restore()}};
+const gTour=()=>{GL.ti=-1;GL.tour=GL.mode==="n"?mix(S.filter(n=>(n.g||[]).length)).slice(0,8).map(n=>{const[la,lo]=n.g[0];return{la,lo,n,g:GL.mk.find(g=>g.items.includes(n)&&Math.abs(g.la-la)<2.6&&Math.abs(g.lo-lo)<2.6)}}):GL.dc.map(d=>({la:d.g[0],lo:d.g[1],d,g:d}))};
+const newsA=n=>{const a=el("a","gt",tx(n.t));a.href=aUrl(n);a.append(el("span","",u("read")));return a};
+const gFill=(o,man)=>{const b=$("gb"),hd=el("div","gp");b.replaceChildren(hd);
+  if(o.d){hd.append(el("span","","◆ "+tx(o.d.p)));b.append(el("p","gn",o.d.n+" · "+o.d.o),el("p","gf",tx(o.d.f)));const s=el("a","gs",u("src")+o.d.s[0]);s.href=o.d.s[1];s.target="_blank";s.rel="noopener";b.append(s)}
+  else if(man&&o.g.items.length>1){hd.append(el("span","",tx(o.g.items[0].r)));o.g.items.slice(0,2).forEach(n=>b.append(newsA(n)))}
+  else{const n=o.n||o.g.items[0];hd.append(el("span","",tx(n.r)+" · "+sd(n.d)));b.append(newsA(n))}
+  if(man){const x=el("button","gx","✕");x.type="button";x.setAttribute("aria-label",u("close"));x.onclick=()=>gHide(true);hd.append(x)}};
+const gShow=(o,man)=>{const b=$("gb");clearTimeout(GL.bt);GL.cur=o;GL.man=man?o:null;gFill(o,man);b.hidden=false;b.className="gb";const z=+getComputedStyle(b).zoom||1;
+  const[x,y]=gProj(o.la,o.lo),bw=b.offsetWidth*z,bh=b.offsetHeight*z,l=Math.max(0,Math.min(GL.w-bw,x-bw/2)),top=y-bh-24;
+  b.style.left=l/z+"px";b.style.top=Math.max(-8,top)/z+"px";b.style.setProperty("--ax",Math.max(24,Math.min(bw-24,x-l))/z+"px");b.classList.toggle("noa",top<-8);b.classList.add("pop")};
+const gHide=now=>{const b=$("gb");GL.man=null;GL.cur=null;clearTimeout(GL.bt);if(b.hidden)return;if(now||RM){b.hidden=true;return}b.classList.remove("pop");b.classList.add("bye");GL.bt=setTimeout(()=>{b.hidden=true},340)};
+const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+const gNext=()=>{if(!GL.tour.length)return;GL.ti=(GL.ti+1)%GL.tour.length;const o=GL.tour[GL.ti];GL.fr=[GL.c,GL.t];GL.to=[((o.lo-GL.c+540)%360)-180,Math.max(-35,Math.min(62,o.la+(GL.w<480||o.d?25:17)))];GL.mv=700+Math.min(1500,Math.abs(GL.to[0])*16);GL.ph="move";GL.pt=0;GL.nx=o};
+const gStep=dt=>{if(GL.drag||GL.man||performance.now()<GL.hold)return;
+  if(GL.ph==="move"){GL.pt+=RM?1e6:dt;const k=Math.min(1,GL.pt/GL.mv),e=ease(k);GL.c=((GL.fr[0]+GL.to[0]*e+540)%360)-180;GL.t=GL.fr[1]+(GL.to[1]-GL.fr[1])*e;if(k===1){GL.ph="show";GL.pt=0;gShow(GL.nx)}return}
+  if(GL.paused||GL.over)return;GL.pt+=dt;
+  if(GL.ph==="show"&&GL.pt>(GL.mode==="n"?6000:9000)){gHide();GL.ph="rest";GL.pt=0}
+  else if(GL.ph==="rest"&&GL.pt>450)gNext()};
+const gLoop=t=>{const dt=Math.min(60,t-GL.last);GL.last=t;if(GL.vis){gStep(dt);gDraw()}requestAnimationFrame(gLoop)};
+const gBtn=()=>{const b=$("gpz");b.innerHTML=GL.paused?'<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z" fill="currentColor"/></svg>':'<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z" fill="currentColor"/></svg>';b.setAttribute("aria-label",u(GL.paused?"play":"pause"));b.title=u(GL.paused?"play":"pause")};
+const gReset=()=>{gHide(true);gTour();GL.ph="rest";GL.pt=0;GL.hold=0;if(GL.dots&&GL.tour.length)gNext()};
+const gMode=m=>{GL.mode=m;document.querySelectorAll(".sw button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m?"true":"false"));swPos();gReset()};
+const gInit=()=>{if(GL.run||!D)return;GL.run=true;GL.mk=gGroups();
+  fetch("datacenters.json").then(r=>r.json()).then(d=>{GL.dc=d;if(GL.mode==="d")gReset()}).catch(()=>{});
+  fetch("globe-dots.json").then(r=>r.json()).then(d=>{GL.dots=d;gSize();gReset();requestAnimationFrame(gLoop);const cv=$("gc"),gb=$("gb");let W=GL.w;
+    new ResizeObserver(()=>{if($("gw").clientWidth===W)return;W=$("gw").clientWidth;gSize();gReset()}).observe($("gw"));
+    new IntersectionObserver(e=>{GL.vis=e[0].isIntersecting}).observe(cv);
+    gb.addEventListener("pointerenter",()=>{GL.over=true});gb.addEventListener("pointerleave",()=>{GL.over=false});gb.addEventListener("focusin",()=>{GL.over=true});gb.addEventListener("focusout",()=>{GL.over=false});
     cv.addEventListener("pointerdown",e=>{GL.drag={x:e.clientX,y:e.clientY,c:GL.c,t:GL.t,m:0,id:e.pointerId}});
     cv.addEventListener("pointermove",e=>{const d=GL.drag;if(!d)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;d.m=Math.max(d.m,Math.hypot(dx,dy));
-      if(d.m>4){if(!cv.hasPointerCapture(d.id))try{cv.setPointerCapture(d.id)}catch(_){}GL.c=d.c-dx*90/GL.R;if(e.pointerType==="mouse")GL.t=Math.max(-50,Math.min(60,d.t+dy*60/GL.R));gClose()}});
-    const up=e=>{const d=GL.drag;GL.drag=null;if(!d||d.m>4)return;const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
-      let best=null,bd=1e9;for(const g of GL.showN?GL.mk:[]){if(!(g.z>0.04))continue;const dd=Math.hypot(g.x-px,g.y-py);if(dd<bd){bd=dd;best=g}}
-      for(const d of GL.showD?GL.dc:[]){if(!(d.z>0.04))continue;const dd=Math.hypot(d.x-px,d.y-py)-2;if(dd<bd){bd=dd;best=d}}
-      const lim=best&&best.items?(3.5+2.2*Math.sqrt(best.items.length))*GL.R/240+12:16;
-      if(best&&bd<Math.max(22,lim)){e.stopPropagation();best.items?gOpen(best):gOpenDc(best)}else gClose()};
-    cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",()=>{GL.drag=null});
-    cv.addEventListener("click",e=>e.stopPropagation());$("gb").addEventListener("click",e=>e.stopPropagation());
-    document.addEventListener("click",()=>{if(GL.open)gClose()});
+      if(d.m>6){try{cv.setPointerCapture(d.id)}catch(_){}gHide(true);GL.c=((d.c-dx*90/GL.R+540)%360+360)%360-180;if(e.pointerType==="mouse")GL.t=Math.max(-50,Math.min(62,d.t+dy*60/GL.R))}});
+    const end=()=>{GL.ph="rest";GL.pt=0;GL.hold=performance.now()+4000};
+    cv.addEventListener("pointercancel",()=>{GL.drag=null;end()});
+    cv.addEventListener("pointerup",e=>{const d=GL.drag;GL.drag=null;if(!d)return;if(d.m>6){end();return}const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;let best=null,bd=30;
+      for(const g of GL.mode==="n"?GL.mk:GL.dc){if(!(g.z>.04))continue;const dd=Math.hypot(g.x-px,g.y-py);if(dd<bd){bd=dd;best=g}}
+      if(best){GL.ph="rest";GL.pt=0;gShow(best.items?{la:best.la,lo:best.lo,g:best}:{la:best.g[0],lo:best.g[1],d:best,g:best},true)}else if(GL.man)gHide()})
   }).catch(()=>{$("globe").hidden=true})};
-let tkI=0,tkT=null,tkOpen=false,tkCur="";
-const tkShow=()=>{const el=$("tk"),L=window.__tk||[];if(!L.length)return;const old=el.querySelector("span");
-  if(tkOpen)return;const txt=L[tkI%L.length];tkCur=txt;const put=()=>{el.replaceChildren();const sp=document.createElement("span");sp.textContent=txt;sp.className="in";el.append(sp)};
-  if(old&&!matchMedia("(prefers-reduced-motion: reduce)").matches){old.className="out";setTimeout(put,430)}else put();
-  tkI++};
-window.__tkStart=()=>{clearInterval(tkT);tkI=0;tkShow();tkT=setInterval(tkShow,4500)};
-const render=()=>{statics();hero();draw();if(GL.run){gClose();gCount()}};
+$("gpz").addEventListener("click",()=>{GL.paused=!GL.paused;if(!GL.paused){GL.pt=1e6;GL.hold=0;if(GL.man)gHide()}gBtn()});
+document.querySelectorAll(".sw button").forEach(b=>b.addEventListener("click",()=>{if(GL.mode!==b.dataset.m)gMode(b.dataset.m)}));
+addEventListener("resize",swPos);if(document.fonts)document.fonts.ready.then(swPos);
 
-document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{
-  lg=b.dataset.l;
-  try{localStorage.setItem("iamine-lang",lg)}catch(e){}
-  render();
-}));
-document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{
-  cat=b.dataset.c;lim=8;
-  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
-  draw();
-}));
-$("q").addEventListener("input",e=>{q=e.target.value;lim=8;draw()});
-$("more").addEventListener("click",()=>{lim+=8;draw()});
-$("gtn").addEventListener("click",e=>{e.stopPropagation();GL.showN=!GL.showN;e.currentTarget.setAttribute("aria-pressed",GL.showN);gClose()});
-$("gtd").addEventListener("click",e=>{e.stopPropagation();GL.showD=!GL.showD;e.currentTarget.setAttribute("aria-pressed",GL.showD);gClose()});
-const tkClose=()=>{tkOpen=false;$("tkb").hidden=true;$("tkr").setAttribute("aria-expanded","false")};
-const tkToggle=()=>{if(tkOpen){tkClose();return}if(!tkCur)return;$("tkt").textContent=tkCur;tkOpen=true;$("tkb").hidden=false;$("tkr").setAttribute("aria-expanded","true")};
-$("tkr").addEventListener("click",e=>{e.stopPropagation();tkToggle()});
-$("tkr").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();tkToggle()}});
-$("tkx").addEventListener("click",e=>{e.stopPropagation();tkClose()});
-$("tkb").addEventListener("click",e=>e.stopPropagation());
-document.addEventListener("click",()=>{if(tkOpen)tkClose()});
-addEventListener("keydown",e=>{if(e.key==="Escape"&&tkOpen)tkClose()});
-$("tr-c").addEventListener("click",()=>{const b=$("tr-c"),t=$("tr-p").textContent;
-  const done=()=>{b.textContent=u("copied");setTimeout(()=>{b.textContent=u("copy")},1800)};
-  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(done).catch(()=>{const r=document.createRange();r.selectNodeContents($("tr-p"));const sl=getSelection();sl.removeAllRanges();sl.addRange(r)});});
+/* ---- Taille du texte ---- */
+const doc=document.documentElement;try{doc.dataset.z=localStorage.getItem("ia212-z")||0}catch(e){}
+$("az").addEventListener("click",()=>{doc.dataset.z=((+doc.dataset.z||0)+1)%3;try{localStorage.setItem("ia212-z",doc.dataset.z)}catch(e){}});
+
+const render=()=>{statics();gBtn();hero();draw();if(GL.run&&GL.dots)gReset()};
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{lg=b.dataset.l;try{localStorage.setItem("iamine-lang",lg)}catch(e){}X.r=false;render()}));
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{cat=b.dataset.c;lim=9;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));draw()}));
+$("q").addEventListener("input",e=>{q=e.target.value;lim=9;draw()});
+$("more").addEventListener("click",()=>{lim+=9;draw()});
+/* Anciennes adresses : ces rubriques ont maintenant leur page */
+const old=()=>{const h=location.hash;if(["#chiffres","#annee","#jazari"].includes(h))location.replace(pre()+"/maroc-ia-2030.html"+h);if(h==="#newsletter")location.hash="#abonnement"};old();addEventListener("hashchange",old);
 
 render();
 fetch("news.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
-  .then(d=>{D=d;S=[...(d.items||[])].sort((a,b)=>b.d.localeCompare(a.d));hero();draw();gInit()})
+  .then(d=>{D=d;S=[...(d.items||[])].sort((a,b)=>b.d.localeCompare(a.d));hero();draw();gInit();if(location.hash==="#actu")$("actu").scrollIntoView()})
   .catch(()=>{st="err";draw()});
 
 addEventListener("claude:export",e=>e.detail.setRows("#grid",S.map(n=>({Date:fd(n.d),Rubrique:u(n.c==="maroc"?"maroc":"monde"),Lieu:tx(n.r),Titre:tx(n.t),Résumé:tx(n.s),Sources:(n.u||[]).map(([a,b])=>a+" : "+b).join(" ; ")}))));

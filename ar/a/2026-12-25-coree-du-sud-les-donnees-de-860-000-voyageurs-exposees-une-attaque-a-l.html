@@ -12,36 +12,47 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&family=Figtree:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
-<style>:root{color-scheme:dark;--bg:#000;--ink:#fff;--mut:#a9a9a9;--rule:#2a2a2a;--y:#eaff00;--card:#111}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif}
+<style>:root{color-scheme:dark;--bg:#000;--ink:#fff;--txt:#ededed;--mut:#c4c4c4;--rule:#3a3a3a;--y:#eaff00;--acc:#eaff00;--card:#131313;--soft:#1c1c1c}
+:root.clair{color-scheme:light;--bg:#fbfaf5;--ink:#0b0b0b;--txt:#1c1c1c;--mut:#4d4d4d;--rule:#cfcdc2;--acc:#0b0b0b;--card:#fff;--soft:#ecebe2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif}
 [dir=rtl] body,[dir=rtl]{font-family:"IBM Plex Sans Arabic",Figtree,system-ui,sans-serif}
-a{color:var(--y)}.w{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
-header{border-bottom:1px solid var(--rule)}header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;max-width:1100px}
-.logo{font:700 28px "Reem Kufi",Figtree,sans-serif;color:#fff;text-decoration:none;letter-spacing:.01em}.logo b{color:var(--y)}
-.lg{display:flex;gap:4px;background:#151515;border-radius:10px;padding:4px}.lg a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:6px 10px;border-radius:7px}.lg a[aria-current]{background:var(--y);color:#000}
-nav.bc{font-size:14px;color:var(--mut);margin:26px 0 10px}nav.bc a{color:var(--mut)}
-.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:14px;color:var(--mut)}
-.tag{font-weight:700;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--y);color:#000}.tag.monde{background:transparent;color:#fff;border:1px solid #fff}
-h1{font:700 clamp(30px,5vw,46px)/1.12 "Reem Kufi",Figtree,sans-serif;margin:14px 0 18px}[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
-.lead{font-size:19px;color:#e6e6e6;margin:0 0 22px}
-.body{font-size:18px;line-height:1.7;color:#e9e9e9}.body h2{font:700 24px/1.25 "Reem Kufi",Figtree,sans-serif;color:#fff;margin:32px 0 10px}[dir=rtl] .body h2{font-family:"IBM Plex Sans Arabic",sans-serif}
-.body p{margin:0 0 16px}.body ul{margin:0 0 18px;padding-inline-start:22px}.body li{margin:6px 0}.body strong{color:#fff}
-.ess{background:#0d0d0d;border-inline-start:4px solid var(--y);border-radius:8px;padding:14px 18px;margin:0 0 22px}.ess strong{color:var(--y)}.ess ul{margin:8px 0 0;padding-inline-start:20px}
-.by{font-size:14px;color:var(--mut);margin:8px 0 18px}.tag.orig{background:#fff;color:#000}
-.src{border-top:1px solid var(--rule);padding-top:14px;font-size:15px}.src ul{margin:6px 0 0;padding-inline-start:20px}
-.share{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:14px;color:var(--mut);margin:18px 0}.share a{color:#fff;font-weight:700;text-decoration:none;padding:8px 2px}
-.nl{background:var(--card);border:1px solid var(--y);border-radius:16px;padding:22px;margin:30px 0;text-align:center}.nl h2{margin:0 0 6px;font:700 24px "Reem Kufi",Figtree,sans-serif}[dir=rtl] .nl h2{font-family:"IBM Plex Sans Arabic",sans-serif}
-.nl p{margin:0 0 14px;color:#d6d6d6}.go{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:12px;background:var(--y);color:#000;font-weight:700;text-decoration:none}
-h2.more{font:700 22px "Reem Kufi",Figtree,sans-serif;margin:34px 0 8px}[dir=rtl] h2.more{font-family:"IBM Plex Sans Arabic",sans-serif}
-ul.list{list-style:none;margin:0;padding:0}ul.list li{border-top:1px solid var(--rule);padding:12px 0}ul.list a{color:#fff;text-decoration:none;font-weight:600}ul.list a:hover{color:var(--y)}ul.list time{display:block;font-size:13px;color:var(--mut)}
-footer{border-top:1px solid var(--rule);margin-top:40px;padding:24px 0 40px;font-size:13px;color:var(--mut)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+a{color:var(--acc);text-underline-offset:4px}.w{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}main.large{max-width:1080px}
+html[data-z="1"] main{zoom:1.15}html[data-z="2"] main{zoom:1.32}
+header{border-bottom:1px solid var(--rule)}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-block:10px;max-width:1240px}
+.logo{font:700 30px "Reem Kufi",Figtree,sans-serif;color:var(--ink);text-decoration:none;letter-spacing:.01em}.logo b{color:var(--acc)}
+.mn{display:flex;flex-wrap:wrap;gap:0 4px;margin-inline-start:auto}.mn a{color:var(--ink);text-decoration:none;font-weight:600;font-size:17px;padding:10px;border-radius:8px}.mn a:hover{background:var(--soft)}.mn a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px;text-decoration-color:var(--acc)}
+.lg{display:flex;gap:4px;background:var(--soft);border-radius:10px;padding:4px}.lg a{color:var(--ink);text-decoration:none;font-weight:700;font-size:16px;padding:8px 12px;border-radius:7px}.lg a[aria-current]{background:var(--y);color:#000}
+.lect{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}.lect button{font:600 16px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:46px;padding:0 16px;border-radius:10px;border:1px solid var(--mut);background:transparent;color:var(--ink);cursor:pointer}.lect button:hover{border-color:var(--acc);background:var(--soft)}
+@media(max-width:860px){header .w{padding-block:8px 4px;gap:4px 10px}.lg{margin-inline-start:auto}.mn{order:3;flex-basis:100%;margin:0 -6px;flex-wrap:nowrap;justify-content:space-between;gap:0;overflow-x:auto;scrollbar-width:none}.mn a{font-size:16px;padding:11px 6px;flex:none}}@media(max-width:420px){.mn{margin:0 -4px}.mn a{font-size:15px;padding-inline:4px}}
+nav.bc{font-size:16px;color:var(--mut);margin:22px 0 10px}nav.bc a{color:var(--mut)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:16px;color:var(--mut)}
+.tag{font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;background:var(--y);color:#000}.tag.monde{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+h1,h2,h3{text-wrap:balance}h1{font:700 clamp(32px,5vw,46px)/1.15 "Reem Kufi",Figtree,sans-serif;margin:14px 0 18px}[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
+.lead{font-size:21px;line-height:1.5;color:var(--txt);margin:0 0 22px}
+.body{font-size:20px;line-height:1.7;color:var(--txt)}.body h2{font:700 27px/1.25 "Reem Kufi",Figtree,sans-serif;color:var(--ink);margin:36px 0 10px}[dir=rtl] .body h2{font-family:"IBM Plex Sans Arabic",sans-serif}
+.body p{margin:0 0 18px}.body ul{margin:0 0 18px;padding-inline-start:22px}.body li{margin:8px 0}.body strong{color:var(--ink)}
+.ess{background:var(--card);border-inline-start:5px solid var(--y);border-radius:8px;padding:16px 20px;margin:0 0 24px;font-size:19px}.ess strong{color:var(--acc)}.ess ul{margin:8px 0 0;padding-inline-start:20px}.ess li{margin:6px 0}
+.by{font-size:16px;color:var(--mut);margin:8px 0 18px}.tag.orig{background:var(--ink);color:var(--bg)}
+.src{border-top:1px solid var(--rule);padding-top:14px;font-size:17px}.src ul{margin:6px 0 0;padding-inline-start:20px}.src li{padding:5px 0}
+.share{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;font-size:17px;color:var(--mut);margin:18px 0}.share a{color:var(--ink);font-weight:700;padding:10px 2px}
+.nl{background:var(--card);border:1px solid var(--acc);border-radius:16px;padding:24px;margin:32px 0;text-align:center}.nl h2{margin:0 0 6px;font:700 27px/1.2 "Reem Kufi",Figtree,sans-serif}[dir=rtl] .nl h2{font-family:"IBM Plex Sans Arabic",sans-serif}
+.nl p{margin:0 0 14px;color:var(--txt)}.go{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:12px;background:var(--y);color:#000;font-weight:700;font-size:18px;text-decoration:none}
+h2.more{font:700 26px "Reem Kufi",Figtree,sans-serif;margin:38px 0 8px}[dir=rtl] h2.more{font-family:"IBM Plex Sans Arabic",sans-serif}
+ul.list{list-style:none;margin:0;padding:0}ul.list li{border-top:1px solid var(--rule);padding:14px 0}ul.list a{color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;line-height:1.4;display:block}ul.list a:hover{text-decoration:underline}ul.list time{display:block;font-size:16px;color:var(--mut);margin-top:4px}
+footer{border-top:1px solid var(--rule);margin-top:44px;padding:24px 0 40px;font-size:16px;color:var(--mut)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "كوريا الجنوبية: تعرض بيانات 860 ألف مسافر للكشف والاشتباه في هجوم بالذكاء الاصطناعي", "description": "رصدت الجمارك ولوجاً غير مرخص إلى خدمتها للتصريح عبر الإنترنت. ويتعلق الأمر بالأسماء وتواريخ الميلاد وبداية أرقام جوازات السفر. ويُشتبه في استعمال القراصنة للذكاء الاصطناعي، لكن لم يُنشر أي دليل.", "inLanguage": "ar", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://ia212.news/ar/a/2026-12-25-coree-du-sud-les-donnees-de-860-000-voyageurs-exposees-une-attaque-a-l.html", "image": ["https://ia212.news/og.png"], "author": {"@type": "Organization", "name": "IA212", "url": "https://ia212.news"}, "publisher": {"@type": "Organization", "name": "IA212", "logo": {"@type": "ImageObject", "url": "https://ia212.news/icon-512.png"}}, "isBasedOn": ["https://www.koreajoongangdaily.com/korea/korea-customs-service-suffers-suspected-aiassisted-breach-affecting-860000-travelers/13041109", "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/"]}</script>
+<script>try{const h=document.documentElement;h.dataset.z=localStorage.getItem("ia212-z")||0;localStorage.getItem("ia212-c")==="1"&&h.classList.add("clair")}catch(e){}</script>
 </head>
 <body>
 <header><div class="w"><a class="logo" href="/?lang=ar"><b>IA</b>212</a>
+<nav class="mn"><a href="/?lang=ar#actu">الأخبار</a><a href="/ar/maroc-ia-2030.html">المغرب 2030</a><a href="/ar/appels.html">الشركات الناشئة</a><a href="/ar/archives.html">الأرشيف</a></nav>
 <nav class="lg" aria-label="Langue"><a href="/a/2026-12-25-coree-du-sud-les-donnees-de-860-000-voyageurs-exposees-une-attaque-a-l.html" hreflang="fr">FR</a><a href="/en/a/2026-12-25-coree-du-sud-les-donnees-de-860-000-voyageurs-exposees-une-attaque-a-l.html" hreflang="en">EN</a><a href="/ar/a/2026-12-25-coree-du-sud-les-donnees-de-860-000-voyageurs-exposees-une-attaque-a-l.html" hreflang="ar" aria-current=page>عربي</a></nav>
 </div></header>
-<main class="w">
+<main class="w"><div class="lect"><button type="button" id="lz">تكبير النص</button><button type="button" id="lc">خلفية فاتحة</button></div>
+<script>{const h=document.documentElement,T={"z": "تكبير النص", "zn": "الحجم العادي", "c": "خلفية فاتحة", "cn": "خلفية سوداء"},z=document.getElementById("lz"),c=document.getElementById("lc"),S=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const u=()=>{z.textContent=h.dataset.z==="2"?T.zn:T.z;c.textContent=h.classList.contains("clair")?T.cn:T.c};
+z.onclick=()=>{h.dataset.z=((+h.dataset.z||0)+1)%3;S("ia212-z",h.dataset.z);u()};c.onclick=()=>{h.classList.toggle("clair");S("ia212-c",h.classList.contains("clair")?1:0);u()};u()}</script>
 <nav class="bc"><a href="/?lang=ar">الرئيسية</a> › <a href="/ar/archives.html">كل الأخبار</a></nav>
 <article>
 <div class="meta"><span class="tag monde">العالم</span><span>كوريا الجنوبية</span><time datetime="2026-12-25">25 دجنبر 2026</time></div>

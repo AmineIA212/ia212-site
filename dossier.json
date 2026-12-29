@@ -1,0 +1,385 @@
+{
+ "maj": "2026-12-29",
+ "questions": [
+  {
+   "q": {
+    "fr": "C'est quoi ?",
+    "en": "What is it?",
+    "ar": "ما هو؟"
+   },
+   "a": {
+    "fr": "Maroc IA 2030 est la feuille de route du pays pour l'intelligence artificielle. Elle a été lancée le 12 janvier 2026, avec un slogan : « AI Made in Morocco ».",
+    "en": "Morocco AI 2030 is the country's roadmap for artificial intelligence. It was launched on 12 January 2026 with a slogan: “AI Made in Morocco”.",
+    "ar": "«المغرب الذكاء الاصطناعي 2030» هي خارطة طريق البلاد في مجال الذكاء الاصطناعي. أُطلقت يوم 12 يناير 2026 تحت شعار «AI Made in Morocco»."
+   }
+  },
+  {
+   "q": {
+    "fr": "Pour quoi faire ?",
+    "en": "What is it for?",
+    "ar": "ما الهدف منها؟"
+   },
+   "a": {
+    "fr": "Créer de la richesse et des emplois, former des Marocains à l'IA, et développer des outils au Maroc plutôt que de tout importer.",
+    "en": "To create wealth and jobs, train Moroccans in AI, and build tools in Morocco rather than importing everything.",
+    "ar": "خلق الثروة ومناصب الشغل، وتكوين المغاربة في الذكاء الاصطناعي، وتطوير أدوات داخل المغرب بدل استيراد كل شيء."
+   }
+  },
+  {
+   "q": {
+    "fr": "Qui s'en occupe ?",
+    "en": "Who is in charge?",
+    "ar": "من يشرف عليها؟"
+   },
+   "a": {
+    "fr": "Le ministère chargé de l'intelligence artificielle, dirigé par Ahmed Rahhou. Sur le terrain, elle s'appuie sur un réseau de centres appelé Jazari.",
+    "en": "The ministry in charge of artificial intelligence, led by Ahmed Rahhou. On the ground, it relies on a network of centres called Jazari.",
+    "ar": "الوزارة المكلفة بالذكاء الاصطناعي، التي يقودها أحمد رحو. وتعتمد ميدانياً على شبكة من المراكز تحمل اسم «جزري»."
+   }
+  },
+  {
+   "q": {
+    "fr": "Et maintenant ?",
+    "en": "What comes next?",
+    "ar": "وماذا بعد؟"
+   },
+   "a": {
+    "fr": "En 2027, deux dossiers à suivre : une loi sur l'IA, annoncée par le ministre, et le data center public Jazari Root à Rabat, prévu entre 2027 et 2029.",
+    "en": "Two things to watch in 2027: an AI law, announced by the minister, and the public Jazari Root data centre in Rabat, planned for 2027 to 2029.",
+    "ar": "ملفان للمتابعة في 2027: قانون للذكاء الاصطناعي أعلن عنه الوزير، ومركز البيانات العمومي «جزري روت» بالرباط، المرتقب بين 2027 و2029."
+   }
+  }
+ ],
+ "chiffres": [
+  {
+   "v": {
+    "fr": "100 milliards",
+    "en": "MAD 100bn",
+    "ar": "100 مليار درهم"
+   },
+   "l": {
+    "fr": "de dirhams de richesse en plus pour le pays (PIB), visés d'ici 2030",
+    "en": "added to GDP, targeted by 2030",
+    "ar": "قيمة مضافة للناتج الداخلي الخام في أفق 2030"
+   },
+   "u": [
+    "TelQuel",
+    "https://telquel.ma/instant-t/2026/09/09/maroc-ia-2030-100-milliards-de-dh-50-000-emplois-et-200-000-talents-au-programme_2006438/"
+   ]
+  },
+  {
+   "v": {
+    "fr": "50 000",
+    "en": "50,000",
+    "ar": "50.000"
+   },
+   "l": {
+    "fr": "emplois directs et indirects à créer",
+    "en": "direct and indirect jobs to create",
+    "ar": "منصب شغل مباشر وغير مباشر"
+   },
+   "u": [
+    "TelQuel",
+    "https://telquel.ma/instant-t/2026/09/09/maroc-ia-2030-100-milliards-de-dh-50-000-emplois-et-200-000-talents-au-programme_2006438/"
+   ]
+  },
+  {
+   "v": {
+    "fr": "200 000",
+    "en": "200,000",
+    "ar": "200.000"
+   },
+   "l": {
+    "fr": "personnes à former et à certifier en IA d'ici 2030",
+    "en": "people trained and certified in AI by 2030",
+    "ar": "كفاءة مكوَّنة ومعتمدة في الذكاء الاصطناعي في أفق 2030"
+   },
+   "u": [
+    "Morocco World News",
+    "https://www.moroccoworldnews.com/2026/12/351609/morocco-pushes-to-strengthen-local-ai-industry-ahead-of-2030/"
+   ]
+  },
+  {
+   "v": {
+    "fr": "1,34 milliard",
+    "en": "MAD 1.34bn",
+    "ar": "1,34 مليار درهم"
+   },
+   "l": {
+    "fr": "de dirhams de budget pour le ministère de l'IA en 2027. Montant inscrit dans le projet de budget, adopté le 7 décembre 2026",
+    "en": "budget for the AI ministry in 2027, including MAD 1.08bn of investment (figure from the finance bill, passed on 7 December 2026)",
+    "ar": "ميزانية وزارة الذكاء الاصطناعي لسنة 2027، منها 1,08 مليار للاستثمار (المبلغ الوارد في مشروع قانون المالية، الذي صودق عليه يوم 7 دجنبر 2026)"
+   },
+   "u": [
+    "TelQuel",
+    "https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"
+   ]
+  },
+  {
+   "v": {
+    "fr": "2,5 milliards",
+    "en": "MAD 2.5bn",
+    "ar": "2,5 مليار درهم"
+   },
+   "l": {
+    "fr": "de dirhams à réunir pour les start-up",
+    "en": "to be raised for startups",
+    "ar": "لتعبئتها لفائدة المقاولات الناشئة"
+   },
+   "u": [
+    "Osiris",
+    "https://osiris.sn/de-l-hebergement-des-donnees-a-la-conception-le-maroc-vise-toute-la-chaine-de-l.html"
+   ]
+  },
+  {
+   "v": {
+    "fr": "50 MW",
+    "en": "50 MW",
+    "ar": "50 ميغاواط"
+   },
+   "l": {
+    "fr": "de puissance pour Jazari Root, le futur data center public de Rabat, prévu entre 2027 et 2029",
+    "en": "for the sovereign Jazari Root data centre, planned for 2027-2029",
+    "ar": "لمركز البيانات السيادي «جزري روت»، المرتقب بين 2027 و2029"
+   },
+   "u": [
+    "TelQuel",
+    "https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"
+   ]
+  }
+ ],
+ "etapes": [
+  {
+   "d": "2026-01-12",
+   "t": {
+    "fr": "Lancement de Maroc IA 2030 et ouverture de Jazari Root à Rabat",
+    "en": "Launch of Morocco AI 2030 and opening of Jazari Root in Rabat",
+    "ar": "إطلاق «المغرب الذكاء الاصطناعي 2030» وافتتاح «جزري روت» بالرباط"
+   }
+  },
+  {
+   "d": "2026-03-10",
+   "t": {
+    "fr": "Accord signé à Fès pour créer le centre Jazari Industrie X.0, à l'Université euro-méditerranéenne",
+    "en": "Jazari Industry X.0 agreement signed at the Euro-Mediterranean University of Fez",
+    "ar": "توقيع اتفاقية «جزري للصناعة X.0» بالجامعة الأورومتوسطية بفاس"
+   }
+  },
+  {
+   "d": "2026-08-16",
+   "t": {
+    "fr": "Quatre centres Jazari officiellement créés",
+    "en": "Four Jazari institutes formally established",
+    "ar": "التأسيس الرسمي لأربعة معاهد جزري"
+   }
+  },
+  {
+   "d": "2026-09-08",
+   "t": {
+    "fr": "Première version de la plateforme nationale de solutions d'IA",
+    "en": "First version of the national AI solutions platform",
+    "ar": "النسخة الأولى من المنصة الوطنية لحلول الذكاء الاصطناعي"
+   }
+  },
+  {
+   "d": "2026-09-29",
+   "t": {
+    "fr": "Premiers outils d'IA en darija, gratuits et ouverts à tous, avec l'entreprise française Mistral AI",
+    "en": "First open-source Darija tools with Mistral AI",
+    "ar": "أولى الأدوات مفتوحة المصدر بالدارجة مع ميسترال"
+   }
+  },
+  {
+   "d": "2026-11-05",
+   "t": {
+    "fr": "Le projet de budget 2027 prévoit 1,34 milliard de dirhams pour le ministère de l'IA",
+    "en": "The 2027 draft budget sets aside MAD 1.34bn for the AI ministry",
+    "ar": "مشروع قانون مالية 2027 يخصّص 1,34 مليار درهم لوزارة الذكاء الاصطناعي"
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "t": {
+    "fr": "Le Maroc participe au sommet Adopt AI, à Paris",
+    "en": "Morocco at Adopt AI in Paris",
+    "ar": "المغرب في قمة Adopt AI بباريس"
+   }
+  },
+  {
+   "d": "2026-12-07",
+   "t": {
+    "fr": "Loi de finances 2027 adoptée définitivement. Le même jour, le ministre Ahmed Rahhou annonce la préparation d'une loi sur l'IA en 2027",
+    "en": "2027 finance law finally passed. The same day, minister Ahmed Rahhou announces that an AI law will be prepared in 2027",
+    "ar": "المصادقة النهائية على قانون مالية 2027. وفي اليوم نفسه، أعلن الوزير أحمد رحو إعداد قانون للذكاء الاصطناعي سنة 2027"
+   },
+   "u": [
+    [
+     "Ministère des Finances",
+     "https://www.finances.gov.ma/fr/pages/detail-actualite.aspx?fiche=7909"
+    ],
+    [
+     "L'ODJ",
+     "https://www.lodj.ma/Scroll-ToDay-Maroc-2027-IA-budget-eau-et-mobilites--L-ODJ_a195751.html"
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "t": {
+    "fr": "La DGSSI, l'autorité marocaine de cybersécurité, publie un guide de sécurité pour l'IA",
+    "en": "The DGSSI, Morocco's cybersecurity authority, publishes an AI security guide",
+    "ar": "دليل المديرية العامة لأمن نظم المعلومات حول أمن الذكاء الاصطناعي"
+   }
+  },
+  {
+   "d": "2026-12-16",
+   "t": {
+    "fr": "Deuxième édition de la conférence AI:Casablanca",
+    "en": "Second AI:Casablanca conference",
+    "ar": "الدورة الثانية من AI:Casablanca"
+   }
+  }
+ ],
+ "jazari": [
+  {
+   "n": {
+    "fr": "Jazari Root",
+    "en": "Jazari Root",
+    "ar": "جزري روت"
+   },
+   "c": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط"
+   },
+   "p": {
+    "fr": "Le centre principal. Il coordonne les autres et travaille sur les données nationales, les services publics en ligne, les zones rurales et de montagne, et les grands événements sportifs.",
+    "en": "Network hub: strategic and technology coordination, national data factory, e-government, rural and mountain areas, major sporting events.",
+    "ar": "نواة الشبكة: التنسيق الاستراتيجي والتكنولوجي، مصنع وطني للبيانات، الإدارة الإلكترونية، المناطق القروية والجبلية، والتظاهرات الرياضية الكبرى."
+   },
+   "s": {
+    "fr": "Ouvert en janvier 2026",
+    "en": "Opened January 2026",
+    "ar": "افتُتح في يناير 2026"
+   }
+  },
+  {
+   "n": {
+    "fr": "Jazari Industrie X.0",
+    "en": "Jazari Industry X.0",
+    "ar": "جزري للصناعة X.0"
+   },
+   "c": {
+    "fr": "Fès",
+    "en": "Fez",
+    "ar": "فاس"
+   },
+   "p": {
+    "fr": "Mettre la recherche universitaire au service des usines et former des spécialistes.",
+    "en": "Putting university research to work for industry and training specialised skills.",
+    "ar": "وضع البحث الجامعي في خدمة الصناعيين وتكوين كفاءات متخصصة."
+   },
+   "s": {
+    "fr": "Accord du 10 mars 2026",
+    "en": "Agreement of 10 March 2026",
+    "ar": "اتفاقية 10 مارس 2026"
+   }
+  },
+  {
+   "n": {
+    "fr": "Jazari Smart City",
+    "en": "Jazari Smart City",
+    "ar": "جزري للمدينة الذكية"
+   },
+   "c": {
+    "fr": "Marrakech",
+    "en": "Marrakesh",
+    "ar": "مراكش"
+   },
+   "p": {
+    "fr": "L'IA au service de la ville : la « ville intelligente ».",
+    "en": "AI applied to the smart city.",
+    "ar": "الذكاء الاصطناعي في خدمة المدينة الذكية."
+   },
+   "s": {
+    "fr": "Créé en août 2026",
+    "en": "Established August 2026",
+    "ar": "تأسّس في غشت 2026"
+   }
+  },
+  {
+   "n": {
+    "fr": "Jazari Éducation et innovation technologique",
+    "en": "Jazari Education and Technological Innovation",
+    "ar": "جزري للتربية والابتكار التكنولوجي"
+   },
+   "c": {
+    "fr": "Lieu non précisé",
+    "en": "Location not specified",
+    "ar": "المكان غير محدد"
+   },
+   "p": {
+    "fr": "IA pour l'éducation et l'innovation technologique.",
+    "en": "AI for education and technological innovation.",
+    "ar": "الذكاء الاصطناعي للتربية والابتكار التكنولوجي."
+   },
+   "s": {
+    "fr": "Créé en août 2026",
+    "en": "Established August 2026",
+    "ar": "تأسّس في غشت 2026"
+   }
+  },
+  {
+   "n": {
+    "fr": "Jazari Énergies renouvelables",
+    "en": "Jazari Renewable Energy",
+    "ar": "جزري للطاقات المتجددة"
+   },
+   "c": {
+    "fr": "Dakhla",
+    "en": "Dakhla",
+    "ar": "الداخلة"
+   },
+   "p": {
+    "fr": "L'IA au service des énergies propres.",
+    "en": "AI and the energy transition.",
+    "ar": "الذكاء الاصطناعي والانتقال الطاقي."
+   },
+   "s": {
+    "fr": "Annoncé",
+    "en": "Announced",
+    "ar": "معلن عنه"
+   }
+  }
+ ],
+ "sources": [
+  [
+   "TelQuel, 9 sept. 2026",
+   "https://telquel.ma/instant-t/2026/09/09/maroc-ia-2030-100-milliards-de-dh-50-000-emplois-et-200-000-talents-au-programme_2006438/"
+  ],
+  [
+   "TelQuel, 12 oct. 2026",
+   "https://telquel.ma/2026/10/12/jazari-des-laboratoires-aux-besoins-du-terrain_2012679"
+  ],
+  [
+   "TelQuel, 5 nov. 2026",
+   "https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335"
+  ],
+  [
+   "Ministère des Finances, 7 déc. 2026",
+   "https://www.finances.gov.ma/fr/pages/detail-actualite.aspx?fiche=7909"
+  ],
+  [
+   "L'ODJ, déc. 2026",
+   "https://www.lodj.ma/Scroll-ToDay-Maroc-2027-IA-budget-eau-et-mobilites--L-ODJ_a195751.html"
+  ],
+  [
+   "Morocco World News, août 2026",
+   "https://www.moroccoworldnews.com/2026/08/334868/morocco-establishes-four-institutes-to-drive-ai-industry-and-smart-cities/"
+  ],
+  [
+   "Morocco World News, déc. 2026",
+   "https://www.moroccoworldnews.com/2026/12/351609/morocco-pushes-to-strengthen-local-ai-industry-ahead-of-2030/"
+  ]
+ ]
+}

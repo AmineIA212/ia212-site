@@ -44,7 +44,7 @@ T = {
               "en": "Summaries written by IA212 from the articles cited, which remain the property of their authors.",
               "ar": "ملخصات من تحرير IA212 انطلاقاً من المقالات المذكورة، التي تبقى ملكاً لأصحابها."},
 }
-E = lambda s: html.escape(str(s), quote=True)
+E = lambda s: re.sub(r" ([:;?!%»])", "\u00a0\\1", html.escape(str(s), quote=True)).replace("« ", "«\u00a0")
 
 
 def slugify(d, title):
@@ -94,33 +94,57 @@ def tx(o, lg):
     return o or ""
 
 
-CSS = """:root{color-scheme:dark;--bg:#000;--ink:#fff;--mut:#a9a9a9;--rule:#2a2a2a;--y:#eaff00;--card:#111}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif}
+CSS = """:root{color-scheme:dark;--bg:#000;--ink:#fff;--txt:#ededed;--mut:#c4c4c4;--rule:#3a3a3a;--y:#eaff00;--acc:#eaff00;--card:#131313;--soft:#1c1c1c}
+:root.clair{color-scheme:light;--bg:#fbfaf5;--ink:#0b0b0b;--txt:#1c1c1c;--mut:#4d4d4d;--rule:#cfcdc2;--acc:#0b0b0b;--card:#fff;--soft:#ecebe2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif}
 [dir=rtl] body,[dir=rtl]{font-family:"IBM Plex Sans Arabic",Figtree,system-ui,sans-serif}
-a{color:var(--y)}.w{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
-header{border-bottom:1px solid var(--rule)}header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;max-width:1100px}
-.logo{font:700 28px "Reem Kufi",Figtree,sans-serif;color:#fff;text-decoration:none;letter-spacing:.01em}.logo b{color:var(--y)}
-.lg{display:flex;gap:4px;background:#151515;border-radius:10px;padding:4px}.lg a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:6px 10px;border-radius:7px}.lg a[aria-current]{background:var(--y);color:#000}
-nav.bc{font-size:14px;color:var(--mut);margin:26px 0 10px}nav.bc a{color:var(--mut)}
-.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:14px;color:var(--mut)}
-.tag{font-weight:700;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--y);color:#000}.tag.monde{background:transparent;color:#fff;border:1px solid #fff}
-h1{font:700 clamp(30px,5vw,46px)/1.12 "Reem Kufi",Figtree,sans-serif;margin:14px 0 18px}[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
-.lead{font-size:19px;color:#e6e6e6;margin:0 0 22px}
-.body{font-size:18px;line-height:1.7;color:#e9e9e9}.body h2{font:700 24px/1.25 "Reem Kufi",Figtree,sans-serif;color:#fff;margin:32px 0 10px}[dir=rtl] .body h2{font-family:"IBM Plex Sans Arabic",sans-serif}
-.body p{margin:0 0 16px}.body ul{margin:0 0 18px;padding-inline-start:22px}.body li{margin:6px 0}.body strong{color:#fff}
-.ess{background:#0d0d0d;border-inline-start:4px solid var(--y);border-radius:8px;padding:14px 18px;margin:0 0 22px}.ess strong{color:var(--y)}.ess ul{margin:8px 0 0;padding-inline-start:20px}
-.by{font-size:14px;color:var(--mut);margin:8px 0 18px}.tag.orig{background:#fff;color:#000}
-.src{border-top:1px solid var(--rule);padding-top:14px;font-size:15px}.src ul{margin:6px 0 0;padding-inline-start:20px}
-.share{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:14px;color:var(--mut);margin:18px 0}.share a{color:#fff;font-weight:700;text-decoration:none;padding:8px 2px}
-.nl{background:var(--card);border:1px solid var(--y);border-radius:16px;padding:22px;margin:30px 0;text-align:center}.nl h2{margin:0 0 6px;font:700 24px "Reem Kufi",Figtree,sans-serif}[dir=rtl] .nl h2{font-family:"IBM Plex Sans Arabic",sans-serif}
-.nl p{margin:0 0 14px;color:#d6d6d6}.go{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:12px;background:var(--y);color:#000;font-weight:700;text-decoration:none}
-h2.more{font:700 22px "Reem Kufi",Figtree,sans-serif;margin:34px 0 8px}[dir=rtl] h2.more{font-family:"IBM Plex Sans Arabic",sans-serif}
-ul.list{list-style:none;margin:0;padding:0}ul.list li{border-top:1px solid var(--rule);padding:12px 0}ul.list a{color:#fff;text-decoration:none;font-weight:600}ul.list a:hover{color:var(--y)}ul.list time{display:block;font-size:13px;color:var(--mut)}
-footer{border-top:1px solid var(--rule);margin-top:40px;padding:24px 0 40px;font-size:13px;color:var(--mut)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+a{color:var(--acc);text-underline-offset:4px}.w{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}main.large{max-width:1080px}
+html[data-z="1"] main{zoom:1.15}html[data-z="2"] main{zoom:1.32}
+header{border-bottom:1px solid var(--rule)}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-block:10px;max-width:1240px}
+.logo{font:700 30px "Reem Kufi",Figtree,sans-serif;color:var(--ink);text-decoration:none;letter-spacing:.01em}.logo b{color:var(--acc)}
+.mn{display:flex;flex-wrap:wrap;gap:0 4px;margin-inline-start:auto}.mn a{color:var(--ink);text-decoration:none;font-weight:600;font-size:17px;padding:10px;border-radius:8px}.mn a:hover{background:var(--soft)}.mn a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px;text-decoration-color:var(--acc)}
+.lg{display:flex;gap:4px;background:var(--soft);border-radius:10px;padding:4px}.lg a{color:var(--ink);text-decoration:none;font-weight:700;font-size:16px;padding:8px 12px;border-radius:7px}.lg a[aria-current]{background:var(--y);color:#000}
+.lect{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}.lect button{font:600 16px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:46px;padding:0 16px;border-radius:10px;border:1px solid var(--mut);background:transparent;color:var(--ink);cursor:pointer}.lect button:hover{border-color:var(--acc);background:var(--soft)}
+@media(max-width:860px){header .w{padding-block:8px 4px;gap:4px 10px}.lg{margin-inline-start:auto}.mn{order:3;flex-basis:100%;margin:0 -6px;flex-wrap:nowrap;justify-content:space-between;gap:0;overflow-x:auto;scrollbar-width:none}.mn a{font-size:16px;padding:11px 6px;flex:none}}@media(max-width:420px){.mn{margin:0 -4px}.mn a{font-size:15px;padding-inline:4px}}
+nav.bc{font-size:16px;color:var(--mut);margin:22px 0 10px}nav.bc a{color:var(--mut)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:16px;color:var(--mut)}
+.tag{font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;background:var(--y);color:#000}.tag.monde{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+h1,h2,h3{text-wrap:balance}h1{font:700 clamp(32px,5vw,46px)/1.15 "Reem Kufi",Figtree,sans-serif;margin:14px 0 18px}[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
+.lead{font-size:21px;line-height:1.5;color:var(--txt);margin:0 0 22px}
+.body{font-size:20px;line-height:1.7;color:var(--txt)}.body h2{font:700 27px/1.25 "Reem Kufi",Figtree,sans-serif;color:var(--ink);margin:36px 0 10px}[dir=rtl] .body h2{font-family:"IBM Plex Sans Arabic",sans-serif}
+.body p{margin:0 0 18px}.body ul{margin:0 0 18px;padding-inline-start:22px}.body li{margin:8px 0}.body strong{color:var(--ink)}
+.ess{background:var(--card);border-inline-start:5px solid var(--y);border-radius:8px;padding:16px 20px;margin:0 0 24px;font-size:19px}.ess strong{color:var(--acc)}.ess ul{margin:8px 0 0;padding-inline-start:20px}.ess li{margin:6px 0}
+.by{font-size:16px;color:var(--mut);margin:8px 0 18px}.tag.orig{background:var(--ink);color:var(--bg)}
+.src{border-top:1px solid var(--rule);padding-top:14px;font-size:17px}.src ul{margin:6px 0 0;padding-inline-start:20px}.src li{padding:5px 0}
+.share{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;font-size:17px;color:var(--mut);margin:18px 0}.share a{color:var(--ink);font-weight:700;padding:10px 2px}
+.nl{background:var(--card);border:1px solid var(--acc);border-radius:16px;padding:24px;margin:32px 0;text-align:center}.nl h2{margin:0 0 6px;font:700 27px/1.2 "Reem Kufi",Figtree,sans-serif}[dir=rtl] .nl h2{font-family:"IBM Plex Sans Arabic",sans-serif}
+.nl p{margin:0 0 14px;color:var(--txt)}.go{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:12px;background:var(--y);color:#000;font-weight:700;font-size:18px;text-decoration:none}
+h2.more{font:700 26px "Reem Kufi",Figtree,sans-serif;margin:38px 0 8px}[dir=rtl] h2.more{font-family:"IBM Plex Sans Arabic",sans-serif}
+ul.list{list-style:none;margin:0;padding:0}ul.list li{border-top:1px solid var(--rule);padding:14px 0}ul.list a{color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;line-height:1.4;display:block}ul.list a:hover{text-decoration:underline}ul.list time{display:block;font-size:16px;color:var(--mut);margin-top:4px}
+footer{border-top:1px solid var(--rule);margin-top:44px;padding:24px 0 40px;font-size:16px;color:var(--mut)}
 """
+MENU = {"actu": {"fr": "Actualités", "en": "News", "ar": "الأخبار"}, "ia2030": {"fr": "Maroc IA 2030", "en": "Morocco AI 2030", "ar": "المغرب 2030"},
+        "appels": {"fr": "Start-up", "en": "Startups", "ar": "الشركات الناشئة"}, "arch": {"fr": "Archives", "en": "Archive", "ar": "الأرشيف"}}
+LECT = {"z": {"fr": "Agrandir le texte", "en": "Larger text", "ar": "تكبير النص"}, "zn": {"fr": "Taille normale", "en": "Normal size", "ar": "الحجم العادي"},
+        "c": {"fr": "Lire sur fond clair", "en": "Light background", "ar": "خلفية فاتحة"}, "cn": {"fr": "Lire sur fond noir", "en": "Black background", "ar": "خلفية سوداء"}}
 
 
-def head(lg, title, desc, canon, alts, extra=""):
+def menu(lg, cur=""):
+    p = PREFIX[lg]
+    hr = {"actu": home_url(lg) + "#actu", "ia2030": p + "/maroc-ia-2030.html", "appels": p + "/appels.html", "arch": p + "/archives.html"}
+    return '<nav class="mn">' + "".join(f'<a href="{hr[k]}"{" aria-current=page" if k == cur else ""}>{E(MENU[k][lg])}</a>' for k in hr) + "</nav>"
+
+
+def lect(lg):
+    d = {k: v[lg] for k, v in LECT.items()}
+    return f"""<div class="lect"><button type="button" id="lz">{E(d['z'])}</button><button type="button" id="lc">{E(d['c'])}</button></div>
+<script>{{const h=document.documentElement,T={json.dumps(d, ensure_ascii=False)},z=document.getElementById("lz"),c=document.getElementById("lc"),S=(k,v)=>{{try{{localStorage.setItem(k,v)}}catch(e){{}}}};
+const u=()=>{{z.textContent=h.dataset.z==="2"?T.zn:T.z;c.textContent=h.classList.contains("clair")?T.cn:T.c}};
+z.onclick=()=>{{h.dataset.z=((+h.dataset.z||0)+1)%3;S("ia212-z",h.dataset.z);u()}};c.onclick=()=>{{h.classList.toggle("clair");S("ia212-c",h.classList.contains("clair")?1:0);u()}};u()}}</script>"""
+
+
+def head(lg, title, desc, canon, alts, extra="", cur="", cls=""):
     altl = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{alts[l]}">' for l in LANGS if l in alts)
     if "fr" in alts:
         altl += f'<link rel="alternate" hreflang="x-default" href="{SITE}{alts["fr"]}">'
@@ -139,12 +163,14 @@ def head(lg, title, desc, canon, alts, extra=""):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&family=Figtree:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>{CSS}</style>{extra}
+<script>try{{const h=document.documentElement;h.dataset.z=localStorage.getItem("ia212-z")||0;localStorage.getItem("ia212-c")==="1"&&h.classList.add("clair")}}catch(e){{}}</script>
 </head>
 <body>
 <header><div class="w"><a class="logo" href="{home_url(lg)}"><b>IA</b>212</a>
+{menu(lg, cur)}
 <nav class="lg" aria-label="Langue">{''.join(f'<a href="{alts[l]}" hreflang="{l}"{" aria-current=page" if l == lg else ""}>{ {"fr": "FR", "en": "EN", "ar": "عربي"}[l]}</a>' for l in LANGS if l in alts)}</nav>
 </div></header>
-<main class="w">"""
+<main class="w{cls}">{lect(lg)}"""
 
 
 def foot(lg):
@@ -205,7 +231,7 @@ def archives(arts, lg):
     items = "".join(
         f'<li><a href="{path(a["slug"], lg)}">{E(tx(a["t"], lg))}</a><time datetime="{a["d"]}">{fdate(a["d"], lg)} · {E(tx(a.get("tag"), lg) or T["orig"][lg]) if a.get("type") == "analyse" else E(T["maroc" if a["c"] == "maroc" else "monde"][lg])}</time></li>'
         for a in arts)
-    return head(lg, T["arch"][lg], T["archd"][lg], alts[lg], alts) + f"""
+    return head(lg, T["arch"][lg], T["archd"][lg], alts[lg], alts, cur="arch") + f"""
 <nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a></nav>
 <h1>{E(T['arch'][lg])}</h1><p class="lead">{E(T['archd'][lg])}</p>
 <section class="nl"><h2>{E(T['nl_t'][lg])}</h2><p>{E(T['nl_p'][lg])}</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">{E(T['nl_b'][lg])}</a></section>
@@ -237,12 +263,12 @@ AP = {
              "en": "Conditions can change. Always check the organisation's rules before applying. IA212 is not linked to any of these organisations.",
              "ar": "قد تتغير الشروط. تحقق دائماً من نظام الهيئة قبل إيداع ملفك. لا تربط IA212 أي علاقة بهذه الهيئات."},
 }
-APCSS = """.ap{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:20px;margin:0 0 14px}.ap.open{border-color:var(--y)}
+APCSS = """.ap{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:20px;margin:0 0 14px}.ap.open{border:2px solid var(--acc)}
 .aph{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}.aph h2{margin:0;font:700 24px/1.2 "Reem Kufi",Figtree,sans-serif;flex:1 1 200px}.aph small{display:block;font:600 15px Figtree,"IBM Plex Sans Arabic",sans-serif;color:var(--mut)}
-.st{font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;border:1px solid #6b6b6b;color:#cfcfcf}.open .st,.soon .st{background:var(--y);color:#000;border-color:var(--y)}
-.ap dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0 0;font-size:16px}.ap dt{color:var(--mut)}.ap dd{margin:0}.ap p{margin:12px 0 0;font-size:16px;color:#d6d6d6}
-.ap details{margin-top:12px}.ap summary{cursor:pointer;font-weight:600;padding:8px 0}.ap ul{margin:4px 0 0;padding-inline-start:20px;font-size:16px}
-.ap .l{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14px;color:var(--mut);align-items:center}.ap .l a.m{font-weight:700;font-size:16px;padding:8px 0}
+.st{font-weight:700;font-size:16px;padding:4px 12px;border-radius:999px;border:1px solid #6b6b6b;color:var(--mut)}.open .st,.soon .st{background:var(--y);color:#000;border-color:var(--y)}
+.ap dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0 0;font-size:18px}.ap dt{color:var(--mut)}.ap dd{margin:0}.ap p{margin:12px 0 0;font-size:18px;color:var(--txt)}
+.ap details{margin-top:12px}.ap summary{cursor:pointer;font-weight:600;padding:8px 0}.ap ul{margin:4px 0 0;padding-inline-start:20px;font-size:18px}
+.ap .l{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:16px;color:var(--mut);align-items:center}.ap .l a.m{font-weight:700;font-size:18px;padding:8px 0}
 @media(max-width:480px){.ap dl{grid-template-columns:1fr;gap:0}.ap dd{margin-bottom:8px}}
 """
 
@@ -288,13 +314,78 @@ def appels(data, lg, today):
 {'<dl>' + dl + '</dl>' if dl else ''}{info}{note}{cond}
 <div class="l"><a class="m" href="{E(a['lien'])}" target="_blank" rel="noopener">{f('go')} ↗</a><span>{E(T['src'][lg])} : {src}</span></div></article>""")
     none = "" if any(ap_state(a, today) == "open" for a in rows) else f"<p class=\"lead\">{f('none')}</p>"
-    h = head(lg, AP["t"][lg], AP["d"][lg], alts[lg], alts, f"<style>{APCSS}</style>").replace('content="article"', 'content="website"')
+    h = head(lg, AP["t"][lg], AP["d"][lg], alts[lg], alts, f"<style>{APCSS}</style>", cur="appels").replace('content="article"', 'content="website"')
     return h + f"""
 <nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a></nav>
 <h1>{f('t')}</h1><p class="lead">{f('d')}</p><p class="by">{E(AP['v'][lg].format(fdate(data['verifie'], lg)))}</p>{none}
 {''.join(out)}
 <section class="nl"><h2>{f('nl_t')}</h2><p>{f('nl_p')}</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">{E(T['nl_b'][lg])}</a></section>
 <p class="by">{f('warn')}</p>
+""" + foot(lg)
+
+
+# ---- Dossier Maroc IA 2030 (dossier.json) ----
+DO = {
+    "t": {"fr": "Maroc IA 2030 : tout comprendre en 5 minutes", "en": "Morocco AI 2030: everything explained in 5 minutes", "ar": "المغرب والذكاء الاصطناعي 2030: كل شيء في 5 دقائق"},
+    "k": {"fr": "Dossier", "en": "In depth", "ar": "ملف"},
+    "d": {"fr": "Le plan du Maroc pour l'intelligence artificielle, expliqué simplement : ses objectifs, ses grandes étapes et ses centres de recherche.",
+          "en": "Morocco's plan for artificial intelligence, simply explained: its goals, its key dates and its research centres.",
+          "ar": "خطة المغرب للذكاء الاصطناعي بشرح بسيط: الأهداف، والمحطات الكبرى، ومراكز البحث."},
+    "v": {"fr": "Page tenue à jour. Dernière vérification : {}", "en": "Kept up to date. Last checked: {}", "ar": "صفحة محيّنة. آخر تحقق: {}"},
+    "som": {"fr": "Dans ce dossier", "en": "On this page", "ar": "في هذا الملف"},
+    "s1": {"fr": "L'essentiel", "en": "The basics", "ar": "الأساسيات"},
+    "s2": {"fr": "Les chiffres", "en": "The figures", "ar": "الأرقام"},
+    "s2p": {"fr": "Ce sont des objectifs et des budgets annoncés, pas encore des résultats.", "en": "These are announced targets and budgets, not results yet.", "ar": "هذه أهداف وميزانيات معلنة، وليست نتائج محققة بعد."},
+    "s3": {"fr": "2026, étape par étape", "en": "2026, step by step", "ar": "سنة 2026، خطوة بخطوة"},
+    "s4": {"fr": "Les centres Jazari", "en": "The Jazari centres", "ar": "مراكز جزري"},
+    "s4p": {"fr": "Jazari est le nom d'un réseau de centres qui réunissent universités, entreprises et administrations autour de l'IA. Certains sont encore en cours d'installation.",
+            "en": "Jazari is the name of a network of centres bringing universities, companies and public services together around AI. Some are still being set up.",
+            "ar": "جزري هو اسم شبكة من المراكز تجمع الجامعات والمقاولات والإدارات حول الذكاء الاصطناعي. وبعضها ما يزال في طور الإنشاء."},
+    "s5": {"fr": "Vous avez une start-up ?", "en": "Do you run a startup?", "ar": "هل لديك شركة ناشئة؟"},
+    "s5p": {"fr": "Les programmes publics d'aide, avec leurs dates limites et leurs conditions, sont réunis sur une page à part, vérifiée chaque semaine.",
+            "en": "Public support programmes, with their deadlines and conditions, are gathered on a separate page, checked every week.",
+            "ar": "برامج الدعم العمومية، بآجالها وشروطها، مجموعة في صفحة مستقلة نتحقق منها كل أسبوع."},
+    "s5b": {"fr": "Voir les appels start-up", "en": "See the startup calls", "ar": "عرض نداءات الترشيح"},
+    "s6": {"fr": "Nos articles sur le sujet", "en": "Our stories on this topic", "ar": "مقالاتنا حول الموضوع"},
+}
+DOCSS = """main h2{font:700 clamp(28px,4vw,38px)/1.2 "Reem Kufi",Figtree,sans-serif;margin:0 0 14px}[dir=rtl] main h2{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.4}
+main section{margin-top:56px;scroll-margin-top:20px}.kick{display:inline-block;background:var(--y);color:#000;font-weight:700;font-size:16px;padding:4px 14px;border-radius:999px}.int{max-width:62ch;color:var(--mut);margin:0 0 22px}
+.som{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:26px 0 0}.som b{flex-basis:100%;font-size:17px;color:var(--mut)}.som a{border:1px solid var(--mut);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;padding:10px 18px}.som a:hover{border-color:var(--acc);background:var(--soft)}
+.qr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:14px}.qr div{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px}.qr h3{margin:0 0 8px;font:700 23px "Reem Kufi",Figtree,sans-serif;color:var(--acc)}[dir=rtl] .qr h3{font-family:"IBM Plex Sans Arabic",sans-serif}.qr p{margin:0;font-size:19px;color:var(--txt)}
+.ch{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:0 36px}.ch div{border-top:2px solid var(--ink);padding:18px 0 24px}.ch b{display:block;font:700 clamp(42px,5vw,54px)/1.1 "Reem Kufi",Figtree,sans-serif;color:var(--acc)}.ch p{margin:8px 0 6px;color:var(--txt)}.ch a{font-size:16px;color:var(--mut)}
+.fr{list-style:none;margin:0;padding:0;border-inline-start:3px solid var(--rule);margin-inline-start:9px}.fr li{position:relative;padding:0 28px 26px}.fr li::before{content:"";position:absolute;inset-inline-start:-11px;top:6px;width:19px;height:19px;border-radius:50%;background:var(--y);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--acc)}.fr time{display:block;font-weight:700;color:var(--acc)}.fr span{font-size:19px;color:var(--txt);display:block;max-width:62ch}.fr a{font-size:16px;color:var(--mut);margin-inline-end:14px}
+.jz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}.jz div{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px}.jz h3{margin:0;font:700 23px/1.25 "Reem Kufi",Figtree,sans-serif}[dir=rtl] .jz h3{font-family:"IBM Plex Sans Arabic",sans-serif}.jz .ci{color:var(--acc);font-weight:700;margin:4px 0 10px}.jz p{margin:0;color:var(--txt)}.jz small{display:block;margin-top:12px;font-size:16px;color:var(--mut)}
+.apx{background:var(--card);border:2px solid var(--acc);border-radius:16px;padding:26px}.apx p{max-width:62ch;margin:0 0 18px}
+"""
+
+
+def dossier(data, arts, lg):
+    f = lambda k: E(DO[k][lg])
+    alts = {l: f"{PREFIX[l]}/maroc-ia-2030.html" for l in LANGS}
+    lk = lambda u: f'<a href="{E(u[1])}" target="_blank" rel="noopener">{E(T["src"][lg][:-1] if lg != "ar" else "المصدر")} : {E(u[0])}</a>'
+    qr = "".join(f"<div><h3>{E(tx(x['q'], lg))}</h3><p>{E(tx(x['a'], lg))}</p></div>" for x in data["questions"])
+    ch = "".join(f"<div><b>{E(tx(x['v'], lg))}</b><p>{E(tx(x['l'], lg))}</p>{lk(x['u'])}</div>" for x in data["chiffres"])
+    fr = "".join(f"<li><time datetime=\"{x['d']}\">{fdate(x['d'], lg)}</time><span>{E(tx(x['t'], lg))}</span>{''.join(lk(u) for u in x.get('u', []))}</li>" for x in sorted(data["etapes"], key=lambda x: x["d"]))
+    jz = "".join(f"<div><h3>{E(tx(x['n'], lg))}</h3><p class=\"ci\">{E(tx(x['c'], lg))}</p><p>{E(tx(x['p'], lg))}</p><small>{E(tx(x['s'], lg))}</small></div>" for x in data["jazari"])
+    rel = [a for a in arts if re.search(r"IA 2030|Jazari|Rahhou|minist[eè]re de l'IA|loi sur l'IA", tx(a["t"], "fr") + " " + tx(a["s"], "fr")) and a["c"] == "maroc"][:8]
+    rl = "".join(f'<li><a href="{path(a["slug"], lg)}">{E(tx(a["t"], lg))}</a><time datetime="{a["d"]}">{fdate(a["d"], lg)}</time></li>' for a in rel)
+    src = "".join(f'<li><a href="{E(u[1])}" target="_blank" rel="noopener">{E(u[0])}</a></li>' for u in data["sources"])
+    som = "".join(f'<a href="#{i}">{f(k)}</a>' for i, k in (("essentiel", "s1"), ("chiffres", "s2"), ("annee", "s3"), ("jazari", "s4"), ("startup", "s5")))
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": DO["t"][lg], "description": DO["d"][lg], "inLanguage": lg, "datePublished": "2026-12-29", "dateModified": data["maj"],
+          "mainEntityOfPage": SITE + alts[lg], "image": [SITE + "/og.png"], "author": {"@type": "Organization", "name": "IA212", "url": SITE}, "publisher": {"@type": "Organization", "name": "IA212"}}
+    extra = f"<style>{DOCSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    return head(lg, DO["t"][lg], DO["d"][lg], alts[lg], alts, extra, cur="ia2030", cls=" large") + f"""
+<nav class="bc"><a href="{home_url(lg)}">{E(T['home'][lg])}</a></nav>
+<span class="kick">{f('k')}</span><h1>{f('t')}</h1><p class="lead" style="max-width:62ch">{f('d')}</p><p class="by">{E(DO['v'][lg].format(fdate(data['maj'], lg)))}</p>
+<nav class="som"><b>{f('som')}</b>{som}</nav>
+<section id="essentiel"><h2>{f('s1')}</h2><div class="qr">{qr}</div></section>
+<section id="chiffres"><h2>{f('s2')}</h2><p class="int">{f('s2p')}</p><div class="ch">{ch}</div></section>
+<section id="annee"><h2>{f('s3')}</h2><ol class="fr">{fr}</ol></section>
+<section id="jazari"><h2>{f('s4')}</h2><p class="int">{f('s4p')}</p><div class="jz">{jz}</div></section>
+<section id="startup" class="apx"><h2>{f('s5')}</h2><p>{f('s5p')}</p><a class="go" href="{PREFIX[lg]}/appels.html">{f('s5b')}</a></section>
+<section><h2>{f('s6')}</h2><ul class="list">{rl}</ul></section>
+<section class="nl"><h2>{E(T['nl_t'][lg])}</h2><p>{E(T['nl_p'][lg])}</p><a class="go" href="https://ia212.beehiiv.com/subscribe" target="_blank" rel="noopener">{E(T['nl_b'][lg])}</a></section>
+<div class="src"><strong>{E(T['src'][lg])}</strong><ul>{src}</ul></div>
 """ + foot(lg)
 
 
@@ -335,6 +426,11 @@ def main():
         now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         for lg in LANGS:
             open(os.path.join(ROOT, PREFIX[lg].lstrip("/"), "appels.html"), "w", encoding="utf-8").write(appels(apd, lg, now))
+    dof = os.path.join(ROOT, "dossier.json")
+    dod = json.load(open(dof, encoding="utf-8")) if os.path.exists(dof) else None
+    if dod:
+        for lg in LANGS:
+            open(os.path.join(ROOT, PREFIX[lg].lstrip("/"), "maroc-ia-2030.html"), "w", encoding="utf-8").write(dossier(dod, arts, lg))
     # sitemap.xml
     def urlx(locs, lastmod=None):
         first = locs[0]
@@ -350,6 +446,10 @@ def main():
         apalts = [(l, f"{PREFIX[l]}/appels.html") for l in LANGS]
         for l, p in apalts:
             rows.append(urlx((p, apalts), apd["verifie"]))
+    if dod:
+        doalts = [(l, f"{PREFIX[l]}/maroc-ia-2030.html") for l in LANGS]
+        for l, p in doalts:
+            rows.append(urlx((p, doalts), dod["maj"]))
     for a in arts:
         al = [(l, path(a["slug"], l)) for l in LANGS]
         for l, p in al:
