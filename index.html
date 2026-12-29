@@ -71,7 +71,6 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
     <nav aria-label="Menu">
       <a href="#actu" data-i="n1">Actualités</a>
       <a href="/maroc-ia-2030.html" id="dom" data-i="n2">Maroc IA 2030</a>
-      <a href="/appels.html" id="apl" data-i="n3">Start-up</a>
       <a href="/archives.html" id="archl" data-i="n7">Archives</a>
       <a class="ab" href="#abonnement" data-i="n5">Newsletter</a>
     </nav>
@@ -290,7 +289,6 @@ header nav a.ab{background:var(--y);color:#000;margin-inline-start:6px}
     <h2 id="h-comp" data-i="h-comp">Pour mieux comprendre</h2>
     <div class="cg">
       <a class="cb" id="dol" href="/maroc-ia-2030.html"><span class="kk" data-i="do-k">Dossier</span><h3 data-i="do-t">Maroc IA 2030 : tout comprendre en 5 minutes</h3><p data-i="do-p">Le plan du pays pour l'intelligence artificielle, expliqué simplement : objectifs, grandes étapes et centres Jazari.</p><span class="lr" data-i="do-g">Lire le dossier →</span></a>
-      <a class="cb" id="apb" href="/appels.html"><span class="kk" data-i="ap-k">Start-up</span><h3 id="apt" data-i="ap-t">Aides et appels à candidatures</h3><p id="app" data-i="ap-p">Les programmes publics pour les start-up au Maroc, avec leurs dates limites et leurs conditions.</p><span class="lr" data-i="ap-g">Voir les appels →</span></a>
     </div>
   </div>
 </section>
@@ -301,6 +299,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 footer .logo{font-size:26px;color:#fff}
 footer p{margin:0;max-width:70ch}
 </style>
+<style>
+#su{padding-block:0 clamp(28px,4vw,56px)}
+.sul{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;border-top:1px solid var(--rule);padding-top:24px;text-decoration:none;color:inherit}
+.sul b{margin-inline-end:8px}.sul .m{color:var(--mut)}.sul .lr{font-weight:700;color:var(--y);padding:8px 0}
+.sul:hover .lr{text-decoration:underline;text-underline-offset:4px}
+</style>
+<section class="band zm" id="su"><div class="wrap"><a class="sul" id="apb" href="/appels.html"><span><b data-i="ap-q">Vous avez une start-up ?</b> <span class="m" id="apt" data-i="ap-t">Aides publiques et appels à candidatures au Maroc.</span></span><span class="lr" data-i="ap-g">Voir les appels →</span></a></div></section>
+
 <section class="band zm" id="apropos" aria-labelledby="h-ab" style="border-top:1px solid var(--rule)">
   <div class="wrap">
     <h2 id="h-ab" data-i="h-ab" style="font-size:clamp(24px,3vw,34px);margin-bottom:14px">À propos d'IA212</h2>
@@ -331,7 +337,6 @@ footer p{margin:0;max-width:70ch}
 const LG=["fr","en","ar"];
 const I={
 "n2":["Maroc IA 2030","Morocco AI 2030","المغرب 2030"],
-"n3":["Start-up","Startups","الشركات الناشئة"],
 "n5":["Newsletter","Newsletter","النشرة"],
 "az":["Agrandir le texte","Larger text","تكبير النص"],
 "q":["Rechercher un sujet","Search a topic","ابحث عن موضوع"],
@@ -365,9 +370,8 @@ const I={
 "do-t":["Maroc IA 2030 : tout comprendre en 5 minutes","Morocco AI 2030: everything explained in 5 minutes","المغرب والذكاء الاصطناعي 2030: كل شيء في 5 دقائق"],
 "do-p":["Le plan du pays pour l'intelligence artificielle, expliqué simplement : objectifs, grandes étapes et centres Jazari.","The country's plan for artificial intelligence, simply explained: goals, key dates and the Jazari centres.","خطة البلاد للذكاء الاصطناعي بشرح بسيط: الأهداف والمحطات الكبرى ومراكز جزري."],
 "do-g":["Lire le dossier →","Read more →","اقرأ الملف ←"],
-"ap-k":["Start-up","Startups","الشركات الناشئة"],
-"ap-t":["Aides et appels à candidatures","Support and open calls","الدعم ونداءات الترشيح"],
-"ap-p":["Les programmes publics pour les start-up au Maroc, avec leurs dates limites et leurs conditions.","Public programmes for startups in Morocco, with their deadlines and conditions.","البرامج العمومية للشركات الناشئة بالمغرب، بآجالها وشروطها."],
+"ap-q":["Vous avez une start-up ?","Do you run a startup?","هل لديك شركة ناشئة؟"],
+"ap-t":["Aides publiques et appels à candidatures au Maroc.","Public support and open calls in Morocco.","الدعم العمومي ونداءات الترشيح بالمغرب."],
 "ap-g":["Voir les appels →","See the calls →","عرض النداءات ←"],
 "n1":["Actualités","News","الأخبار","L'akhbar"],
 "maj":["Mis à jour le ","Updated ","آخر تحديث: ","Tjaddad nhar "],
@@ -475,8 +479,7 @@ document.querySelectorAll(".dt button").forEach(b=>b.addEventListener("click",()
 let AP=null;
 const apDraw=()=>{const t=new Date().toISOString().slice(0,10),O=(AP?.appels||[]).filter(x=>x.limite&&!(x.ouvre&&t<x.ouvre)&&(t<x.limite||(t===x.limite&&!x.strict))).sort((x,y)=>x.limite<y.limite?-1:1);
   if(!O.length)return;const n=O.length,x=O[0],dt=fd(x.limite);
-  $("apt").textContent={fr:n>1?n+" appels à candidatures ouverts":"1 appel à candidatures ouvert",en:n>1?n+" open calls for startups":"1 open call for startups",ar:n>1?"نداءات ترشيح مفتوحة: "+n:"نداء ترشيح مفتوح"}[lg];
-  $("app").textContent={fr:"À saisir en premier : "+x.org+", "+(x.strict?"avant le ":"jusqu'au ")+dt+".",en:"First deadline: "+x.org+", "+(x.strict?"before ":"until ")+dt+".",ar:"الأقرب أجلاً: "+x.org+"، "+(x.strict?"قبل ":"إلى غاية ")+dt+"."}[lg]};
+  $("apt").textContent={fr:(n>1?n+" appels à candidatures ouverts":"1 appel à candidatures ouvert")+" au Maroc. Prochaine date limite : "+(x.strict?"avant le ":"")+dt+".",en:(n>1?n+" open calls":"1 open call")+" in Morocco. Next deadline: "+(x.strict?"before ":"")+dt+".",ar:(n>1?"نداءات ترشيح مفتوحة بالمغرب: "+n:"نداء ترشيح مفتوح بالمغرب")+". آخر أجل مقبل: "+(x.strict?"قبل ":"")+dt+"."}[lg]};
 fetch("appels.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{AP=d;apDraw()}).catch(()=>{});
 
 const swPos=()=>{const b=document.querySelector('.sw [aria-pressed=true]'),i=$("swi");i.style.left=b.offsetLeft+"px";i.style.width=b.offsetWidth+"px"};
@@ -485,7 +488,7 @@ const statics=()=>{const i=li(),doc=document.documentElement;doc.lang=lg;doc.dir
   document.querySelectorAll("[data-ia]").forEach(e=>{e.setAttribute("aria-label",I[e.dataset.ia][i]);if(e.title)e.title=I[e.dataset.ia][i]});
   document.querySelectorAll("[data-ip]").forEach(e=>{e.placeholder=I[e.dataset.ip][i];e.setAttribute("aria-label",I[e.dataset.ip][i])});
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lg?"true":"false"));
-  $("dom").href=$("dol").href=pre()+"/maroc-ia-2030.html";$("apl").href=$("apb").href=pre()+"/appels.html";$("archl").href=pre()+"/archives.html";
+  $("dom").href=$("dol").href=pre()+"/maroc-ia-2030.html";$("apb").href=pre()+"/appels.html";$("archl").href=pre()+"/archives.html";
   $("fprev").setAttribute("aria-label",u("prev"));$("fnext").setAttribute("aria-label",u("next"));$("fprev").textContent=lg==="ar"?"→":"←";$("fnext").textContent=lg==="ar"?"←":"→";
   apDraw();swPos()};
 

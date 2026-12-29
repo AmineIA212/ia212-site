@@ -125,14 +125,14 @@ ul.list{list-style:none;margin:0;padding:0}ul.list li{border-top:1px solid var(-
 footer{border-top:1px solid var(--rule);margin-top:44px;padding:24px 0 40px;font-size:16px;color:var(--mut)}
 """
 MENU = {"actu": {"fr": "Actualités", "en": "News", "ar": "الأخبار"}, "ia2030": {"fr": "Maroc IA 2030", "en": "Morocco AI 2030", "ar": "المغرب 2030"},
-        "appels": {"fr": "Start-up", "en": "Startups", "ar": "الشركات الناشئة"}, "arch": {"fr": "Archives", "en": "Archive", "ar": "الأرشيف"}}
+        "arch": {"fr": "Archives", "en": "Archive", "ar": "الأرشيف"}}
 LECT = {"z": {"fr": "Agrandir le texte", "en": "Larger text", "ar": "تكبير النص"}, "zn": {"fr": "Taille normale", "en": "Normal size", "ar": "الحجم العادي"},
         "c": {"fr": "Lire sur fond clair", "en": "Light background", "ar": "خلفية فاتحة"}, "cn": {"fr": "Lire sur fond noir", "en": "Black background", "ar": "خلفية سوداء"}}
 
 
 def menu(lg, cur=""):
     p = PREFIX[lg]
-    hr = {"actu": home_url(lg) + "#actu", "ia2030": p + "/maroc-ia-2030.html", "appels": p + "/appels.html", "arch": p + "/archives.html"}
+    hr = {"actu": home_url(lg) + "#actu", "ia2030": p + "/maroc-ia-2030.html", "arch": p + "/archives.html"}
     return '<nav class="mn">' + "".join(f'<a href="{hr[k]}"{" aria-current=page" if k == cur else ""}>{E(MENU[k][lg])}</a>' for k in hr) + "</nav>"
 
 
