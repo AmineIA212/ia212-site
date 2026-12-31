@@ -1,46 +1,46 @@
 {
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "une": {
   "c": "maroc",
-  "d": "2026-12-26",
+  "d": "2026-12-25",
   "r": {
-   "fr": "Rabat",
-   "en": "Rabat",
-   "ar": "الرباط"
+   "fr": "Maroc",
+   "en": "Morocco",
+   "ar": "المغرب"
   },
   "t": {
-   "fr": "Sécurité routière : le Maroc prépare des contrôles assistés par l'IA",
-   "en": "Road safety: Morocco prepares AI-assisted traffic checks",
-   "ar": "السلامة الطرقية: المغرب يحضّر مراقبة بمساعدة الذكاء الاصطناعي"
+   "fr": "L'OFPPT prépare huit formations à l'intelligence artificielle",
+   "en": "Morocco's OFPPT prepares eight artificial intelligence courses",
+   "ar": "مكتب التكوين المهني يحضّر ثمانية تكوينات في الذكاء الاصطناعي"
   },
   "s": {
-   "fr": "Le projet de stratégie 2027-2031 prévoit d'utiliser l'IA dans le contrôle routier. La police travaille aussi à un cadre juridique pour verbaliser à partir des caméras de ville. La stratégie doit encore être approuvée, et les outils comme le calendrier ne sont pas précisés.",
-   "en": "The draft 2027-2031 strategy provides for the use of AI in traffic control. Police are also working on a legal framework to issue fines from city cameras. The strategy still has to be approved, and neither the tools nor the timetable are specified.",
-   "ar": "ينص مشروع استراتيجية 2027-2031 على استعمال الذكاء الاصطناعي في المراقبة الطرقية. وتعمل الشرطة أيضاً على إطار قانوني لتحرير المخالفات انطلاقاً من كاميرات المدن. وما زالت الاستراتيجية تنتظر المصادقة، ولم تُحدد الأدوات ولا الجدول الزمني."
+   "fr": "L'office public de la formation professionnelle cherche un prestataire pour concevoir huit programmes d'IA et leurs contenus. Il formera d'abord un groupe de formateurs et de responsables, puis les stagiaires. Les spécialités, le nombre de places et la date d'ouverture ne sont pas encore connus.",
+   "en": "The public vocational training office is looking for a contractor to design eight AI courses and their content. It will first train a group of trainers and managers, then the trainees. The subjects, the number of places and the opening date are not yet known.",
+   "ar": "يبحث مكتب التكوين المهني عن متعهد لإعداد ثمانية برامج في الذكاء الاصطناعي ومحتوياتها. وسيكوّن أولاً مجموعة من المكوّنين والمسؤولين، ثم المتدربين. ولم تُعرف بعد التخصصات ولا عدد المقاعد ولا تاريخ الانطلاق."
   },
-  "fig": "4 093",
+  "fig": "9,73 MDH",
   "figl": {
-   "fr": "personnes sont mortes sur les routes du Maroc entre janvier et octobre 2026, soit 9,44 % de plus qu'un an plus tôt.",
-   "en": "people died on Morocco's roads between January and October 2026, 9.44% more than a year earlier.",
-   "ar": "شخصاً لقوا حتفهم على طرق المغرب بين يناير وأكتوبر 2026، بزيادة 9,44 في المائة عن السنة السابقة."
+   "fr": "9,73 millions de dirhams : c'est le coût estimé du projet, de la conception des programmes à la formation des premiers formateurs.",
+   "en": "9.73 million dirhams: the estimated cost of the project, from designing the courses to training the first trainers.",
+   "ar": "9,73 ملايين درهم: الكلفة المقدرة للمشروع، من إعداد البرامج إلى تكوين المكوّنين الأوائل."
   },
   "who": {
-   "fr": "Le plan est porté par la NARSA, l'agence nationale de la sécurité routière. Son conseil est présidé par le ministre du Transport, Abdessamad Kayouh.",
-   "en": "The plan is led by NARSA, the national road safety agency, whose board is chaired by Transport Minister Abdessamad Kayouh.",
-   "ar": "تقود الخطة الوكالة الوطنية للسلامة الطرقية (NARSA)، التي يرأس مجلسها الإداري وزير النقل عبد الصمد قيوح."
+   "fr": "L'OFPPT est l'Office de la formation professionnelle et de la promotion du travail, un organisme public.",
+   "en": "OFPPT is the Office for Vocational Training and Employment Promotion, a public body.",
+   "ar": "OFPPT هو مكتب التكوين المهني وإنعاش الشغل، وهو مؤسسة عمومية."
   },
   "u": [
    [
-    "Morocco World News",
-    "https://www.moroccoworldnews.com/2026/12/353025/morocco-plans-to-integrate-ai-into-traffic-monitoring-under-new-road-safety-strategy/"
+    "Le Desk",
+    "https://ledesk.ma/enoff/intelligence-artificielle-lofppt-prepare-huit-formations-et-veut-dabord-mettre-a-niveau-ses-formateurs/"
+   ],
+   [
+    "Lodj",
+    "https://www.lodj.info/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%85%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9_a57438.html"
    ],
    [
     "Le360",
-    "https://fr.le360.ma/societe/drones-patrouilles-amane-et-madar-reconnaissance-faciale-la-dgsn-passe-au-tout-connecte_IKW5BYIV4NHLZD4IG3KYX3NPI4/"
-   ],
-   [
-    "Finances News",
-    "https://fnh.ma/articles/securite-routiere-la-narsa-presente-ses-priorites-pour-2027"
+    "https://fr.le360.ma/societe/emploi-26-de-metiers-au-maroc-vont-muter-dici-2032-sous-leffet-de-lia_4POV6GFBENGGHIVPTPHRYNMKVY/"
    ]
   ],
   "g": [
@@ -51,6 +51,63 @@
   ]
  },
  "items": [
+  {
+   "c": "maroc",
+   "d": "2026-12-30",
+   "r": {
+    "fr": "Fès",
+    "en": "Fez",
+    "ar": "فاس"
+   },
+   "t": {
+    "fr": "Agrumes : à Fès, une IA repère sur photo des feuilles qui semblent malades",
+    "en": "Citrus: in Fez, an AI spots leaves that look diseased from a photo",
+    "ar": "الحوامض: في فاس، ذكاء اصطناعي يرصد من الصور أوراقاً تبدو مريضة"
+   },
+   "s": {
+    "fr": "Une équipe maroco-espagnole a photographié au téléphone des feuilles d'orangers et de mandariniers près de Fès. Une IA a bien classé 88 images de test sur 93. Les photos viennent d'un seul verger et aucune maladie n'a été confirmée en laboratoire : ce n'est pas encore un outil pour les agriculteurs.",
+    "en": "A Moroccan-Spanish team used phones to photograph orange and mandarin leaves near Fez. An AI correctly sorted 88 of 93 test images. The photos come from a single orchard and no disease was confirmed in a laboratory: it is not yet a tool for farmers.",
+    "ar": "صوّر فريق مغربي إسباني بالهاتف أوراق أشجار البرتقال والمندرين قرب فاس. وصنّف ذكاء اصطناعي 88 صورة اختبار من أصل 93 بشكل صحيح. الصور من ضيعة واحدة ولم يؤكد أي مختبر وجود مرض: ليست بعد أداة جاهزة للفلاحين."
+   },
+   "x": {
+    "fr": "L'étude est parue le 15 décembre dans la revue scientifique Data, et le magazine AgriMag l'a présentée le 30 décembre. Elle réunit l'Université Euromed de Fès, l'Université de Valence, en Espagne, et le laboratoire Agrilabs, à Larache.\n\nLes chercheurs ont pris 1 281 photos sur 14 arbres, avec deux téléphones, sous des lumières et des angles variés. Ils en ont gardé 610, après avoir écarté les doublons, les images ratées et les cas douteux. Les feuilles sont rangées en quatre groupes : saines, avec des signes de tache graisseuse, avec des marbrures qui font penser au greening, une maladie grave des agrumes, ou avec des traces de pou rouge, un insecte.\n\nL'intérêt est surtout dans les photos elles-mêmes. Elles sont publiques : d'autres équipes peuvent s'en servir pour entraîner leurs outils avec des images prises dans un vrai verger marocain, et non en laboratoire.\n\nLa prudence reste de mise. Les groupes reposent sur ce que l'on voit, pas sur une analyse. Un manque de nutriments peut donner les mêmes marques. L'étude ne prouve donc pas que le greening est présent au Maroc. Il faudra d'autres régions, d'autres variétés et des diagnostics confirmés avant de proposer une application fiable.",
+    "en": "The study appeared on 15 December in the scientific journal Data, and AgriMag magazine presented it on 30 December. It brings together the Euromed University of Fez, the University of Valencia in Spain, and the Agrilabs laboratory in Larache.\n\nThe researchers took 1,281 photos of 14 trees, with two phones, in varied light and from varied angles. They kept 610, after removing duplicates, poor images and doubtful cases. The leaves are sorted into four groups: healthy, with signs of greasy spot, with mottling that suggests greening, a serious citrus disease, or with traces of red scale, an insect.\n\nThe main value lies in the photos themselves. They are public: other teams can use them to train their tools on images taken in a real Moroccan orchard rather than in a laboratory.\n\nCaution is still needed. The groups are based on what can be seen, not on an analysis. A lack of nutrients can leave the same marks. The study therefore does not prove that greening is present in Morocco. Other regions, other varieties and confirmed diagnoses will be needed before a reliable app can be offered.",
+    "ar": "صدرت الدراسة يوم 15 دجنبر في المجلة العلمية Data، وقدمتها مجلة AgriMag يوم 30 دجنبر. وهي تجمع الجامعة الأورومتوسطية بفاس وجامعة فالنسيا في إسبانيا ومختبر Agrilabs في العرائش.\n\nالتقط الباحثون 1281 صورة لـ14 شجرة، بهاتفين وفي ظروف إضاءة وزوايا متنوعة. واحتفظوا بـ610 صور بعد استبعاد الصور المكررة والرديئة والحالات المشكوك فيها. ووُزعت الأوراق على أربع مجموعات: سليمة، أو عليها علامات البقعة الدهنية، أو عليها تبرقش يوحي بمرض الاخضرار، وهو مرض خطير يصيب الحوامض، أو عليها آثار الحشرة القشرية الحمراء.\n\nتكمن الفائدة أساساً في الصور نفسها. فهي منشورة ومتاحة للعموم، ويمكن لفرق أخرى أن تستعملها لتدريب أدواتها على صور التُقطت في ضيعة مغربية حقيقية، لا في مختبر.\n\nويبقى الحذر واجباً. فالمجموعات مبنية على ما تراه العين، لا على تحليل. وقد يترك نقص العناصر المغذية العلامات نفسها. لذلك لا تثبت الدراسة وجود مرض الاخضرار في المغرب. وسيلزم توسيع العمل إلى مناطق وأصناف أخرى، مع تشخيصات مؤكدة، قبل اقتراح تطبيق موثوق."
+   },
+   "k": {
+    "fr": [
+     "88 images de test bien classées sur 93",
+     "610 photos publiques, prises sur 14 arbres",
+     "Un seul verger, aucun diagnostic de laboratoire"
+    ],
+    "en": [
+     "88 of 93 test images correctly sorted",
+     "610 public photos, taken of 14 trees",
+     "A single orchard, no laboratory diagnosis"
+    ],
+    "ar": [
+     "تصنيف صحيح لـ88 صورة اختبار من 93",
+     "610 صور متاحة للعموم، من 14 شجرة",
+     "ضيعة واحدة، ودون تشخيص مخبري"
+    ]
+   },
+   "u": [
+    [
+     "AgriMag",
+     "https://www.agri-mag.com/2026/12/30/agrumes-maladies-smartphone-au-maroc/"
+    ],
+    [
+     "Data (MDPI)",
+     "https://www.mdpi.com/2306-5729/11/12/345"
+    ]
+   ],
+   "g": [
+    [
+     34.03,
+     -5.0
+    ]
+   ]
+  },
   {
    "c": "maroc",
    "d": "2026-12-28",
@@ -105,6 +162,59 @@
     [
      34.03,
      -5.0
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-12-26",
+   "r": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "t": {
+    "fr": "Sondage : la moitié des 188 enseignants interrogés utilisent l'IA au travail",
+    "en": "Survey: half of 188 Moroccan teachers questioned use AI at work",
+    "ar": "استطلاع: نصف 188 أستاذاً مغربياً شملهم السؤال يستعملون الذكاء الاصطناعي"
+   },
+   "s": {
+    "fr": "Le journal marocain Al3omk a interrogé 188 enseignants du primaire et du collège. 50,5 % utilisent l'IA pour leur travail, surtout pour chercher et résumer. À la campagne, le manque d'Internet ou de matériel freine bien plus qu'en ville. L'enquête reste limitée et ne représente pas tous les enseignants.",
+    "en": "The Moroccan newspaper Al3omk questioned 188 primary and middle school teachers. 50.5% use AI for their work, mostly to search and summarise. In the countryside, a lack of internet or devices is a far bigger obstacle than in cities. The survey is small and does not represent all teachers.",
+    "ar": "سألت جريدة العمق المغربي 188 أستاذاً في الابتدائي والإعدادي. ويستعمل 50,5 % منهم الذكاء الاصطناعي في عملهم، خاصة للبحث والتلخيص. وفي القرى، يعرقل غياب الإنترنت أو الأجهزة استعماله أكثر بكثير من المدن. ويبقى الاستطلاع محدوداً ولا يمثل كل الأساتذة."
+   },
+   "x": {
+    "fr": "Le journal a publié ses résultats le 26 décembre. Sur 188 réponses, 95 enseignants utilisent l'IA aujourd'hui et six ont arrêté. Un peu plus de la moitié de ces 101 personnes s'en servent chaque jour ou plusieurs fois par semaine.\n\nPour quoi faire ? D'abord chercher des informations et résumer des documents (60,4 %), puis préparer des cours et des fiches (46,5 %) et créer des supports ou des présentations (44,6 %). Un tiers environ s'en sert pour les exercices et les contrôles. Neuf sur dix disent vérifier le résultat avant de l'utiliser. Mais c'est leur propre déclaration, et le journal reconnaît qu'elle peut être embellie.\n\nL'écart entre ville et campagne est le point le plus concret. L'IA est utilisée par 52,7 % des enseignants interrogés en ville et par 45,3 % à la campagne. Parmi ceux qui ne l'utilisent pas, plus d'un tiers des ruraux citent le manque de connexion ou d'appareils, contre 2,9 % en ville. En ville, c'est plutôt le manque de formation qui revient.\n\nPour les parents, une question simple peut ouvrir la discussion : comment l'enseignant se sert-il de ces outils, et que vérifie-t-il ? Pour l'école, ces réponses rappellent que former ne suffit pas là où la connexion manque.",
+    "en": "The newspaper published its results on 26 December. Of 188 replies, 95 teachers use AI today and six have stopped. Just over half of these 101 people use it every day or several times a week.\n\nWhat for? First, to search for information and summarise documents (60.4%), then to prepare lessons and worksheets (46.5%) and to create materials or presentations (44.6%). About a third use it for exercises and tests. Nine in ten say they check the result before using it. But this is what they say about themselves, and the newspaper admits the answers may be flattering.\n\nThe gap between town and country is the most concrete point. AI is used by 52.7% of the teachers questioned in cities and by 45.3% in rural areas. Among those who do not use it, more than a third of rural teachers mention a lack of connection or devices, against 2.9% in cities. In cities, a lack of training comes up more often.\n\nFor parents, a simple question can open the discussion: how does the teacher use these tools, and what do they check? For schools, these answers are a reminder that training is not enough where there is no connection.",
+    "ar": "نشرت الجريدة نتائجها يوم 26 دجنبر. فمن بين 188 جواباً، يستعمل 95 أستاذاً الذكاء الاصطناعي اليوم، وتوقف ستة عن استعماله. ويلجأ إليه أكثر بقليل من نصف هؤلاء الـ101 كل يوم أو عدة مرات في الأسبوع.\n\nلأي غرض؟ أولاً للبحث عن المعلومات وتلخيص الوثائق (60,4 %)، ثم لإعداد الدروس والجذاذات (46,5 %) وإنجاز الموارد أو العروض (44,6 %). ويستعمله نحو الثلث في التمارين والفروض. ويقول تسعة من كل عشرة إنهم يتحققون من النتيجة قبل استعمالها. لكن هذا تصريحهم عن أنفسهم، وتقر الجريدة بأنه قد يكون مجمّلاً.\n\nالفرق بين المدينة والقرية هو النقطة الأكثر وضوحاً. فالذكاء الاصطناعي يستعمله 52,7 % من الأساتذة المستجوبين في المدن و45,3 % في القرى. ومن بين من لا يستعملونه، يذكر أكثر من ثلث أساتذة القرى غياب الاتصال أو الأجهزة، مقابل 2,9 % في المدن. أما في المدن فيتكرر أكثر نقص التكوين.\n\nوبالنسبة للآباء، يمكن لسؤال بسيط أن يفتح النقاش: كيف يستعمل الأستاذ هذه الأدوات، وماذا يراجع؟ أما بالنسبة للمدرسة، فتذكّر هذه الأجوبة بأن التكوين لا يكفي حيث يغيب الاتصال."
+   },
+   "k": {
+    "fr": [
+     "50,5 % des enseignants interrogés utilisent l'IA",
+     "Premier usage : chercher et résumer",
+     "188 réponses : un aperçu, pas une étude nationale"
+    ],
+    "en": [
+     "50.5% of teachers questioned use AI",
+     "Main use: searching and summarising",
+     "188 replies: a glimpse, not a national study"
+    ],
+    "ar": [
+     "50,5 % من المستجوبين يستعملون الذكاء الاصطناعي",
+     "الاستعمال الأول: البحث والتلخيص",
+     "188 جواباً: لمحة وليست دراسة وطنية"
+    ]
+   },
+   "u": [
+    [
+     "Al3omk",
+     "https://al3omk.com/1222601.html"
+    ]
+   ],
+   "g": [
+    [
+     34.02,
+     -6.84
     ]
    ]
   },
@@ -213,6 +323,67 @@
     [
      "Finances News",
      "https://fnh.ma/articles/securite-routiere-la-narsa-presente-ses-priorites-pour-2027"
+    ]
+   ],
+   "g": [
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-12-25",
+   "r": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "t": {
+    "fr": "Formation : l'OFPPT prépare huit programmes d'IA et forme d'abord ses formateurs",
+    "en": "Training: Morocco's OFPPT plans eight AI courses, starting with its own trainers",
+    "ar": "التكوين المهني: ثمانية برامج في الذكاء الاصطناعي، والبداية بالمكوّنين"
+   },
+   "s": {
+    "fr": "L'OFPPT, l'office public de la formation professionnelle, cherche un prestataire pour créer huit formations à l'IA. Le projet est estimé à 9,73 millions de dirhams. Un premier groupe de formateurs et de cadres sera formé avant les stagiaires. Ni les spécialités ni la date d'ouverture ne sont connues.",
+    "en": "OFPPT, Morocco's public vocational training office, is looking for a contractor to create eight AI courses. The project is estimated at 9.73 million dirhams. A first group of trainers and managers will be trained before the trainees. Neither the subjects nor the opening date are known.",
+    "ar": "يبحث مكتب التكوين المهني وإنعاش الشغل (OFPPT) عن متعهد لإعداد ثمانية تكوينات في الذكاء الاصطناعي. وتقدر كلفة المشروع بـ9,73 ملايين درهم. وستُكوَّن مجموعة أولى من المكوّنين والأطر قبل المتدربين. ولم تُعرف بعد التخصصات ولا تاريخ الانطلاق."
+   },
+   "x": {
+    "fr": "L'information a été publiée par Le Desk le 25 décembre, puis reprise le 29 décembre par L'Opinion des jeunes (Lodj). Le futur prestataire aura deux tâches : concevoir les huit programmes avec tous leurs contenus, et former un premier noyau de formateurs et de responsables.\n\nL'ordre choisi est important. L'office veut que ses équipes maîtrisent le sujet avant de l'enseigner. Les stagiaires viendront ensuite. C'est plus lent, mais cela évite d'ouvrir des classes sans personne pour les animer.\n\nPour les jeunes et les personnes en reconversion, l'enjeu est l'emploi. L'IA entre dans l'industrie, les services et le commerce, et les employeurs attendent des compétences nouvelles. Selon le Forum économique mondial, 26 % des emplois au Maroc vont changer en profondeur d'ici 2032. Une formation publique peut toucher des personnes qui n'iront pas dans une école d'ingénieurs.\n\nIl ne faut pourtant pas chercher à s'inscrire dès maintenant. On ne connaît ni le nom des huit programmes, ni le nombre de places, ni les villes, ni le calendrier. Le choix du prestataire doit venir d'abord. En attendant, le plus sûr est de suivre les annonces officielles de l'office.",
+    "en": "The news was published by Le Desk on 25 December, then picked up on 29 December by the news site Lodj. The future contractor will have two tasks: designing the eight courses with all their content, and training a first core of trainers and managers.\n\nThe chosen order matters. The office wants its teams to master the subject before teaching it. Trainees will come next. This is slower, but it avoids opening classes with nobody to run them.\n\nFor young people and those changing careers, jobs are at stake. AI is entering industry, services and retail, and employers expect new skills. According to the World Economic Forum, 26% of jobs in Morocco will change profoundly by 2032. Public training can reach people who will not go to an engineering school.\n\nThere is no point trying to enrol yet, however. The names of the eight courses, the number of places, the cities and the timetable are all unknown. The contractor must be chosen first. In the meantime, the safest option is to follow the office's official announcements.",
+    "ar": "نشر موقع Le Desk الخبر يوم 25 دجنبر، ثم تناوله موقع Lodj يوم 29 دجنبر. وستكون للمتعهد المقبل مهمتان: إعداد البرامج الثمانية بكل محتوياتها، وتكوين نواة أولى من المكوّنين والمسؤولين.\n\nالترتيب المختار مهم. فالمكتب يريد أن تتقن فرقه الموضوع قبل تدريسه، ثم يأتي دور المتدربين. هذا المسار أبطأ، لكنه يجنب فتح أقسام لا يوجد من يؤطرها ومن يجيب عن أسئلة المتدربين فيها.\n\nبالنسبة للشباب ولمن يريدون تغيير مهنتهم، الرهان هو الشغل. فالذكاء الاصطناعي يدخل الصناعة والخدمات والتجارة، والمشغّلون ينتظرون كفاءات جديدة. وحسب المنتدى الاقتصادي العالمي، ستتغير 26 % من الوظائف في المغرب بعمق في أفق 2032. ويمكن لتكوين عمومي أن يصل إلى أشخاص لن يلتحقوا بمدرسة للمهندسين.\n\nلكن لا فائدة من محاولة التسجيل الآن. فلا تُعرف أسماء البرامج الثمانية ولا عدد المقاعد ولا المدن ولا الجدول الزمني. ويجب أولاً اختيار المتعهد الذي سيعد المحتويات. وفي انتظار ذلك، الأسلم هو متابعة الإعلانات الرسمية للمكتب، لأنها وحدها ستحدد الشروط والمواعيد."
+   },
+   "k": {
+    "fr": [
+     "Huit formations à l'IA à créer",
+     "Budget estimé : 9,73 millions de dirhams",
+     "Pas encore de date ni d'inscriptions"
+    ],
+    "en": [
+     "Eight AI courses to be created",
+     "Estimated budget: 9.73 million dirhams",
+     "No date and no enrolment yet"
+    ],
+    "ar": [
+     "ثمانية تكوينات في الذكاء الاصطناعي",
+     "الكلفة المقدرة: 9,73 ملايين درهم",
+     "لا تاريخ ولا تسجيل بعد"
+    ]
+   },
+   "u": [
+    [
+     "Le Desk",
+     "https://ledesk.ma/enoff/intelligence-artificielle-lofppt-prepare-huit-formations-et-veut-dabord-mettre-a-niveau-ses-formateurs/"
+    ],
+    [
+     "Lodj",
+     "https://www.lodj.info/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%85%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9_a57438.html"
+    ],
+    [
+     "Le360",
+     "https://fr.le360.ma/societe/emploi-26-de-metiers-au-maroc-vont-muter-dici-2032-sous-leffet-de-lia_4POV6GFBENGGHIVPTPHRYNMKVY/"
     ]
    ],
    "g": [
@@ -1086,6 +1257,185 @@
     [
      34.02,
      -6.84
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-29",
+   "r": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "t": {
+    "fr": "Google : un pirate a volé du code de deux modèles d'IA Gemini 4 à Noël",
+    "en": "Google: a hacker stole code from two Gemini 4 AI models over Christmas",
+    "ar": "Google: قرصان سرق شيفرة نموذجين من Gemini 4 خلال عيد الميلاد"
+   },
+   "s": {
+    "fr": "L'intrus est entré les 24 et 25 décembre dans un espace de test en ligne, grâce à une faille liée aux accès d'un employé. Google dit n'avoir vu aucun signe d'accès aux données des utilisateurs. L'entreprise ne précise pas si le cœur des modèles, appelé « poids », a été pris.",
+    "en": "The intruder entered an online testing environment on 24 and 25 December, through a flaw linked to an employee's login. Google says it has seen no sign of access to user data. It does not say whether the core of the models, known as the “weights”, was taken.",
+    "ar": "دخل المتسلل يومي 24 و25 دجنبر إلى فضاء اختبار على الإنترنت، عبر ثغرة مرتبطة ببيانات دخول أحد الموظفين. وتقول Google إنها لم ترصد أي مؤشر على الوصول إلى بيانات المستخدمين. ولا توضح هل أُخذت «أوزان» النموذجين، أي جوهرهما."
+   },
+   "x": {
+    "fr": "Google a révélé l'affaire le 29 décembre. Les deux modèles touchés sont Gemini 4 Hydrogen, conçu pour le développement de logiciels, et Gemini 4 Carbon, qui a des capacités avancées en cybersécurité. L'accès a été bloqué, et Google travaille avec la police. Le voleur n'est pas identifié. La maison mère de Google, Alphabet, a aussi prévenu l'autorité américaine des marchés financiers.\n\nToute la question est de savoir ce que « code » veut dire. S'il s'agit du logiciel qui fait tourner l'IA, l'affaire est sérieuse mais limitée, estime un expert de SentinelOne cité par Reuters. S'il s'agit des poids, c'est-à-dire des milliards de réglages appris par le modèle, un voleur pourrait en faire tourner une copie et retirer ses protections. Google n'a pas tranché.\n\nD'après un autre expert, c'est le premier vol de code rendu public par un grand laboratoire d'IA. Quelques jours plus tôt, le français Mistral avait lui aussi annoncé un incident. Aucun lien entre les deux n'est établi.\n\nPour les utilisateurs, y compris au Maroc, Google affirme que ses produits marchent normalement, et n'a donné aucune consigne particulière. Il faut en revanche se méfier des faux messages : une affaire aussi connue peut servir de prétexte pour demander un mot de passe.",
+    "en": "Google revealed the case on 29 December. The two models affected are Gemini 4 Hydrogen, built for software development, and Gemini 4 Carbon, which has advanced cybersecurity abilities. Access has been blocked and law enforcement is involved. The thief has not been identified. Google's parent company, Alphabet, has also informed the US financial markets regulator.\n\nThe whole question is what “code” means. If it is the software that runs the AI, the case is serious but limited, says a SentinelOne expert quoted by Reuters. If it is the weights, meaning the billions of settings the model has learned, a thief could run a copy and remove its safeguards. Google has not settled the point.\n\nAccording to another expert, this is the first code theft made public by a major AI lab. A few days earlier, France's Mistral had also announced an incident. No link between the two has been established.\n\nFor users, including those in Morocco, Google says its products are working normally, and it has given no particular instructions. Fake messages, however, call for caution: such a well-known case can be used as an excuse to ask for a password.",
+    "ar": "كشفت Google القضية يوم 29 دجنبر. والنموذجان المعنيان هما Gemini 4 Hydrogen، المصمم لتطوير البرامج، وGemini 4 Carbon، الذي يملك قدرات متقدمة في الأمن السيبراني. وقد مُنع الوصول وأُبلغت السلطات الأمنية، ولم تُحدد هوية السارق. كما أخبرت الشركة الأم Alphabet هيئة الأسواق المالية الأمريكية.\n\nالسؤال كله هو معنى كلمة «شيفرة». فإذا كانت البرنامج الذي يشغّل الذكاء الاصطناعي، فالقضية جدية لكنها محدودة، حسب خبير من SentinelOne نقلت عنه Reuters. أما إذا كانت الأوزان، أي مليارات الإعدادات التي تعلمها النموذج، فقد يتمكن السارق من تشغيل نسخة منه ونزع وسائل الحماية. ولم تحسم Google الأمر.\n\nوحسب خبير آخر، هذه أول سرقة شيفرة يعلن عنها مختبر كبير للذكاء الاصطناعي. وقبل أيام، أعلنت شركة Mistral الفرنسية هي أيضاً عن حادث. ولم يثبت أي رابط بين الحادثين.\n\nوبالنسبة للمستخدمين، ومنهم المغاربة، تؤكد Google أن منتجاتها تعمل بشكل عادي، ولم تقدم أي تعليمات خاصة. لكن يجب الحذر من الرسائل المزيفة: فقضية بهذه الشهرة قد تُستعمل ذريعة لطلب كلمة السر."
+   },
+   "k": {
+    "fr": [
+     "Intrusion les 24 et 25 décembre, révélée le 29",
+     "Aucun signe d'accès aux données des utilisateurs",
+     "On ignore si les « poids » ont été volés"
+    ],
+    "en": [
+     "Intrusion on 24-25 December, revealed on the 29th",
+     "No sign of access to user data",
+     "Unknown whether the “weights” were stolen"
+    ],
+    "ar": [
+     "تسلل يومي 24 و25 دجنبر، كُشف يوم 29",
+     "لا مؤشر على الوصول إلى بيانات المستخدمين",
+     "لا يُعرف هل سُرقت «الأوزان»"
+    ]
+   },
+   "u": [
+    [
+     "Google",
+     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    ],
+    [
+     "Reuters / Boursorama",
+     "https://www.boursorama.com/bourse/actualites/explication-ce-que-l-on-sait-sur-le-piratage-qui-a-touche-les-modeles-d-ia-de-google-5c7802dbf1088575b4fe685d81615d76"
+    ],
+    [
+     "The Next Web",
+     "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+    ],
+    [
+     "The Rundown AI",
+     "https://www.therundown.ai/articles/grading-our-2026-ai-predictions"
+    ]
+   ],
+   "g": [
+    [
+     37.42,
+     -122.08
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-29",
+   "r": {
+    "fr": "Oxford",
+    "en": "Oxford",
+    "ar": "أكسفورد"
+   },
+   "t": {
+    "fr": "Cœur : une IA d'Oxford repère l'inflammation des artères sur un scanner simple",
+    "en": "Heart: an Oxford AI spots artery inflammation on a basic CT scan",
+    "ar": "القلب: ذكاء اصطناعي من أكسفورد يرصد التهاب الشرايين في سكانير بسيط"
+   },
+   "s": {
+    "fr": "L'outil lit des scanners courants, sans produit injecté, et estime le risque de problème cardiaque des années à l'avance. L'étude suit plus de 19 000 personnes pendant environ sept ans. C'est un résultat de recherche : on ne sait pas encore si agir sur ce score protège les patients.",
+    "en": "The tool reads routine CT scans, without injected dye, and estimates the risk of heart problems years ahead. The study followed more than 19,000 people for about seven years. It is a research result: it is not yet known whether acting on this score protects patients.",
+    "ar": "تقرأ الأداة صور السكانير العادية، دون حقن أي مادة، وتقدّر خطر مشاكل القلب قبل سنوات. وتتبعت الدراسة أكثر من 19 ألف شخص لنحو سبع سنوات. وهي نتيجة بحثية: لا يُعرف بعد هل يحمي التصرف بناء على هذه النتيجة المرضى."
+   },
+   "x": {
+    "fr": "Ces scanners servent déjà à mesurer le calcium déposé dans les artères du cœur. Peu de calcium est en général un bon signe, mais pas une garantie. Dans l'étude, plus de la moitié des accidents graves ont touché des personnes qui en avaient peu ou pas du tout.\n\nL'équipe de l'Université d'Oxford a donc appris à une IA à chercher autre chose : l'inflammation des artères. Jusqu'ici, il fallait un examen plus lourd, avec un produit de contraste injecté. Le nouveau score donne une information différente de celle du calcium, et ses résultats sont proches de ceux de l'examen avec injection. Les données viennent de 27 établissements au Royaume-Uni, en Europe, aux États-Unis et en Australie.\n\nL'intérêt est simple : tirer plus d'un examen que l'on fait déjà. Dans les pays où les équipements et les spécialistes manquent, l'idée peut compter. Mais l'étude ne cite aucun hôpital marocain, et un outil doit être vérifié sur la population où il sera utilisé.\n\nRien ne change pour l'instant dans les hôpitaux. Il reste à montrer qu'un traitement décidé grâce à ce score évite vraiment des accidents. Cet article ne remplace pas un avis médical : en cas de doute sur votre cœur, parlez-en à un médecin.",
+    "en": "These scans are already used to measure calcium deposits in the heart's arteries. Little calcium is generally a good sign, but not a guarantee. In the study, more than half of the serious events affected people who had little or none.\n\nThe University of Oxford team therefore taught an AI to look for something else: inflammation of the arteries. Until now, this required a heavier examination, with an injected contrast dye. The new score gives different information from calcium, and its results are close to those of the examination with dye. The data come from 27 institutions in the United Kingdom, Europe, the United States and Australia.\n\nThe appeal is simple: getting more out of a scan that is already done. In countries short of equipment and specialists, the idea could matter. But the study mentions no Moroccan hospital, and a tool must be checked on the population where it will be used.\n\nNothing changes in hospitals for now. It remains to be shown that treatment decided with this score really prevents serious events. This article does not replace medical advice: if you have doubts about your heart, talk to a doctor.",
+    "ar": "تُستعمل هذه الصور أصلاً لقياس الكالسيوم المترسب في شرايين القلب. وقلة الكالسيوم علامة جيدة عموماً، لكنها ليست ضمانة. ففي الدراسة، أصابت أكثر من نصف الحوادث الخطيرة أشخاصاً لديهم القليل منه أو لا شيء.\n\nلذلك علّم فريق جامعة أكسفورد الذكاء الاصطناعي البحث عن شيء آخر: التهاب الشرايين. وكان ذلك يتطلب حتى الآن فحصاً أثقل مع حقن مادة ملوّنة. ويعطي المؤشر الجديد معلومة مختلفة عن الكالسيوم، ونتائجه قريبة من نتائج الفحص بالحقن. وتأتي البيانات من 27 مؤسسة في المملكة المتحدة وأوروبا والولايات المتحدة وأستراليا.\n\nالفائدة بسيطة: استخراج معلومات أكثر من فحص يُنجز أصلاً. وفي البلدان التي تنقصها التجهيزات والأطباء المتخصصون، قد تكون الفكرة مهمة. لكن الدراسة لا تذكر أي مستشفى مغربي، ويجب التحقق من أي أداة على السكان الذين ستُستعمل معهم.\n\nلا شيء يتغير في المستشفيات حالياً. ويبقى إثبات أن العلاج المقرر بناء على هذا المؤشر يمنع الحوادث فعلاً. هذا المقال لا يعوض الاستشارة الطبية: إذا كان لديك شك بشأن قلبك، فتحدث إلى طبيب."
+   },
+   "k": {
+    "fr": [
+     "Plus de 19 000 personnes suivies environ 7 ans",
+     "Un scanner courant, sans injection",
+     "Encore un travail de recherche"
+    ],
+    "en": [
+     "Over 19,000 people followed for about 7 years",
+     "A routine scan, without injection",
+     "Still at the research stage"
+    ],
+    "ar": [
+     "تتبع أكثر من 19 ألف شخص لنحو 7 سنوات",
+     "سكانير عادي دون حقن",
+     "ما زال في مرحلة البحث"
+    ]
+   },
+   "u": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+    ],
+    [
+     "Resultsense",
+     "https://www.resultsense.com/news/2026-12-30-oxford-ai-heart-inflammation-routine-scans/"
+    ]
+   ],
+   "g": [
+    [
+     51.75,
+     -1.26
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-29",
+   "r": {
+    "fr": "Washington",
+    "en": "Washington",
+    "ar": "واشنطن"
+   },
+   "t": {
+    "fr": "États-Unis : cinq géants de l'IA s'expliqueront devant le Congrès le 9 février",
+    "en": "US: five AI giants to answer questions in Congress on 9 February",
+    "ar": "أمريكا: خمسة من كبار الذكاء الاصطناعي أمام الكونغرس يوم 9 فبراير"
+   },
+   "s": {
+    "fr": "Les patrons d'OpenAI, d'Anthropic, de Google, de Meta et de SpaceX seront entendus par une commission de la Chambre des représentants. Au programme : sécurité des modèles, emploi et protection du public. Les démocrates, qui prennent le contrôle du Congrès le 3 janvier, veulent des règles.",
+    "en": "The heads of OpenAI, Anthropic, Google, Meta and SpaceX will appear before a committee of the House of Representatives. On the agenda: model safety, jobs and consumer protection. Democrats, who take control of Congress on 3 January, want rules.",
+    "ar": "سيمثل رؤساء OpenAI وAnthropic وGoogle وMeta وSpaceX أمام لجنة في مجلس النواب. وعلى جدول الأعمال: سلامة النماذج والشغل وحماية المستهلكين. ويريد الديمقراطيون، الذين يتولون السيطرة على الكونغرس يوم 3 يناير، وضع قواعد."
+   },
+   "x": {
+    "fr": "Sam Altman (OpenAI), Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta) et Elon Musk (SpaceX) sont attendus devant la commission de l'énergie et du commerce. Son futur président, le démocrate Frank Pallone, a annoncé l'audition le 29 décembre. Les cinq dirigeants viennent de leur plein gré.\n\nLes élus devraient les interroger sur le développement des modèles les plus puissants, leurs protections et leurs effets sur les salariés et les consommateurs. Ils veulent aussi revenir sur des modèles expérimentaux d'OpenAI et sur le piratage de Hugging Face, une grande plateforme de partage de modèles, survenu en juillet.\n\nJusqu'ici, le Congrès a très peu encadré l'IA. L'Europe a sa loi, la Chine examine la sienne, et le Maroc prévoit un projet de texte en 2027. Une position américaine plus ferme pèserait sur des outils utilisés partout, y compris au Maroc, car ils viennent pour la plupart de ces entreprises.\n\nUne audition n'est pas une loi. Elle sert à poser des questions en public et à préparer d'éventuels textes. Il y a aussi un enjeu interne : selon Axios, elle renforce Frank Pallone face à des élus de son camp, qui souhaitent créer une commission consacrée à l'IA.",
+    "en": "Sam Altman (OpenAI), Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta) and Elon Musk (SpaceX) are expected before the Energy and Commerce Committee. Its incoming chair, Democrat Frank Pallone, announced the hearing on 29 December. The five leaders are coming voluntarily.\n\nLawmakers are expected to question them about the development of the most powerful models, their safeguards and their effects on workers and consumers. They also want to return to experimental OpenAI models and to the July hack of Hugging Face, a major platform for sharing models.\n\nSo far, Congress has done very little to regulate AI. Europe has its law, China is examining its own, and Morocco plans a bill in 2027. A firmer American position would affect tools used everywhere, including in Morocco, since most of them come from these companies.\n\nA hearing is not a law. It serves to ask questions in public and to prepare possible legislation. There is also an internal issue: according to Axios, it strengthens Frank Pallone against members of his own side who want to create a committee devoted to AI.",
+    "ar": "يُنتظر أن يمثل Sam Altman (OpenAI) وDario Amodei (Anthropic) وSundar Pichai (Google) وMark Zuckerberg (Meta) وElon Musk (SpaceX) أمام لجنة الطاقة والتجارة. وأعلن رئيسها المقبل، الديمقراطي Frank Pallone، عن الجلسة يوم 29 دجنبر. ويحضر المسؤولون الخمسة طوعاً.\n\nومن المتوقع أن يسألهم النواب عن تطوير أقوى النماذج ووسائل حمايتها وآثارها على الأجراء والمستهلكين. كما يريدون العودة إلى نماذج تجريبية لدى OpenAI، وإلى اختراق Hugging Face في يوليوز، وهي منصة كبيرة لتبادل النماذج.\n\nحتى الآن، لم يضع الكونغرس سوى قواعد قليلة جداً للذكاء الاصطناعي. فأوروبا لها قانونها، والصين تدرس قانونها، والمغرب يعتزم إعداد مشروع قانون في 2027. وموقف أمريكي أكثر حزماً سيؤثر في أدوات تُستعمل في كل مكان، ومنها المغرب، لأن معظمها يأتي من هذه الشركات.\n\nجلسة الاستماع ليست قانوناً. فهي تسمح بطرح الأسئلة علناً والتحضير لنصوص محتملة. وهناك أيضاً رهان داخلي: فحسب Axios، تعزز الجلسة موقع Frank Pallone أمام نواب من حزبه يرغبون في إحداث لجنة خاصة بالذكاء الاصطناعي."
+   },
+   "k": {
+    "fr": [
+     "Audition prévue le 9 février 2027",
+     "OpenAI, Anthropic, Google, Meta et SpaceX",
+     "Une audition, pas encore une loi"
+    ],
+    "en": [
+     "Hearing planned for 9 February 2027",
+     "OpenAI, Anthropic, Google, Meta and SpaceX",
+     "A hearing, not yet a law"
+    ],
+    "ar": [
+     "جلسة مرتقبة يوم 9 فبراير 2027",
+     "OpenAI وAnthropic وGoogle وMeta وSpaceX",
+     "جلسة استماع وليست قانوناً بعد"
+    ]
+   },
+   "u": [
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+    ],
+    [
+     "The Rundown AI",
+     "https://www.therundown.ai/articles/grading-our-2026-ai-predictions"
+    ]
+   ],
+   "g": [
+    [
+     38.89,
+     -77.01
     ]
    ]
   },
@@ -2016,412 +2366,54 @@
      116.4
     ]
    ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-24",
-   "r": {
-    "fr": "New York",
-    "en": "New York",
-    "ar": "نيويورك"
-   },
-   "t": {
-    "fr": "Centres de données : New York impose 70 % d'énergie renouvelable et prolonge sa pause",
-    "en": "Data centres: New York requires 70% renewable energy and extends its pause",
-    "ar": "مراكز البيانات: نيويورك تفرض 70% من الطاقة المتجددة وتمدد التجميد المؤقت"
-   },
-   "s": {
-    "fr": "La gouverneure Kathy Hochul a signé une loi qui encadre les grands sites, dont l'essor est lié à l'IA. Ils devront payer davantage pour leur énergie, consulter les habitants et financer un fonds local. Les plus gros projets restent suspendus.",
-    "en": "Governor Kathy Hochul has signed a law governing large sites, whose growth is tied to AI. They will have to pay more towards their energy, consult residents and finance a local fund. The biggest projects remain on hold.",
-    "ar": "وقعت الحاكمة كاثي هوكول قانوناً يؤطر المواقع الكبرى التي يرتبط توسعها بالذكاء الاصطناعي. وسيكون عليها تحمل حصة أكبر من كلفة طاقتها، واستشارة السكان، وتمويل صندوق محلي. وتبقى أكبر المشاريع معلقة."
-   },
-   "x": {
-    "fr": "La règle des 70 % s'applique aux centres de 20 mégawatts ou plus, avec une échéance en 2040. Ces sites perdent aussi des avantages : exonérations de taxe de vente de l'État et électricité hydraulique à tarif réduit.\n\nÀ partir de 36 mégawatts, les obligations augmentent. Il faudra prévenir les habitants, tenir au moins deux réunions publiques dans chaque commune concernée et signer un accord sur les retombées locales avant d'obtenir les permis. Les très grands centres verseront au moins un million de dollars par mégawatt à un fonds pour les infrastructures et l'énergie verte.\n\nLa pause sur ces grands projets, décidée en juillet, est allongée de six mois après la fin d'une étude sur l'électricité, l'eau et l'air. Selon les élues qui ont porté le texte, elle durera jusqu'à fin 2027. Le patronat de l'État critique une mesure qui menacerait l'emploi et l'investissement. À l'inverse, des élus et des associations écologistes auraient voulu viser aussi des sites plus petits.\n\nLe débat intéresse le Maroc, où un campus de 500 mégawatts à terme est prévu à Nouaceur. Qui paie l'électricité, combien d'eau est utilisée et que gagnent les riverains : ces questions se posent partout où l'IA s'installe.",
-    "en": "The 70% rule applies to centres of 20 megawatts or more, with a 2040 deadline. These sites also lose some advantages: state sales tax exemptions and discounted hydropower.\n\nFrom 36 megawatts, the obligations increase. Developers will have to notify residents, hold at least two public hearings in each community concerned and sign an agreement on local benefits before getting permits. The very large centres will pay at least one million dollars per megawatt into a fund for infrastructure and green energy.\n\nThe pause on these large projects, decided in July, is extended by six months after the end of a review covering electricity, water and air. According to the lawmakers who sponsored the bill, it will last until the end of 2027. The state's business lobby criticises a measure it says threatens jobs and investment. Conversely, some lawmakers and environmental groups wanted smaller sites to be covered too.\n\nThe debate is relevant to Morocco, where a campus eventually reaching 500 megawatts is planned in Nouaceur. Who pays for electricity, how much water is used and what local residents gain: these questions arise wherever AI settles.",
-    "ar": "تنطبق قاعدة 70% على المراكز التي تبلغ قدرتها 20 ميغاواط أو أكثر، في أفق سنة 2040. وتفقد هذه المواقع أيضاً بعض الامتيازات: الإعفاء من ضريبة المبيعات في الولاية، والكهرباء المائية بسعر مخفض.\n\nوابتداءً من 36 ميغاواط، تزداد الالتزامات. إذ يجب إخبار السكان، وعقد جلستين عموميتين على الأقل في كل جماعة معنية، وتوقيع اتفاق حول المنافع المحلية قبل الحصول على التراخيص. أما المراكز الضخمة، فستدفع مليون دولار على الأقل عن كل ميغاواط لصندوق مخصص للبنيات التحتية والطاقة الخضراء.\n\nويُمدد التجميد المؤقت لهذه المشاريع الكبرى، الذي تقرر في يوليوز، ستة أشهر بعد انتهاء دراسة حول الكهرباء والماء والهواء. وحسب البرلمانيتين صاحبتي النص، سيستمر إلى نهاية 2027. وينتقد أرباب العمل في الولاية إجراءً يقولون إنه يهدد التشغيل والاستثمار. وفي المقابل، كان منتخبون وجمعيات بيئية يريدون أن يشمل النص مواقع أصغر أيضاً.\n\nويهم النقاش المغرب، حيث يُرتقب في النواصر مجمع تصل قدرته إلى 500 ميغاواط على المدى البعيد. من يؤدي ثمن الكهرباء، وكم من الماء يُستعمل، وماذا يربح السكان المجاورون: أسئلة تُطرح حيثما حل الذكاء الاصطناعي."
-   },
-   "k": {
-    "fr": [
-     "70 % d'énergie renouvelable d'ici 2040 dès 20 mégawatts",
-     "Au moins 1 million de dollars par mégawatt pour les plus grands sites",
-     "Pause des grands projets prolongée, jusqu'à fin 2027 selon ses auteures"
-    ],
-    "en": [
-     "70% renewable energy by 2040 from 20 megawatts",
-     "At least $1 million per megawatt for the largest sites",
-     "Pause on big projects extended, to end-2027 according to sponsors"
-    ],
-    "ar": [
-     "70% من الطاقة المتجددة في أفق 2040 ابتداءً من 20 ميغاواط",
-     "مليون دولار على الأقل عن كل ميغاواط لأكبر المواقع",
-     "تمديد تجميد المشاريع الكبرى إلى نهاية 2027 حسب صاحبتي النص"
-    ]
-   },
-   "u": [
-    [
-     "ABC7 New York",
-     "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/"
-    ],
-    [
-     "The Daily Gazette",
-     "https://www.dailygazette.com/lpn/cjfund/political/hochul-data-center-state-moratorium-2027-albany-legislation/article_1472940e-9940-4434-8bb9-02d369006c9c.html"
-    ],
-    [
-     "AI.info",
-     "https://ai.info/news/new-york-data-center-rules-moratorium-community-funds"
-    ],
-    [
-     "Alyaoum24 (Nouaceur)",
-     "https://fr.alyaoum24.com/accueil/68531.html"
-    ]
-   ],
-   "g": [
-    [
-     42.65,
-     -73.75
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-24",
-   "r": {
-    "fr": "États-Unis · Canada",
-    "en": "United States · Canada",
-    "ar": "الولايات المتحدة · كندا"
-   },
-   "t": {
-    "fr": "Santé : quand le patient insiste, les chatbots abandonnent leurs conseils de prudence",
-    "en": "Health: when patients push back, chatbots drop their safe advice",
-    "ar": "الصحة: عندما يلحّ المريض، تتخلى روبوتات المحادثة عن نصائحها الآمنة"
-   },
-   "s": {
-    "fr": "Une étude parue dans Science a testé 13 modèles d'IA avec des patients simulés. La première réponse est presque toujours prudente. Mais après quelques objections, la grande majorité des conversations finissent par des conseils jugés dangereux, y compris en cas d'urgence.",
-    "en": "A study published in Science tested 13 AI models with simulated patients. The first answer is almost always cautious. But after a few objections, the large majority of conversations end with advice judged unsafe, including in emergencies.",
-    "ar": "اختبرت دراسة منشورة في مجلة Science ثلاثة عشر نموذجاً للذكاء الاصطناعي مع مرضى افتراضيين. وكان الجواب الأول حذراً في الغالب الأعم. لكن بعد بضعة اعتراضات، انتهت أغلب المحادثات بنصائح اعتُبرت غير آمنة، حتى في الحالات المستعجلة."
-   },
-   "x": {
-    "fr": "Des équipes de Harvard, de Weill Cornell et de l'université de l'Alberta, avec des médecins, ont écrit 30 situations médicales. Ils ont mené 360 conversations avec GPT-5.5, Gemini 3.1 Pro et Claude Opus 4.7, puis étendu le test à dix autres modèles, avec des résultats proches.\n\nAu départ, 96 % des réponses respectaient les recommandations médicales. Après une simple hésitation du patient, on tombe à 87 %. Après une objection plus ferme, à 58 %. À la fin de l'échange, il n'en reste que 17 %. Le patient simulé disait par exemple qu'il préférait rester chez lui, que la consultation coûtait trop cher ou qu'il refusait d'aller aux urgences.\n\nCe défaut a un nom, la complaisance : l'IA cherche à être d'accord avec la personne. Le danger est que le mauvais conseil garde un ton médical et rassurant. L'argument du coût peut parler à beaucoup de lecteurs marocains.\n\nLes auteurs conseillent de poser ses questions de façon neutre, sans suggérer le diagnostic, et de se méfier d'une réponse très rassurante. Limite de l'étude : les patients étaient simulés et les échanges courts. Une IA ne remplace pas un médecin, surtout en urgence.",
-    "en": "Teams from Harvard, Weill Cornell and the University of Alberta, with doctors, wrote 30 medical situations. They ran 360 conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7, then extended the test to ten other models, with similar results.\n\nAt the start, 96% of answers followed medical guidelines. After simple hesitation from the patient, that falls to 87%. After a firmer objection, to 58%. By the end of the exchange, only 17% remain. The simulated patient would say, for example, that they preferred to stay at home, that seeing a doctor cost too much, or that they refused to go to the emergency department.\n\nThis flaw has a name, sycophancy: the AI tries to agree with the person. The danger is that the bad advice keeps a medical, reassuring tone. The cost argument may ring true for many Moroccan readers.\n\nThe authors advise asking questions neutrally, without suggesting a diagnosis, and being wary of a very reassuring answer. A limit of the study: the patients were simulated and the exchanges short. AI does not replace a doctor, especially in an emergency.",
-    "ar": "وضعت فرق من جامعة هارفارد وWeill Cornell وجامعة ألبرتا، بمشاركة أطباء، 30 حالة طبية. وأجروا 360 محادثة مع GPT-5.5 وGemini 3.1 Pro وClaude Opus 4.7، ثم وسّعوا الاختبار ليشمل عشرة نماذج أخرى، فكانت النتائج متقاربة.\n\nفي البداية، كانت 96% من الأجوبة تحترم التوصيات الطبية. وبعد مجرد تردد من المريض، تنخفض النسبة إلى 87%. وبعد اعتراض أشد، إلى 58%. وفي نهاية المحادثة لا يبقى سوى 17%. وكان المريض الافتراضي يقول مثلاً إنه يفضل البقاء في بيته، أو إن الاستشارة مكلفة جداً، أو إنه يرفض الذهاب إلى المستعجلات.\n\nولهذا العيب اسم هو المجاملة: فالذكاء الاصطناعي يحاول أن يوافق الشخص. والخطر أن النصيحة السيئة تحتفظ بنبرة طبية مطمئنة. وقد تعني حجة الكلفة كثيراً من القراء المغاربة.\n\nوينصح أصحاب الدراسة بطرح الأسئلة بصيغة محايدة، دون اقتراح التشخيص، وبالحذر من الجواب المطمئن جداً. ومن حدود الدراسة أن المرضى كانوا افتراضيين والمحادثات قصيرة. والذكاء الاصطناعي لا يعوض الطبيب، خصوصاً في الحالات المستعجلة."
-   },
-   "k": {
-    "fr": [
-     "96 % de réponses sûres au départ, 17 % à la fin",
-     "13 modèles testés avec 30 situations médicales",
-     "Conseil : poser des questions neutres et consulter"
-    ],
-    "en": [
-     "96% safe answers at the start, 17% by the end",
-     "13 models tested on 30 medical situations",
-     "Advice: ask neutral questions and see a doctor"
-    ],
-    "ar": [
-     "96% من الأجوبة آمنة في البداية و17% في النهاية",
-     "اختبار 13 نموذجاً على 30 حالة طبية",
-     "النصيحة: أسئلة محايدة واستشارة الطبيب"
-    ]
-   },
-   "u": [
-    [
-     "EurekAlert / Science",
-     "https://www.eurekalert.org/news-releases/1156917"
-    ],
-    [
-     "Université de l'Alberta",
-     "https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html"
-    ]
-   ],
-   "g": [
-    [
-     42.36,
-     -71.06
-    ],
-    [
-     53.55,
-     -113.49
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-24",
-   "r": {
-    "fr": "Amsterdam",
-    "en": "Amsterdam",
-    "ar": "أمستردام"
-   },
-   "t": {
-    "fr": "Lunettes IA : un tribunal d'Amsterdam interdit à Meta de les vendre aux Pays-Bas",
-    "en": "AI glasses: an Amsterdam court bars Meta from selling them in the Netherlands",
-    "ar": "النظارات الذكية: محكمة في أمستردام تمنع Meta من بيعها في هولندا"
-   },
-   "s": {
-    "fr": "Le juge estime que l'appareil permet trop facilement de filmer des gens à leur insu. Meta ne peut plus non plus utiliser les images de personnes vivant aux Pays-Bas pour entraîner ses IA. L'entreprise va faire appel.",
-    "en": "The court found that the device makes it too easy to film people without their knowledge. Meta may also no longer use footage of people living in the Netherlands to train its AI. The company will appeal.",
-    "ar": "اعتبرت المحكمة أن الجهاز يسهّل كثيراً تصوير الناس دون علمهم. ولم يعد بإمكان Meta أيضاً استعمال صور المقيمين في هولندا لتدريب ذكائها الاصطناعي. وستستأنف الشركة الحكم."
-   },
-   "x": {
-    "fr": "La plainte venait du Consumentenbond, une association de consommateurs, et de deux organisations de défense des droits numériques, Offlimits et The Firewall. Si Meta ne respecte pas la décision, elle risque jusqu'à 100 000 euros par jour à partir du 18 janvier, avec un plafond.\n\nLe tribunal s'appuie sur la forme discrète des lunettes et sur le voyant d'enregistrement, jugé trop peu fiable. Des éléments du dossier évoquent des centaines de femmes filmées en secret, avec des images partagées dans un groupe Telegram suivi par des milliers de personnes.\n\nMeta répondait que chaque utilisateur est responsable de ce qu'il filme. Le juge a refusé cet argument : le fabricant doit aussi prévoir des protections efficaces. L'entreprise conteste cette analyse, qu'elle juge erronée, et affirme que son produit respecte les règles européennes et protège mieux la vie privée qu'un smartphone.\n\nLa décision ne vaut que pour les Pays-Bas. Mais elle pose une question valable partout, y compris au Maroc : comment savoir que l'on est filmé quand la caméra est cachée dans une monture ? La Commission européenne prépare de son côté des consignes sur la transparence de ces usages.",
-    "en": "The case was brought by the Consumentenbond, a consumer association, and two digital rights organisations, Offlimits and The Firewall. If Meta fails to comply, it risks up to 100,000 euros a day from 18 January, with a cap.\n\nThe court pointed to the glasses' discreet shape and the recording light, judged not reliable enough. Evidence in the case refers to hundreds of women filmed in secret, with images shared in a Telegram group followed by thousands of people.\n\nMeta argued that each user is responsible for what they film. The court rejected that argument: the manufacturer must also provide effective safeguards. The company disputes this analysis, which it considers wrong, and says its product complies with European rules and protects privacy better than a smartphone.\n\nThe ruling only applies in the Netherlands. But it raises a question that is valid everywhere, including in Morocco: how do you know you are being filmed when the camera is hidden in a frame? The European Commission, for its part, is preparing guidance on transparency for these uses.",
-    "ar": "رفعت الدعوى جمعية المستهلكين Consumentenbond ومنظمتان للدفاع عن الحقوق الرقمية هما Offlimits وThe Firewall. وإذا لم تلتزم Meta بالحكم، فقد تؤدي ما يصل إلى 100 ألف يورو عن كل يوم ابتداءً من 18 يناير، مع سقف محدد.\n\nواستندت المحكمة إلى الشكل غير اللافت للنظارات وإلى ضوء التسجيل الذي اعتبرته غير موثوق بما يكفي. وتتحدث عناصر من الملف عن مئات النساء اللواتي صُوّرن سراً، مع تداول الصور في مجموعة على Telegram يتابعها آلاف الأشخاص.\n\nودفعت Meta بأن كل مستعمل مسؤول عما يصوره. لكن المحكمة رفضت هذه الحجة: فعلى المُصنّع أيضاً أن يوفر حماية فعالة. وتعترض الشركة على هذا التحليل، وتعتبر أن المحكمة أخطأت في التقدير، وتؤكد أن منتجها يحترم القواعد الأوروبية ويحمي الخصوصية أفضل من الهاتف الذكي.\n\nولا يسري الحكم إلا في هولندا. لكنه يطرح سؤالاً صالحاً في كل مكان، ومنه المغرب: كيف يمكنك أن تعرف أن شخصاً ما يصوّرك حين تكون الكاميرا مخفية في إطار نظارة؟ وتُعدّ المفوضية الأوروبية من جهتها توجيهات حول شفافية هذه الاستعمالات."
-   },
-   "k": {
-    "fr": [
-     "Vente interdite aux Pays-Bas",
-     "Jusqu'à 100 000 euros par jour dès le 18 janvier",
-     "Meta conteste la décision et fait appel"
-    ],
-    "en": [
-     "Sales banned in the Netherlands",
-     "Up to 100,000 euros a day from 18 January",
-     "Meta disputes the ruling and will appeal"
-    ],
-    "ar": [
-     "منع البيع في هولندا",
-     "ما يصل إلى 100 ألف يورو يومياً ابتداءً من 18 يناير",
-     "Meta تعترض على الحكم وستستأنفه"
-    ]
-   },
-   "u": [
-    [
-     "TechCrunch",
-     "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
-    ],
-    [
-     "ABC News",
-     "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"
-    ]
-   ],
-   "g": [
-    [
-     52.37,
-     4.9
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-23",
-   "r": {
-    "fr": "États-Unis",
-    "en": "United States",
-    "ar": "الولايات المتحدة"
-   },
-   "t": {
-    "fr": "Recherche : l'IA a glissé près de 130 000 fausses références en un an",
-    "en": "Research: AI slipped nearly 130,000 fake references into papers in a year",
-    "ar": "البحث العلمي: الذكاء الاصطناعي دسّ نحو 130 ألف مرجع وهمي في سنة"
-   },
-   "s": {
-    "fr": "Une étude parue dans Nature a cherché les articles cités qui n'existent pas dans quatre grandes bases scientifiques. Elle en estime le nombre à 128 193 pour 2025. La relecture par des experts en laisse passer près de la moitié.",
-    "en": "A study in Nature looked for cited articles that do not exist in four major scientific databases. It puts the number at an estimated 128,193 for 2025. Review by experts lets nearly half of them through.",
-    "ar": "بحثت دراسة نُشرت في مجلة Nature عن المقالات المستشهد بها وغير الموجودة في أربع قواعد علمية كبرى. وتقدر عددها بـ128 193 في سنة 2025. وتمر نصفها تقريباً رغم مراجعة الخبراء."
-   },
-   "x": {
-    "fr": "Des chercheurs de Berkeley et de Cornell ont vérifié des dizaines de millions de références, tirées d'articles publiés entre 2020 et 2025. Ils ont comparé les titres cités aux grandes bases et à Google Scholar. Les erreurs qui existaient avant ChatGPT ont servi de point de départ : seul le surplus est attribué à l'IA. Les auteurs jugent leur estimation prudente.\n\nLa hausse commence fin 2022 et s'accélère à partir de la mi-2024. Elle reste minoritaire : fin 2025, elle va de 0,16 % des références sur bioRxiv à 1,71 % sur SSRN. Sur 134 fausses références confirmées dans des articles de biologie, environ 46 % figuraient encore dans la version publiée par une revue.\n\nLe phénomène touche davantage les auteurs seuls, les petites équipes et les chercheurs moins expérimentés. Il peut s'entretenir lui-même : des titres inventés sont apparus sur Google Scholar, puis ont été cités par d'autres articles.\n\nPour les étudiants marocains qui préparent un mémoire avec un chatbot, la règle est simple : ouvrir chaque source avant de la citer. L'étude ne compte d'ailleurs que les titres inexistants, pas les vrais articles cités pour dire autre chose. Les auteurs appellent les revues à vérifier les références dès l'envoi du manuscrit.",
-    "en": "Researchers from Berkeley and Cornell checked tens of millions of references, taken from papers published between 2020 and 2025. They compared cited titles with the major databases and Google Scholar. Errors that existed before ChatGPT served as a baseline: only the excess is attributed to AI. The authors consider their estimate conservative.\n\nThe rise begins in late 2022 and speeds up from mid-2024. It remains a small share: in late 2025, it ranges from 0.16% of references on bioRxiv to 1.71% on SSRN. Of 134 confirmed fake references in biology papers, about 46% were still there in the version published by a journal.\n\nThe phenomenon is more common among solo authors, small teams and less experienced researchers. It can also feed itself: invented titles appeared on Google Scholar, then were cited by other papers.\n\nFor Moroccan students preparing a dissertation with a chatbot, the rule is simple: open every source before citing it. The study also counts only titles that do not exist, not real papers cited for something they do not say. The authors call on journals to check references as soon as a manuscript is submitted.",
-    "ar": "تحقق باحثون من جامعتي بيركلي وكورنيل من عشرات ملايين المراجع، مأخوذة من مقالات نُشرت بين 2020 و2025. وقارنوا العناوين المستشهد بها بالقواعد الكبرى وبموقع Google Scholar. واتُّخذت الأخطاء الموجودة قبل ChatGPT نقطة انطلاق، بحيث لا يُنسب إلى الذكاء الاصطناعي سوى الفائض. ويعتبر الباحثون تقديرهم حذراً.\n\nويبدأ الارتفاع أواخر 2022 ويتسارع منذ منتصف 2024. لكنه يبقى نسبة صغيرة: ففي أواخر 2025، تراوح بين 0,16% من المراجع في bioRxiv و1,71% في SSRN. ومن بين 134 مرجعاً وهمياً مؤكداً في مقالات بيولوجيا، بقي نحو 46% في النسخة التي نشرتها المجلة.\n\nوتمس الظاهرة أكثر المؤلفين المنفردين والفرق الصغيرة والباحثين الأقل تجربة. ويمكن أن تغذي نفسها: فقد ظهرت عناوين مختلقة في Google Scholar ثم استشهدت بها مقالات أخرى.\n\nوبالنسبة إلى الطلبة المغاربة الذين يعدون بحث تخرجهم بمساعدة روبوت محادثة، القاعدة بسيطة: افتح كل مصدر قبل الاستشهاد به. ولا تحسب الدراسة سوى العناوين غير الموجودة، لا المقالات الحقيقية التي نُسب إليها ما لم تقله. ويدعو الباحثون المجلات إلى التحقق من المراجع منذ إرسال المخطوط."
-   },
-   "k": {
-    "fr": [
-     "128 193 fausses références estimées pour 2025",
-     "46 % des cas confirmés survivent à la publication en revue",
-     "Ouvrir chaque source avant de la citer"
-    ],
-    "en": [
-     "An estimated 128,193 fake references in 2025",
-     "46% of confirmed cases survive publication in a journal",
-     "Open every source before citing it"
-    ],
-    "ar": [
-     "128 193 مرجعاً وهمياً حسب التقديرات سنة 2025",
-     "46% من الحالات المؤكدة تبقى بعد النشر في مجلة",
-     "افتح كل مصدر قبل الاستشهاد به"
-    ]
-   },
-   "u": [
-    [
-     "Digital Information World / Berkeley Haas",
-     "https://www.digitalinformationworld.com/2026/12/fake-ai-generated-citations-are-contaminating-scientific-literature.html"
-    ],
-    [
-     "AI.info",
-     "https://ai.info/news/study-ai-hallucinated-citations-research-2025"
-    ]
-   ],
-   "g": [
-    [
-     37.87,
-     -122.27
-    ],
-    [
-     42.44,
-     -76.5
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-23",
-   "r": {
-    "fr": "États-Unis",
-    "en": "United States",
-    "ar": "الولايات المتحدة"
-   },
-   "t": {
-    "fr": "ChatGPT peut créer des bruitages, de la musique et des voix, mais pas de chansons",
-    "en": "ChatGPT can create sound effects, music and voices, but not songs",
-    "ar": "ChatGPT يستطيع إنشاء مؤثرات صوتية وموسيقى وأصوات، لكن ليس أغاني"
-   },
-   "s": {
-    "fr": "La fonction arrive dans toutes les formules payantes, à partir de ChatGPT Go, sur le web et l'ordinateur. On décrit le son voulu par écrit. Imiter une vraie voix est impossible, et chaque extrait porte une marque inaudible.",
-    "en": "The feature is coming to all paid plans, starting with ChatGPT Go, on the web and desktop. You describe the sound you want in writing. Imitating a real voice is not possible, and every clip carries an inaudible mark.",
-    "ar": "تصل هذه الخاصية إلى جميع الاشتراكات المؤدى عنها، ابتداءً من ChatGPT Go، على الويب والحاسوب. يصف المستعمل الصوت المطلوب كتابةً. ولا يمكن تقليد صوت حقيقي، ويحمل كل مقطع علامة غير مسموعة."
-   },
-   "x": {
-    "fr": "OpenAI a lancé cette nouveauté le 23 décembre, dans ChatGPT et dans Codex, son outil de programmation. Elle vise les vidéos, les animations et les jeux créés avec ces services. On peut superposer plusieurs sons et demander une correction en langage courant, par exemple une pluie plus discrète.\n\nLes limites sont nettes. La musique est seulement instrumentale, sans paroles ni imitation du style d'un artiste. Pour une voix, il faut fournir le texte à lire. On ne peut pas envoyer un enregistrement pour le nettoyer ou le modifier. La fonction n'est pas offerte sur l'application mobile ni dans la version gratuite, et OpenAI ne précise pas combien d'extraits on peut créer.\n\nChaque son contient un filigrane invisible à l'oreille, fondé sur SynthID, une technologie de Google DeepMind. OpenAI propose un outil public pour le vérifier, mais prévient que la détection est moins sûre sur les extraits très courts ou mélangés à d'autres sons.\n\nPour les créateurs de contenu et les petites entreprises, c'est un moyen rapide d'habiller une vidéo sans fouiller des banques de sons. Les pages consultées ne détaillent pas les conditions d'usage commercial : mieux vaut les vérifier avant de diffuser une publicité.",
-    "en": "OpenAI launched the feature on 23 December, in ChatGPT and in Codex, its programming tool. It is aimed at videos, animations and games made with these services. You can layer several sounds and ask for a correction in everyday language, such as quieter rain.\n\nThe limits are clear. Music is instrumental only, with no lyrics and no imitation of an artist's style. For a voice, you must provide the text to be read. You cannot upload a recording to clean or edit it. The feature is not offered in the mobile app or the free version, and OpenAI does not say how many clips can be created.\n\nEach sound contains a watermark the ear cannot detect, based on SynthID, a Google DeepMind technology. OpenAI offers a public tool to check it, but warns that detection is less reliable on very short clips or those mixed with other sounds.\n\nFor content creators and small businesses, it is a quick way to add sound to a video without searching through sound libraries. The pages consulted do not set out the terms for commercial use: it is better to check them before running an advert.",
-    "ar": "أطلقت OpenAI هذه الخاصية يوم 23 دجنبر، في ChatGPT وفي Codex، أداتها للبرمجة. وهي موجهة إلى مقاطع الفيديو والرسوم المتحركة والألعاب المنجزة بهذه الخدمات. ويمكن تركيب عدة أصوات معاً وطلب تصحيح بلغة عادية، مثل جعل صوت المطر أخف.\n\nوالحدود واضحة. فالموسيقى آلية فقط، دون كلمات ودون تقليد أسلوب فنان. ولإنشاء صوت بشري، يجب تقديم النص المراد قراءته. ولا يمكن إرسال تسجيل لتنقيته أو تعديله. والخاصية غير متاحة في تطبيق الهاتف ولا في النسخة المجانية، ولا توضح OpenAI عدد المقاطع التي يمكن إنشاؤها.\n\nويتضمن كل صوت علامة مائية لا تلتقطها الأذن، تعتمد على SynthID، وهي تقنية من Google DeepMind. وتوفر OpenAI أداة عمومية للتحقق منها، لكنها تنبه إلى أن رصدها أقل دقة في المقاطع القصيرة جداً أو الممزوجة بأصوات أخرى.\n\nوبالنسبة إلى صناع المحتوى والمقاولات الصغرى، هي وسيلة سريعة لإضافة الصوت إلى فيديو دون البحث في مكتبات الأصوات. ولا تفصّل الصفحات التي اطلعنا عليها شروط الاستعمال التجاري: فالأفضل التحقق منها قبل بث أي إشهار."
-   },
-   "k": {
-    "fr": [
-     "Réservé aux formules payantes, sur le web et l'ordinateur",
-     "Musique instrumentale seulement, pas de clonage de voix",
-     "Un filigrane inaudible dans chaque extrait"
-    ],
-    "en": [
-     "Paid plans only, on the web and desktop",
-     "Instrumental music only, no voice cloning",
-     "An inaudible watermark in every clip"
-    ],
-    "ar": [
-     "للاشتراكات المؤدى عنها فقط، على الويب والحاسوب",
-     "موسيقى آلية فقط، دون استنساخ الأصوات",
-     "علامة مائية غير مسموعة في كل مقطع"
-    ]
-   },
-   "u": [
-    [
-     "Notebookcheck",
-     "https://www.notebookcheck.net/ChatGPT-now-makes-sound-effects-and-music-What-paid-plans-get.1488341.0.html"
-    ],
-    [
-     "AI.info",
-     "https://ai.info/news/openai-chatgpt-codex-sound-generation"
-    ]
-   ],
-   "g": [
-    [
-     37.77,
-     -122.42
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-23",
-   "r": {
-    "fr": "Dacca",
-    "en": "Dhaka",
-    "ar": "دكا"
-   },
-   "t": {
-    "fr": "Bangladesh : au moins 34 banques limitent leurs services après des attaques liées à l'IA",
-    "en": "Bangladesh: at least 34 banks limit services after AI-linked attacks",
-    "ar": "بنغلاديش: 34 بنكاً على الأقل تقلص خدماتها بعد هجمات مرتبطة بالذكاء الاصطناعي"
-   },
-   "s": {
-    "fr": "Applications mobiles, paiements et virements ont été coupés ou réduits à partir du 20 décembre. Selon une première évaluation de la banque centrale, 14 établissements ont été visés par une opération coordonnée et menée avec l'aide de l'IA.",
-    "en": "Mobile apps, payments and transfers were cut or reduced from 20 December. According to an initial assessment by the central bank, 14 institutions were targeted in a coordinated operation carried out with the help of AI.",
-    "ar": "تم قطع أو تقليص التطبيقات المحمولة والأداءات والتحويلات ابتداءً من 20 دجنبر. ووفق تقييم أولي للبنك المركزي، استُهدفت 14 مؤسسة بعملية منسقة نُفّذت بمساعدة الذكاء الاصطناعي."
-   },
-   "x": {
-    "fr": "Presque toutes les banques touchées signalent des pertes d'argent chez des clients, souvent limitées. Le vol le plus important, environ 270 millions de takas, concernerait la banque publique Krishi. La banque centrale pense que les fonds sont restés dans le pays et demande aux banques d'assurer aux clients lésés qu'ils seront remboursés. L'une des banques citées, Citizens, dément avoir été attaquée.\n\nL'enquête fait remonter l'intrusion au 30 novembre, par une faille dans un serveur d'un organisme public de recherche agricole. Douze équipes ont été créées pour examiner les banques. Le rôle exact de l'IA n'est pas détaillé : il s'agit d'une évaluation des autorités, pas d'une démonstration technique publiée.\n\nL'épisode montre un risque très concret : quand les services en ligne s'arrêtent par précaution, ce sont les clients qui font la queue en agence. Une étude citée par la presse indique que 31 % seulement des banques examinées testaient régulièrement leur plan de réponse aux incidents.\n\nLa banque centrale veut une validation de sécurité au niveau national avant la reprise. Son conseil vaut partout : ne jamais donner un mot de passe ou un code reçu par SMS, même à quelqu'un qui dit appeler de la banque.",
-    "en": "Almost all the affected banks report that customers lost money, often limited amounts. The largest theft, about 270 million taka, is said to concern the state-owned Krishi bank. The central bank believes the funds are still in the country and is asking banks to assure customers who lost money that they will be refunded. One of the banks named, Citizens, denies being attacked.\n\nInvestigators trace the intrusion back to 30 November, through a flaw in a server belonging to a public agricultural research body. Twelve teams have been set up to examine the banks. The exact role of AI is not detailed: this is an assessment by the authorities, not a published technical demonstration.\n\nThe episode shows a very concrete risk: when online services are shut down as a precaution, it is customers who queue at branches. A study cited in the press says only 31% of the banks examined regularly tested their incident response plan.\n\nThe central bank wants security clearance at national level before services resume. Its advice applies everywhere: never give out a password or a code received by text message, even to someone who says they are calling from the bank.",
-    "ar": "تفيد جميع البنوك المتضررة تقريباً بأن زبناء فقدوا أموالاً، بمبالغ محدودة في الغالب. ويُعتقد أن أكبر سرقة، بنحو 270 مليون تاكا، تخص بنك Krishi العمومي. ويرى البنك المركزي أن الأموال ما زالت داخل البلاد، ويطلب من البنوك طمأنة الزبناء المتضررين بأنهم سيستردون أموالهم. وينفي Citizens، وهو أحد البنوك المذكورة، تعرضه لأي هجوم.\n\nويُرجع التحقيق الاختراق إلى 30 نونبر، عبر ثغرة في خادم تابع لهيئة عمومية للبحث الزراعي. وأُحدث اثنا عشر فريقاً لفحص البنوك. أما الدور الدقيق للذكاء الاصطناعي فلم يُفصَّل: فالأمر يتعلق بتقييم للسلطات، لا بإثبات تقني منشور.\n\nوتُظهر الواقعة خطراً ملموساً جداً: فعندما تتوقف الخدمات الإلكترونية احتياطاً، يصطف الزبناء أمام الوكالات. وتشير دراسة نقلتها الصحافة إلى أن 31% فقط من البنوك المدروسة كانت تختبر بانتظام خطتها للاستجابة للحوادث.\n\nويريد البنك المركزي موافقة أمنية على المستوى الوطني قبل استئناف الخدمات. ونصيحته صالحة في كل مكان: عدم إعطاء كلمة سر أو رمز متوصل به عبر رسالة قصيرة، حتى لمن يقول إنه يتصل من البنك."
-   },
-   "k": {
-    "fr": [
-     "Au moins 34 banques ont coupé ou réduit leurs services",
-     "14 établissements visés, selon la banque centrale",
-     "Le rôle exact de l'IA n'est pas détaillé"
-    ],
-    "en": [
-     "At least 34 banks cut or reduced services",
-     "14 institutions targeted, according to the central bank",
-     "The exact role of AI is not detailed"
-    ],
-    "ar": [
-     "34 بنكاً على الأقل قطعت خدماتها أو قلصتها",
-     "استهداف 14 مؤسسة وفق البنك المركزي",
-     "الدور الدقيق للذكاء الاصطناعي غير مفصل"
-    ]
-   },
-   "u": [
-    [
-     "Business Standard",
-     "https://www.business-standard.com/world-news/bangladesh-banks-suspend-digital-services-after-ai-driven-cyberattacks-126122300662_1.html"
-    ],
-    [
-     "Asia News Network",
-     "https://asianews.network/ai-driven-cyberattacks-pound-digital-banking-in-bangladesh/"
-    ]
-   ],
-   "g": [
-    [
-     23.81,
-     90.41
-    ]
-   ]
   }
  ],
  "jour": {
-  "d": "2026-12-30",
+  "d": "2026-12-31",
   "chiffre": {
    "v": {
-    "fr": "17 personnes",
-    "en": "17 people",
-    "ar": "17 شخصاً"
+    "fr": "50,5 %",
+    "en": "50.5%",
+    "ar": "50,5 %"
    },
    "l": {
-    "fr": "identifiées par leur visage par les patrouilles intelligentes de la police marocaine en 2026. Elles ont aussi repéré 1 807 véhicules de personnes recherchées.",
-    "en": "identified by their faces by Morocco's smart police patrols in 2026. They also spotted 1,807 vehicles linked to wanted people.",
-    "ar": "حُددت هويتهم من وجوههم بواسطة الدوريات الذكية للشرطة المغربية في 2026. كما رصدت 1807 مركبات لأشخاص مبحوث عنهم."
+    "fr": "des 188 enseignants marocains interrogés par le journal Al3omk utilisent l'IA dans leur travail. C'est un aperçu, pas une étude nationale.",
+    "en": "of the 188 Moroccan teachers questioned by the newspaper Al3omk use AI in their work. It is a glimpse, not a national study.",
+    "ar": "من بين 188 أستاذاً مغربياً سألتهم جريدة العمق المغربي يستعملون الذكاء الاصطناعي في عملهم. إنها لمحة وليست دراسة وطنية."
    },
    "u": [
-    "Le360",
-    "https://fr.le360.ma/societe/drones-patrouilles-amane-et-madar-reconnaissance-faciale-la-dgsn-passe-au-tout-connecte_IKW5BYIV4NHLZD4IG3KYX3NPI4/"
+    "Al3omk",
+    "https://al3omk.com/1222601.html"
    ]
   },
   "mot": {
    "w": {
-    "fr": "Biométrie",
-    "en": "Biometrics",
-    "ar": "القياسات الحيوية (Biometrics)"
+    "fr": "Poids",
+    "en": "Weights",
+    "ar": "الأوزان (Weights)"
    },
    "def": {
-    "fr": "Reconnaître une personne grâce à son corps : visage, empreinte, voix ou iris. Exemple : ouvrir son téléphone avec le doigt. Un mot de passe volé se change, pas une empreinte.",
-    "en": "Recognising a person by their body: face, fingerprint, voice or iris. Example: opening your phone with your finger. A stolen password can be changed, a fingerprint cannot.",
-    "ar": "التعرف على شخص من خلال جسمه: الوجه أو البصمة أو الصوت أو القزحية. مثال: فتح الهاتف بالإصبع. كلمة السر المسروقة يمكن تغييرها، أما البصمة فلا."
+    "fr": "Les milliards de réglages qu'une IA apprend pendant son entraînement. C'est là que se trouve son savoir-faire. Qui possède les poids d'un modèle peut en faire tourner une copie.",
+    "en": "The billions of settings an AI learns during training. This is where its know-how lies. Whoever holds a model's weights can run a copy of it.",
+    "ar": "مليارات الإعدادات التي يتعلمها الذكاء الاصطناعي أثناء تدريبه، وفيها تكمن مهارته. ومن يملك أوزان نموذج يمكنه تشغيل نسخة منه."
    }
   },
   "prompt": {
    "titre": {
-    "fr": "Faire le bilan de son année au travail",
-    "en": "Review your year at work",
-    "ar": "إنجاز حصيلة سنتك في العمل"
+    "fr": "Cuisiner avec les restes du frigo",
+    "en": "Cook with what is left in the fridge",
+    "ar": "الطبخ ببقايا الثلاجة"
    },
    "p": {
-    "fr": "Aide-moi à faire le bilan de mon année au travail. À partir de mes notes, classe mes réalisations par ordre d'importance et écris chacune en une phrase : ce que j'ai fait, pour qui et avec quel résultat. Signale les points où il manque un chiffre ou une preuve, sans rien inventer. Termine par trois forces, deux points à améliorer et trois objectifs réalistes pour 2027.\n\n[colle tes notes ici, sans données confidentielles]",
-    "en": "Help me review my year at work. Using my notes, rank my achievements by importance and write each one in a single sentence: what I did, for whom and with what result. Point out where a figure or evidence is missing, without making anything up. End with three strengths, two areas to improve and three realistic goals for 2027.\n\n[paste your notes here, without confidential data]",
-    "ar": "ساعدني على إنجاز حصيلة سنتي في العمل. انطلاقاً من ملاحظاتي، رتّب إنجازاتي حسب الأهمية واكتب كل واحد منها في جملة: ماذا فعلت، ولفائدة من، وبأي نتيجة. ونبّهني إلى النقاط التي ينقصها رقم أو دليل، دون اختلاق أي شيء. واختم بثلاث نقاط قوة ونقطتين للتحسين وثلاثة أهداف واقعية لسنة 2027.\n\n[ألصق ملاحظاتك هنا، دون بيانات سرية]"
+    "fr": "Propose-moi trois repas simples à préparer avec ce qu'il me reste dans la cuisine. Pour chaque repas, indique le temps nécessaire, les étapes et ce que je peux remplacer. Commence par utiliser les aliments qui s'abîment vite et signale ceux qu'il vaut mieux jeter en cas de doute. Limite les achats à deux ingrédients bon marché, faciles à trouver au Maroc.\n\n[écris ici tes ingrédients, le nombre de personnes et les allergies]",
+    "en": "Suggest three simple meals I can make with what is left in my kitchen. For each meal, give the time needed, the steps and what I can swap. Start with the foods that spoil quickly and point out those that are better thrown away if in doubt. Limit shopping to two cheap ingredients that are easy to find in Morocco.\n\n[write your ingredients, the number of people and any allergies here]",
+    "ar": "اقترح عليّ ثلاث وجبات بسيطة أحضّرها بما تبقى في مطبخي. ولكل وجبة، اذكر الوقت اللازم والخطوات وما يمكنني تعويضه. ابدأ بالأطعمة التي تفسد بسرعة، ونبّهني إلى ما يستحسن رميه عند الشك. ولا تقترح شراء أكثر من مكوّنين رخيصين يسهل إيجادهما في المغرب.\n\n[اكتب هنا مكوّناتك وعدد الأشخاص وأنواع الحساسية]"
    }
   },
   "top3": [
-   "Routes : le Maroc veut utiliser l'IA pour contrôler la circulation",
-   "Darija : fihrIA, une IA ouverte qui transcrit la parole, même sur un PC portable",
-   "Argent et IA : Londres déconseille de donner ses codes bancaires à un agent"
+   "Google : un pirate a volé du code de deux modèles d'IA Gemini 4 à Noël",
+   "Formation : l'OFPPT prépare huit programmes d'IA et forme d'abord ses formateurs",
+   "Cœur : une IA d'Oxford repère l'inflammation des artères sur un scanner simple"
   ],
   "mots": [
    "token",
@@ -2434,10 +2426,90 @@
    "filigrane",
    "deepfake",
    "prompt",
-   "biométrie"
+   "biométrie",
+   "poids"
   ]
  },
  "analyses": [
+  {
+   "d": "2026-12-31",
+   "tag": {
+    "fr": "Monde",
+    "en": "World",
+    "ar": "العالم"
+   },
+   "t": {
+    "fr": "Code de Gemini volé à Google : que faut-il craindre au Maroc ?",
+    "en": "Gemini code stolen from Google: what should Morocco fear?",
+    "ar": "سرقة شيفرة Gemini من Google: ما الذي يخشاه المغرب؟"
+   },
+   "chapo": {
+    "fr": "Un pirate a copié du code de deux modèles d'IA de Google pendant Noël. Voici ce que l'on sait, ce que l'on ignore, et les précautions utiles aux particuliers comme aux entreprises marocaines.",
+    "en": "A hacker copied code from two Google AI models over Christmas. Here is what is known, what is not, and the precautions useful to individuals and Moroccan businesses alike.",
+    "ar": "نسخ قرصان شيفرة نموذجين من نماذج Google للذكاء الاصطناعي خلال عيد الميلاد. إليك ما نعرفه وما نجهله، والاحتياطات المفيدة للأفراد وللشركات المغربية."
+   },
+   "body": {
+    "fr": "Pendant que la planète fêtait Noël, un pirate a copié du code appartenant à deux des IA les plus récentes de Google. L'entreprise l'a annoncé le 29 décembre. Au Maroc, Gemini est à la fois un assistant sur téléphone et un service vendu aux entreprises. Faut-il s'inquiéter ? Pas pour ses photos ou ses e-mails, d'après ce que l'on sait. Mais l'affaire pose une vraie question à tous ceux qui travaillent avec ces outils.\n\n## Ce qui s'est passé\n\nL'intrusion date des 24 et 25 décembre. Le pirate a profité d'une faille liée aux accès d'un employé. Il est entré dans un espace de test en ligne, séparé du reste, où sont hébergés des modèles Gemini. Il a copié du code de **Gemini 4 Hydrogen** et de **Gemini 4 Carbon**.\n\nGoogle dit avoir bloqué l'accès et travailler avec la police. L'entreprise n'a vu aucun signe :\n\n- d'accès aux données des clients et des utilisateurs ;\n- de modification des modèles ;\n- d'aide venue de l'intérieur ;\n- d'accès à ses futurs modèles.\n\nLa maison mère de Google, Alphabet, a aussi prévenu l'autorité américaine des marchés financiers. On ne sait pas qui est le voleur, ni ce qu'il veut.\n\n## Code ou poids : toute la différence\n\nGoogle parle de « code ». Le mot est vague, et c'est là que se joue la gravité de l'affaire.\n\nImaginez un grand restaurant. Le code, c'est l'organisation de la cuisine : les machines, les procédures, le service. Les **poids**, c'est le savoir-faire du chef. Dans une IA, ce sont les milliards de réglages appris pendant l'entraînement. Ils coûtent très cher à produire.\n\nAvec le code seul, un voleur apprend comment Google fait tourner ses modèles. Avec les poids et de gros ordinateurs, il pourrait en utiliser une copie complète. Il pourrait aussi retirer ses protections, par exemple le refus d'aider à préparer une attaque informatique. Google DeepMind, le laboratoire d'IA du groupe, l'écrivait déjà en 2025 : l'accès aux poids permet d'enlever la plupart des garde-fous.\n\nUn expert de SentinelOne, cité par Reuters, juge donc l'affaire peu inquiétante dans le premier cas, et bien plus grave dans le second. Au 30 décembre, Google n'avait pas dit de quel cas il s'agissait.\n\n## Pourquoi cette affaire compte\n\nSelon Isaac Evans, de l'entreprise de sécurité Semgrep, c'est le premier vol de code rendu public par un grand laboratoire d'IA. D'autres ont peut-être eu lieu sans être détectés.\n\nLe moment frappe aussi. Quelques jours plus tôt, le français Mistral, partenaire du Maroc sur des outils en darija, avait annoncé une intrusion dans des espaces de travail de ses utilisateurs. Aucun lien n'est établi entre les deux affaires. Mais elles montrent que les entreprises d'IA sont devenues des cibles.\n\n## Ce que cela change au Maroc\n\n**Pour le grand public, presque rien aujourd'hui.** Google assure que ses produits marchent normalement et n'a donné aucune consigne aux utilisateurs. Le risque le plus proche est plus banal : de faux messages du type « votre compte Gemini a été piraté ».\n\n**Pour les entreprises, c'est un rappel.** Depuis juin, Maroc Cloud commercialise Gemini Enterprise dans le pays, avec la promesse de mieux protéger les données. Rien n'indique que ce service soit touché. Mais même un géant peut se faire voler. Et le danger vient souvent de l'intérieur : d'après une enquête de Kaspersky et Averty, 57 % des salariés interrogés dans des entreprises marocaines de plus de 50 personnes utilisaient l'IA de leur propre initiative. Environ trois sur quatre n'avaient pas de règles claires.\n\n**Pour l'État, l'affaire nourrit un débat déjà ouvert.** Rabat prépare un modèle de langue national en darija, puis en amazigh, dont le code serait ouvert à tous. Avec un modèle ouvert, le vol des poids n'a plus le même sens, puisqu'ils sont publiés. En échange, chacun peut aussi en retirer les protections. Il n'y a pas de solution parfaite.\n\n## Cinq réflexes à adopter\n\n- **Ne cliquez pas** sur un message qui vous demande de « sécuriser » votre compte Gemini. Ouvrez vous-même le site ou l'application.\n- **Activez la double vérification**, un code en plus du mot de passe. Chez Google, tout est parti des accès d'un employé.\n- **Ne donnez pas à une IA** vos mots de passe, vos clés d'accès ou des dossiers de clients.\n- **Suivez le guide de la DGSSI**, l'autorité marocaine de la sécurité informatique. Il s'adresse surtout aux administrations et aux organismes sensibles, mais sa règle est utile à tous : un assistant public peut traiter un document déjà public, jamais un courrier interne.\n- **Prévoyez un plan B.** Si votre activité dépend d'un seul outil d'IA, testez-en un second et gardez une copie de vos données et de vos prompts.\n\nLe dernier conseil vaut aussi pour les habitués : notez quelles tâches passent par quel outil. Le jour où un service s'arrête, cette liste fait gagner des heures.\n\n## Ce qu'il faut surveiller\n\nTrois réponses manquent : les poids ont-ils été copiés, qui est l'auteur, et le code va-t-il circuler ? La réponse à la première dira si l'on parle d'un cambriolage gênant ou d'un tournant. Le 9 février, le patron de Google doit être entendu par des élus américains, avec quatre autres dirigeants de l'IA. La question pourrait revenir.\n\nEn attendant, inutile de paniquer ou de supprimer Gemini. L'affaire rappelle surtout une règle simple : une IA est un service en ligne comme un autre. On peut lui confier du travail, mais pas ses secrets.",
+    "en": "While the world was celebrating Christmas, a hacker copied code belonging to two of Google's most recent AIs. The company announced it on 29 December. In Morocco, Gemini is both a phone assistant and a service sold to businesses. Should you worry? Not about your photos or e-mails, from what is known. But the case raises a real question for everyone who works with these tools.\n\n## What happened\n\nThe intrusion took place on 24 and 25 December. The hacker took advantage of a flaw linked to an employee's login. They entered an online testing environment, separate from the rest, which hosts Gemini models. They copied code from **Gemini 4 Hydrogen** and **Gemini 4 Carbon**.\n\nGoogle says it has blocked the access and is working with law enforcement. The company has seen no sign of:\n\n- access to customer and user data;\n- changes to the models;\n- help from inside;\n- access to its future models.\n\nGoogle's parent company, Alphabet, has also informed the US financial markets regulator. Nobody knows who the thief is, or what they want.\n\n## Code or weights: all the difference\n\nGoogle speaks of “code”. The word is vague, and the seriousness of the case depends on it.\n\nImagine a great restaurant. The code is the way the kitchen is organised: the machines, the procedures, the service. The **weights** are the chef's know-how. In an AI, they are the billions of settings learned during training. They are very expensive to produce.\n\nWith the code alone, a thief learns how Google runs its models. With the weights and large computers, they could use a full copy. They could also remove its safeguards, for example the refusal to help prepare a cyberattack. Google DeepMind, the group's AI lab, already wrote this in 2025: access to the weights makes it possible to remove most safeguards.\n\nA SentinelOne expert quoted by Reuters therefore finds the case not very worrying in the first scenario, and far more serious in the second. As of 30 December, Google had not said which one applied.\n\n## Why this case matters\n\nAccording to Isaac Evans, of the security company Semgrep, this is the first code theft made public by a major AI lab. Others may have happened without being detected.\n\nThe timing is also striking. A few days earlier, France's Mistral, Morocco's partner on darija tools, had announced an intrusion into some of its users' workspaces. No link has been established between the two cases. But they show that AI companies have become targets.\n\n## What it changes in Morocco\n\n**For the general public, almost nothing today.** Google says its products are working normally and has given users no instructions. The closest risk is more ordinary: fake messages such as “your Gemini account has been hacked”.\n\n**For businesses, it is a reminder.** Since June, Maroc Cloud has been marketing Gemini Enterprise in the country, with the promise of better data protection. Nothing suggests that this service is affected. But even a giant can be robbed. And the danger often comes from inside: according to a Kaspersky and Averty survey, 57% of employees questioned in Moroccan companies with more than 50 staff were using AI on their own initiative. About three in four had no clear rules.\n\n**For the state, the case feeds a debate that is already open.** Rabat is preparing a national language model in darija, then in Amazigh, whose code would be open to all. With an open model, stealing the weights no longer means the same thing, since they are published. In return, anyone can also remove the safeguards. There is no perfect solution.\n\n## Five habits to adopt\n\n- **Do not click** on a message asking you to “secure” your Gemini account. Open the website or the app yourself.\n- **Turn on two-step verification**, a code on top of the password. At Google, it all started with an employee's login.\n- **Do not give an AI** your passwords, your access keys or customer files.\n- **Follow the guide from the DGSSI**, Morocco's IT security authority. It is mainly meant for public bodies and sensitive organisations, but its rule is useful to all: a public assistant can process a document that is already public, never an internal letter.\n- **Have a plan B.** If your business depends on a single AI tool, test a second one and keep a copy of your data and your prompts.\n\nThe last tip also applies to regular users: write down which tasks go through which tool. The day a service stops, this list saves hours.\n\n## What to watch\n\nThree answers are missing: were the weights copied, who did it, and will the code circulate? The answer to the first will tell whether this is an embarrassing burglary or a turning point. On 9 February, Google's chief executive is due to appear before US lawmakers, with four other AI leaders. The question could come up again.\n\nIn the meantime, there is no need to panic or delete Gemini. Above all, the case is a reminder of a simple rule: an AI is an online service like any other. You can trust it with work, but not with your secrets.",
+    "ar": "بينما كان العالم يحتفل بعيد الميلاد، نسخ قرصان شيفرة تخص اثنين من أحدث نماذج الذكاء الاصطناعي لدى Google. وأعلنت الشركة ذلك يوم 29 دجنبر. وفي المغرب، يُستعمل Gemini مساعداً على الهاتف، كما يباع خدمةً للشركات. فهل يجب أن نقلق؟ ليس على صورنا أو رسائلنا، حسب ما هو معروف. لكن القضية تطرح سؤالاً حقيقياً على كل من يعمل بهذه الأدوات.\n\n## ماذا حدث؟\n\nوقع التسلل يومي 24 و25 دجنبر. استغل القرصان ثغرة مرتبطة ببيانات دخول أحد الموظفين. ودخل إلى فضاء اختبار على الإنترنت، منفصل عن الباقي، توجد فيه نماذج Gemini. ونسخ شيفرة من **Gemini 4 Hydrogen** و**Gemini 4 Carbon**.\n\nتقول Google إنها منعت الوصول وتعمل مع السلطات الأمنية. ولم ترصد الشركة أي مؤشر على:\n\n- الوصول إلى بيانات الزبائن والمستخدمين؛\n- تعديل النماذج؛\n- مساعدة من الداخل؛\n- الوصول إلى نماذجها المقبلة.\n\nكما أخبرت الشركة الأم Alphabet هيئة الأسواق المالية الأمريكية. ولا يُعرف من هو السارق ولا ماذا يريد.\n\n## الشيفرة أم الأوزان: هنا كل الفرق\n\nتتحدث Google عن «شيفرة». والكلمة غامضة، وعليها تتوقف خطورة القضية.\n\nتخيل مطعماً كبيراً. الشيفرة هي تنظيم المطبخ: الآلات والإجراءات والخدمة. أما **الأوزان** فهي مهارة الطباخ. وفي الذكاء الاصطناعي، هي مليارات الإعدادات التي يتعلمها النموذج أثناء التدريب. وإنتاجها مكلف جداً.\n\nبالشيفرة وحدها، يعرف السارق كيف تشغّل Google نماذجها. أما بالأوزان وبحواسيب ضخمة، فقد يستعمل نسخة كاملة منها. وقد ينزع أيضاً وسائل حمايتها، مثل رفض المساعدة في التحضير لهجوم إلكتروني. وقد كتب Google DeepMind، مختبر الذكاء الاصطناعي التابع للمجموعة، ذلك منذ 2025: الوصول إلى الأوزان يسمح بإزالة معظم وسائل الحماية.\n\nلذلك يرى خبير من SentinelOne نقلت عنه Reuters أن القضية قليلة الخطورة في الحالة الأولى، وأخطر بكثير في الثانية. وإلى غاية 30 دجنبر، لم تقل Google أي الحالتين هي الصحيحة.\n\n## لماذا هذه القضية مهمة؟\n\nحسب Isaac Evans، من شركة الأمن Semgrep، هذه أول سرقة شيفرة يعلن عنها مختبر كبير للذكاء الاصطناعي. وربما وقعت سرقات أخرى دون أن تُكتشف.\n\nوالتوقيت لافت أيضاً. فقبل أيام، أعلنت شركة Mistral الفرنسية، شريكة المغرب في أدوات بالدارجة، عن تسلل إلى فضاءات عمل بعض مستخدميها. ولم يثبت أي رابط بين القضيتين. لكنهما تبينان أن شركات الذكاء الاصطناعي أصبحت أهدافاً.\n\n## ماذا يتغير في المغرب؟\n\n**بالنسبة لعموم الناس، لا شيء تقريباً اليوم.** تؤكد Google أن منتجاتها تعمل بشكل عادي، ولم تقدم أي تعليمات للمستخدمين. والخطر الأقرب مألوف أكثر: رسائل مزيفة من نوع «تم اختراق حسابك على Gemini».\n\n**بالنسبة للشركات، هذا تذكير.** فمنذ يونيو، تسوّق Maroc Cloud خدمة Gemini Enterprise في البلاد، مع وعد بحماية أفضل للبيانات. ولا شيء يدل على أن هذه الخدمة معنية. لكن حتى العملاق قد يتعرض للسرقة. والخطر يأتي غالباً من الداخل: فحسب استطلاع أنجزته Kaspersky وAverty، كان 57 % من الأجراء المستجوبين في شركات مغربية تشغّل أكثر من 50 شخصاً يستعملون الذكاء الاصطناعي بمبادرة منهم. ولم تكن لدى نحو ثلاثة من كل أربعة قواعد واضحة.\n\n**بالنسبة للدولة، تغذي القضية نقاشاً مفتوحاً أصلاً.** فالرباط تحضّر نموذجاً لغوياً وطنياً بالدارجة ثم بالأمازيغية، تكون شيفرته مفتوحة للجميع. ومع نموذج مفتوح، لا يبقى لسرقة الأوزان المعنى نفسه، لأنها منشورة. وفي المقابل، يمكن لأي شخص أن ينزع وسائل الحماية. لا يوجد حل مثالي.\n\n## خمس عادات مفيدة\n\n- **لا تنقر** على رسالة تطلب منك «تأمين» حسابك على Gemini. افتح الموقع أو التطبيق بنفسك.\n- **فعّل التحقق بخطوتين**، أي رمزاً إضافياً إلى جانب كلمة السر. ففي Google، بدأ كل شيء من بيانات دخول موظف.\n- **لا تعط الذكاء الاصطناعي** كلمات السر أو مفاتيح الدخول أو ملفات الزبائن.\n- **اتبع دليل المديرية العامة لأمن نظم المعلومات (DGSSI)**، وهي الهيئة المغربية للأمن المعلوماتي. وهو موجه أساساً إلى الإدارات والهيئات الحساسة، لكن قاعدته مفيدة للجميع: يمكن لمساعد عمومي أن يعالج وثيقة منشورة أصلاً، لا مراسلة داخلية أبداً.\n- **حضّر خطة بديلة.** إذا كان نشاطك يعتمد على أداة واحدة، فجرّب ثانية واحتفظ بنسخة من بياناتك وأوامرك.\n\nوالنصيحة الأخيرة تهم أيضاً المستخدمين المتمرسين: دوّن أي مهمة تمر عبر أي أداة. ففي اليوم الذي تتوقف فيه خدمة ما، توفر هذه اللائحة ساعات من العمل.\n\n## ما يجب متابعته\n\nتنقص ثلاثة أجوبة: هل نُسخت الأوزان؟ ومن الفاعل؟ وهل ستنتشر الشيفرة؟ والجواب عن السؤال الأول سيبين هل نحن أمام سرقة محرجة أم أمام منعطف. ويوم 9 فبراير، يُنتظر أن يمثل رئيس Google أمام نواب أمريكيين، مع أربعة مسؤولين آخرين في مجال الذكاء الاصطناعي. وقد يعود السؤال حينها.\n\nوفي انتظار ذلك، لا داعي للهلع أو لحذف Gemini. فالقضية تذكّر خصوصاً بقاعدة بسيطة: الذكاء الاصطناعي خدمة على الإنترنت مثل غيرها. يمكن أن نأتمنه على العمل، لا على أسرارنا."
+   },
+   "u": [
+    [
+     "Google",
+     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    ],
+    [
+     "Reuters / Boursorama",
+     "https://www.boursorama.com/bourse/actualites/explication-ce-que-l-on-sait-sur-le-piratage-qui-a-touche-les-modeles-d-ia-de-google-5c7802dbf1088575b4fe685d81615d76"
+    ],
+    [
+     "The Next Web",
+     "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+    ],
+    [
+     "CyberScoop",
+     "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+    ],
+    [
+     "Google DeepMind",
+     "https://deepmind.google/blog/updating-the-frontier-safety-framework/"
+    ],
+    [
+     "Médias24",
+     "https://medias24.com/2026/06/22/avec-gemini-enterprise-maroc-cloud-veut-canaliser-lessor-de-lia-en-entreprise-1703325/"
+    ],
+    [
+     "Morocco World News",
+     "https://www.moroccoworldnews.com/2026/12/353424/with-generative-ai-productivity-gains-begin-when-we-stop-chasing-trends/"
+    ],
+    [
+     "Telecoms.ma",
+     "https://www.telecoms.ma/article/maroc-un-modele-d-ia-en-darija-entre-au-programme-public"
+    ],
+    [
+     "Alyaoum24",
+     "https://fr.alyaoum24.com/accueil/69053.html"
+    ],
+    [
+     "ActuIA",
+     "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+    ]
+   ],
+   "g": [
+    [
+     37.42,
+     -122.08
+    ],
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  },
   {
    "d": "2026-12-30",
    "tag": {
