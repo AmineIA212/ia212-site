@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "une": {
   "c": "maroc",
   "d": "2026-12-25",
@@ -51,6 +51,128 @@
   ]
  },
  "items": [
+  {
+   "c": "maroc",
+   "d": "2026-12-31",
+   "r": {
+    "fr": "Casablanca",
+    "en": "Casablanca",
+    "ar": "الدار البيضاء"
+   },
+   "t": {
+    "fr": "Centres d'appels au Maroc : l'IA arrive, un syndicat réclame des formations",
+    "en": "Morocco's call centres: AI moves in, a union calls for retraining",
+    "ar": "مراكز النداء بالمغرب: الذكاء الاصطناعي يدخل، ونقابة تطالب بالتكوين"
+   },
+   "s": {
+    "fr": "Des assistants vocaux savent déjà répondre aux clients et traiter des réclamations. Un syndicat de l'UMT demande donc des formations de reconversion et des aides publiques liées à l'emploi. L'État, lui, vise 270 000 emplois dans les services délocalisés d'ici 2030.",
+    "en": "Voice assistants can already answer customers and handle complaints. A union affiliated with the UMT is therefore asking for retraining and for public aid tied to jobs. The state, meanwhile, is aiming for 270,000 jobs in outsourced services by 2030.",
+    "ar": "تستطيع المساعدات الصوتية اليوم الرد على الزبناء ومعالجة الشكايات. لذلك تطالب نقابة تابعة للاتحاد المغربي للشغل بتكوينات لإعادة التأهيل وبدعم عمومي مرتبط بالتشغيل. أما الدولة فتستهدف 270 ألف منصب شغل في الخدمات المرحّلة بحلول 2030."
+   },
+   "x": {
+    "fr": "Le site Nichan a fait le point le 31 décembre sur un métier qui fait vivre des dizaines de milliers de familles. Les assistants vocaux tiennent une conversation, comprennent une demande et donnent une information à toute heure, parfois sans aucun humain.\n\nLe secteur concerné est l'offshoring, c'est-à-dire les services rendus depuis le Maroc à des clients étrangers. Il comptait 167 380 emplois en 2025 et a rapporté 27,1 milliards de dirhams d'exportations, selon des chiffres repris par L'Economiste. L'objectif officiel est d'atteindre 270 000 emplois et 40 milliards de dirhams en 2030.\n\nChez Intelcia, qui emploie plus de 40 000 personnes dans 19 pays, les demandes simples iraient à la machine et les cas complexes resteraient aux conseillers. L'IA n'est pas la seule pression : depuis août, la France interdit de démarcher par téléphone un particulier qui n'a pas donné son accord.\n\nEn septembre, le syndicat du secteur affilié à l'UMT a demandé au gouvernement d'ouvrir un dialogue. Il veut des formations de reconversion et des aides publiques liées à l'emploi. De nouveaux rôles pourraient apparaître, comme le contrôle de la qualité des échanges ou l'analyse de données. Tout dépendra de la vitesse à laquelle les salariés seront formés.",
+    "en": "On 31 December, the news site Nichan took stock of a job that supports tens of thousands of families. Voice assistants can hold a conversation, understand a request and give information at any hour, sometimes with no human involved.\n\nThe sector is offshoring, meaning services provided from Morocco to foreign clients. It had 167,380 jobs in 2025 and brought in 27.1 billion dirhams in exports, according to figures reported by L'Economiste. The official goal is to reach 270,000 jobs and 40 billion dirhams in 2030.\n\nAt Intelcia, which employs more than 40,000 people in 19 countries, simple requests would go to the machine and complex cases would stay with advisers. AI is not the only pressure: since August, France has banned cold calls to consumers who have not given their consent.\n\nIn September, the sector's union, affiliated with the UMT, asked the government to open a dialogue. It wants retraining courses and public aid tied to jobs. New roles could emerge, such as checking the quality of exchanges or analysing data. Everything will depend on how fast employees are trained.",
+    "ar": "قدّم موقع «نيشان» يوم 31 دجنبر صورة عن مهنة تعيل عشرات الآلاف من الأسر. فالمساعدات الصوتية تجري محادثة وتفهم الطلب وتقدم المعلومة في أي ساعة، وأحياناً دون أي تدخل بشري.\n\nالقطاع المعني هو ترحيل الخدمات، أي الخدمات التي تُقدَّم من المغرب لزبناء أجانب. وقد ضم 167380 منصب شغل سنة 2025، وحقق صادرات بقيمة 27,1 مليار درهم، حسب أرقام أوردتها صحيفة L'Economiste. والهدف الرسمي هو بلوغ 270 ألف منصب شغل و40 مليار درهم سنة 2030.\n\nوفي Intelcia، التي تشغّل أكثر من 40 ألف شخص في 19 بلداً، ستذهب الطلبات البسيطة إلى الآلة وتبقى الحالات المعقدة للمستشارين. والذكاء الاصطناعي ليس الضغط الوحيد: فمنذ غشت، تمنع فرنسا التسويق عبر الهاتف لدى مستهلك لم يعط موافقته.\n\nوفي شتنبر، طلبت نقابة القطاع المنضوية تحت لواء الاتحاد المغربي للشغل (UMT) من الحكومة فتح حوار. وهي تريد تكوينات لإعادة التأهيل ودعماً عمومياً مرتبطاً بالتشغيل. وقد تظهر أدوار جديدة، مثل مراقبة جودة المحادثات أو تحليل المعطيات. وسيتوقف كل شيء على سرعة تكوين الأجراء."
+   },
+   "k": {
+    "fr": [
+     "167 380 emplois dans l'offshoring en 2025",
+     "Objectif officiel : 270 000 emplois en 2030",
+     "Le syndicat demande des formations de reconversion"
+    ],
+    "en": [
+     "167,380 offshoring jobs in 2025",
+     "Official goal: 270,000 jobs in 2030",
+     "The union is asking for retraining courses"
+    ],
+    "ar": [
+     "167380 منصب شغل في ترحيل الخدمات سنة 2025",
+     "الهدف الرسمي: 270 ألف منصب شغل سنة 2030",
+     "النقابة تطالب بتكوينات لإعادة التأهيل"
+    ]
+   },
+   "u": [
+    [
+     "Nichan",
+     "https://nichan.ma/383247/"
+    ],
+    [
+     "SNRT News / AFP",
+     "https://snrtnews.com/fr/article/au-maroc-un-employe-des-centres-dappels-refuse-de-ceder-a-la-peur-de-lia-164175"
+    ],
+    [
+     "L'Economiste",
+     "https://www.leconomiste.com/flash-infos/intelligence-artificielle-lambition-publique-se-heurte-au-recul-des-credits/"
+    ]
+   ],
+   "g": [
+    [
+     33.57,
+     -7.59
+    ]
+   ]
+  },
+  {
+   "c": "maroc",
+   "d": "2026-12-31",
+   "r": {
+    "fr": "Tanger",
+    "en": "Tangier",
+    "ar": "طنجة"
+   },
+   "t": {
+    "fr": "Nouvel An à Tanger : caméras et IA prévues en renfort de 2 500 agents",
+    "en": "New Year in Tangier: cameras and AI planned to back up 2,500 officers",
+    "ar": "رأس السنة بطنجة: كاميرات وذكاء اصطناعي لدعم 2500 عنصر أمن"
+   },
+   "s": {
+    "fr": "Pour la nuit du 31 décembre, la police de Tanger prévoyait des caméras à 360 degrés capables de lire les plaques et de reconnaître des visages. Les images devaient être suivies depuis une salle de commandement. Ces informations datent d'avant la soirée : elles décrivent ce qui était prévu.",
+    "en": "For the night of 31 December, Tangier police planned to use 360-degree cameras able to read number plates and recognise faces. The images were to be followed from a command room. This information dates from before the evening: it describes what was planned.",
+    "ar": "لليلة 31 دجنبر، كانت شرطة طنجة تعتزم استعمال كاميرات بزاوية 360 درجة تقرأ لوحات السيارات وتتعرف على الوجوه، مع تتبع الصور من قاعة للقيادة. وتعود هذه المعلومات إلى ما قبل السهرة، وهي تصف ما كان مقرراً."
+   },
+   "x": {
+    "fr": "Le dispositif a été décrit le 31 décembre par Hespress, qui cite des sources non nommées, puis par H24info. Environ 2 500 agents, dont des membres des Forces auxiliaires, devaient couvrir les principaux quartiers de la ville.\n\nCôté technique, Hespress cite deux véhicules équipés de caméras, Amane et Madar. Ils filment tout autour d'eux. Un logiciel lit les plaques d'immatriculation et compare des visages en temps réel. Des outils du même type équiperaient aussi les caméras reliées à la salle de commandement de la police.\n\nLa police judiciaire, les renseignements généraux, les brigades antigangs et les équipes d'intervention rapide étaient mobilisés. Les contrôles d'identité devaient être renforcés à la gare ferroviaire et à la gare routière. Les plages et la côte étaient aussi surveillées, pour empêcher des départs irréguliers vers Sebta.\n\nCes véhicules venaient d'être déployés à Agadir, fin décembre. Leur usage s'étend donc à de grands rendez-vous publics. Pour les habitants, une question reste ouverte : combien de temps les images sont-elles gardées, et qui peut les consulter ? Les deux articles ne le précisent pas.",
+    "en": "The plan was described on 31 December by Hespress, which cites unnamed sources, and then by H24info. About 2,500 officers, including members of the Auxiliary Forces, were to cover the city's main districts.\n\nOn the technical side, Hespress mentions two vehicles fitted with cameras, Amane and Madar. They film all around them. Software reads number plates and compares faces in real time. Similar tools are also said to equip the cameras linked to the police command room.\n\nThe judicial police, general intelligence, anti-gang brigades and rapid response teams were all involved. Identity checks were to be stepped up at the railway and bus stations. Beaches and the coast were also being watched, to prevent irregular departures towards Ceuta.\n\nThese vehicles had just been deployed in Agadir in late December. Their use is therefore spreading to major public events. For residents, one question remains open: how long are the images kept, and who can view them? Neither article says.",
+    "ar": "وصف موقع Hespress هذا المخطط يوم 31 دجنبر نقلاً عن مصادر لم يسمّها، ثم تناوله موقع H24info. وكان من المقرر أن يغطي نحو 2500 عنصر، من بينهم أفراد من القوات المساعدة، أهم أحياء المدينة.\n\nمن الناحية التقنية، يذكر Hespress مركبتين مجهزتين بالكاميرات هما «أمان» و«مدار». وهما تصوران كل ما يحيط بهما، ويقرأ برنامج لوحات الترقيم ويقارن الوجوه بشكل فوري. ويُقال إن أدوات مماثلة تجهز أيضاً الكاميرات المرتبطة بقاعة قيادة الشرطة.\n\nوشملت التعبئة الشرطة القضائية والاستعلامات العامة وفرق مكافحة العصابات وفرق التدخل السريع. وكان من المقرر تشديد مراقبة الهويات في محطة القطار والمحطة الطرقية. كما شملت المراقبة الشواطئ والساحل لمنع محاولات الهجرة غير النظامية نحو سبتة.\n\nوكانت هذه المركبات قد نُشرت في أكادير أواخر دجنبر. ويتوسع استعمالها إذن ليشمل المناسبات العمومية الكبرى. ويبقى سؤال مفتوح بالنسبة إلى السكان: كم من الوقت تُحفظ الصور، ومن يمكنه الاطلاع عليها؟ لا يوضح المقالان ذلك."
+   },
+   "k": {
+    "fr": [
+     "Environ 2 500 agents annoncés",
+     "Lecture des plaques et reconnaissance faciale",
+     "Durée de conservation des images non précisée"
+    ],
+    "en": [
+     "About 2,500 officers announced",
+     "Number plate reading and facial recognition",
+     "How long images are kept is not stated"
+    ],
+    "ar": [
+     "نحو 2500 عنصر أُعلن عنهم",
+     "قراءة لوحات الترقيم والتعرف على الوجوه",
+     "مدة حفظ الصور غير محددة"
+    ]
+   },
+   "u": [
+    [
+     "Hespress",
+     "https://www.hespress.com/2500-%D8%A3%D9%85%D9%86%D9%8A-%D9%8A%D8%A4%D9%85%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A8%D9%88%D9%86%D8%A7%D9%86%D9%8A-%D8%A8%D8%B7%D9%86%D8%AC%D8%A9-1864312.html"
+    ],
+    [
+     "H24info",
+     "https://h24info.ma/maroc/societe/nouveal-an-2027-tanger-securite-ia/"
+    ],
+    [
+     "TelQuel",
+     "https://telquel.ma/instant-t/2026/12/25/securite-deploiement-a-agadir-des-patrouilles-intelligentes-amane-et-madar_2024750"
+    ]
+   ],
+   "g": [
+    [
+     35.77,
+     -5.8
+    ]
+   ]
+  },
   {
    "c": "maroc",
    "d": "2026-12-30",
@@ -1262,6 +1384,222 @@
   },
   {
    "c": "monde",
+   "d": "2027-01-01",
+   "r": {
+    "fr": "New York",
+    "en": "New York",
+    "ar": "نيويورك"
+   },
+   "t": {
+    "fr": "New York : les géants de l'IA doivent déclarer leurs incidents graves en 72 heures",
+    "en": "New York: AI giants must report serious incidents within 72 hours",
+    "ar": "نيويورك: على عمالقة الذكاء الاصطناعي التصريح بالحوادث الخطيرة خلال 72 ساعة"
+   },
+   "s": {
+    "fr": "La loi RAISE s'applique depuis ce 1er janvier dans l'État de New York. Elle vise les entreprises qui créent les IA les plus puissantes. Elles doivent signaler vite un incident grave et publier leurs règles de sécurité. L'amende peut atteindre 3 millions de dollars en cas de récidive.",
+    "en": "The RAISE Act applies from 1 January in New York State. It targets companies that build the most powerful AI systems. They must report a serious incident quickly and publish their safety rules. Fines can reach $3 million for repeat violations.",
+    "ar": "دخل قانون RAISE حيز التنفيذ في فاتح يناير بولاية نيويورك. وهو يستهدف الشركات التي تصنع أقوى أنظمة الذكاء الاصطناعي، ويلزمها بالتصريح السريع بأي حادث خطير ونشر قواعدها للسلامة. وقد تصل الغرامة إلى 3 ملايين دولار عند تكرار المخالفة."
+   },
+   "x": {
+    "fr": "Le texte avait été signé en décembre 2025 par la gouverneure Kathy Hochul, puis allégé en mars 2026. Il concerne les modèles entraînés avec une quantité de calcul gigantesque. Les obligations les plus lourdes visent les groupes qui dépassent 500 millions de dollars de revenus par an.\n\nCes grands groupes doivent s'enregistrer auprès de l'État, décrire comment ils évitent les accidents majeurs et envoyer un point sur les risques chaque trimestre. Le délai de 72 heures tombe à 24 heures s'il existe un danger immédiat de mort ou de blessure grave. Une première violation peut coûter 1 million de dollars.\n\nSelon une responsable de l'État, quatre des six plus grandes entreprises sont déjà enregistrées et les deux autres ont commencé la démarche. La Californie a aussi sa règle, mais elle laisse 15 jours pour prévenir les autorités.\n\nLa loi a ses critiques. Une chercheuse de l'université de New York y voit surtout une transparence de façade, car les entreprises jugent elles-mêmes leurs protocoles. Les incidents évités de justesse n'ont pas à être déclarés. Le public aura une synthèse anonyme, la première étant prévue en janvier 2028. Le Maroc, qui prépare sa propre loi sur l'IA, peut y trouver un exemple à étudier.",
+    "en": "Governor Kathy Hochul signed the law in December 2025, and it was then softened in March 2026. It covers models trained with a gigantic amount of computing. The heaviest duties fall on groups with more than $500 million in annual revenue.\n\nThese large groups must register with the state, describe how they prevent major accidents and send an update on risks every quarter. The 72-hour limit drops to 24 hours if there is an immediate danger of death or serious injury. A first violation can cost $1 million.\n\nAccording to a state official, four of the six largest companies are already registered and the other two have started the process. California also has its own rule, but it allows 15 days to alert the authorities.\n\nThe law has its critics. A researcher at New York University sees it mostly as transparency for show, because companies assess their own protocols. Near misses do not have to be reported. The public will get an anonymous summary, with the first one planned for January 2028. Morocco, which is preparing its own AI law, may find it a useful example to study.",
+    "ar": "وقّعت حاكمة الولاية Kathy Hochul هذا القانون في دجنبر 2025، ثم خُفف في مارس 2026. وهو يخص النماذج التي دُربت بقدرة حسابية هائلة. وتقع أثقل الالتزامات على المجموعات التي تتجاوز مداخيلها 500 مليون دولار سنوياً.\n\nعلى هذه المجموعات الكبرى أن تسجل نفسها لدى الولاية، وأن تصف كيف تتجنب الحوادث الكبرى، وأن ترسل تقريراً موجزاً عن المخاطر كل ثلاثة أشهر. وينخفض أجل 72 ساعة إلى 24 ساعة عند وجود خطر فوري بالوفاة أو الإصابة الخطيرة. وقد تكلف المخالفة الأولى مليون دولار.\n\nوحسب مسؤولة في الولاية، سجلت أربع من أكبر ست شركات نفسها، وبدأت الشركتان الأخريان الإجراءات. ولدى كاليفورنيا أيضاً قاعدتها، لكنها تمنح 15 يوماً لإخبار السلطات.\n\nوللقانون منتقدوه. فباحثة من جامعة نيويورك ترى فيه شفافية شكلية في معظمه، لأن الشركات تقيّم بروتوكولاتها بنفسها. ولا يلزم التصريح بالحوادث التي كادت تقع. وسيحصل الجمهور على خلاصة دون أسماء، ويُنتظر صدور أولاها في يناير 2028. وقد يجد المغرب، الذي يُعد قانونه الخاص بالذكاء الاصطناعي، مثالاً يستحق الدراسة."
+   },
+   "k": {
+    "fr": [
+     "72 heures pour déclarer un incident grave",
+     "24 heures en cas de danger immédiat",
+     "Jusqu'à 3 millions de dollars en cas de récidive"
+    ],
+    "en": [
+     "72 hours to report a serious incident",
+     "24 hours if there is immediate danger",
+     "Up to $3 million for repeat violations"
+    ],
+    "ar": [
+     "72 ساعة للتصريح بحادث خطير",
+     "24 ساعة عند وجود خطر فوري",
+     "حتى 3 ملايين دولار عند تكرار المخالفة"
+    ]
+   },
+   "u": [
+    [
+     "Let's Data Science",
+     "https://letsdatascience.com/news/new-yorks-raise-act-takes-effect-with-72-hour-incident-repor-aea8ec7f"
+    ],
+    [
+     "Best Lawyers",
+     "https://www.bestlawyers.com/article/new-york-raise-act-ai-safety-law-2027-compliance/8669"
+    ]
+   ],
+   "g": [
+    [
+     40.71,
+     -74.01
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2027-01-01",
+   "r": {
+    "fr": "Minnesota, États-Unis",
+    "en": "Minnesota, United States",
+    "ar": "مينيسوتا، الولايات المتحدة"
+   },
+   "t": {
+    "fr": "Minnesota : une IA ne peut plus refuser la prise en charge d'un soin",
+    "en": "Minnesota: AI can no longer refuse coverage for medical care",
+    "ar": "مينيسوتا: لم يعد بإمكان الذكاء الاصطناعي رفض تغطية علاج"
+   },
+   "s": {
+    "fr": "Depuis ce 1er janvier, les assureurs santé de cet État américain ne peuvent plus laisser une IA refuser un accord préalable, c'est-à-dire le feu vert exigé avant certains soins. Un professionnel de santé doit décider. L'IA peut encore servir à accepter une demande.",
+    "en": "Since 1 January, health insurers in this US state can no longer let AI deny a prior authorisation, the green light required before some treatments. A health professional must decide. AI can still be used to approve a request.",
+    "ar": "منذ فاتح يناير، لم يعد بإمكان شركات التأمين الصحي في هذه الولاية الأمريكية ترك الذكاء الاصطناعي يرفض الموافقة المسبقة، أي الإذن المطلوب قبل بعض العلاجات. يجب أن يقرر مهني صحة. ويمكن للذكاء الاصطناعي أن يُستعمل لقبول الطلب."
+   },
+   "x": {
+    "fr": "La règle concerne les contrats proposés, vendus ou renouvelés à partir du 1er janvier. Elle a été portée par l'élu local Alex Falconer. Il attend moins de refus injustifiés et des réponses plus rapides pour les médicaments et les opérations.\n\nSelon lui, des refus automatiques ont touché aussi bien une ordonnance de 20 dollars qu'une opération de 100 000 dollars. Contester prend parfois des heures, voire des jours, au téléphone. Beaucoup de patients finissent par abandonner et paient eux-mêmes.\n\nLe texte a une limite importante : il ne prévoit aucune sanction. Son auteur compte sur la simple existence de la loi pour faire changer les pratiques. Les assureurs de l'État, réunis dans un conseil professionnel, disent avoir soutenu l'encadrement de l'IA. Ils rappellent qu'un contrôle par un spécialiste était déjà exigé depuis 2020 en cas de décision défavorable.\n\nLe principe dépasse les États-Unis : la machine peut accélérer un oui, mais un non qui touche à la santé revient à une personne compétente. C'est une question utile pour tout pays qui veut introduire l'IA dans ses services de santé, comme le prévoit le Maroc.",
+    "en": "The rule covers plans offered, sold or renewed from 1 January. It was championed by state lawmaker Alex Falconer. He expects fewer unjustified denials and faster answers for medicines and operations.\n\nHe says automatic denials have affected anything from a $20 prescription to a $100,000 operation. Challenging one can take hours or even days on the phone. Many patients end up giving up and paying out of their own pocket.\n\nThe law has one major limit: it includes no penalties. Its author is counting on the mere existence of the law to change practices. The state's insurers, grouped in a trade council, say they supported setting limits on AI. They point out that review by a specialist had already been required since 2020 for unfavourable decisions.\n\nThe principle goes beyond the United States: a machine can speed up a yes, but a no that affects someone's health belongs to a qualified person. It is a useful question for any country that wants to bring AI into its health services, as Morocco plans to do.",
+    "ar": "تهم القاعدة العقود المعروضة أو المبيعة أو المجددة ابتداء من فاتح يناير. وقد دافع عنها النائب المحلي Alex Falconer، الذي ينتظر تراجع حالات الرفض غير المبررة وأجوبة أسرع بشأن الأدوية والعمليات.\n\nوحسب قوله، شمل الرفض التلقائي حالات تتراوح بين وصفة بـ20 دولاراً وعملية بـ100 ألف دولار. وقد يستغرق الاعتراض ساعات أو حتى أياماً على الهاتف. وينتهي الأمر بكثير من المرضى إلى الاستسلام والأداء من جيوبهم.\n\nوللنص حد مهم: فهو لا ينص على أي عقوبة. ويعوّل صاحبه على مجرد وجود القانون لتغيير الممارسات. وتقول شركات التأمين في الولاية، المنضوية في مجلس مهني، إنها ساندت وضع حدود للذكاء الاصطناعي. وتذكّر بأن مراجعة مختص كانت مطلوبة أصلاً منذ 2020 عند أي قرار غير ملائم للمريض.\n\nويتجاوز المبدأ حدود الولايات المتحدة: يمكن للآلة أن تسرّع القبول، أما الرفض الذي يمس الصحة فيعود إلى شخص مؤهل. وهو سؤال مفيد لكل بلد يريد إدخال الذكاء الاصطناعي إلى خدماته الصحية، كما يعتزم المغرب أن يفعل."
+   },
+   "k": {
+    "fr": [
+     "Un refus doit venir d'un professionnel de santé",
+     "L'IA reste permise pour accepter une demande",
+     "Aucune sanction prévue par le texte"
+    ],
+    "en": [
+     "A denial must come from a health professional",
+     "AI is still allowed for approvals",
+     "The law includes no penalties"
+    ],
+    "ar": [
+     "الرفض يجب أن يصدر عن مهني صحة",
+     "يبقى الذكاء الاصطناعي مسموحاً لقبول الطلبات",
+     "لا ينص القانون على أي عقوبة"
+    ]
+   },
+   "u": [
+    [
+     "KSTP",
+     "https://kstp.com/accountability/ai-cannot-deny-healthcare-coverage-starting-in-the-new-year/"
+    ]
+   ],
+   "g": [
+    [
+     44.95,
+     -93.09
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-30",
+   "r": {
+    "fr": "Chine",
+    "en": "China",
+    "ar": "الصين"
+   },
+   "t": {
+    "fr": "Xiaomi : des robots plient 3 294 cartons en 20 heures dans son usine",
+    "en": "Xiaomi: robots fold 3,294 boxes in 20 hours at its factory",
+    "ar": "Xiaomi: روبوتات تطوي 3294 علبة كرتون في 20 ساعة داخل مصنعها"
+   },
+   "s": {
+    "fr": "Le groupe chinois a présenté Xiaomi-Robotics-2, une IA qui pilote des robots. Ils ont plié des cartons sans s'arrêter dans son usine de voitures électriques. Mais sur un test de 48 tâches variées, elle ne réussit qu'environ une fois sur deux.",
+    "en": "The Chinese group has presented Xiaomi-Robotics-2, an AI that controls robots. They folded boxes non-stop at its electric car factory. But on a test of 48 varied tasks, it succeeds only about half the time.",
+    "ar": "قدمت المجموعة الصينية Xiaomi-Robotics-2، وهو ذكاء اصطناعي يقود الروبوتات. وقد طوت علب الكرتون دون توقف في مصنعها للسيارات الكهربائية. لكنه لا ينجح إلا في نحو نصف المحاولات ضمن اختبار من 48 مهمة متنوعة."
+   },
+   "x": {
+    "fr": "Un robot d'usine classique répète un seul geste. Xiaomi veut autre chose : une même IA capable de s'adapter à des objets et à des lieux nouveaux. Le groupe affirme que son modèle a réalisé plus de 200 tâches pour lesquelles il n'avait pas été entraîné, à partir d'une simple consigne en langage courant.\n\nParmi les exemples cités : ouvrir un robinet, passer la serpillière, utiliser une bouilloire électrique ou ramasser un colis. Dans une maison, des robots ont aussi chargé et rangé du linge pendant plus de 25 minutes sans aide. En usine, ils corrigent leur geste en direct quand le carton est mal saisi.\n\nLes chiffres invitent à la prudence. Dans le test de 48 tâches, le taux de réussite est de 54,2 %. Tous ces résultats viennent de Xiaomi. L'article consulté ne dit pas combien de cartons ont été ratés, ni si quelqu'un est intervenu.\n\nLe groupe promet de rendre le modèle public prochainement, ce qui permettrait à d'autres équipes de vérifier. Pour les pays industriels comme le Maroc, l'enjeu est clair : les tâches manuelles répétitives, comme l'emballage, font partie des premières visées par ces robots.",
+    "en": "A classic factory robot repeats a single movement. Xiaomi wants something else: one AI able to adapt to new objects and places. The group says its model completed more than 200 tasks it had not been trained for, based on a simple instruction in everyday language.\n\nExamples include turning on a tap, mopping a floor, using an electric kettle and picking up a parcel. In a home, robots also loaded and put away laundry for more than 25 minutes without help. In the factory, they correct their movement live when a box is badly gripped.\n\nThe figures call for caution. In the 48-task test, the success rate is 54.2%. All these results come from Xiaomi. The article we consulted does not say how many boxes went wrong, or whether anyone stepped in.\n\nThe group promises to make the model public soon, which would let other teams check. For industrial countries such as Morocco, the stakes are clear: repetitive manual tasks, such as packaging, are among the first these robots are aimed at.",
+    "ar": "يكرر روبوت المصانع التقليدي حركة واحدة. أما Xiaomi فتريد شيئاً آخر: ذكاء اصطناعي واحد قادر على التكيف مع أشياء وأماكن جديدة. وتؤكد المجموعة أن نموذجها أنجز أكثر من 200 مهمة لم يتدرب عليها، انطلاقاً من تعليمات بسيطة بلغة عادية.\n\nومن الأمثلة المذكورة: فتح صنبور، ومسح الأرض، واستعمال غلاية كهربائية، والتقاط طرد. وداخل منزل، وضعت روبوتات الغسيل في الآلة ورتبته لأكثر من 25 دقيقة دون مساعدة. وفي المصنع، تصحح حركتها فوراً عندما تمسك العلبة بشكل سيئ.\n\nلكن الأرقام تدعو إلى الحذر. ففي اختبار المهام الـ48، تبلغ نسبة النجاح 54,2%. وكل هذه النتائج صادرة عن Xiaomi. ولا يذكر المقال الذي اطلعنا عليه عدد العلب الفاشلة، ولا ما إذا تدخل أحد.\n\nوتعد المجموعة بنشر النموذج للعموم قريباً، ما سيسمح لفرق أخرى بالتحقق. وبالنسبة إلى البلدان الصناعية مثل المغرب، الرهان واضح: المهام اليدوية المتكررة، مثل التعليب، من أولى المهام التي تستهدفها هذه الروبوتات."
+   },
+   "k": {
+    "fr": [
+     "3 294 cartons pliés en 20 heures",
+     "54,2 % de réussite sur un test de 48 tâches",
+     "Des résultats annoncés par Xiaomi, à vérifier"
+    ],
+    "en": [
+     "3,294 boxes folded in 20 hours",
+     "54.2% success on a 48-task test",
+     "Results announced by Xiaomi, still to be checked"
+    ],
+    "ar": [
+     "طي 3294 علبة في 20 ساعة",
+     "نسبة نجاح 54,2% في اختبار من 48 مهمة",
+     "نتائج أعلنتها Xiaomi وتحتاج إلى تحقق"
+    ]
+   },
+   "u": [
+    [
+     "Interesting Engineering",
+     "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model"
+    ]
+   ],
+   "g": [
+    [
+     39.9,
+     116.4
+    ]
+   ]
+  },
+  {
+   "c": "monde",
+   "d": "2026-12-30",
+   "r": {
+    "fr": "San Francisco",
+    "en": "San Francisco",
+    "ar": "سان فرانسيسكو"
+   },
+   "t": {
+    "fr": "Anthropic dit avoir repoussé des pirates et met la sécurité en tête pour 2027",
+    "en": "Anthropic says it repelled hackers and puts security first for 2027",
+    "ar": "Anthropic تقول إنها صدت قراصنة وتضع الأمن في مقدمة أولويات 2027"
+   },
+   "s": {
+    "fr": "Le créateur de l'assistant Claude a bloqué des tentatives d'intrusion, à peu près au moment où Google annonçait un vol de code. Selon une source citée par Reuters, rien n'a été volé. Son patron, Dario Amodei, reconnaît qu'il faut aussi de la chance pour résister.",
+    "en": "The maker of the Claude assistant blocked break-in attempts at around the time Google announced a code theft. According to a source quoted by Reuters, nothing was stolen. Its boss, Dario Amodei, admits that resisting also takes luck.",
+    "ar": "صدت الشركة المطورة للمساعد Claude محاولات اختراق، في وقت قريب من إعلان Google عن سرقة شيفرة. وحسب مصدر نقلت عنه Reuters، لم يُسرق أي شيء. ويقر مديرها Dario Amodei بأن الصمود يحتاج أيضاً إلى الحظ."
+   },
+   "x": {
+    "fr": "L'agence Reuters a révélé l'affaire mercredi 30 décembre. Les tentatives n'auraient touché ni le code de l'entreprise, ni les données de ses clients et de ses salariés, ni ses modèles. On ne sait pas si le même pirate a visé Google, qui s'est fait voler du code de deux modèles Gemini les 24 et 25 décembre.\n\nSur le réseau X, Dario Amodei a annoncé que la sécurité serait la première priorité d'Anthropic en 2027. Une partie de ses meilleurs ingénieurs y travaille déjà, et ce mouvement doit s'amplifier en janvier. Il estime que les entreprises d'IA doivent investir beaucoup plus dans leur protection, même si cela ralentit la sortie de nouveaux modèles.\n\nIl soutient aussi une idée de loi : limiter la puissance de calcul réservée à la recherche en IA tant que certains niveaux de sécurité ne sont pas atteints. Ce sont les déclarations d'un dirigeant sur sa propre entreprise, à lire comme telles.\n\nMistral, en France, a également signalé un incident quelques jours plus tôt. Pour les entreprises qui confient des documents à ces services, la leçon est simple : demander au fournisseur comment il les protège, et ne lui envoyer que le nécessaire.",
+    "en": "Reuters revealed the matter on Wednesday 30 December. The attempts are said to have affected neither the company's code, nor its customer and employee data, nor its models. It is not known whether the same hacker targeted Google, which had code from two Gemini models stolen on 24 and 25 December.\n\nOn the social network X, Dario Amodei announced that security would be Anthropic's first priority in 2027. Some of its best engineers are already working on it, and this shift is set to grow in January. He believes AI companies must invest far more in protecting themselves, even if that slows the release of new models.\n\nHe also supports an idea for a law: limiting the computing power set aside for AI research until certain security levels are reached. These are statements by an executive about his own company, and should be read as such.\n\nMistral, in France, also reported an incident a few days earlier. For businesses that entrust documents to these services, the lesson is simple: ask the provider how it protects them, and send only what is necessary.",
+    "ar": "كشفت وكالة Reuters القضية يوم الأربعاء 30 دجنبر. ويُقال إن المحاولات لم تمس شيفرة الشركة ولا معطيات زبنائها وأجرائها ولا نماذجها. ولا يُعرف ما إذا كان القرصان نفسه قد استهدف Google، التي سُرقت منها شيفرة نموذجين من Gemini يومي 24 و25 دجنبر.\n\nوعلى شبكة X، أعلن Dario Amodei أن الأمن سيكون الأولوية الأولى لشركة Anthropic سنة 2027. ويشتغل جزء من أفضل مهندسيها على ذلك بالفعل، وسيتعزز هذا التوجه في يناير. ويرى أن على شركات الذكاء الاصطناعي أن تستثمر أكثر بكثير في حماية نفسها، حتى لو أبطأ ذلك إطلاق نماذج جديدة.\n\nكما يساند فكرة قانون يحد من القدرة الحسابية المخصصة لأبحاث الذكاء الاصطناعي ما لم تتحقق مستويات معينة من الأمن. وهذه تصريحات مسؤول عن شركته، وينبغي قراءتها على هذا الأساس.\n\nوأبلغت Mistral الفرنسية أيضاً عن حادث قبل أيام قليلة. وبالنسبة إلى الشركات التي تأتمن هذه الخدمات على وثائقها، الدرس بسيط: اسأل المزوّد كيف يحميها، ولا ترسل إليه إلا الضروري."
+   },
+   "k": {
+    "fr": [
+     "Aucun vol constaté, selon une source de Reuters",
+     "La sécurité, première priorité pour 2027",
+     "Google et Mistral ont aussi signalé des intrusions"
+    ],
+    "en": [
+     "No theft found, according to a Reuters source",
+     "Security is the first priority for 2027",
+     "Google and Mistral also reported intrusions"
+    ],
+    "ar": [
+     "لم يُرصد أي سرقة، حسب مصدر لـReuters",
+     "الأمن هو الأولوية الأولى لسنة 2027",
+     "Google وMistral أبلغتا أيضاً عن اختراقات"
+    ]
+   },
+   "u": [
+    [
+     "Invezz (d'après Reuters)",
+     "https://invezz.com/ng/news/2026/12/31/amodei-making-security-top-priority-after-anthropic-thwarts-hacking-attempts/"
+    ]
+   ],
+   "g": [
+    [
+     37.77,
+     -122.42
+    ]
+   ]
+  },
+  {
+   "c": "monde",
    "d": "2026-12-29",
    "r": {
     "fr": "États-Unis",
@@ -2024,396 +2362,54 @@
      -122.42
     ]
    ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-25",
-   "r": {
-    "fr": "Corée du Sud",
-    "en": "South Korea",
-    "ar": "كوريا الجنوبية"
-   },
-   "t": {
-    "fr": "Corée du Sud : les données de 860 000 voyageurs exposées, une attaque à l'IA suspectée",
-    "en": "South Korea: data of 860,000 travellers exposed, AI-assisted attack suspected",
-    "ar": "كوريا الجنوبية: تعرض بيانات 860 ألف مسافر للكشف والاشتباه في هجوم بالذكاء الاصطناعي"
-   },
-   "s": {
-    "fr": "Les douanes ont détecté un accès non autorisé à leur service de déclaration en ligne. Noms, dates de naissance et début des numéros de passeport sont concernés. L'usage de l'IA par les pirates est soupçonné, mais aucune preuve n'a été publiée.",
-    "en": "Customs officials detected unauthorised access to their online declaration service. Names, birth dates and the start of passport numbers are affected. The hackers are suspected of using AI, but no evidence has been published.",
-    "ar": "رصدت الجمارك ولوجاً غير مرخص إلى خدمتها للتصريح عبر الإنترنت. ويتعلق الأمر بالأسماء وتواريخ الميلاد وبداية أرقام جوازات السفر. ويُشتبه في استعمال القراصنة للذكاء الاصطناعي، لكن لم يُنشر أي دليل."
-   },
-   "x": {
-    "fr": "Le service des douanes coréennes a rendu l'incident public le 25 décembre, trois jours après avoir repéré l'intrusion. La plateforme touchée sert aux voyageurs à remplir leur déclaration avant de passer la frontière. Les données remonteraient jusqu'à son ouverture, en 2021.\n\nLes informations exposées comprennent aussi des éléments des déclarations, le nombre de proches qui accompagnaient le voyageur et le statut de membre d'équipage. Pour le passeport, seuls les trois premiers caractères du numéro sont concernés. On ne sait pas encore si les données ont été volées ou utilisées.\n\nL'administration a coupé l'accès, réuni une cellule de crise et prévenu les personnes concernées par message sur leur téléphone. Elle a présenté ses excuses et travaille avec le renseignement national et l'agence coréenne de cybersécurité. Aucun suspect n'est nommé et la méthode d'attaque n'est pas expliquée : le rôle de l'IA reste donc une hypothèse des autorités.\n\nToute personne qui a rempli cette déclaration en ligne peut être concernée. Le risque le plus courant après une telle fuite est l'hameçonnage : un faux message paraît plus crédible s'il cite un vrai voyage. Mieux vaut ne pas cliquer sur un lien reçu et passer par le site officiel.",
-    "en": "Korea's customs service made the incident public on 25 December, three days after spotting the intrusion. Travellers use the affected platform to fill in their declaration before crossing the border. The data is thought to go back to its launch in 2021.\n\nThe exposed information also includes parts of the declarations, the number of relatives travelling with the person and crew member status. For passports, only the first three characters of the number are affected. It is not yet known whether the data was stolen or used.\n\nThe agency cut off access, set up an emergency team and alerted the people concerned by message on their phones. It apologised and is working with the national intelligence service and Korea's cybersecurity agency. No suspect has been named and the attack method has not been explained, so the role of AI remains a hypothesis put forward by the authorities.\n\nAnyone who filled in this declaration online may be affected. The most common risk after such a leak is phishing: a fake message looks more credible if it mentions a real trip. It is better not to click on a link you receive and to go through the official website.",
-    "ar": "أعلنت الجمارك الكورية عن الحادث يوم 25 دجنبر، بعد ثلاثة أيام من رصد الاختراق. ويستعمل المسافرون المنصة المعنية لملء تصريحهم قبل عبور الحدود. ويُعتقد أن البيانات تعود إلى تاريخ إطلاقها سنة 2021.\n\nوتشمل المعلومات المكشوفة أيضاً عناصر من التصريحات، وعدد الأقارب المرافقين للمسافر، وصفة عضو في الطاقم. أما جواز السفر، فلا يتعلق الأمر إلا بالخانات الثلاث الأولى من رقمه. ولا يُعرف بعد هل سُرقت البيانات أو استُعملت.\n\nوقطعت الإدارة الولوج، وشكلت خلية أزمة، وأخبرت الأشخاص المعنيين برسائل على هواتفهم. وقدمت اعتذارها، وهي تعمل مع المخابرات الوطنية ووكالة الأمن السيبراني الكورية. ولم يُذكر اسم أي مشتبه فيه ولم تُشرح طريقة الهجوم، لذلك يبقى دور الذكاء الاصطناعي فرضية تطرحها السلطات.\n\nوقد يكون معنياً كل من ملأ هذا التصريح عبر الإنترنت. والخطر الأكثر شيوعاً بعد تسريب كهذا هو التصيد الاحتيالي: فالرسالة المزيفة تبدو أكثر مصداقية إذا ذكرت سفراً حقيقياً. والأفضل عدم النقر على أي رابط يصلك، والمرور عبر الموقع الرسمي."
-   },
-   "k": {
-    "fr": [
-     "Environ 860 000 personnes potentiellement touchées",
-     "Données exposées depuis le lancement du service, en 2021",
-     "Rôle de l'IA soupçonné, pas démontré"
-    ],
-    "en": [
-     "About 860,000 people potentially affected",
-     "Data exposed since the service launched in 2021",
-     "Role of AI suspected, not demonstrated"
-    ],
-    "ar": [
-     "نحو 860 ألف شخص قد يكونون معنيين",
-     "بيانات مكشوفة منذ إطلاق الخدمة سنة 2021",
-     "دور الذكاء الاصطناعي مشتبه فيه وغير مثبت"
-    ]
-   },
-   "u": [
-    [
-     "Korea JoongAng Daily",
-     "https://www.koreajoongangdaily.com/korea/korea-customs-service-suffers-suspected-aiassisted-breach-affecting-860000-travelers/13041109"
-    ],
-    [
-     "Digital Trends",
-     "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/"
-    ]
-   ],
-   "g": [
-    [
-     36.35,
-     127.38
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-25",
-   "r": {
-    "fr": "Ukraine",
-    "en": "Ukraine",
-    "ar": "أوكرانيا"
-   },
-   "t": {
-    "fr": "Justice : l'Ukraine va tester une IA qui prépare les jugements d'infractions routières",
-    "en": "Justice: Ukraine to test an AI that drafts rulings in traffic cases",
-    "ar": "القضاء: أوكرانيا ستختبر ذكاءً اصطناعياً يُعدّ مشاريع الأحكام في مخالفات السير"
-   },
-   "s": {
-    "fr": "Le gouvernement a approuvé un projet pilote pour les dossiers simples. L'IA vérifie les pièces, cherche les textes applicables et rédige un projet. Le juge peut le signer, le modifier ou le rejeter. La date de lancement n'est pas connue.",
-    "en": "The government has approved a pilot project for simple cases. The AI checks the file, looks up the applicable law and writes a draft. The judge can sign it, change it or reject it. The launch date is not known.",
-    "ar": "وافقت الحكومة على مشروع تجريبي للملفات البسيطة. يتحقق الذكاء الاصطناعي من الوثائق، ويبحث عن النصوص المطبقة، ويحرر مشروع حكم. ويمكن للقاضي أن يوقعه أو يعدله أو يرفضه. ولم يُعرف تاريخ الانطلاق."
-   },
-   "x": {
-    "fr": "L'annonce vient du ministère de la Transformation numérique, le 25 décembre. La police enverra ses procès-verbaux au tribunal par voie électronique. Le conducteur sera prévenu dans Diia, l'application publique ukrainienne. Il pourra y consulter les faits, accepter une audience sans se déplacer, puis payer son amende.\n\nLe but est de gagner du temps. Selon le ministère, les tribunaux traitent plus de 900 000 affaires administratives par an et passent environ quatre heures sur chaque décision, souvent pour des tâches répétitives.\n\nLe projet fait débat. Un commentaire des règles d'éthique, adopté en mars par le Conseil des juges, dit qu'une IA ne doit pas proposer l'issue d'une affaire. Un juge de la Cour suprême, Yan Bernaziuk, a signalé d'autres risques : reproduire les erreurs de la police, inciter le magistrat à suivre un texte déjà rédigé, ou pénaliser les personnes qui n'ont pas l'application.\n\nLe sujet concerne aussi le Maroc, où le gouvernement prévoit une IA d'assistance pour les magistrats. Le ministre Ahmed Rahhou l'a limitée à la recherche de jurisprudence, sans toucher à la décision. L'essai ukrainien montrera si un juge garde vraiment la main quand la machine écrit en premier.",
-    "en": "The announcement came from the Ministry of Digital Transformation on 25 December. Police will send their reports to the court electronically. The driver will be notified in Diia, Ukraine's public services app. There they can view the facts, agree to a hearing without attending, then pay the fine.\n\nThe aim is to save time. According to the ministry, courts handle more than 900,000 administrative cases a year and spend about four hours on each decision, often on repetitive tasks.\n\nThe project is contested. A commentary on ethics rules, adopted in March by the Council of Judges, says an AI must not propose the outcome of a case. A Supreme Court judge, Yan Bernaziuk, has pointed to other risks: repeating police mistakes, nudging the judge towards a text that is already written, or penalising people who do not have the app.\n\nThe subject also concerns Morocco, where the government is planning an AI assistant for judges. Minister Ahmed Rahhou has limited it to searching case law, without touching the decision. The Ukrainian trial will show whether a judge really stays in control when the machine writes first.",
-    "ar": "صدر الإعلان عن وزارة التحول الرقمي يوم 25 دجنبر. سترسل الشرطة محاضرها إلى المحكمة إلكترونياً، وسيُخبَر السائق عبر Diia، تطبيق الخدمات العمومية الأوكراني. ويمكنه من خلاله الاطلاع على الوقائع، وقبول جلسة دون حضوره، ثم أداء الغرامة.\n\nوالهدف هو ربح الوقت. فحسب الوزارة، تعالج المحاكم أكثر من 900 ألف قضية إدارية في السنة، وتخصص نحو أربع ساعات لكل قرار، غالباً في مهام متكررة.\n\nويثير المشروع نقاشاً. فقد جاء في تعليق على قواعد الأخلاقيات، اعتمده مجلس القضاة في مارس، أنه لا يجوز للذكاء الاصطناعي أن يقترح مآل القضية. ونبه قاضٍ بالمحكمة العليا، يان بيرنازيوك، إلى مخاطر أخرى: تكرار أخطاء الشرطة، أو دفع القاضي إلى اتباع نص محرر سلفاً، أو الإضرار بمن لا يتوفرون على التطبيق.\n\nويهم الموضوع المغرب أيضاً، حيث تعتزم الحكومة توفير ذكاء اصطناعي مساعد للقضاة. وقد حصره الوزير أحمد رحو في البحث عن الاجتهادات القضائية، دون المساس بالقرار. وستُظهر التجربة الأوكرانية هل يحتفظ القاضي فعلاً بزمام الأمور عندما تكتب الآلة أولاً."
-   },
-   "k": {
-    "fr": [
-     "Le juge peut signer, modifier ou rejeter le projet de l'IA",
-     "Plus de 900 000 affaires administratives par an",
-     "Des règles d'éthique adoptées en mars semblent s'y opposer"
-    ],
-    "en": [
-     "The judge can sign, change or reject the AI's draft",
-     "More than 900,000 administrative cases a year",
-     "Ethics rules adopted in March appear to conflict with it"
-    ],
-    "ar": [
-     "يمكن للقاضي توقيع مشروع الذكاء الاصطناعي أو تعديله أو رفضه",
-     "أكثر من 900 ألف قضية إدارية في السنة",
-     "قواعد أخلاقية اعتُمدت في مارس تبدو متعارضة معه"
-    ]
-   },
-   "u": [
-    [
-     "LB.ua",
-     "https://en.lb.ua/news/2026/12/25/56110_government_backs_ai_assistant.html"
-    ],
-    [
-     "CASRAI",
-     "https://casrai.org/news/ukraine-ai-judge-assistant-draft-rulings-traffic-cases-2026"
-    ]
-   ],
-   "g": [
-    [
-     50.45,
-     30.52
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-25",
-   "r": {
-    "fr": "Espagne",
-    "en": "Spain",
-    "ar": "إسبانيا"
-   },
-   "t": {
-    "fr": "BBVA va interdire à ses clients de confier leur mot de passe à une IA",
-    "en": "BBVA will bar customers from handing their password to an AI",
-    "ar": "BBVA سيمنع زبناءه من تسليم كلمة السر إلى الذكاء الاصطناعي"
-   },
-   "s": {
-    "fr": "La banque espagnole modifie son contrat pour les particuliers. À partir du 24 février 2027, un client qui donne ses identifiants à un assistant IA extérieur devra assumer les opérations effectuées avec.",
-    "en": "The Spanish bank is changing its contract for retail customers. From 24 February 2027, a customer who gives their login details to an outside AI assistant will have to answer for the transactions made with them.",
-    "ar": "يعدّل البنك الإسباني عقده الخاص بالأفراد. وابتداءً من 24 فبراير 2027، سيتحمل الزبون الذي يسلّم بيانات دخوله إلى مساعد ذكي خارجي مسؤولية العمليات المنجزة بها."
-   },
-   "x": {
-    "fr": "Dans le nouveau texte, les mots de passe sont personnels et ne peuvent pas être transmis, ni à une autre personne, ni à un robot. BBVA précise qu'elle ne répondra pas des décisions ou des erreurs de ces outils. Le client qui refuse a deux mois pour résilier après avoir été informé ; s'il ne dit rien, il est réputé d'accord.\n\nLe sujet monte avec les agents IA, capables de se connecter à un site et d'agir à la place de l'utilisateur. D'autres banques vont dans le même sens. HSBC exclut les agents extérieurs. Aux États-Unis, Wells Fargo, JPMorgan Chase et Citi ont aussi revu leurs contrats.\n\nLa clause ne supprime pas les protections légales des consommateurs. Mais une question reste ouverte en Espagne : que se passe-t-il en cas de fraude quand le client a lui-même partagé son mot de passe ?\n\nPour un lecteur marocain, y compris parmi ceux qui ont un compte en Espagne, la prudence est simple : ne jamais écrire un code bancaire dans un chatbot, et lire les messages de sa banque sur les changements de contrat. Des accès en lecture seule, qui montrent un solde sans permettre de virement, existent déjà aux États-Unis.",
-    "en": "Under the new text, passwords are personal and cannot be passed on, either to another person or to a bot. BBVA states that it will not answer for the decisions or mistakes of these tools. Customers who refuse have two months to cancel after being notified; if they say nothing, they are deemed to agree.\n\nThe issue is growing with AI agents, which can log in to a site and act in the user's place. Other banks are moving in the same direction. HSBC excludes outside agents. In the United States, Wells Fargo, JPMorgan Chase and Citi have also revised their contracts.\n\nThe clause does not remove consumers' legal protections. But one question remains open in Spain: what happens in a fraud case when the customer shared the password themselves?\n\nFor a Moroccan reader, including those with an account in Spain, the precaution is simple: never type a banking code into a chatbot, and read your bank's messages about contract changes. Read-only access, which shows a balance without allowing transfers, already exists in the United States.",
-    "ar": "وفق النص الجديد، كلمات السر شخصية ولا يمكن نقلها إلى شخص آخر ولا إلى روبوت. ويوضح BBVA أنه لن يتحمل مسؤولية قرارات هذه الأدوات أو أخطائها. وأمام الزبون الرافض شهران لفسخ العقد بعد إشعاره، وإذا لم يقل شيئاً يُعتبر موافقاً.\n\nويتزايد حضور الموضوع مع وكلاء الذكاء الاصطناعي القادرين على الدخول إلى موقع والتصرف مكان المستعمل. وتسير بنوك أخرى في الاتجاه نفسه. فبنك HSBC يستبعد الوكلاء الخارجيين. وفي الولايات المتحدة، راجعت Wells Fargo وJPMorgan Chase وCiti عقودها أيضاً.\n\nولا يلغي هذا البند الحماية القانونية للمستهلكين. لكن سؤالاً يبقى مفتوحاً في إسبانيا: ماذا يحدث في حالة الاحتيال إذا كان الزبون نفسه قد شارك كلمة سره؟\n\nوبالنسبة إلى القارئ المغربي، ومنهم من يملك حساباً في إسبانيا، فالاحتياط بسيط: عدم كتابة أي رمز بنكي أبداً في روبوت محادثة، وقراءة الرسائل التي يبعثها البنك حول التغييرات التي تطرأ على العقد. وتوجد أصلاً في الولايات المتحدة صيغ ولوج للاطلاع فقط، تعرض الرصيد دون السماح بالتحويل."
-   },
-   "k": {
-    "fr": [
-     "Nouvelle clause dès le 24 février 2027",
-     "Le client répond des opérations faites avec ses codes",
-     "HSBC et des banques américaines vont dans le même sens"
-    ],
-    "en": [
-     "New clause from 24 February 2027",
-     "Customers answer for transactions made with their codes",
-     "HSBC and US banks are moving in the same direction"
-    ],
-    "ar": [
-     "بند جديد ابتداءً من 24 فبراير 2027",
-     "الزبون مسؤول عن العمليات المنجزة برموزه",
-     "HSBC وبنوك أمريكية في الاتجاه نفسه"
-    ]
-   },
-   "u": [
-    [
-     "AI Weekly",
-     "https://aiweekly.co/alerts/bbva-bars-customers-from-sharing-passwords-with-ai-agents"
-    ]
-   ],
-   "g": [
-    [
-     40.42,
-     -3.7
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-24",
-   "r": {
-    "fr": "Chine",
-    "en": "China",
-    "ar": "الصين"
-   },
-   "t": {
-    "fr": "Chine : des pirates aidés par l'IA frappent plus de 50 sociétés de paiement",
-    "en": "China: hackers using AI hit more than 50 payment firms",
-    "ar": "الصين: قراصنة يستعينون بالذكاء الاصطناعي يستهدفون أكثر من 50 شركة أداء"
-   },
-   "s": {
-    "fr": "Des pirates sont entrés dans les logiciels de gestion d'entreprises, puis ont envoyé de faux ordres de virement à leurs banques. Une société a perdu plusieurs millions de yuans, selon le média Caixin. Les autorités ont demandé au secteur de renforcer ses défenses.",
-    "en": "Hackers broke into companies' management software, then sent fake transfer orders to their banks. One firm lost several million yuan, according to the news outlet Caixin. Regulators have told the sector to strengthen its defences.",
-    "ar": "دخل قراصنة إلى برامج تدبير شركات، ثم أرسلوا أوامر تحويل مزيفة إلى أبناكها. وخسرت إحدى الشركات عدة ملايين يوان، حسب موقع Caixin. ودعت السلطات القطاع إلى تعزيز دفاعاته."
-   },
-   "x": {
-    "fr": "La dernière vague a eu lieu dans la nuit du jeudi 24 décembre. Caixin, qui cite des sources du secteur, décrit la méthode : profiter de failles dans les logiciels internes, modifier leur code, puis utiliser la connexion directe entre l'entreprise et sa banque. Pour la banque, l'ordre semble venir du client.\n\nLa plupart de ces connexions passent par des logiciels de deux éditeurs chinois, Kingdee et Yonyou. Reuters n'a pas pu les joindre. Les outils d'IA utilisés ne sont pas précisés, et les victimes ne sont pas nommées. Les pertes connues, des centaines de milliers de dollars, concernent une seule société.\n\nD'après Caixin, c'est le premier cas de ce type en Chine continentale depuis la hausse mondiale des attaques aidées par l'IA contre la finance, commencée fin septembre. Au Bangladesh, au moins 34 banques ont dû limiter leurs services en ligne la même semaine.\n\nLa leçon vaut pour toute entreprise dont le logiciel de comptabilité envoie des virements automatiquement, y compris au Maroc : la banque peut être bien protégée et l'argent partir quand même. Une seconde validation humaine pour les montants élevés ou les nouveaux bénéficiaires réduit ce risque.",
-    "en": "The latest wave took place on the night of Thursday 24 December. Caixin, citing industry sources, describes the method: exploit flaws in internal software, alter its code, then use the direct connection between the company and its bank. To the bank, the order appears to come from the customer.\n\nMost of these connections run on software from two Chinese publishers, Kingdee and Yonyou. Reuters could not reach them. The AI tools used are not specified, and the victims are not named. The known losses, hundreds of thousands of dollars, concern a single company.\n\nAccording to Caixin, this is the first case of its kind in mainland China since the global rise in AI-assisted attacks on finance that began in late September. In Bangladesh, at least 34 banks had to limit their online services in the same week.\n\nThe lesson applies to any company whose accounting software sends transfers automatically, in Morocco too: the bank can be well protected and the money can still leave. A second human approval for large amounts or new payees reduces this risk.",
-    "ar": "وقعت الموجة الأخيرة ليلة الخميس 24 دجنبر. ويصف موقع Caixin، نقلاً عن مصادر في القطاع، الطريقة المتبعة: استغلال ثغرات في البرامج الداخلية، وتعديل شفرتها، ثم استعمال الربط المباشر بين الشركة وبنكها. وبالنسبة إلى البنك، يبدو الأمر صادراً عن الزبون.\n\nوتمر معظم هذه الروابط عبر برامج شركتين صينيتين هما Kingdee وYonyou. ولم تتمكن رويترز من الاتصال بهما. ولم تُحدَّد أدوات الذكاء الاصطناعي المستعملة، ولم تُذكر أسماء الضحايا. أما الخسائر المعروفة، وهي مئات آلاف الدولارات، فتخص شركة واحدة.\n\nوحسب Caixin، هذه أول حالة من نوعها في البر الرئيسي للصين منذ الارتفاع العالمي للهجمات المدعومة بالذكاء الاصطناعي على القطاع المالي، الذي بدأ أواخر شتنبر. وفي بنغلاديش، اضطر 34 بنكاً على الأقل إلى تقييد خدماتها الإلكترونية في الأسبوع نفسه.\n\nوالدرس يهم كل مقاولة يرسل برنامجها المحاسباتي التحويلات تلقائياً، بما في ذلك في المغرب: قد يكون البنك محمياً جيداً ومع ذلك يخرج المال. وتقلص موافقة بشرية ثانية على المبالغ الكبيرة أو المستفيدين الجدد هذا الخطر."
-   },
-   "k": {
-    "fr": [
-     "Plus de 50 sociétés de paiement touchées",
-     "De faux ordres de virement envoyés aux banques",
-     "Les outils d'IA utilisés ne sont pas connus"
-    ],
-    "en": [
-     "More than 50 payment firms hit",
-     "Fake transfer orders sent to banks",
-     "The AI tools used are not known"
-    ],
-    "ar": [
-     "أكثر من 50 شركة أداء مستهدفة",
-     "أوامر تحويل مزيفة أُرسلت إلى الأبناك",
-     "أدوات الذكاء الاصطناعي المستعملة غير معروفة"
-    ]
-   },
-   "u": [
-    [
-     "Business Recorder / Reuters",
-     "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
-    ],
-    [
-     "MLQ.ai",
-     "https://mlq.ai/news/hackers-reportedly-used-ai-to-break-into-50-plus-chinese-payment-firms/"
-    ]
-   ],
-   "g": [
-    [
-     39.9,
-     116.4
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-24",
-   "r": {
-    "fr": "Paris",
-    "en": "Paris",
-    "ar": "باريس"
-   },
-   "t": {
-    "fr": "Mistral prévient des utilisateurs de Vibe : un intrus a eu accès à leurs espaces",
-    "en": "Mistral warns Vibe users that an intruder accessed their workspaces",
-    "ar": "Mistral تحذر مستعملي Vibe: دخيل وصل إلى فضاءات عملهم"
-   },
-   "s": {
-    "fr": "L'intrusion touche des espaces de travail créés les 3 et 4 novembre dans l'assistant Vibe, l'ancien Le Chat. Du code, des fichiers et des mots de passe ont pu être vus. Les utilisateurs concernés ont reçu un e-mail le 24 décembre, 50 jours plus tard.",
-    "en": "The intrusion affects workspaces created on 3 and 4 November in the Vibe assistant, formerly Le Chat. Code, files and passwords may have been seen. The users concerned received an email on 24 December, 50 days later.",
-    "ar": "يهم الاختراق فضاءات عمل أُنشئت يومي 3 و4 نونبر في المساعد Vibe، المعروف سابقاً باسم Le Chat. وربما اطُّلع على شفرات وملفات وكلمات مرور. وتوصل المستعملون المعنيون برسالة إلكترونية يوم 24 دجنبر، أي بعد 50 يوماً."
-   },
-   "x": {
-    "fr": "Il s'agit d'environnements isolés, où l'agent de Vibe écrit et teste du code à la place de l'utilisateur. Mistral parle d'un nombre limité d'espaces, sans donner de chiffre. L'entreprise dit ne pas pouvoir préciser ce que chacun contenait ni ce qui a été copié.\n\nElle affirme avoir coupé l'accès en quelques heures et sécurisé ses systèmes. Les espaces créés avant ou après ces deux jours ne seraient pas concernés. Mais elle n'a pas dit quand elle a découvert l'intrusion, ni comment l'intrus est entré. Selon ActuIA, sa page d'alertes de sécurité ne mentionnait pas l'incident au 27 décembre.\n\nLe point sensible est GitHub, le site où les développeurs rangent leur code. Chaque espace reçoit une clé qui permet de lire certains projets et d'y ajouter du code. Rien ne montre publiquement que cette clé a été utilisée.\n\nMistral est bien connue au Maroc, où elle a travaillé avec l'État sur des outils en darija. Si vous avez utilisé Vibe pour coder début novembre, changez les mots de passe et les clés que vous y aviez mis, puis surveillez vos comptes. Plus largement, mieux vaut ne jamais laisser un mot de passe dans un outil d'IA.",
-    "en": "These are isolated environments where Vibe's agent writes and tests code on the user's behalf. Mistral speaks of a limited number of workspaces, without giving a figure. The company says it cannot specify what each one contained or what was copied.\n\nIt says it cut off the access within hours and secured its systems. Workspaces created before or after those two days are reportedly not affected. But it has not said when it discovered the intrusion, or how the intruder got in. According to ActuIA, its security advisory page did not mention the incident as of 27 December.\n\nThe sensitive point is GitHub, the site where developers store their code. Each workspace receives a key that can read certain projects and add code to them. Nothing publicly shows that this key was used.\n\nMistral is well known in Morocco, where it has worked with the state on tools in Darija. If you used Vibe for coding in early November, change the passwords and keys you had put there, then watch your accounts. More broadly, it is best never to leave a password in an AI tool.",
-    "ar": "يتعلق الأمر ببيئات معزولة يكتب فيها وكيل Vibe الشفرة ويختبرها نيابة عن المستعمل. وتتحدث Mistral عن عدد محدود من الفضاءات دون تقديم رقم. وتقول الشركة إنها لا تستطيع تحديد ما كان يحتويه كل فضاء ولا ما تم نسخه.\n\nوتؤكد أنها أوقفت الوصول خلال ساعات وأمّنت أنظمتها، وأن الفضاءات المنشأة قبل هذين اليومين أو بعدهما غير معنية. لكنها لم تقل متى اكتشفت الاختراق، ولا كيف دخل الشخص المجهول. وحسب ActuIA، لم تكن صفحة التنبيهات الأمنية للشركة تشير إلى الحادث إلى غاية 27 دجنبر.\n\nوالنقطة الحساسة هي GitHub، الموقع الذي يحفظ فيه المطورون شفراتهم. فكل فضاء يتوصل بمفتاح يسمح بقراءة بعض المشاريع وإضافة شفرة إليها. ولا شيء يُظهر علناً أن هذا المفتاح قد استُعمل.\n\nوMistral معروفة جيداً في المغرب، حيث اشتغلت مع الدولة على أدوات بالدارجة. وإذا كنت قد استعملت Vibe للبرمجة في بداية نونبر، فغيّر كلمات المرور والمفاتيح التي وضعتها فيه، ثم راقب حساباتك. وبصفة عامة، من الأفضل ألا تترك أبداً كلمة مرور في أداة ذكاء اصطناعي."
-   },
-   "k": {
-    "fr": [
-     "Espaces créés les 3 et 4 novembre concernés",
-     "Code, fichiers et mots de passe peut-être exposés",
-     "Changer ses mots de passe et surveiller ses comptes"
-    ],
-    "en": [
-     "Workspaces created on 3 and 4 November affected",
-     "Code, files and passwords possibly exposed",
-     "Change your passwords and watch your accounts"
-    ],
-    "ar": [
-     "الفضاءات المنشأة يومي 3 و4 نونبر معنية",
-     "شفرات وملفات وكلمات مرور ربما انكشفت",
-     "تغيير كلمات المرور ومراقبة الحسابات"
-    ]
-   },
-   "u": [
-    [
-     "ActuIA",
-     "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
-    ],
-    [
-     "AI Weekly",
-     "https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4"
-    ],
-    [
-     "Le Nouvelliste Maroc",
-     "https://www.lenouvelliste.ma/mistral-ai-cyberattaque/"
-    ]
-   ],
-   "g": [
-    [
-     48.86,
-     2.35
-    ]
-   ]
-  },
-  {
-   "c": "monde",
-   "d": "2026-12-24",
-   "r": {
-    "fr": "États-Unis",
-    "en": "United States",
-    "ar": "الولايات المتحدة"
-   },
-   "t": {
-    "fr": "Puces IA : Donald Trump dit qu'il signera la loi contre la Chine, Pékin promet de riposter",
-    "en": "AI chips: Trump says he will sign the China bill, Beijing vows to respond",
-    "ar": "رقائق الذكاء الاصطناعي: ترامب يقول إنه سيوقع القانون ضد الصين وبكين تتوعد بالرد"
-   },
-   "s": {
-    "fr": "Le président américain a levé ses hésitations le 24 décembre, trois jours après le vote unanime du Congrès. La Chine annonce des contre-mesures si le texte entre en vigueur. Les deux pays viennent pourtant de prolonger leur trêve commerciale de six mois.",
-    "en": "The US president put aside his doubts on 24 December, three days after Congress voted unanimously. China says it will take countermeasures if the bill becomes law. Yet the two countries have just extended their trade truce by six months.",
-    "ar": "تخلى الرئيس الأمريكي عن تردده يوم 24 دجنبر، بعد ثلاثة أيام من تصويت الكونغرس بالإجماع. وتعلن الصين تدابير مضادة إذا دخل النص حيز التنفيذ. ومع ذلك، مدد البلدان للتو هدنتهما التجارية ستة أشهر."
-   },
-   "x": {
-    "fr": "Donald Trump l'a dit à la chaîne NBC, puis répété dans son club de Mar-a-Lago, en précisant qu'il lirait le texte avant de signer. Deux jours plus tôt, il expliquait au Wall Street Journal que cette loi nuirait aux fabricants américains de puces et aux relations avec Pékin.\n\nLe texte renforce le contrôle des exportations de puces avancées et de machines qui servent à les fabriquer. Il donne plus de pouvoir au Congrès, impose un suivi des puces contre la contrebande et demande aux pays alliés de limiter eux aussi leurs ventes d'équipements. Reuters cite AMD, Broadcom et le néerlandais ASML parmi les entreprises qui pourraient y perdre.\n\nLe ministère chinois du Commerce promet des mesures « résolues » et tient Washington pour responsable des perturbations à venir. Selon Reuters, Pékin étudie de fortes restrictions sur les terres rares, jusqu'à une interdiction. La prolongation de la trêve ne couvre pas le contrôle des exportations.\n\nPour les pays qui veulent accueillir des centres de données, comme le Maroc, l'enjeu est le prix et la disponibilité des équipements. Au 26 décembre, les articles consultés ne faisaient pas état d'une signature : à cette date, le texte est donc voté, mais pas encore en vigueur.",
-    "en": "Donald Trump said so on NBC, then repeated it at his Mar-a-Lago club, adding that he would read the bill before signing. Two days earlier, he had told the Wall Street Journal that the law would hurt American chipmakers and relations with Beijing.\n\nThe bill tightens export controls on advanced chips and on the machines used to make them. It gives Congress more power, requires chips to be tracked to fight smuggling and asks allied countries to limit their own equipment sales too. Reuters names AMD, Broadcom and the Dutch firm ASML among the companies that could lose out.\n\nChina's Commerce Ministry promises \"resolute\" measures and holds Washington responsible for any disruption to come. According to Reuters, Beijing is considering sweeping restrictions on rare earths, up to an outright ban. The extension of the truce does not cover export controls.\n\nFor countries that want to host data centres, such as Morocco, what matters is the price and availability of equipment. As of 26 December, the articles consulted did not report a signing: at that date, the bill had been passed but was not yet in force.",
-    "ar": "قال دونالد ترامب ذلك لقناة NBC، ثم كرره في ناديه مارالاغو، موضحاً أنه سيقرأ النص قبل توقيعه. وقبل ذلك بيومين، كان قد صرح لصحيفة وول ستريت جورنال بأن هذا القانون سيضر بمصنعي الرقائق الأمريكيين وبالعلاقات مع بكين.\n\nويشدد النص مراقبة صادرات الرقائق المتقدمة والآلات المستعملة في صنعها. ويمنح الكونغرس سلطة أكبر، ويفرض تتبع الرقائق لمحاربة التهريب، ويطلب من الدول الحليفة أن تحد بدورها من مبيعاتها من المعدات. وتذكر رويترز شركات AMD وBroadcom وASML الهولندية ضمن الشركات التي قد تخسر.\n\nوتتوعد وزارة التجارة الصينية بتدابير «حازمة»، وتحمّل واشنطن مسؤولية الاضطرابات المقبلة. وحسب رويترز، تدرس بكين قيوداً واسعة على المعادن الأرضية النادرة قد تصل إلى الحظر. ولا يشمل تمديد الهدنة مراقبة الصادرات.\n\nوبالنسبة إلى البلدان الراغبة في احتضان مراكز البيانات، مثل المغرب، يتعلق الرهان بسعر المعدات وتوفرها. وإلى غاية 26 دجنبر، لم تشر المقالات التي اطلعنا عليها إلى أي توقيع، وبذلك يبقى النص إلى ذلك التاريخ قانوناً صوّت عليه البرلمان ولم يدخل حيز التنفيذ."
-   },
-   "k": {
-    "fr": [
-     "Signature annoncée par Donald Trump, pas encore confirmée",
-     "Pékin étudie des restrictions sur les terres rares",
-     "Trêve commerciale prolongée de six mois"
-    ],
-    "en": [
-     "Signing announced by Donald Trump, not yet confirmed",
-     "Beijing is considering rare earth restrictions",
-     "Trade truce extended by six months"
-    ],
-    "ar": [
-     "ترامب أعلن عزمه التوقيع، ولم يتأكد ذلك بعد",
-     "بكين تدرس قيوداً على المعادن الأرضية النادرة",
-     "تمديد الهدنة التجارية ستة أشهر"
-    ]
-   },
-   "u": [
-    [
-     "Onmanorama / Reuters",
-     "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
-    ]
-   ],
-   "g": [
-    [
-     38.9,
-     -77.04
-    ],
-    [
-     39.9,
-     116.4
-    ]
-   ]
   }
  ],
  "jour": {
-  "d": "2026-12-31",
+  "d": "2027-01-01",
   "chiffre": {
    "v": {
-    "fr": "50,5 %",
-    "en": "50.5%",
-    "ar": "50,5 %"
+    "fr": "3 294 cartons",
+    "en": "3,294 boxes",
+    "ar": "3294 علبة"
    },
    "l": {
-    "fr": "des 188 enseignants marocains interrogés par le journal Al3omk utilisent l'IA dans leur travail. C'est un aperçu, pas une étude nationale.",
-    "en": "of the 188 Moroccan teachers questioned by the newspaper Al3omk use AI in their work. It is a glimpse, not a national study.",
-    "ar": "من بين 188 أستاذاً مغربياً سألتهم جريدة العمق المغربي يستعملون الذكاء الاصطناعي في عملهم. إنها لمحة وليست دراسة وطنية."
+    "fr": "pliés sans pause en 20 heures par des robots pilotés par une IA, dans l'usine de voitures du chinois Xiaomi. C'est un chiffre de l'entreprise.",
+    "en": "folded non-stop in 20 hours by AI-controlled robots at the car factory of China's Xiaomi. This is the company's own figure.",
+    "ar": "من الكرتون طوتها دون توقف خلال 20 ساعة روبوتات يقودها الذكاء الاصطناعي، في مصنع سيارات Xiaomi الصينية. والرقم صادر عن الشركة."
    },
    "u": [
-    "Al3omk",
-    "https://al3omk.com/1222601.html"
+    "Interesting Engineering",
+    "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model"
    ]
   },
   "mot": {
    "w": {
-    "fr": "Poids",
-    "en": "Weights",
-    "ar": "الأوزان (Weights)"
+    "fr": "Modèle de fondation",
+    "en": "Foundation model",
+    "ar": "النموذج التأسيسي (Foundation model)"
    },
    "def": {
-    "fr": "Les milliards de réglages qu'une IA apprend pendant son entraînement. C'est là que se trouve son savoir-faire. Qui possède les poids d'un modèle peut en faire tourner une copie.",
-    "en": "The billions of settings an AI learns during training. This is where its know-how lies. Whoever holds a model's weights can run a copy of it.",
-    "ar": "مليارات الإعدادات التي يتعلمها الذكاء الاصطناعي أثناء تدريبه، وفيها تكمن مهارته. ومن يملك أوزان نموذج يمكنه تشغيل نسخة منه."
+    "fr": "Une grande IA entraînée une fois, puis réutilisée pour beaucoup de tâches : discuter, traduire, guider un robot. C'est comme un moteur commun que l'on monte dans plusieurs voitures.",
+    "en": "A large AI trained once, then reused for many tasks: chatting, translating, guiding a robot. It is like one engine fitted in several cars.",
+    "ar": "ذكاء اصطناعي كبير يُدرَّب مرة واحدة ثم يُعاد استعماله في مهام كثيرة: المحادثة والترجمة وتوجيه روبوت. إنه مثل محرك مشترك يُركَّب في عدة سيارات."
    }
   },
   "prompt": {
    "titre": {
-    "fr": "Cuisiner avec les restes du frigo",
-    "en": "Cook with what is left in the fridge",
-    "ar": "الطبخ ببقايا الثلاجة"
+    "fr": "Préparer le plan d'une présentation",
+    "en": "Prepare the outline of a presentation",
+    "ar": "إعداد تصميم عرض تقديمي"
    },
    "p": {
-    "fr": "Propose-moi trois repas simples à préparer avec ce qu'il me reste dans la cuisine. Pour chaque repas, indique le temps nécessaire, les étapes et ce que je peux remplacer. Commence par utiliser les aliments qui s'abîment vite et signale ceux qu'il vaut mieux jeter en cas de doute. Limite les achats à deux ingrédients bon marché, faciles à trouver au Maroc.\n\n[écris ici tes ingrédients, le nombre de personnes et les allergies]",
-    "en": "Suggest three simple meals I can make with what is left in my kitchen. For each meal, give the time needed, the steps and what I can swap. Start with the foods that spoil quickly and point out those that are better thrown away if in doubt. Limit shopping to two cheap ingredients that are easy to find in Morocco.\n\n[write your ingredients, the number of people and any allergies here]",
-    "ar": "اقترح عليّ ثلاث وجبات بسيطة أحضّرها بما تبقى في مطبخي. ولكل وجبة، اذكر الوقت اللازم والخطوات وما يمكنني تعويضه. ابدأ بالأطعمة التي تفسد بسرعة، ونبّهني إلى ما يستحسن رميه عند الشك. ولا تقترح شراء أكثر من مكوّنين رخيصين يسهل إيجادهما في المغرب.\n\n[اكتب هنا مكوّناتك وعدد الأشخاص وأنواع الحساسية]"
+    "fr": "Aide-moi à préparer une présentation orale de 10 minutes. Pose-moi d'abord trois questions sur mon public, mon objectif et ce que je veux qu'on retienne. Propose ensuite un plan de six diapositives : pour chacune, un titre clair, une seule idée et ce que je dois dire à l'oral. Signale les endroits où il me faut un chiffre ou un exemple, sans les inventer.\n\n[colle ici ton sujet et tes notes]",
+    "en": "Help me prepare a 10-minute talk. First ask me three questions about my audience, my goal and what I want people to remember. Then suggest an outline of six slides: for each one, a clear title, a single idea and what I should say out loud. Point out where I need a figure or an example, without making them up.\n\n[paste your topic and notes here]",
+    "ar": "ساعدني على إعداد عرض شفهي مدته 10 دقائق. اطرح عليّ أولاً ثلاثة أسئلة حول جمهوري وهدفي وما أريد أن يتذكره الناس. ثم اقترح تصميماً من ست شرائح: لكل شريحة عنوان واضح وفكرة واحدة وما يجب أن أقوله شفهياً. ونبّهني إلى المواضع التي أحتاج فيها إلى رقم أو مثال، دون اختلاقهما.\n\n[الصق هنا موضوعك وملاحظاتك]"
    }
   },
   "top3": [
-   "Google : un pirate a volé du code de deux modèles d'IA Gemini 4 à Noël",
-   "Formation : l'OFPPT prépare huit programmes d'IA et forme d'abord ses formateurs",
-   "Cœur : une IA d'Oxford repère l'inflammation des artères sur un scanner simple"
+   "Centres d'appels au Maroc : l'IA arrive, un syndicat réclame des formations",
+   "New York : les géants de l'IA doivent déclarer leurs incidents graves en 72 heures",
+   "Xiaomi : des robots plient 3 294 cartons en 20 heures dans son usine"
   ],
   "mots": [
    "token",
@@ -2427,10 +2423,82 @@
    "deepfake",
    "prompt",
    "biométrie",
-   "poids"
+   "poids",
+   "modèle de fondation"
   ]
  },
  "analyses": [
+  {
+   "d": "2027-01-01",
+   "tag": {
+    "fr": "Outils",
+    "en": "Tools",
+    "ar": "أدوات"
+   },
+   "t": {
+    "fr": "Faire une présentation avec l'IA : 4 outils à connaître",
+    "en": "Making a presentation with AI: 4 tools to know",
+    "ar": "إعداد عرض تقديمي بالذكاء الاصطناعي: 4 أدوات عليك معرفتها"
+   },
+   "chapo": {
+    "fr": "Exposé, réunion ou rendez-vous à la banque : l'IA peut préparer vos diapositives. Voici quatre outils, ce que permettent leurs versions gratuites ou payantes, et comment éviter une présentation creuse.",
+    "en": "A talk, a meeting or an appointment at the bank: AI can prepare your slides. Here are four tools, what their free or paid versions offer, and how to avoid an empty presentation.",
+    "ar": "عرض مدرسي أو اجتماع أو موعد في البنك: يمكن للذكاء الاصطناعي أن يعد شرائحك. إليك أربع أدوات، وما تتيحه نسخها المجانية أو المؤدى عنها، وكيف تتجنب عرضاً فارغاً."
+   },
+   "body": {
+    "fr": "Un exposé à rendre, un bilan à présenter au directeur, un projet à défendre devant une banque : tôt ou tard, il faut faire des diapositives. L'IA promet de s'en charger en quelques minutes. C'est en partie vrai. Elle prépare bien un premier jet, mais elle ne connaît ni votre public, ni vos vrais chiffres. Voici quatre outils, décrits d'après les pages officielles de leurs éditeurs. Nous ne les avons pas testés côte à côte, et les prix peuvent changer.\n\n## 1. Gamma, pour partir d'une simple idée\n\nVous décrivez votre sujet, et Gamma propose une présentation mise en page. L'offre gratuite ne demande pas de carte bancaire. Elle crée **jusqu'à 10 diapositives par demande**. Vous pouvez aussi importer un PDF ou un fichier PowerPoint existant.\n\nBon point : même sans payer, on récupère son travail en PDF, en PowerPoint ou dans Google Slides. Il reste donc modifiable ailleurs.\n\n**Ses limites :** un nombre de crédits est accordé chaque mois, et un logo Gamma apparaît sur les fichiers exportés. Il faut l'offre Plus pour l'enlever. L'arabe est disponible, avec le texte aligné à droite, mais Gamma parle encore d'une version d'essai. La page officielle que nous avons ouverte ne montrait pas les prix.\n\n## 2. Gemini Notebook, pour rester fidèle à ses documents\n\nCet outil de Google, l'ancien NotebookLM, part de vos propres fichiers : un cours, un rapport, un compte rendu. Dans le panneau « Studio », vous choisissez la langue, la longueur et le format. Il fabrique ensuite les diapositives.\n\n**Le conseil pour ceux qui l'utilisent déjà :** activez la relecture du plan avant la création. Vous corrigez l'ordre des idées pendant qu'il est encore temps. Après validation, le plan ne peut plus être ajusté.\n\nLe résultat se télécharge en PDF ou en PowerPoint.\n\n**Ses limites :** la fonction est réservée aux plus de 18 ans. Quand vous demandez une retouche, l'outil ne relit plus vos documents et refait un nouveau fichier. Le nombre de retouches est limité : groupez vos demandes. Google prévient aussi que les diapositives peuvent contenir des erreurs.\n\n## 3. Canva, pour soigner l'apparence\n\nCanva est d'abord un outil de création visuelle. On y part d'un modèle, d'un contenu existant ou d'une demande écrite. Dans ce dernier cas, l'IA propose un plan, que l'on corrige avant de lancer la création. On retouche ensuite chaque page à la main.\n\nL'offre gratuite existe, avec un accès à l'IA « limité » et 5 Go de stockage. L'offre Pro est affichée à **18 dollars par mois, hors taxes**, pour une personne.\n\n**Ses limites :** Canva ne donne pas de chiffre précis sur l'usage gratuit de l'IA, et certaines fonctions dépendent de l'offre choisie. Un beau modèle peut aussi cacher un contenu vide. Écrivez d'abord votre message, choisissez les couleurs après.\n\n## 4. Copilot dans PowerPoint, pour ceux qui ont déjà Microsoft 365\n\nIci, rien de nouveau à apprendre : l'assistant est dans PowerPoint. Vous ouvrez une présentation vide, vous cliquez sur l'icône Copilot et vous décrivez ce que vous voulez. Il peut poser des questions sur le public, la longueur ou le style, puis il crée les diapositives.\n\nIl sait aussi partir d'un document Word. **L'astuce utile :** donnez au texte de vrais titres, avec les styles de Word. Copilot comprend mieux la structure. Microsoft conseille un fichier de moins de 24 Mo.\n\n**Ses limites :** il faut un abonnement qui inclut Copilot, comme Microsoft 365 Personnel. Dans une entreprise, c'est l'employeur qui décide de l'accès. Microsoft indique que la qualité est meilleure en anglais. Nous n'avons pas pu vérifier le prix au Maroc.\n\n## Et Google Slides ?\n\nGoogle a aussi ajouté à Slides la création d'une présentation complète. Mais la page d'aide consultée annonce l'**anglais uniquement**, sur ordinateur, avec une offre payante compatible. Pour un exposé en français ou en arabe, Gemini Notebook, qui laisse choisir la langue, est donc une meilleure piste aujourd'hui.\n\n## Lequel choisir ?\n\n- **Vous n'avez qu'une idée :** Gamma.\n- **Vous avez déjà un cours ou un rapport :** Gemini Notebook.\n- **L'apparence compte beaucoup :** Canva.\n- **Votre entreprise paie Microsoft 365 :** Copilot.\n\nDans tous les cas, gardez la même méthode. Écrivez en une phrase ce que le public doit retenir. Demandez ensuite un plan, pas des diapositives. Corrigez-le, puis lancez la création. Vérifiez chaque chiffre, chaque nom et chaque date, car une erreur projetée sur un grand écran se voit. Enfin, ouvrez le fichier sur l'ordinateur qui servira le jour venu, surtout s'il contient de l'arabe.\n\nUne dernière précaution : ne déposez pas de contrat, de salaires ou de fichier de clients sans l'accord de votre employeur.\n\nL'IA fait gagner du temps sur la mise en page. Ce temps gagné a un bon usage : répéter à voix haute. C'est vous que le public écoutera, pas vos diapositives. Commencez par une petite présentation de cinq pages avec un outil gratuit, et voyez si le résultat mérite d'aller plus loin.",
+    "en": "A talk to hand in, results to present to the director, a project to defend at the bank: sooner or later, you have to make slides. AI promises to take care of it in a few minutes. That is partly true. It is good at preparing a first draft, but it knows neither your audience nor your real figures. Here are four tools, described from their makers' official pages. We have not tested them side by side, and prices may change.\n\n## 1. Gamma, to start from a simple idea\n\nYou describe your topic, and Gamma suggests a presentation that is already laid out. The free plan does not ask for a bank card. It creates **up to 10 slides per request**. You can also import a PDF or an existing PowerPoint file.\n\nA good point: even without paying, you get your work back as a PDF, in PowerPoint or in Google Slides. So it can still be edited elsewhere.\n\n**Its limits:** a number of credits is granted each month, and a Gamma logo appears on exported files. You need the Plus plan to remove it. Arabic is available, with right-aligned text, but Gamma still calls it a trial version. The official page we opened did not show the prices.\n\n## 2. Gemini Notebook, to stay true to your documents\n\nThis Google tool, formerly NotebookLM, starts from your own files: a course, a report, meeting notes. In the \"Studio\" panel, you choose the language, the length and the format. It then makes the slides.\n\n**The tip for those who already use it:** turn on the outline review before the slides are created. You can fix the order of ideas while there is still time. Once approved, the outline can no longer be adjusted.\n\nThe result can be downloaded as a PDF or in PowerPoint.\n\n**Its limits:** the feature is only for people over 18. When you ask for a change, the tool no longer rereads your documents and makes a whole new file. The number of changes is limited, so group your requests. Google also warns that the slides may contain errors.\n\n## 3. Canva, to polish the look\n\nCanva is first of all a visual design tool. You start from a template, existing content or a written request. In the last case, the AI suggests an outline, which you correct before launching the creation. You then touch up each page by hand.\n\nThere is a free plan, with \"limited\" access to AI and 5 GB of storage. The Pro plan is listed at **$18 a month, before tax**, for one person.\n\n**Its limits:** Canva gives no precise figure for free AI use, and some features depend on the plan you choose. A beautiful template can also hide empty content. Write your message first, choose the colours later.\n\n## 4. Copilot in PowerPoint, for those who already have Microsoft 365\n\nThere is nothing new to learn here: the assistant is inside PowerPoint. You open an empty presentation, click the Copilot icon and describe what you want. It may ask questions about the audience, the length or the style, then it creates the slides.\n\nIt can also start from a Word document. **The useful trick:** give the text real headings, using Word styles. Copilot understands the structure better. Microsoft recommends a file under 24 MB.\n\n**Its limits:** you need a subscription that includes Copilot, such as Microsoft 365 Personal. In a company, the employer decides on access. Microsoft says quality is best in English. We were unable to verify the price in Morocco.\n\n## What about Google Slides?\n\nGoogle has also added the creation of a full presentation to Slides. But the help page we consulted says **English only**, on a computer, with an eligible paid plan. For a talk in French or Arabic, Gemini Notebook, which lets you choose the language, is therefore a better option today.\n\n## Which one to choose?\n\n- **You only have an idea:** Gamma.\n- **You already have a course or a report:** Gemini Notebook.\n- **The look matters a lot:** Canva.\n- **Your company pays for Microsoft 365:** Copilot.\n\nIn every case, keep the same method. Write in one sentence what the audience should remember. Then ask for an outline, not slides. Correct it, then launch the creation. Check every figure, every name and every date, because a mistake projected on a big screen gets noticed. Finally, open the file on the computer that will be used on the day, especially if it contains Arabic.\n\nOne last precaution: do not upload a contract, salaries or a customer file without your employer's agreement.\n\nAI saves time on layout. That time has a good use: rehearsing out loud. The audience will be listening to you, not to your slides. Start with a small five-page presentation in a free tool, and see whether the result is worth taking further.",
+    "ar": "عرض مدرسي يجب تقديمه، أو حصيلة تُعرض على المدير، أو مشروع تدافع عنه أمام البنك: عاجلاً أم آجلاً، لا بد من إعداد الشرائح. والذكاء الاصطناعي يعد بالتكفل بذلك في دقائق. هذا صحيح جزئياً. فهو يُحسن إعداد مسودة أولى، لكنه لا يعرف جمهورك ولا أرقامك الحقيقية. إليك أربع أدوات، نصفها انطلاقاً من الصفحات الرسمية لأصحابها. ولم نختبرها جنباً إلى جنب، كما أن الأسعار قابلة للتغيير.\n\n## 1. Gamma، للانطلاق من فكرة بسيطة\n\nتصف موضوعك، فيقترح Gamma عرضاً منسقاً. لا يطلب العرض المجاني بطاقة بنكية، وينشئ **ما يصل إلى 10 شرائح في كل طلب**. ويمكنك أيضاً استيراد ملف PDF أو ملف PowerPoint موجود.\n\nنقطة إيجابية: حتى دون أداء، تسترجع عملك بصيغة PDF أو PowerPoint أو في Google Slides. ويبقى إذن قابلاً للتعديل في مكان آخر.\n\n**حدوده:** يُمنح عدد من النقاط كل شهر، ويظهر شعار Gamma على الملفات المصدَّرة. ويلزم عرض Plus لإزالته. واللغة العربية متاحة مع محاذاة النص إلى اليمين، لكن Gamma ما زال يعتبرها نسخة تجريبية. ولم تكن الصفحة الرسمية التي فتحناها تعرض الأسعار.\n\n## 2. Gemini Notebook، للبقاء وفياً لوثائقك\n\nتنطلق هذه الأداة من Google، المعروفة سابقاً باسم NotebookLM، من ملفاتك أنت: درس أو تقرير أو محضر اجتماع. في لوحة «Studio»، تختار اللغة والطول والشكل، ثم تُعد الأداة الشرائح.\n\n**نصيحة لمن يستعملها بالفعل:** فعّل مراجعة التصميم قبل إنشاء الشرائح. هكذا تصحح ترتيب الأفكار قبل فوات الأوان. فبعد الموافقة، لا يعود تعديل التصميم ممكناً.\n\nويمكن تحميل النتيجة بصيغة PDF أو PowerPoint.\n\n**حدودها:** هذه الوظيفة مخصصة لمن تجاوزوا 18 سنة. وعندما تطلب تعديلاً، لا تعود الأداة إلى قراءة وثائقك، بل تنشئ ملفاً جديداً. وعدد التعديلات محدود، فاجمع طلباتك. وتنبه Google أيضاً إلى أن الشرائح قد تتضمن أخطاء.\n\n## 3. Canva، للعناية بالمظهر\n\nCanva أداة للتصميم البصري قبل كل شيء. تنطلق فيها من قالب جاهز أو من محتوى موجود أو من طلب مكتوب. وفي الحالة الأخيرة، يقترح الذكاء الاصطناعي تصميماً للعرض تصححه قبل إطلاق الإنشاء. ثم تعدل كل صفحة بيدك.\n\nيوجد عرض مجاني باستعمال «محدود» للذكاء الاصطناعي وسعة تخزين من 5 غيغابايت. أما عرض Pro فسعره المعلن **18 دولاراً شهرياً دون احتساب الرسوم**، لشخص واحد.\n\n**حدوده:** لا يقدم Canva رقماً دقيقاً عن الاستعمال المجاني للذكاء الاصطناعي، وتتوقف بعض الوظائف على العرض المختار. كما أن القالب الجميل قد يخفي محتوى فارغاً. اكتب رسالتك أولاً، واختر الألوان بعد ذلك.\n\n## 4. Copilot في PowerPoint، لمن لديهم Microsoft 365\n\nلا شيء جديد تتعلمه هنا: المساعد موجود داخل PowerPoint. تفتح عرضاً فارغاً، وتنقر على أيقونة Copilot، وتصف ما تريد. وقد يسألك عن الجمهور أو الطول أو الأسلوب، ثم ينشئ الشرائح.\n\nويمكنه أيضاً الانطلاق من وثيقة Word. **الحيلة المفيدة:** ضع للنص عناوين حقيقية باستعمال أنماط Word. فهكذا يفهم Copilot البنية بشكل أفضل. وتنصح Microsoft بملف يقل عن 24 ميغابايت.\n\n**حدوده:** يلزم اشتراك يشمل Copilot، مثل Microsoft 365 Personal. وفي الشركات، المشغّل هو من يقرر إتاحة الأداة. وتشير Microsoft إلى أن الجودة أفضل بالإنجليزية. ولم نتمكن من التحقق من السعر في المغرب.\n\n## وماذا عن Google Slides؟\n\nأضافت Google أيضاً إلى Slides إمكانية إنشاء عرض كامل. لكن صفحة المساعدة التي اطلعنا عليها تذكر **الإنجليزية فقط**، على الحاسوب، مع عرض مؤدى عنه متوافق. ولإعداد عرض بالفرنسية أو العربية، يبقى Gemini Notebook، الذي يتيح اختيار اللغة، خياراً أفضل اليوم.\n\n## أيها تختار؟\n\n- **لديك فكرة فقط:** Gamma.\n- **لديك درس أو تقرير جاهز:** Gemini Notebook.\n- **المظهر مهم جداً:** Canva.\n- **شركتك تؤدي اشتراك Microsoft 365:** Copilot.\n\nفي كل الحالات، حافظ على الطريقة نفسها. اكتب في جملة واحدة ما يجب أن يتذكره الجمهور. ثم اطلب تصميماً للعرض، لا شرائح. صححه، ثم أطلق الإنشاء. وتحقق من كل رقم وكل اسم وكل تاريخ، لأن الخطأ المعروض على شاشة كبيرة يلاحظه الجميع. وأخيراً، افتح الملف على الحاسوب الذي ستستعمله يوم العرض، خصوصاً إذا كان يتضمن نصاً بالعربية.\n\nاحتياط أخير: لا ترفع عقداً أو أجوراً أو ملف زبناء دون موافقة مشغّلك.\n\nيوفر الذكاء الاصطناعي الوقت في التنسيق. ولهذا الوقت استعمال جيد: التدرب بصوت مرتفع. فالجمهور سيستمع إليك أنت، لا إلى شرائحك. ابدأ بعرض صغير من خمس صفحات بأداة مجانية، وانظر هل تستحق النتيجة أن تذهب أبعد من ذلك."
+   },
+   "u": [
+    [
+     "Gamma (offres)",
+     "https://gamma.app/fr/pricing"
+    ],
+    [
+     "Gamma (version gratuite)",
+     "https://gamma.app/ar/explore/content/guides/whats-the-best-free-ai-presentation-maker"
+    ],
+    [
+     "Gamma (langues)",
+     "https://help.gamma.app/en/articles/10446600-about-right-to-left-languages-in-gamma"
+    ],
+    [
+     "Google (Gemini Notebook)",
+     "https://support.google.com/gemininotebook/answer/16757456?hl=en"
+    ],
+    [
+     "Canva (tarifs)",
+     "https://www.canva.com/pricing/?app=1"
+    ],
+    [
+     "Canva (présentations)",
+     "https://www.canva.com/help/create-and-refine-presentations-with-ai-page-tools/"
+    ],
+    [
+     "Microsoft (créer avec Copilot)",
+     "https://support.microsoft.com/en-us/office/create-a-new-presentation-with-copilot-in-powerpoint-3222ee03-f5a4-4d27-8642-9c387ab4854d"
+    ],
+    [
+     "Microsoft (questions sur Copilot)",
+     "https://support.microsoft.com/en-US/PowerPoint/frequently-asked-questions-about-copilot-in-powerpoint"
+    ],
+    [
+     "Microsoft (offres)",
+     "https://www.microsoft.com/en/copilot/pricing/individuals"
+    ],
+    [
+     "Google (Gemini dans Slides)",
+     "https://support.google.com/docs/answer/17111393?hl=en"
+    ]
+   ],
+   "g": [
+    [
+     34.02,
+     -6.84
+    ]
+   ]
+  },
   {
    "d": "2026-12-31",
    "tag": {
